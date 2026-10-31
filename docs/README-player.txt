@@ -1,8 +1,8 @@
-ZENITH LANCER II
-=============
+ZENITH LANCER II: NADIR
+=======================
 
-Ein Shoot 'em up mit Werkstatt: fünf Episoden Kampagne und ein Nachspiel mit verzweigten Einsätzen,
-Geheimmissionen und Logkristallen, ein Arcade-Modus für einen oder zwei Spieler,
+Der zweite Teil: ein Shoot 'em up mit Werkstatt, vier Episoden Kampagne jenseits des Faltentors mit
+verzweigten Einsätzen, Geheimmissionen, Logkristallen und zwei Filmen, ein Arcade-Modus für einen oder zwei Spieler,
 eine Bossjagd und sieben Schwierigkeitsgrade. Deutsch und Englisch (Optionen > Sprache).
 
 Starten
@@ -46,8 +46,8 @@ Geheimes:  Manche Einsätze verbergen ein Peilsignal. Wer es findet, entdeckt ei
            geheimen Kurs.
 Medaillen: Jeder gewonnene Einsatz bringt Bronze; ab Normal Silber (70 % der Gegner, kein
            Abschuss) und Gold (85 %, kaum Schaden, der Boss beim ersten Versuch).
-Nachspiel: Nach dem Abspann geht derselbe Speicherplatz in Episode 6 "Nachglut" über dem
-           Gasriesen Vael weiter; erst danach beginnt Neues Spiel+.
+Filme:     Vor dem ersten Intro und vor dem Ende läuft ein Film. Bestätigen überspringt den
+           Film, Zurück auch die Texte danach.
 Kette:     Jeder Abschuss innerhalb von zwei Sekunden nach dem letzten verlängert die
            Kette und hebt den Punkte-Multiplikator (bis fünffach). Ein Treffer bricht sie.
            Kugeln, die knapp vorbeiziehen (Streifschuss), bringen Punkte und halten die
@@ -114,11 +114,11 @@ Zenith Lancer II ist freie Software unter der GNU Affero General Public License 
 Quelltext: https://github.com/reneweller-coding/ZenithLancer2
 
 
-ZENITH LANCER II (English)
-=======================
+ZENITH LANCER II: NADIR (English)
+=================================
 
-A shoot 'em up with a workshop: a five-episode campaign and an epilogue with branching missions,
-secret missions and log crystals, an arcade mode for one or two players, a boss
+The second part: a shoot 'em up with a workshop, a four-episode campaign beyond the Fold Gate
+with branching missions, secret missions, log crystals and two films, an arcade mode for one or two players, a boss
 rush and seven difficulties. The game speaks German and English (Options >
 Language; it starts in your system's language).
 
@@ -162,8 +162,8 @@ Blueprints: some missions hide blueprints for special equipment.
 Secrets:   some missions hide a beacon. Find it and a secret course opens.
 Medals:    every mission won earns bronze; from Normal on silver (70 % of the enemies, no
            loss) and gold (85 %, barely hit, the boss at the first try).
-Epilogue:  after the credits the same save slot goes on into episode 6, "Afterglow", over the
-           gas giant Vael; New Game+ begins only after it.
+Films:     a film runs before the first intro and before the ending. Accept skips the film,
+           back skips the texts after it too.
 Chain:     every kill within two seconds of the last one extends the chain and raises
            the score multiplier (up to five times). A hit breaks it. Bullets that pass
            close by (grazes) score points and keep the chain alive. The campaign's credits

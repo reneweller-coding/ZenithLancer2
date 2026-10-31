@@ -10,6 +10,8 @@ Musik, Stimmen und Porträts sind für dieses Spiel lokal auf dem eigenen Rechne
 - Musik (assets/music): ACE-Step 1.5 (ACE Studio und StepFun), Apache License 2.0
 - Stimmen der Funksprüche (assets/voice): Qwen3-TTS (Qwen-Team, Alibaba Cloud), Apache License 2.0
 - Porträts der Sprecher (assets/portraits): FLUX.2 [klein] 4B (Black Forest Labs), Apache License 2.0
+- Filme (assets/film): Standbilder mit FLUX.2 [klein] 4B, bewegt mit LTX-2.3 (Lightricks), LTX-2
+  Community License; kodiert mit SVT-AV1 (BSD-3-Clause-Clear)
 
 Die Lizenzen oben gelten für die Modelle. Was mit ihnen für Zenith Lancer II entstanden ist, gehört
 zum Spiel und steht wie das Spiel unter der GNU Affero General Public License 3.0 (LICENSE).
@@ -18,6 +20,8 @@ Alle Figuren sind erfunden.
 Bibliotheken und Schrift:
 - raylib 5.5 (https://www.raylib.com), zlib/libpng-Lizenz, Copyright (c) 2013-2024 Ramon Santamaria
   und Mitwirkende, mit den Bibliotheken, die raylib mitbringt (die Liste steht im englischen Teil)
+- dav1d 1.5.1 (https://code.videolan.org/videolan/dav1d), BSD-2-Clause, Copyright (c) 2018-2024
+  VideoLAN und die dav1d-Autoren: spielt die Filme ab
 - Schrift Barlow (SIL Open Font License 1.1), Copyright 2017 The Barlow Project Authors
   (assets/fonts/Barlow-OFL.txt). Die Schrift bleibt unter der OFL, nicht unter der AGPL.
 
@@ -37,6 +41,8 @@ and the portraits were made for this game, locally on our own machine:
 - Music (assets/music): ACE-Step 1.5 (ACE Studio and StepFun), Apache License 2.0
 - Voices of the radio calls (assets/voice): Qwen3-TTS (the Qwen team, Alibaba Cloud), Apache License 2.0
 - Portraits of the speakers (assets/portraits): FLUX.2 [klein] 4B (Black Forest Labs), Apache License 2.0
+- Films (assets/film): stills with FLUX.2 [klein] 4B, set in motion with LTX-2.3 (Lightricks), LTX-2
+  Community License; encoded with SVT-AV1 (BSD-3-Clause-Clear)
 
 The licences above are the models' licences. What they made for Zenith Lancer II is part of the game
 and, like the game, under the GNU Affero General Public License 3.0 (LICENSE). All characters are
@@ -44,6 +50,13 @@ fictional.
 
 Libraries
 ---------
+- dav1d 1.5.1 (https://code.videolan.org/videolan/dav1d), BSD 2-Clause licence, Copyright (c)
+  2018-2024 VideoLAN and dav1d authors. It plays the films. Redistribution and use in source and
+  binary forms, with or without modification, are permitted provided that (1) redistributions of
+  source code retain the copyright notice, this list of conditions and the disclaimer, and (2)
+  redistributions in binary form reproduce them in the documentation. THE SOFTWARE IS PROVIDED BY
+  THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES ARE
+  DISCLAIMED.
 - raylib 5.5 (https://www.raylib.com), zlib/libpng licence, Copyright (c) 2013-2024 Ramon
   Santamaria and contributors. It carries these libraries, built into the program:
   - GLFW 3.4, zlib licence, Copyright (c) 2002-2006 Marcus Geelnard, (c) 2006-2019 Camilla Löwy

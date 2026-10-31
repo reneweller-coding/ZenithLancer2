@@ -1,19 +1,20 @@
 <img src="res/zenithlancer.png" width="96" align="left" alt="Zenith Lancer II" />
 
-# Zenith Lancer II
+# Zenith Lancer II: Nadir
 
-A vertical scrolling shooter in the tradition of the great 1990s PC shooters, with a workshop between the missions:
-a campaign of five episodes and an epilogue, 72 missions across the worlds of the Solenne system, front and rear guns with eleven
-power levels, sidekicks, a generator that feeds them all, a shield, specials, log crystals that tell the story,
-blueprints for rare gear and secret missions behind hidden beacons. Beside the campaign: an arcade mode for one or two
-pilots and a boss rush, seven difficulties, German and English.
+The second part of Zenith Lancer: a vertical scrolling shooter in the tradition of the great 1990s PC shooters,
+with a workshop between the missions. A year after the Crown, the Fold Gate at the rim of the Solenne system opens
+onto Nadir, a brown dwarf five light years away, and onto the mind that built the swarm. Four new episodes and
+48 missions on new worlds, 120 new enemies and bosses, grounds of 26–30 kinds of things to wreck on every world,
+launch pads, swarms, two films, new music and voices; the workshop, arcade for one or two, the boss rush, seven
+difficulties, German and English.
 
 **Windows, Linux and the Steam Deck**, free and open source under the AGPL-3.0. Ships, enemies, landscapes and sound
 effects are made by the program itself, from plain-text data anybody can change.
 
 <br clear="left" />
 
-![A mission over the foundries of Pyra](docs/shots/hero.png)
+![A mission at the rim of the Solenne system](docs/shots/hero.png)
 
 ## Download
 
@@ -31,67 +32,52 @@ Windows' SmartScreen may warn once ("More info", "Run anyway").
 | | |
 |:---:|:---:|
 | ![Quill's workshop](docs/shots/workshop.png) | ![The mission plan](docs/shots/plan.png) |
-| Quill's workshop | The mission plan, where the path forks |
-| ![A boss fight](docs/shots/boss.png) | ![The storm belts of Thalassa](docs/shots/thalassa.png) |
-| A boss, part by part | The storm belts of Thalassa |
-| ![The asteroid belt of the Shatter](docs/shots/shatter.png) | ![The jungle moon Sylvara](docs/shots/sylvara.png) |
-| The asteroid belt of the Shatter | The jungle moon Sylvara |
-| ![The corona of Solenne](docs/shots/corona.png) | ![Two pilots](docs/shots/coop.png) |
-| In the corona of Solenne | The campaign for two |
+| Quill's workshop, through the gate | The mission plan, where the path forks |
+| ![A boss fight](docs/shots/boss.png) | ![The twilight city of Kallos](docs/shots/thalassa.png) |
+| A boss, part by part | The twilight cities of Hesperos |
+| ![The comet fields](docs/shots/shatter.png) | ![The Underforge](docs/shots/sylvara.png) |
+| The comet fields of the Rim | The forge cities in the brown dwarf's storms |
+| ![The archive moon Kalliope](docs/shots/corona.png) | ![Two pilots](docs/shots/coop.png) |
+| Kalliope, MERIDIAN's archive moon | The campaign for two |
 | ![A radio call](docs/shots/radio.png) | ![The log book](docs/shots/logbook.png) |
 | A radio call and its speaker | The log book and its crystals |
 
 ### In motion
 
-| ![The Curator's last phase](docs/shots/motion_curator.gif) | ![A storm over Vael](docs/shots/motion_vael.gif) | ![Two pilots](docs/shots/motion_coop.gif) |
+| ![The Gatekeeper](docs/shots/motion_curator.gif) | ![Over Hesperos](docs/shots/motion_vael.gif) | ![Two pilots](docs/shots/motion_coop.gif) |
 |:---:|:---:|:---:|
-| The Curator | Over the gas giant Vael | Arcade for two |
+| The Gatekeeper | The twilight of Hesperos | Arcade for two |
 
 The trailer (about a minute) comes with each release.
 
 ## The game
 
-The Solenne system, in the 27th century. A self-replicating terraforming swarm, the Tessellate, has begun to
-"optimise" everything into its lattice and is building a crown around the sun. Nadia Vey escapes the fall of Zenith
-Station in the prototype Lancer with its on-board mind ORRIN; the smuggler Bastian Quill and his ship-bazaar follow
-her from world to world.
+A year after the Crown let go of the sun, the ice relays at the rim of the Solenne system fall silent one by one.
+Beyond them: black glass that drinks the light, and a gate two hundred years old onto Nadir – a brown dwarf where the
+Meridian Directorate was born as MERIDIAN, a governing mind its founders obeyed for two centuries, and where the first
+generation of the swarm, the Prime, still grows. Nadia Vey, ORRIN, the courier pilot Lio Tarrant, Major Krenn's last
+honest frigates and Bastian Quill's flying bazaar go through ([docs/STORY.md](docs/STORY.md)).
 
-- **The campaign:** five episodes (the foundries of Pyra, the ocean world Thalassa, the asteroid belt of the Shatter,
-  the jungle moon Sylvara, the sun Solenne) and an epilogue over the gas giant Vael, 72 missions with forks in the path and secret missions, bosses in
-  several parts, three save slots. A later episode opens once the one before is finished.
-- **A ground to wreck:** 26–30 kinds on every world, silos and smokestacks, rigs and boats, domes, tower blocks,
-  wind rotors, crystal spires, drums and crates, guns that shoot back and launch pads from which fliers rise; swarms of
-  fliers between the waves.
+- **The campaign:** four episodes – the Rim, the twilight planet Hesperos, the Underforge in the brown dwarf's storms,
+  the archive moon Kalliope – 48 missions with forks in the path and secret missions, bosses in several parts, three
+  save slots. A film opens the campaign and one closes it.
+- **A ground to wreck:** 26–30 kinds of things on every world, guns that shoot back and launch pads from which fliers
+  rise; swarms of fliers between the waves.
 - **The workshop:** between the missions Quill sells hulls, front and rear guns with eleven power levels, two
-  sidekicks, generators, shields and specials, and takes back what is fitted at full value. The generator feeds the
-  guns and the shield: a strong gun needs a strong generator.
-- **Log crystals, blueprints, secrets:** crystals tell the world in small pieces (shift logs, letters, the Curator's
-  polite messages, Quill's price lists), blueprints open rare gear in the workshop, hidden beacons open secret courses.
-- **Arcade** for one or two pilots: six pilots with fixed gear, lives, power-ups and gun pickups from the enemies, best
-  scores for each difficulty.
-- **Boss rush:** the fourteen great bosses in a row, with full gear.
-- **Seven difficulties,** from Cadet to Suicide, and the hidden Zenith beyond.
-- **German and English:** the game starts in your system's language (Options > Language).
+  sidekicks, generators, shields and specials, and takes back what is fitted at full value.
+- **Log crystals, blueprints, secrets:** 96 crystals tell the world in small pieces (colonists' letters, MERIDIAN's
+  care notices, Karr's fleet orders, Mirow's code), blueprints open rare gear, hidden beacons open secret courses.
+- **Arcade** for one or two pilots, the **boss rush**, **survival**, **practice**, **New Game+**, the **weekly
+  flight**, **medals**, **challenge codes**, a **photo mode** and a **wave editor**.
+- **Seven difficulties,** from Cadet to Suicide, and the hidden Zenith beyond. **German and English.**
 
-### New in 1.0.0
+### New in part two
 
-- **The campaign for two:** two pilots fly the campaign together, each with their own gear and money; a pilot shot
-  down comes back while the other one flies.
-- **New Game+:** a finished campaign begins again in episode 1 with all its gear, the enemies tougher.
-- **Practice:** any mission you have flown, whole or straight to its boss.
-- **Survival:** endless waves and bosses; the daily flight has the same waves for everyone on the same day.
-- **Replays** of your runs, **achievements** and **statistics**.
-- **Chains and grazes** for the score, a **weekly flight** with house rules and the **ghost** of your best flight.
-- A **flight school**, and the **archive**: every enemy met, the music room, paints for your ship.
-- **Episode 6**, an epilogue after the credits over the gas giant Vael; **medals** for every mission, **challenge
-  codes** for friends, the **boss rush for two**, a **photo mode** and a **wave editor** for missions of your own.
-- **Accessibility:** bullet contrast and colour-blind palettes, the game speed, auto-bomb, reduced flashes.
-- **Graphics quality** settings and a **benchmark mode**, made for the Steam Deck.
-- **A play log** of your sessions.
-- **Mods:** a `mods` folder in your player folder or beside the game, one folder for each mod; `mods/example` shows
-  how one is built ([docs/MODDING.md](docs/MODDING.md)).
-- **Speaker portraits and voiced radio calls, briefings and endings** (German and English), and **music in layers**
-  that rise and fall with the fight.
+- Four episodes, 48 missions, 13 new worlds, 120 new enemies and parts, among them 30 bosses.
+- New figures: Lio Tarrant, Commodore Ysolde Karr, Mayor Ilse Varga, MERIDIAN; 344 story texts in each language,
+  spoken by their figures.
+- New music: 17 pieces and their quiet layers.
+- Two films, played in the game (AV1, decoded with dav1d).
 
 ## Playing
 
@@ -204,35 +190,23 @@ portraits made for the game; the Barlow font keeps its own licence. All characte
 
 ## Deutsch
 
-Ein senkrecht scrollender Shooter in der Tradition der großen PC-Shooter der Neunziger, mit einer Werkstatt zwischen
-den Einsätzen: eine Kampagne aus fünf Episoden und einem Nachspiel, 72 Missionen durch das Solenne-System, Front- und Heckkanonen mit
-elf Leistungsstufen, Begleiter, ein Generator, der alles speist, Schild und Spezialwaffen, Logkristalle, die die
-Geschichte erzählen, Baupläne für seltene Ausrüstung und Geheimmissionen hinter versteckten Peilsignalen. Dazu ein
-Arcade-Modus für einen oder zwei Spieler, die Bossjagd, sieben Schwierigkeitsgrade, Deutsch und Englisch.
+Der zweite Teil von Zenith Lancer: ein senkrecht scrollender Shooter in der Tradition der großen PC-Shooter der
+Neunziger, mit einer Werkstatt zwischen den Einsätzen. Ein Jahr nach der Krone öffnet sich am Rand des Solenne-Systems
+das Faltentor nach Nadir, zu einem Braunen Zwerg fünf Lichtjahre entfernt – und zu dem Geist, der den Schwarm gebaut
+hat. Vier neue Episoden und 48 Missionen auf neuen Welten, 120 neue Gegner und Bosse, Böden mit 26–30 Arten
+zerstörbarer Dinge je Welt, Startrampen, Schwärme, zwei Filme, neue Musik und Stimmen; dazu Werkstatt, Arcade für
+einen oder zwei, Bossjagd, sieben Schwierigkeitsgrade, Deutsch und Englisch.
 
 **Windows, Linux und das Steam Deck**, frei und quelloffen unter der AGPL-3.0. Schiffe, Gegner, Landschaften und
 Geräuscheffekte erzeugt das Programm selbst, aus Textdateien, die jeder ändern kann.
 
-### Neu in 1.0.0
+### Neu im zweiten Teil
 
-- **Die Kampagne zu zweit:** zwei Piloten fliegen die Kampagne gemeinsam, jeder mit eigener Ausrüstung und Kasse; ein
-  abgeschossener Pilot kehrt zurück, solange der andere fliegt.
-- **Neues Spiel+:** eine beendete Kampagne beginnt mit aller Ausrüstung wieder in Episode 1, die Gegner zäher.
-- **Übung:** jeder schon geflogene Einsatz, ganz oder gleich sein Boss.
-- **Überleben:** Wellen und Bosse ohne Ende; der Tagesflug hat für alle am selben Tag dieselben Wellen.
-- **Wiederholungen** der eigenen Läufe, **Erfolge** und **Statistiken**.
-- **Ketten und Streifschüsse** für die Punkte, ein **Wochenflug** mit Sonderregeln und der **Geist** des besten Flugs.
-- Eine **Flugschule** und das **Archiv**: jeder getroffene Gegner, das Musikzimmer, Lackierungen fürs Schiff.
-- **Episode 6**, ein Nachspiel nach dem Abspann über dem Gasriesen Vael; **Medaillen** für jeden Einsatz,
-  **Herausforderungscodes** für Freunde, die **Bossjagd zu zweit**, ein **Fotomodus** und ein **Wellen-Editor**.
-- **Barrierefreiheit:** Kugelkontrast und Farbpaletten für Farbfehlsichtige, Spieltempo, automatische Bombe, weniger
-  Blitze.
-- **Grafikqualität** in Stufen und ein **Benchmark**, gemacht für das Steam Deck.
-- **Ein Spielprotokoll** der eigenen Sitzungen.
-- **Mods:** ein Ordner `mods` im Spielerordner oder neben dem Spiel, je Mod ein Unterordner; `mods/example` zeigt,
-  wie einer gebaut ist ([docs/MODDING.md](docs/MODDING.md)).
-- **Porträts der Sprecher und gesprochene Funksprüche,** und **Musik in Schichten**, die mit dem Kampf steigt und
-  fällt.
+- Vier Episoden, 48 Missionen, 13 neue Welten, 120 neue Gegner und Teile, darunter 30 Bosse.
+- Neue Figuren: Lio Tarrant, Kommodore Ysolde Karr, Bürgermeisterin Ilse Varga, MERIDIAN; 344 Texte je Sprache,
+  gesprochen von ihren Figuren.
+- Neue Musik: 17 Stücke und ihre leisen Schichten.
+- Zwei Filme, im Spiel abgespielt (AV1, dekodiert mit dav1d).
 
 ### Herunterladen und starten
 

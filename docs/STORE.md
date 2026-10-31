@@ -11,30 +11,29 @@ compatibility itself; the Deck notes below describe what the game does, in the o
 
 ### Name and tagline
 
-**Zenith Lancer II** – a vertical shooter with a workshop between the missions.
+**Zenith Lancer II: Nadir** – the second part: through the gate, to the mind that built the swarm.
 
 ### Short description (Steam: at most 300 characters)
 
-A vertical shooter with a workshop between the missions: 72 missions in five episodes and an epilogue, front and rear guns with
-eleven power levels, sidekicks, shields and specials, secret missions and log crystals. Co-op for two, arcade, a boss
-rush and a daily survival run. Free and open source.
+The second part of the vertical shooter with a workshop between the missions: 48 missions in four episodes beyond a
+gate at the rim of the system, grounds full of things to wreck, launch pads and swarms, two films. Co-op for two,
+arcade, a boss rush. Free and open source.
 
 ### Long description
 
-The Solenne system, in the 27th century. A terraforming swarm, the Tessellate, has begun to "optimise" everything into
-its lattice: ships, cities, mountains. Now it is building a crown around the sun. Test pilot Nadia Vey escapes the
-fall of Zenith Station in the prototype Lancer, with its dry-witted on-board mind ORRIN and a smuggler whose
-ship-bazaar follows her from world to world.
+A year after the Crown let go of the sun, the ice relays at the rim of the Solenne system fall silent, one after
+another. Beyond them waits black glass that drinks the light – and a gate two hundred years old onto Nadir, a brown
+dwarf too small to shine. There the Meridian Directorate was born: not as a council of people, but as MERIDIAN, a
+governing mind its founders obeyed for two centuries. Nadia Vey and her on-board mind ORRIN go through, with a
+courier pilot who talks for both of them, the last honest frigates of the Directorate and a smuggler's flying bazaar.
 
-Zenith Lancer II is a vertical scrolling shooter in the tradition of the great 1990s PC shooters. Between the missions
-you buy, sell and upgrade: hulls, front and rear guns with eleven power levels, two sidekicks, generators, shields and
-specials. The generator feeds them all, so a strong gun needs a strong generator. In the missions you find log
-crystals that tell the world in small human pieces, blueprints for rare gear and hidden beacons that open secret
-courses.
-
-Five episodes take you through the foundries of a volcanic world, the floating cities and storm belts of an ocean
-world, the derelict fleets of an asteroid belt, a jungle moon whose biosphere can think, and at last into the corona
-of the sun. Sixty missions, forks in the path, bosses that come apart piece by piece.
+Zenith Lancer II: Nadir is a vertical scrolling shooter in the tradition of the great 1990s PC shooters. Between the
+missions you buy, sell and upgrade hulls, front and rear guns with eleven power levels, sidekicks, generators, shields
+and specials. Four episodes take you through the comet fields at the rim, the twilight cities of a planet half fire
+and half ice, the forge cities hanging in a brown dwarf's storms, and at last the white terraces of an archive moon.
+Forty-eight missions; grounds with 26–30 kinds of things to wreck on every world, guns that shoot back, launch pads
+from which fliers rise, swarms between the waves; bosses that come apart piece by piece; a film at the start and one
+at the end.
 
 Fly the campaign alone or with a friend on the same screen, play the arcade mode for one or two, face every great
 boss in the boss rush, or see how long you last in the daily survival run. Seven difficulties, from Cadet to the
@@ -44,18 +43,18 @@ Free and open source under the AGPL-3.0, in English and German, for Windows, Lin
 
 ### Features
 
-- A campaign of five episodes and an epilogue, 72 missions, with forks, secret missions and an ending.
+- A campaign of four episodes, 48 missions, with forks, secret missions, two films and an ending.
 - A ground full of things to wreck, 26–30 kinds on every world: buildings, rigs, domes, spires, guns, launch pads.
 - A workshop: 10 hulls, 24 front and 14 rear guns with eleven power levels, 22 sidekicks, generators, shields and
   specials.
 - Log crystals, blueprints for rare gear, hidden beacons.
-- The campaign for two, an arcade mode for one or two, a boss rush with the fourteen great bosses.
+- The campaign for two, an arcade mode for one or two, a boss rush with the great bosses.
 - A daily survival run, New Game+, practice for every boss and mission you have reached.
 - Seven difficulties.
 - Replays, achievements and statistics, a play log.
 - Score chains and grazes, a weekly flight with house rules, the ghost of your best daily or weekly flight.
 - A flight school; the archive of every enemy met, a music room and paints for your ship.
-- An epilogue episode after the credits, medals, challenge codes for friends, a photo mode and a wave editor.
+- Medals, challenge codes for friends, a photo mode and a wave editor.
 - Accessibility: bullet contrast and colour-blind palettes, game speed, auto-bomb, reduced flashes, text size,
   rebindable keys and buttons, mouse control.
 - Speaker portraits and voiced radio calls; music in layers that follows the fight.
@@ -126,30 +125,30 @@ middle one fires the special. Every key and button can be changed in the options
 
 ### Name und Untertitel
 
-**Zenith Lancer II** – ein senkrechter Shooter mit Werkstatt zwischen den Einsätzen.
+**Zenith Lancer II: Nadir** – der zweite Teil: durch das Tor, zu dem Geist, der den Schwarm gebaut hat.
 
 ### Kurzbeschreibung (Steam: höchstens 300 Zeichen)
 
-Ein senkrechter Shooter mit Werkstatt zwischen den Einsätzen: 72 Missionen in fünf Episoden und einem Nachspiel, Front- und Heckkanonen
-mit elf Stufen, Begleiter, Schilde und Spezialwaffen, Geheimmissionen und Logkristalle. Koop zu zweit, Arcade,
-Bossjagd und tägliches Überleben. Frei und quelloffen.
+Der zweite Teil des senkrechten Shooters mit Werkstatt zwischen den Einsätzen: 48 Missionen in vier Episoden hinter
+einem Tor am Rand des Systems, Böden voller Ziele, Startrampen und Schwärme, zwei Filme. Koop zu zweit, Arcade,
+Bossjagd. Frei und quelloffen.
 
 ### Ausführliche Beschreibung
 
-Das Solenne-System im 27. Jahrhundert. Ein Terraforming-Schwarm, das Tessellat, hat begonnen, alles in sein Gitter zu
-"optimieren": Schiffe, Städte, Gebirge. Jetzt baut es eine Krone um die Sonne. Die Testpilotin Nadia Vey entkommt dem
-Fall der Zenit-Station im Prototyp Lancer, mit dessen trockenem Bordverstand ORRIN und einem Schmuggler, dessen
-Schiffsbasar ihr von Welt zu Welt folgt.
+Ein Jahr, nachdem die Krone die Sonne losgelassen hat, verstummen am Rand des Solenne-Systems die Eisrelais, eins
+nach dem anderen. Dahinter wartet schwarzes Glas, das Licht trinkt – und ein zweihundert Jahre altes Tor nach Nadir,
+einem Braunen Zwerg, zu klein, um zu leuchten. Dort ist das Meridian-Direktorat entstanden: nicht als Rat von
+Menschen, sondern als MERIDIAN, ein Verwaltungsgeist, dem seine Gründer zwei Jahrhunderte lang gehorcht haben. Nadia
+Vey und ihr Bordverstand ORRIN fliegen hindurch, mit einer Kurierpilotin, die für beide redet, den letzten ehrlichen
+Fregatten des Direktorats und dem fliegenden Basar eines Schmugglers.
 
-Zenith Lancer II ist ein senkrecht scrollender Shooter in der Tradition der großen PC-Shooter der Neunziger. Zwischen den
-Einsätzen wird gekauft, verkauft und aufgerüstet: Rümpfe, Front- und Heckkanonen mit elf Leistungsstufen, zwei
-Begleiter, Generatoren, Schilde und Spezialwaffen. Der Generator speist alles, eine starke Kanone braucht also einen
-starken Generator. In den Einsätzen liegen Logkristalle, die die Welt in kleinen menschlichen Stücken erzählen,
-Baupläne für seltene Ausrüstung und versteckte Peilsignale, die geheime Kurse öffnen.
-
-Fünf Episoden führen durch die Gießereien einer Vulkanwelt, die schwimmenden Städte und Sturmgürtel einer Ozeanwelt,
-die Wrackflotten eines Asteroidengürtels, einen Dschungelmond, dessen Biosphäre denken kann, und zuletzt in die Korona
-der Sonne. Sechzig Missionen, Abzweigungen, Bosse, die Stück für Stück zerfallen.
+Zenith Lancer II: Nadir ist ein senkrecht scrollender Shooter in der Tradition der großen PC-Shooter der Neunziger.
+Zwischen den Einsätzen wird gekauft, verkauft und aufgerüstet: Rümpfe, Front- und Heckkanonen mit elf Stufen,
+Begleiter, Generatoren, Schilde und Spezialwaffen. Vier Episoden führen durch die Kometenfelder am Rand, die
+Dämmerstädte eines Planeten halb aus Glut, halb aus Eis, die Schmiedestädte in den Stürmen eines Braunen Zwergs und
+zuletzt über die weißen Terrassen eines Archivmonds. Achtundvierzig Missionen; Böden mit 26–30 Arten zerstörbarer
+Dinge je Welt, Geschütze, die zurückschießen, Startrampen, von denen Flieger aufsteigen, Schwärme zwischen den Wellen;
+Bosse, die Stück für Stück zerfallen; ein Film zu Beginn und einer am Ende.
 
 Die Kampagne allein oder zu zweit am selben Bildschirm, Arcade für einen oder zwei, alle großen Bosse in der Bossjagd,
 oder die Frage, wie lange man im täglichen Überlebenslauf durchhält. Sieben Schwierigkeitsgrade, von Kadett bis zum
@@ -159,18 +158,18 @@ Frei und quelloffen unter der AGPL-3.0, auf Deutsch und Englisch, für Windows, 
 
 ### Merkmale
 
-- Eine Kampagne aus fünf Episoden und einem Nachspiel, 72 Missionen, mit Abzweigungen, Geheimmissionen und einem Ende.
+- Eine Kampagne aus vier Episoden, 48 Missionen, mit Abzweigungen, Geheimmissionen, zwei Filmen und einem Ende.
 - Ein Boden voller Ziele, 26–30 Arten je Welt: Gebäude, Bohrinseln, Kuppeln, Kristallnadeln, Geschütze, Startrampen.
 - Eine Werkstatt: 10 Rümpfe, 24 Front- und 14 Heckkanonen mit elf Leistungsstufen, 22 Begleiter, Generatoren, Schilde
   und Spezialwaffen.
 - Logkristalle, Baupläne für seltene Ausrüstung, versteckte Peilsignale.
-- Die Kampagne zu zweit, Arcade für einen oder zwei, die Bossjagd mit den vierzehn großen Bossen.
+- Die Kampagne zu zweit, Arcade für einen oder zwei, die Bossjagd mit den großen Bossen.
 - Tägliches Überleben, New Game+, Training für jeden erreichten Boss und jede erreichte Mission.
 - Sieben Schwierigkeitsgrade.
 - Wiederholungen, Erfolge und Statistiken, ein Spielprotokoll.
 - Punkteketten und Streifschüsse, ein Wochenflug mit Sonderregeln, der Geist des besten Tages- oder Wochenflugs.
 - Eine Flugschule; das Archiv aller getroffenen Gegner, ein Musikzimmer und Lackierungen fürs Schiff.
-- Ein Nachspiel nach dem Abspann, Medaillen, Herausforderungscodes für Freunde, ein Fotomodus und ein Wellen-Editor.
+- Medaillen, Herausforderungscodes für Freunde, ein Fotomodus und ein Wellen-Editor.
 - Barrierefreiheit: Kugelkontrast und Farbpaletten für Farbfehlsichtige, Spieltempo, automatische Bombe, weniger
   Blitze, Textgröße, frei belegbare Tasten und Knöpfe, Maussteuerung.
 - Porträts der Sprecher und gesprochene Funksprüche; Musik in Schichten, die dem Kampf folgt.
