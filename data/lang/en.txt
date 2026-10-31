@@ -3,7 +3,6 @@
 # Formats (%d %s %.1f %%) must stay in the same order.
 
 # Title and main menu
-Die Lanze des Zenits = The Lance of the Zenith
 Drücke A oder Start = Press A or Start
 Drücke Eingabe = Press Enter
 Kampagne = Campaign

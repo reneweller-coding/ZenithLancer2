@@ -105,7 +105,7 @@ bool App::init( const Options &o )
         flags = FLAG_WINDOW_HIDDEN | FLAG_WINDOW_UNFOCUSED;
     SetConfigFlags( flags );
     SetTraceLogLevel( LOG_WARNING );
-    InitWindow( w, h, "Zenith Lancer II" );
+    InitWindow( w, h, "Zenith Lancer II: Nadir" );
     if ( !IsWindowReady() ) return false;
     SetExitKey( 0 );
     Image icon = LoadImageFromMemory( ".png", IconPng, (int)sizeof( IconPng ) );
@@ -630,7 +630,7 @@ void App::title( float dt )
     float pulse = 0.5f + 0.5f * std::sin( m_t * 2.0f );
     ui::text( "ZENITH LANCER II", W * 0.5f + 3 * k, H * 0.36f + 3 * k, 150, { 0, 40, 80, 200 }, ui::AlignE::CENTER );
     ui::text( "ZENITH LANCER II", W * 0.5f, H * 0.36f, 150, { 235, 245, 255, 255 }, ui::AlignE::CENTER );
-    ui::text( "Die Lanze des Zenits", W * 0.5f, H * 0.36f + 150 * k, 34, ui::Accent, ui::AlignE::CENTER );
+    ui::text( "NADIR", W * 0.5f, H * 0.36f + 150 * k, 64, { 255, 122, 74, 255 }, ui::AlignE::CENTER );
     Color c = { 255, 220, 140, (unsigned char)( 120 + 135 * pulse ) };
     ui::text( m_in.padUsed() ? "Drücke A oder Start" : "Drücke Eingabe", W * 0.5f, H * 0.52f, 40, c, ui::AlignE::CENTER );
     ui::text( "v" ZENITH_VERSION, W - 20 * k, H - 40 * k, 22, ui::Dim, ui::AlignE::RIGHT );
