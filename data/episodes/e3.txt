@@ -1,11 +1,10 @@
-# Episode 3: the Shatter, the asteroid belt. Nadia searches for Dr. Amara Okonjo, finds her, and learns of the Root Code
-# inside the Quarry Mind. The Directorate's hunters want Okonjo too.
+# Part two, episode 3: Underforge (tools/gen_missions2.py; the swarm line: tools/gen_fliers.py).
 
 episode 3
-  title "Der Splitter"
-  subtitle "Im Asteroidengürtel versteckt sich die Frau, die das Tessellat geschrieben hat. Das Direktorat jagt sie. Das Tessellat frisst die Felsen. Und irgendwo im Staub wartet ein Stein, der denkt."
-  title_en "The Shatter"
-  subtitle_en "The woman who wrote the Tessellate is hiding in the asteroid belt. The Directorate is hunting her. The Tessellate is eating the rocks. And somewhere in the dust, a stone that thinks is waiting."
+  title "Unterschmiede"
+  subtitle "In den Stürmen des Braunen Zwergs wächst das Urgitter. Okonjo findet die Handschrift ihres Lehrers."
+  title_en "Underforge"
+  subtitle_en "In the brown dwarf's storms the Prime is grown. Okonjo finds her teacher's handwriting."
   first e3_01
   intro e3_intro
   ending e3_ending

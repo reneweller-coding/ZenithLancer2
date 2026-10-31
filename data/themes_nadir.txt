@@ -1,0 +1,261 @@
+# The grounds of part two (docs/STORY.md "The worlds"): the Rim, Hesperos, the Underforge, Nadir's Heart.
+# The "structures" lines are written by tools/gen_structures.py.
+
+theme rim_ice
+  structures every=75 group=3 ri_warehouse ri_watchtower ri_watertank ri_turbine ri_radar ri_helipad ri_conveyor ri_silos3 ri_habitat ri_antennas ri_domes3 ri_lattice_tower ri_shuttle ri_minehead ri_oreheap ri_greenhouse ri_weather ri_gastanks ri_obelisk ri_spinarms
+  structures every=45 group=4 ri_barrier ri_fuelcells ri_drone ri_panel ri_dish ri_pallet
+  structures every=400 group=2 ri_flak ri_rockets ri_launchpad
+  sky #04060e
+  fog #101c30 0.0010
+  sun -0.6 -0.6 -0.5
+  suncolor #c8d8ff 0.95
+  ambient #5a6a90 #0c1020
+  style ice
+  fluid water
+  relief 80
+  scale 0.003
+  ridge 0.65
+  ground #101a2a #22344c #4a6280 #9ab0cc
+  water -0.4 #040a14 0.0
+  leads 1.2
+  craters 0.1
+  crystals 0.4 #60e8ff #b080ff
+  mist #8aa0c8 0.2
+  groundlight 0.32
+
+theme comet_field
+  sky #02040a
+  fog #04060c 0.0
+  sun -0.6 -0.6 -0.5
+  suncolor #d0e0ff 1.1
+  ambient #4a5a78 #0a0c14
+  space 1
+  rocks 0.9
+  ground #3a4450 #5a6878 #8a9aaa #c8d8e8
+  nebula #1a3a5a #2a1a4a 0.5
+  stars 1.3
+  planet #2a3448 90 0.08 0.25 0
+  groundlight 0.6
+  bloom 0.95
+
+theme relay
+  structures every=71 group=3 ri_warehouse ri_watchtower ri_watertank ri_turbine ri_radar ri_helipad ri_conveyor ri_silos3 ri_habitat ri_antennas ri_domes3 ri_lattice_tower ri_shuttle ri_minehead ri_oreheap ri_greenhouse ri_weather ri_gastanks ri_obelisk ri_spinarms
+  structures every=43 group=4 ri_barrier ri_fuelcells ri_drone ri_panel ri_dish ri_pallet
+  structures every=380 group=2 ri_flak ri_rockets ri_launchpad
+  sky #04060c
+  fog #0a1220 0.0012
+  sun -0.3 -0.85 -0.45
+  suncolor #d8e8ff 1.1
+  ambient #506080 #10141c
+  style plating
+  relief 45
+  scale 0.003
+  plates 1
+  ground #161c26 #1e2632 #2a3442 #3e4a5c
+  glow #60e8ff 0.4
+  crystals 0.2 #60e8ff #b080ff
+  props #4a5468
+  groundlight 0.48
+
+theme gate
+  sky #06030c
+  fog #06030c 0.0
+  sun -0.4 -0.8 -0.4
+  suncolor #e8d8ff 1.15
+  ambient #5a3a7a #120a1a
+  space 1
+  rocks 0.2
+  ground #2a2234 #4a3a5a #6a5a7a #9a8aaa
+  nebula #3a1a5a #0a3a5a 0.75
+  stars 1.0
+  planet #1a1418 160 0.75 0.2 1
+  groundlight 0.6
+  bloom 1.1
+
+theme hesper_day
+  structures every=79 group=3 hd_silos3 hd_conveyor hd_minehead hd_oreheap hd_pumpjack hd_warehouse hd_radar hd_antennas hd_lattice_tower hd_watchtower hd_domes3 hd_habitat hd_helipad hd_train hd_weather hd_gastanks hd_obelisk hd_turbine hd_shuttle hd_watertank
+  structures every=47 group=4 hd_valve hd_pallet hd_barrier hd_fuelcells hd_drone
+  structures every=420 group=2 hd_flak hd_rockets hd_launchpad
+  sky #2a1206
+  fog #6a2a10 0.0012
+  sun -0.3 -0.9 -0.3
+  suncolor #ff9a60 1.4
+  ambient #a0583a #3a1208
+  style rock
+  fluid lava
+  relief 85
+  scale 0.0034
+  ridge 0.6
+  ground #2a1a12 #4a2a1a #6a3a22 #8a5a3a
+  water 0.05 #ff5a1a 0.9
+  glow #ff6a20 0.35
+  mesas 0.6
+  craters 0.1
+  clouds #4a2010 0.3
+  groundlight 0.55
+
+theme hesper_dusk
+  structures every=68 group=3 hc_warehouse hc_greenhouse hc_watchtower hc_watertank hc_turbine hc_radar hc_helipad hc_conveyor hc_silos3 hc_habitat hc_antennas hc_domes3 hc_obelisk hc_lattice_tower hc_shuttle hc_train hc_stalls hc_pumpjack hc_oreheap hc_minehead
+  structures every=40 group=4 hc_barrier hc_panel hc_drone hc_pallet hc_valve hc_dish
+  structures every=360 group=2 hc_flak hc_rockets hc_launchpad
+  sky #120a12
+  fog #3a2030 0.0012
+  sun -0.9 -0.25 -0.1
+  suncolor #ff8a50 1.2
+  ambient #6a4a5a #140a10
+  style city
+  fluid water
+  relief 40
+  scale 0.0022
+  ground #2a2024 #3a2c2c #4c3a34 #6a5444
+  water -0.55 #1a0e10 0.0
+  rivers 0.4
+  city 0.6
+  windows 0.9
+  trees 0.1 #3a3020
+  mist #a06a5a 0.3 -0.1
+  props #6a5a48
+  glow #ffb060 0.2
+  groundlight 0.45
+
+theme hesper_night
+  structures every=79 group=3 hn_warehouse hn_greenhouse hn_watchtower hn_watertank hn_turbine hn_radar hn_helipad hn_conveyor hn_silos3 hn_habitat hn_antennas hn_domes3 hn_obelisk hn_lattice_tower hn_shuttle hn_train hn_stalls hn_minehead hn_weather hn_gastanks
+  structures every=47 group=4 hn_barrier hn_fuelcells hn_drone hn_dish hn_pallet
+  structures every=420 group=2 hn_flak hn_rockets hn_launchpad
+  sky #04040a
+  fog #141826 0.0011
+  sun -0.5 -0.7 -0.5
+  suncolor #8090c0 0.65
+  ambient #3a4660 #08090f
+  style ice
+  fluid water
+  relief 60
+  scale 0.003
+  ridge 0.55
+  ground #0e141e #1a2432 #344458 #6a7c96
+  water -0.4 #050a12 0.0
+  leads 0.8
+  glow #ffb060 0.2
+  craters 0.05
+  groundlight 0.3
+
+theme dwarf_bands
+  structures every=90 group=3 dw_weather dw_gastanks dw_turbine dw_helipad dw_radar dw_habitat dw_trawler dw_floatcrane dw_antennas dw_shuttle dw_spinarms dw_orbs dw_obelisk dw_domes3 dw_lattice_tower dw_silos3 dw_conveyor dw_watertank dw_membrane dw_stalks
+  structures every=54 group=4 dw_drone dw_fuelcells dw_smallbuoy dw_dish dw_pebble
+  structures every=480 group=2 dw_flak dw_rockets dw_launchpad
+  sky #140404
+  fog #4a1408 0.0010
+  sun -0.5 -0.8 -0.3
+  suncolor #ff7a4a 1.05
+  ambient #7a3424 #200806
+  style sand
+  relief 60
+  scale 0.0016
+  ridge 0.25
+  ground #2a0c06 #4a1a0c #7a2e14 #a64a24
+  dunes 2.4
+  clouds #c0603a 0.55
+  mist #8a3a20 0.4
+  exposure 0.95
+  bloom 1.0
+  groundlight 0.4
+
+theme forge_city
+  structures every=68 group=3 fg_warehouse fg_conveyor fg_silos3 fg_minehead fg_oreheap fg_watertank fg_train fg_lattice_tower fg_radar fg_antennas fg_domes3 fg_habitat fg_shuttle fg_pumpjack fg_obelisk fg_spinarms fg_orbs fg_weather fg_gastanks fg_helipad
+  structures every=40 group=4 fg_barrier fg_valve fg_pallet fg_fuelcells fg_drone
+  structures every=360 group=2 fg_flak fg_rockets fg_launchpad
+  sky #0c0404
+  fog #3a0e08 0.0014
+  sun -0.35 -0.85 -0.35
+  suncolor #ff8a60 1.05
+  ambient #5a2a24 #1a0604
+  style foundry
+  fluid lava
+  relief 45
+  scale 0.003
+  plates 0.7
+  ground #160c0a #22140f #301c14 #44281c
+  water -0.6 #ff3a10 0.9
+  channels 0.6
+  glow #ff4a20 0.5
+  city 0.45
+  props #3a2a24
+  clouds #2a0c08 0.35
+  groundlight 0.5
+
+theme blackglass
+  structures every=75 group=3 bg_spinarms bg_orbs bg_obelisk bg_lattice_tower bg_membrane bg_domes3 bg_radar bg_stalks bg_antennas bg_shell bg_tendrils bg_pustules bg_rootknot bg_silos3 bg_conveyor bg_watertank bg_warehouse bg_habitat bg_minehead bg_oreheap
+  structures every=45 group=4 bg_fuelcells bg_dish bg_pebble bg_spore bg_fungus
+  structures every=400 group=2 bg_emitter bg_sporegun bg_hatchery
+  sky #040306
+  fog #120608 0.0013
+  sun -0.4 -0.8 -0.4
+  suncolor #ffb0a0 1.1
+  ambient #4a2a34 #0a0406
+  style lattice
+  relief 40
+  scale 0.0035
+  ground #08060a #100c12 #1a141e #2e2434
+  glow #ff4a30 0.55 #40e0ff
+  crystals 0.6 #ff4a30 #40e0ff
+  props #1a1418
+  groundlight 0.5
+
+theme archive
+  structures every=71 group=3 ar_obelisk ar_lattice_tower ar_domes3 ar_habitat ar_antennas ar_radar ar_orbs ar_spinarms ar_warehouse ar_silos3 ar_greenhouse ar_watertank ar_helipad ar_shuttle ar_conveyor ar_stalls ar_weather ar_membrane ar_shell ar_watchtower
+  structures every=43 group=4 ar_barrier ar_fuelcells ar_drone ar_dish ar_panel ar_pallet
+  structures every=380 group=2 ar_flak ar_emitter ar_launchpad
+  sky #0a0a12
+  fog #2a2a3a 0.0011
+  sun -0.3 -0.85 -0.4
+  suncolor #f0e8ff 1.15
+  ambient #8a88a0 #1a1824
+  style plating
+  relief 40
+  scale 0.003
+  plates 1
+  ground #6a6662 #827e78 #9a968e #b8b4ac
+  glow #ffd060 0.3
+  paint 0.3
+  props #c8c4bc
+  groundlight 0.36
+
+theme garden
+  structures every=79 group=3 ga_greenhouse ga_domes3 ga_membrane ga_stalks ga_orbs ga_tendrils ga_pustules ga_rootknot ga_shell ga_spinarms ga_obelisk ga_watertank ga_weather ga_turbine ga_habitat ga_antennas ga_radar ga_watchtower ga_lattice_tower ga_helipad
+  structures every=47 group=4 ga_fungus ga_spore ga_pebble ga_panel ga_drone
+  structures every=420 group=2 ga_sporegun ga_emitter ga_hatchery
+  sky #0a0812
+  fog #2a2a3a 0.0013
+  sun -0.45 -0.75 -0.45
+  suncolor #e8e0ff 1.1
+  ambient #7a7a9a #141420
+  style jungle
+  fluid water
+  relief 70
+  scale 0.003
+  ground #2a2a34 #3a3a4a #4e4a5e #6e6a80
+  water -0.3 #0e0c1a 0.0
+  waves 0.2
+  rivers 1.0
+  trees 0.7 #6a6a8a
+  mist #8a88aa 0.4 -0.15
+  crystals 0.3 #c070ff #ffd060
+  groundlight 0.45
+
+theme nadir_core
+  structures every=86 group=3 nc_spinarms nc_orbs nc_obelisk nc_lattice_tower nc_membrane nc_domes3 nc_radar nc_stalks nc_antennas nc_shell nc_rootknot nc_tendrils nc_silos3 nc_conveyor nc_habitat nc_watertank nc_weather nc_gastanks nc_helipad nc_shuttle
+  structures every=52 group=4 nc_fuelcells nc_dish nc_pebble nc_spore nc_drone
+  structures every=460 group=2 nc_emitter nc_flak nc_launchpad
+  sky #0a0414
+  fog #20083a 0.0011
+  sun -0.2 -0.95 -0.2
+  suncolor #e0c0ff 1.3
+  ambient #8a5aff #3a10a0
+  style corona
+  relief 60
+  scale 0.0026
+  ridge 0.7
+  ground #0a0418 #2a0c5a #5a20a0 #c090ff
+  glow #f0e0ff 0.5
+  exposure 0.85
+  bloom 1.0

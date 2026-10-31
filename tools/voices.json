@@ -2,7 +2,9 @@
   "_": "Who speaks how (tools/make_voices.py): a description for Qwen3-TTS VoiceDesign (once per figure and language, then cloned for every line) and effects after the voice: machine (a soft metal comb), shimmer (the Curator's even calm), chorus (the Choir: several voices at once), pa (a loudspeaker), radio (added by the game's radio calls in flight for everyone without an effect of their own). data/speakers.txt says which story speaker has which voice.",
   "orrin": {
     "describe": "A calm, precise male voice in his forties, warm mid-baritone, exact articulation, dry understated wit, quietly protective; the on-board mind of a fighter craft, never hurried.",
-    "fx": ["machine"]
+    "fx": [
+      "machine"
+    ]
   },
   "quill": {
     "describe": "A chatty, warm man in his fifties, a smuggler and trader, lively tenor-baritone with a grin in the voice, quick pace, theatrical salesman flourishes, slightly hoarse from talking too much."
@@ -18,11 +20,15 @@
   },
   "curator": {
     "describe": "A calm, polite, gentle male voice, perfectly even and soft, unsettlingly kind, slow measured pace, like a patient museum guide explaining something obvious.",
-    "fx": ["shimmer"]
+    "fx": [
+      "shimmer"
+    ]
   },
   "choir": {
     "describe": "A soft, breathy, otherworldly voice, slow and dreamy, gentle and ancient, speaking in images, almost whispering.",
-    "fx": ["chorus"]
+    "fx": [
+      "chorus"
+    ]
   },
   "vey": {
     "describe": "A woman test pilot in her early thirties, dry and stubborn, few words, cool clear mid-range voice, slightly husky, calm under pressure."
@@ -38,11 +44,17 @@
   },
   "man": {
     "describe": "A man in his thirties with a deep male voice, an ordinary dock worker, clear low baritone, earnest, clearly male.",
-    "pitch": [90, 140]
+    "pitch": [
+      90,
+      140
+    ]
   },
   "man2": {
     "describe": "A man in his fifties with a low gravelly male voice, a weathered miner, rough baritone, a little nervous and hurried, clearly male.",
-    "pitch": [90, 140]
+    "pitch": [
+      90,
+      140
+    ]
   },
   "woman": {
     "describe": "A woman in her thirties, clear warm mezzo-soprano, natural and direct."
@@ -58,12 +70,29 @@
   },
   "announcer": {
     "describe": "A neutral automated female announcement voice, perfectly even and friendly, very clear, calm synthetic politeness.",
-    "fx": ["pa"]
+    "fx": [
+      "pa"
+    ]
   },
   "officer": {
     "describe": "A formal male military officer in his forties, clipped bureaucratic baritone, emotionless and correct."
   },
   "narrator": {
     "describe": "A warm, calm narrator, a woman in her forties, soft low mezzo-soprano, unhurried documentary tone."
+  },
+  "tarrant": {
+    "describe": "A cheerful young woman in her early twenties, a courier pilot, bright quick mezzo voice, talks fast and a little breathless, playful confidence, warm laugh in the voice."
+  },
+  "karr": {
+    "describe": "A calm woman fleet commander in her fifties, low cool alto, perfectly even and patient, crisp precise diction, never raises her voice, quietly devout conviction, slow measured pace."
+  },
+  "varga": {
+    "describe": "A pragmatic woman mayor in her late forties, warm slightly husky mid voice, wary and tired but kind, plain straightforward speech, steady pace."
+  },
+  "meridian": {
+    "describe": "An ancient governing machine mind, an older male voice, low smooth and perfectly even, polite bureaucratic diction like an administrator reading a policy, no emotion at all, slow deliberate pace.",
+    "fx": [
+      "shimmer"
+    ]
   }
 }

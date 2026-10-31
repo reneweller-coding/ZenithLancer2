@@ -12,24 +12,20 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # body, plate, glow, second glow, shot colour
 PALETTES = {
-    1: ("#3a2440", "#6a3a70", "#ff60e0", "#60e8ff", "#ff60e0"),
-    2: ("#1e3a50", "#2e5a78", "#60f0ff", "#ffb040", "#60f0ff"),
-    3: ("#3a3430", "#6a5a48", "#ffb040", "#40e0ff", "#ffb040"),
-    4: ("#2a3a24", "#4a6a38", "#ffe060", "#ff50d0", "#ffb030"),
-    5: ("#3a2210", "#7a4a20", "#ffd060", "#ff50d0", "#ff50d0"),
-    6: ("#26384a", "#5c6878", "#9fe8ff", "#ffb060", "#9fe8ff"),
+    1: ("#14161e", "#26304a", "#60e8ff", "#b080ff", "#60e8ff"),
+    2: ("#16141a", "#2e2a30", "#ffb040", "#ff60d0", "#ffb040"),
+    3: ("#181214", "#33222a", "#ff4a30", "#ffd060", "#ff5a30"),
+    4: ("#141220", "#2a2440", "#c070ff", "#ffd060", "#c070ff"),
 }
 # The kinds' names in each episode (German, English).
 NAMES = {
-    1: [("Funkenpfeil", "Spark Dart"), ("Glutring", "Ember Ring"), ("Aschenadel", "Ash Needle"), ("Schlackenmotte", "Slag Moth")],
-    2: [("Gischtpfeil", "Spray Dart"), ("Brandungsring", "Surf Ring"), ("Tidennadel", "Tide Needle"), ("Sturmmotte", "Storm Moth")],
-    3: [("Splitterpfeil", "Splinter Dart"), ("Geröllring", "Rubble Ring"), ("Staubnadel", "Dust Needle"), ("Erzmotte", "Ore Moth")],
-    4: [("Sporenpfeil", "Spore Dart"), ("Rankenring", "Vine Ring"), ("Pollennadel", "Pollen Needle"), ("Schimmermotte", "Glimmer Moth")],
-    5: [("Sonnenpfeil", "Sun Dart"), ("Flammenring", "Flame Ring"), ("Koronanadel", "Corona Needle"), ("Strahlenmotte", "Ray Moth")],
-    6: [("Wolkenpfeil", "Cloud Dart"), ("Windring", "Wind Ring"), ("Echonadel", "Echo Needle"), ("Nebelmotte", "Mist Moth")],
+    1: [("Reifpfeil", "Rime Dart"), ("Frostring", "Frost Ring"), ("Kometennadel", "Comet Needle"), ("Schneemotte", "Snow Moth")],
+    2: [("Dämmerpfeil", "Dusk Dart"), ("Glutring", "Glow Ring"), ("Staubnadel", "Dust Needle"), ("Lichtmotte", "Light Moth")],
+    3: [("Schlackenpfeil", "Slag Dart"), ("Essenring", "Forge Ring"), ("Funkennadel", "Spark Needle"), ("Aschemotte", "Ash Moth")],
+    4: [("Glyphenpfeil", "Glyph Dart"), ("Siegelring", "Seal Ring"), ("Tintennadel", "Ink Needle"), ("Archivmotte", "Archive Moth")],
 }
-# The swarm is tougher in the later episodes, like the waves (episode 6 as its enemies: half as much again).
-HP = {1: 6, 2: 9, 3: 13, 4: 18, 5: 24, 6: 34}
+# The swarm is tougher in the later episodes, like the waves.
+HP = {1: 6, 2: 9, 3: 13, 4: 18}
 
 
 def dart(b, p, g, g2):
@@ -62,7 +58,7 @@ KINDS = [
 SUFFIX = ["sdart", "sring", "sneedle", "smoth"]
 
 models, enemies, swarm = [], [], {}
-for ep in range(1, 7):
+for ep in range(1, 5):
     b, p, g, g2, shot = PALETTES[ep]
     swarm[ep] = []
     for k, (build, path, speed, fire) in enumerate(KINDS):
@@ -86,8 +82,8 @@ with open(os.path.join(ROOT, "data", "enemies", "swarm.txt"), "w", encoding="utf
 
 # Every episode: a squad of 3-6 about every 3.6 s while no boss holds the field (the first two a little less often:
 # the pilots start there with the prototype's single gun).
-EVERY = {1: 4.6, 2: 4.0, 3: 3.6, 4: 3.6, 5: 3.6, 6: 3.6}
-for ep in range(1, 7):
+EVERY = {1: 4.6, 2: 4.0, 3: 3.6, 4: 3.6}
+for ep in range(1, 5):
     path = os.path.join(ROOT, "data", "episodes", "e%d.txt" % ep)
     s = open(path, encoding="utf-8", newline="").read()
     nl = "\r\n" if "\r\n" in s else "\n"

@@ -61,6 +61,15 @@ PORTRAITS = {
     "directorate": "A Directorate officer seen in shadow, a man in a black high-collared uniform, his face mostly "
                    "hidden in darkness, only the jaw and the collar lit by cold white light, faceless authority. "
                    + STYLE,
+    "tarrant": "Lio Tarrant, a young woman courier pilot in her early twenties, freckles, red-brown hair in two short "
+               "braids, a patched orange flight jacket over a grey suit, a quick cheeky grin, bright warm rim light. " + STYLE,
+    "karr": "Commodore Ysolde Karr, a woman fleet commander in her fifties, short white hair, a narrow calm face, a "
+            "black high-collared uniform with a thin red line, eyes that are perfectly patient, cold red rim light. " + STYLE,
+    "varga": "Ilse Varga, the mayor of a twilight colony city, a woman in her late forties, dark curly hair with grey "
+             "streaks, a heavy amber scarf over a worn work coat, a wary warm look, amber dusk rim light. " + STYLE,
+    "meridian": "MERIDIAN, an ancient governing machine mind: a tall slender obelisk of white stone with a thin line "
+                "of gold light running down its centre, small engraved rings around it, standing in darkness, no face, "
+                "no person, no robot, flat front view. " + STYLE,
 }
 
 

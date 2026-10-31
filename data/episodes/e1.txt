@@ -1,11 +1,10 @@
-# Episode 1 (Pyra): from the fall of Zenith Station to the Foundry Warden of Ascalon Primus. Two forks (e1_03 or
-# e1_04, e1_07 or e1_08), two secret missions (e1_s1 from e1_03, e1_s2 from e1_08).
+# Part two, episode 1: Rimfrost (tools/gen_missions2.py; the swarm line: tools/gen_fliers.py).
 
 episode 1
-  title "Glutgürtel"
-  subtitle "Zenith-Station fällt in einer Nacht. Mit dem Lancer-Prototyp fliehst du zu den Gießereien von Pyra – und das Tessellat ist schon dort."
-  title_en "Ember Belt"
-  subtitle_en "Zenith Station falls in a single night. You flee in the Lancer prototype to the foundries of Pyra – and the Tessellate is already there."
+  title "Saumfrost"
+  subtitle "Ein Jahr nach der Krone verstummen die Eisrelais am Rand des Systems, eins nach dem anderen. Dahinter: schwarzes Glas."
+  title_en "Rimfrost"
+  subtitle_en "A year after the Crown the ice relays at the system's edge fall silent, one after another. Beyond them: black glass."
   first e1_01
   intro e1_intro
   ending e1_ending

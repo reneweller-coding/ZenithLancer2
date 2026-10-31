@@ -1,8 +1,10 @@
+# Part two, episode 4: Heart of Nadir (tools/gen_missions2.py; the swarm line: tools/gen_fliers.py).
+
 episode 4
-  title "Grünkrone"
-  subtitle "Auf Sylvara, dem Dschungelmond des Gasriesen Vael, wehrt sich der Wald selbst gegen das Tessellat. Der Chor bittet um Hilfe – und Admiral Voss greift nach dem Schwarm."
-  title_en "Greencrown"
-  subtitle_en "On Sylvara, the jungle moon of the gas giant Vael, the forest itself is fighting back against the Tessellate. The Choir asks for help – and Admiral Voss reaches for the swarm."
+  title "Herz von Nadir"
+  subtitle "Kalliope, der Archivmond. Weißer Stein, stille Gärten – und ein Geist, dem noch nie jemand Nein gesagt hat."
+  title_en "Heart of Nadir"
+  subtitle_en "Kalliope, the archive moon. White stone, quiet gardens – and a mind that has never once been told no."
   first e4_01
   intro e4_intro
   ending e4_ending

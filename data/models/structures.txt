@@ -3115,3 +3115,2845 @@ model vd_hatchery
   part spike r=2.5 len=10 x=8.82 z=12.14 y=2 pitch=40 rot=144 color=#40607a mirror=0
   part spike r=2.5 len=10 x=-8.82 z=12.14 y=2 pitch=40 rot=216 color=#40607a mirror=0
   part spike r=2.5 len=10 x=-14.27 z=-4.64 y=2 pitch=40 rot=288 color=#40607a mirror=0
+
+# Lagerhalle (Warehouse): a structure on the ground, to be shot.
+model ri_warehouse
+  part box w=60 h=12 d=26 color=#4a5468
+  part box w=8.8 h=2 d=27 y=12 x=-25 color=#2a3242
+  part box w=8.8 h=2 d=27 y=12 x=-15 color=#2a3242
+  part box w=8.8 h=2 d=27 y=12 x=-5 color=#2a3242
+  part box w=8.8 h=2 d=27 y=12 x=5 color=#2a3242
+  part box w=8.8 h=2 d=27 y=12 x=15 color=#2a3242
+  part box w=8.8 h=2 d=27 y=12 x=25 color=#2a3242
+  part box w=10 h=8 d=1 z=-13.4 x=-15 color=#ff8030
+  part box w=10 h=8 d=1 z=-13.4 x=15 color=#ff8030
+
+# Wachturm (Watchtower): a structure on the ground, to be shot.
+model ri_watchtower
+  part box w=1.6 h=40 d=1.6 x=-6 z=-6 color=#4a5468
+  part box w=1.6 h=40 d=1.6 x=-6 z=6 color=#4a5468
+  part box w=1.6 h=40 d=1.6 x=6 z=-6 color=#4a5468
+  part box w=1.6 h=40 d=1.6 x=6 z=6 color=#4a5468
+  part box w=18 h=6 d=18 y=40 color=#2a3242
+  part box w=20 h=3 d=20 y=46 taper=0.6 color=#4a5468
+  part light r=1.4 y=50 color=#ff5040
+
+# Hochbehälter (Water Tower): a structure on the ground, to be shot.
+model ri_watertank
+  part box w=1.6 h=22 d=1.6 x=-8 z=-8 color=#2a3242
+  part box w=1.6 h=22 d=1.6 x=-8 z=8 color=#2a3242
+  part box w=1.6 h=22 d=1.6 x=8 z=-8 color=#2a3242
+  part box w=1.6 h=22 d=1.6 x=8 z=8 color=#2a3242
+  part disc r=12 h=12 seg=14 y=22 color=#b8c4d8
+  part dome r=12 ry=4 y=34 color=#b8c4d8
+  part light r=1 y=39 color=#ff5040
+
+# Windrad (Wind Rotor): a structure on the ground, to be shot.
+model ri_turbine
+  part box w=8 h=4 d=8 color=#4a5468
+  part disc r=1.6 h=40 seg=8 y=4 color=#4a5468
+  part sphere r=2.5 y=44 color=#4a5468
+  part box w=3 h=0.8 d=30 x=0 z=-15 y=44 rot=0 color=#b8c4d8 group=spin spin=120 mirror=0
+  part box w=3 h=0.8 d=30 x=12.99 z=7.5 y=44 rot=120 color=#b8c4d8 group=spin spin=120 mirror=0
+  part box w=3 h=0.8 d=30 x=-12.99 z=7.5 y=44 rot=240 color=#b8c4d8 group=spin spin=120 mirror=0
+  part light r=1 y=46 color=#ff5040
+
+# Radarstation (Radar Station): a structure on the ground, to be shot.
+model ri_radar
+  part box w=16 h=8 d=16 color=#4a5468
+  part disc r=2 h=8 seg=8 y=8 color=#4a5468
+  part box w=28 h=6 d=2 y=18 pitch=-15 color=#b8c4d8 group=spin spin=90
+  part light r=1 y=24 color=#ff5040
+
+# Hubschrauberplatz (Helipad): a structure on the ground, to be shot.
+model ri_helipad
+  part disc r=26 h=2 seg=16 color=#2a3242
+  part ring r=20 thick=1 seg=20 y=2 color=#ff8030
+  part box w=20 h=0.6 d=3 y=2 color=#ff8030
+  part box w=3 h=0.6 d=20 y=2 color=#ff8030
+  part light r=1 y=2.5 x=0 z=-24 color=#ff8030 mirror=0
+  part light r=1 y=2.5 x=16.97 z=-16.97 color=#ff8030 mirror=0
+  part light r=1 y=2.5 x=24 z=-0 color=#ff8030 mirror=0
+  part light r=1 y=2.5 x=16.97 z=16.97 color=#ff8030 mirror=0
+  part light r=1 y=2.5 x=0 z=24 color=#ff8030 mirror=0
+  part light r=1 y=2.5 x=-16.97 z=16.97 color=#ff8030 mirror=0
+  part light r=1 y=2.5 x=-24 z=0 color=#ff8030 mirror=0
+  part light r=1 y=2.5 x=-16.97 z=-16.97 color=#ff8030 mirror=0
+  part hull len=22 wid=7 hgt=6 shape=tear y=2 color=#b8c4d8
+  part box w=1.2 h=1.2 d=14 y=4 z=16 color=#b8c4d8
+  part box w=30 h=0.4 d=1.6 y=9 color=#2a2e34
+  part box w=1.6 h=0.4 d=30 y=9 color=#2a2e34
+
+# Förderband (Conveyor): a structure on the ground, to be shot.
+model ri_conveyor
+  part box w=10 h=6 d=64 y=4 color=#2a3242
+  part box w=12 h=1.5 d=64 y=10 color=#4a5468
+  part box w=2 h=6 d=2 x=-5 z=-24 color=#4a5468
+  part box w=2 h=6 d=2 x=-5 z=0 color=#4a5468
+  part box w=2 h=6 d=2 x=-5 z=24 color=#4a5468
+  part box w=2 h=6 d=2 x=5 z=-24 color=#4a5468
+  part box w=2 h=6 d=2 x=5 z=0 color=#4a5468
+  part box w=2 h=6 d=2 x=5 z=24 color=#4a5468
+  part box w=14 h=10 d=14 z=-36 color=#4a5468
+  part light r=1 y=12 z=-36 color=#60e8ff
+
+# Silogruppe (Silo Row): a structure on the ground, to be shot.
+model ri_silos3
+  part disc r=6.5 h=30 seg=10 x=-14 color=#b8c4d8
+  part dome r=6.5 y=30 x=-14 color=#2a3242
+  part disc r=6.5 h=30 seg=10 x=0 color=#b8c4d8
+  part dome r=6.5 y=30 x=0 color=#2a3242
+  part disc r=6.5 h=30 seg=10 x=14 color=#b8c4d8
+  part dome r=6.5 y=30 x=14 color=#2a3242
+  part box w=34 h=3 d=4 y=26 z=7 color=#2a3242
+  part light r=1 y=38 color=#ff5040
+
+# Wohnmodul (Habitat Block): a structure on the ground, to be shot.
+model ri_habitat
+  part box w=30 h=10 d=14 color=#4a5468
+  part box w=14 h=10 d=26 x=-8 z=6 color=#b8c4d8
+  part box w=16 h=8 d=12 y=10 x=4 color=#b8c4d8
+  part box w=30.4 h=1.4 d=14.4 y=5 color=#60e8ff emit=0.7
+  part greeble n=6 w=12 d=10 y=18 x=4 size=1.5 seed=29 color=#4a5468
+
+# Antennenfeld (Antenna Farm): a structure on the ground, to be shot.
+model ri_antennas
+  part box w=30 h=2 d=26 color=#4a5468
+  part disc r=1 h=34 seg=6 x=-10 z=-6 color=#4a5468
+  part light r=1 x=-10 z=-6 y=35 color=#ff5040
+  part disc r=1 h=26 seg=6 x=8 z=-10 color=#4a5468
+  part light r=1 x=8 z=-10 y=27 color=#ff5040
+  part disc r=1 h=40 seg=6 x=0 z=8 color=#4a5468
+  part light r=1 x=0 z=8 y=41 color=#ff5040
+  part disc r=1 h=20 seg=6 x=12 z=10 color=#4a5468
+  part light r=1 x=12 z=10 y=21 color=#ff5040
+
+# Lagerkuppeln (Storage Domes): a structure on the ground, to be shot.
+model ri_domes3
+  part box w=40 h=2 d=22 color=#2a3242
+  part dome r=9 x=-12 y=2 color=#b8c4d8
+  part dome r=11 x=5 y=2 color=#b8c4d8
+  part dome r=6 x=17 y=2 color=#b8c4d8
+  part light r=1 y=8 x=-20 color=#60e8ff
+
+# Gittermast (Lattice Mast): a structure on the ground, to be shot.
+model ri_lattice_tower
+  part box w=14 h=56 d=14 taper=0.85 color=#b8c4d8 noise=0.3
+  part ring r=6.7375 thick=0.6 seg=4 y=10 rot=45 color=#b8c4d8
+  part ring r=5.675 thick=0.6 seg=4 y=20 rot=45 color=#b8c4d8
+  part ring r=4.6125 thick=0.6 seg=4 y=30 rot=45 color=#b8c4d8
+  part ring r=3.55 thick=0.6 seg=4 y=40 rot=45 color=#b8c4d8
+  part light r=1.4 y=57 color=#ff5040
+
+# Parkende Fähre (Parked Shuttle): a structure on the ground, to be shot.
+model ri_shuttle
+  part disc r=26 h=2 seg=16 color=#2a3242
+  part ring r=20 thick=1 seg=20 y=2 color=#ff8030
+  part box w=20 h=0.6 d=3 y=2 color=#ff8030
+  part box w=3 h=0.6 d=20 y=2 color=#ff8030
+  part light r=1 y=2.5 x=0 z=-24 color=#60e8ff mirror=0
+  part light r=1 y=2.5 x=16.97 z=-16.97 color=#60e8ff mirror=0
+  part light r=1 y=2.5 x=24 z=-0 color=#60e8ff mirror=0
+  part light r=1 y=2.5 x=16.97 z=16.97 color=#60e8ff mirror=0
+  part light r=1 y=2.5 x=0 z=24 color=#60e8ff mirror=0
+  part light r=1 y=2.5 x=-16.97 z=16.97 color=#60e8ff mirror=0
+  part light r=1 y=2.5 x=-24 z=0 color=#60e8ff mirror=0
+  part light r=1 y=2.5 x=-16.97 z=-16.97 color=#60e8ff mirror=0
+  part hull len=36 wid=10 hgt=7 shape=dart y=3 color=#b8c4d8
+  part wing span=14 root=14 tip=4 sweep=8 z=6 y=3 thick=1.2 color=#ff8030
+  part engine r=2.5 len=6 x=4 z=18 y=3 glow=#60e8ff color=#b8c4d8
+
+# Förderturm (Headframe): a structure on the ground, to be shot.
+model ri_minehead
+  part box w=24 h=12 d=18 z=10 color=#4a5468
+  part box w=3 h=40 d=3 x=-8 pitch=-10 color=#2a3242
+  part box w=3 h=40 d=3 x=8 pitch=-10 color=#2a3242
+  part ring r=7 thick=1 seg=16 y=40 z=-4 pitch=90 color=#b8c4d8
+  part box w=20 h=2 d=4 y=38 z=-4 color=#2a3242
+
+# Erzhalde (Ore Heap): a structure on the ground, to be shot.
+model ri_oreheap
+  part sphere r=16 rx=18 ry=6 rz=14 color=#2a3242 noise=0.3
+  part sphere r=8 rx=9 ry=5 rz=8 x=10 z=6 y=2 color=#b8c4d8 noise=0.3
+  part box w=4 h=2.8 d=4 x=-10 z=8 y=2 rot=20 color=#b8c4d8 noise=0.3
+  part box w=3 h=2.1 d=3 x=12 z=-8 y=2 rot=40 color=#b8c4d8 noise=0.3
+  part box w=5 h=3.5 d=5 x=-4 z=-12 y=2 rot=10 color=#b8c4d8 noise=0.3
+
+# Gewächshausreihe (Greenhouse Rows): a structure on the ground, to be shot.
+model ri_greenhouse
+  part box w=10 h=6 d=44 x=-13 color=#a0d8ff emit=0.25
+  part box w=10 h=6 d=44 x=0 color=#a0d8ff emit=0.25
+  part box w=10 h=6 d=44 x=13 color=#a0d8ff emit=0.25
+  part box w=11 h=0.6 d=1.2 x=-13 y=6 z=-20 color=#2a3242
+  part box w=11 h=0.6 d=1.2 x=-13 y=6 z=-10 color=#2a3242
+  part box w=11 h=0.6 d=1.2 x=-13 y=6 z=0 color=#2a3242
+  part box w=11 h=0.6 d=1.2 x=-13 y=6 z=10 color=#2a3242
+  part box w=11 h=0.6 d=1.2 x=-13 y=6 z=20 color=#2a3242
+  part box w=11 h=0.6 d=1.2 x=0 y=6 z=-20 color=#2a3242
+  part box w=11 h=0.6 d=1.2 x=0 y=6 z=-10 color=#2a3242
+  part box w=11 h=0.6 d=1.2 x=0 y=6 z=0 color=#2a3242
+  part box w=11 h=0.6 d=1.2 x=0 y=6 z=10 color=#2a3242
+  part box w=11 h=0.6 d=1.2 x=0 y=6 z=20 color=#2a3242
+  part box w=11 h=0.6 d=1.2 x=13 y=6 z=-20 color=#2a3242
+  part box w=11 h=0.6 d=1.2 x=13 y=6 z=-10 color=#2a3242
+  part box w=11 h=0.6 d=1.2 x=13 y=6 z=0 color=#2a3242
+  part box w=11 h=0.6 d=1.2 x=13 y=6 z=10 color=#2a3242
+  part box w=11 h=0.6 d=1.2 x=13 y=6 z=20 color=#2a3242
+
+# Wetterstation (Weather Station): a structure on the ground, to be shot.
+model ri_weather
+  part box w=12 h=4 d=12 color=#4a5468
+  part disc r=1 h=26 seg=6 y=4 color=#4a5468
+  part box w=1 h=0.8 d=12 x=0 z=-6 y=30 rot=0 color=#4a5468 group=spin spin=200 mirror=0
+  part sphere r=1.8 x=0 z=-12 y=30 color=#b8c4d8 group=spin mirror=0
+  part box w=1 h=0.8 d=12 x=5.2 z=3 y=30 rot=120 color=#4a5468 group=spin spin=200 mirror=0
+  part sphere r=1.8 x=10.4 z=6 y=30 color=#b8c4d8 group=spin mirror=0
+  part box w=1 h=0.8 d=12 x=-5.2 z=3 y=30 rot=240 color=#4a5468 group=spin spin=200 mirror=0
+  part sphere r=1.8 x=-10.4 z=6 y=30 color=#b8c4d8 group=spin mirror=0
+  part light r=1 y=32 color=#ff5040
+
+# Gasballons (Gas Floats): a structure on the ground, to be shot.
+model ri_gastanks
+  part box w=36 h=2 d=14 color=#2a3242
+  part sphere r=7 x=-12 y=8 color=#b8c4d8
+  part sphere r=7 x=0 y=8 color=#b8c4d8
+  part sphere r=7 x=12 y=8 color=#b8c4d8
+  part light r=1 y=16 color=#ff5040
+
+# Obelisk (Obelisk): a structure on the ground, to be shot.
+model ri_obelisk
+  part box w=18 h=4 d=18 color=#4a5468
+  part box w=8 h=46 d=8 y=4 taper=0.55 color=#4a5468
+  part box w=1.5 h=27.6 d=8.4 y=8 color=#60e8ff emit=0.8
+
+# Drehfeld (Spinning Array): a structure on the ground, to be shot.
+model ri_spinarms
+  part disc r=8 h=6 seg=12 color=#4a5468
+  part sphere r=4 y=8 color=#60e8ff emit=0.9
+  part box w=2 h=1.5 d=20 x=0 z=-12 y=8 rot=0 color=#4a5468 group=spin spin=70 mirror=0
+  part light r=1.2 x=0 z=-21.6 y=9 color=#60e8ff group=spin mirror=0
+  part box w=2 h=1.5 d=20 x=12 z=-0 y=8 rot=90 color=#4a5468 group=spin spin=70 mirror=0
+  part light r=1.2 x=21.6 z=-0 y=9 color=#60e8ff group=spin mirror=0
+  part box w=2 h=1.5 d=20 x=0 z=12 y=8 rot=180 color=#4a5468 group=spin spin=70 mirror=0
+  part light r=1.2 x=0 z=21.6 y=9 color=#60e8ff group=spin mirror=0
+  part box w=2 h=1.5 d=20 x=-12 z=0 y=8 rot=270 color=#4a5468 group=spin spin=70 mirror=0
+  part light r=1.2 x=-21.6 z=0 y=9 color=#60e8ff group=spin mirror=0
+
+# Sperrblöcke (Barrier Blocks): a small thing on the ground, to be shot.
+model ri_barrier
+  part box w=7 h=4 d=4 x=-12 taper=0.3 color=#ff8030
+  part box w=7 h=4 d=4 x=-4 taper=0.3 color=#b8c4d8
+  part box w=7 h=4 d=4 x=4 taper=0.3 color=#ff8030
+  part box w=7 h=4 d=4 x=12 taper=0.3 color=#b8c4d8
+
+# Energiezellen (Power Cells): a small thing on the ground, to be shot.
+model ri_fuelcells
+  part disc r=2.5 h=9 seg=8 x=-6 color=#2a3242
+  part disc r=2.5 h=9 seg=8 x=0 color=#2a3242
+  part disc r=2.5 h=9 seg=8 x=6 color=#2a3242
+  part ring r=2.7 thick=0.5 seg=8 x=-6 y=6 color=#60e8ff emit=0.8
+  part ring r=2.7 thick=0.5 seg=8 x=0 y=6 color=#60e8ff emit=0.8
+  part ring r=2.7 thick=0.5 seg=8 x=6 y=6 color=#60e8ff emit=0.8
+  part box w=18 h=1.5 d=7 color=#2a3242
+
+# Geparkte Drohne (Parked Drone): a small thing on the ground, to be shot.
+model ri_drone
+  part box w=6 h=3 d=6 y=2 color=#b8c4d8
+  part disc r=3 h=0.8 seg=10 x=-6 z=-6 y=3 color=#b8c4d8
+  part disc r=3 h=0.8 seg=10 x=-6 z=6 y=3 color=#b8c4d8
+  part disc r=3 h=0.8 seg=10 x=6 z=-6 y=3 color=#b8c4d8
+  part disc r=3 h=0.8 seg=10 x=6 z=6 y=3 color=#b8c4d8
+  part box w=9 h=0.8 d=1 y=2.5 rot=45 color=#b8c4d8
+  part box w=9 h=0.8 d=1 y=2.5 rot=-45 color=#b8c4d8
+  part light r=0.7 y=4 color=#ff5040
+
+# Solarpaneel (Solar Panel): a small thing on the ground, to be shot.
+model ri_panel
+  part box w=16 h=0.8 d=10 y=5 pitch=-25 color=#3a5a8a emit=0.15
+  part box w=1.4 h=5 d=1.4 color=#2a3242
+
+# Kleine Schüssel (Small Dish): a small thing on the ground, to be shot.
+model ri_dish
+  part box w=6 h=3 d=6 color=#2a3242
+  part disc r=6 h=0.8 seg=12 y=6 pitch=45 color=#b8c4d8
+  part light r=0.6 y=8 color=#ff5040
+
+# Palette (Pallet): a small thing on the ground, to be shot.
+model ri_pallet
+  part box w=16 h=1.5 d=12 color=#2a3242
+  part box w=6 h=5 d=5 x=-4 z=-3 y=1.5 color=#ff8030
+  part box w=6 h=5 d=5 x=-4 z=3 y=1.5 color=#ff8030
+  part box w=6 h=5 d=5 x=4 z=-3 y=1.5 color=#ff8030
+  part box w=6 h=5 d=5 x=4 z=3 y=1.5 color=#ff8030
+
+# Flakstellung (Flak Nest): a gun or launch pad on the ground.
+model ri_flak
+  part disc r=12 h=4 seg=12 color=#4a5468
+  part box w=14 h=6 d=14 y=4 taper=0.3 color=#2a3242
+  part box w=10 h=5 d=10 y=10 color=#4a5468 group=head pivot=0,0
+  part gun r=1.2 len=14 x=2.5 y=12 z=-8 color=#2a3242 group=head
+  part light r=1 y=15 color=#ff5040 group=head
+
+# Raketenstellung (Rocket Battery): a gun or launch pad on the ground.
+model ri_rockets
+  part box w=20 h=5 d=20 color=#2a3242
+  part box w=14 h=8 d=12 y=5 color=#4a5468 group=head pivot=0,0
+  part gun r=1.8 len=10 x=3 y=8 z=-6 color=#2a3242 group=head
+  part gun r=1.8 len=10 x=3 y=12 z=-6 color=#2a3242 group=head
+  part light r=1 y=14 color=#ff5040 group=head
+
+# Startrampe (Launch Pad): a gun or launch pad on the ground.
+model ri_launchpad
+  part box w=34 h=3 d=34 color=#2a3242
+  part box w=22 h=0.6 d=22 y=3 color=#14161a
+  part ring r=13 thick=1 seg=4 y=3.2 rot=45 color=#ff5040 emit=0.8
+  part box w=3 h=14 d=3 x=-15 z=-15 color=#4a5468
+  part box w=3 h=14 d=3 x=-15 z=15 color=#4a5468
+  part box w=3 h=14 d=3 x=15 z=-15 color=#4a5468
+  part box w=3 h=14 d=3 x=15 z=15 color=#4a5468
+  part light r=1.2 x=-15 z=-15 y=15 color=#ff5040
+  part light r=1.2 x=-15 z=15 y=15 color=#ff5040
+  part light r=1.2 x=15 z=-15 y=15 color=#ff5040
+  part light r=1.2 x=15 z=15 y=15 color=#ff5040
+
+# Lagerhalle (Warehouse): a structure on the ground, to be shot.
+model hc_warehouse
+  part box w=60 h=12 d=26 color=#7a5e40
+  part box w=8.8 h=2 d=27 y=12 x=-25 color=#4a3626
+  part box w=8.8 h=2 d=27 y=12 x=-15 color=#4a3626
+  part box w=8.8 h=2 d=27 y=12 x=-5 color=#4a3626
+  part box w=8.8 h=2 d=27 y=12 x=5 color=#4a3626
+  part box w=8.8 h=2 d=27 y=12 x=15 color=#4a3626
+  part box w=8.8 h=2 d=27 y=12 x=25 color=#4a3626
+  part box w=10 h=8 d=1 z=-13.4 x=-15 color=#ffc060
+  part box w=10 h=8 d=1 z=-13.4 x=15 color=#ffc060
+
+# Gewächshausreihe (Greenhouse Rows): a structure on the ground, to be shot.
+model hc_greenhouse
+  part box w=10 h=6 d=44 x=-13 color=#ffd8a0 emit=0.25
+  part box w=10 h=6 d=44 x=0 color=#ffd8a0 emit=0.25
+  part box w=10 h=6 d=44 x=13 color=#ffd8a0 emit=0.25
+  part box w=11 h=0.6 d=1.2 x=-13 y=6 z=-20 color=#4a3626
+  part box w=11 h=0.6 d=1.2 x=-13 y=6 z=-10 color=#4a3626
+  part box w=11 h=0.6 d=1.2 x=-13 y=6 z=0 color=#4a3626
+  part box w=11 h=0.6 d=1.2 x=-13 y=6 z=10 color=#4a3626
+  part box w=11 h=0.6 d=1.2 x=-13 y=6 z=20 color=#4a3626
+  part box w=11 h=0.6 d=1.2 x=0 y=6 z=-20 color=#4a3626
+  part box w=11 h=0.6 d=1.2 x=0 y=6 z=-10 color=#4a3626
+  part box w=11 h=0.6 d=1.2 x=0 y=6 z=0 color=#4a3626
+  part box w=11 h=0.6 d=1.2 x=0 y=6 z=10 color=#4a3626
+  part box w=11 h=0.6 d=1.2 x=0 y=6 z=20 color=#4a3626
+  part box w=11 h=0.6 d=1.2 x=13 y=6 z=-20 color=#4a3626
+  part box w=11 h=0.6 d=1.2 x=13 y=6 z=-10 color=#4a3626
+  part box w=11 h=0.6 d=1.2 x=13 y=6 z=0 color=#4a3626
+  part box w=11 h=0.6 d=1.2 x=13 y=6 z=10 color=#4a3626
+  part box w=11 h=0.6 d=1.2 x=13 y=6 z=20 color=#4a3626
+
+# Wachturm (Watchtower): a structure on the ground, to be shot.
+model hc_watchtower
+  part box w=1.6 h=40 d=1.6 x=-6 z=-6 color=#7a5e40
+  part box w=1.6 h=40 d=1.6 x=-6 z=6 color=#7a5e40
+  part box w=1.6 h=40 d=1.6 x=6 z=-6 color=#7a5e40
+  part box w=1.6 h=40 d=1.6 x=6 z=6 color=#7a5e40
+  part box w=18 h=6 d=18 y=40 color=#4a3626
+  part box w=20 h=3 d=20 y=46 taper=0.6 color=#7a5e40
+  part light r=1.4 y=50 color=#ff6040
+
+# Hochbehälter (Water Tower): a structure on the ground, to be shot.
+model hc_watertank
+  part box w=1.6 h=22 d=1.6 x=-8 z=-8 color=#4a3626
+  part box w=1.6 h=22 d=1.6 x=-8 z=8 color=#4a3626
+  part box w=1.6 h=22 d=1.6 x=8 z=-8 color=#4a3626
+  part box w=1.6 h=22 d=1.6 x=8 z=8 color=#4a3626
+  part disc r=12 h=12 seg=14 y=22 color=#c8a878
+  part dome r=12 ry=4 y=34 color=#c8a878
+  part light r=1 y=39 color=#ff6040
+
+# Windrad (Wind Rotor): a structure on the ground, to be shot.
+model hc_turbine
+  part box w=8 h=4 d=8 color=#7a5e40
+  part disc r=1.6 h=40 seg=8 y=4 color=#7a5e40
+  part sphere r=2.5 y=44 color=#7a5e40
+  part box w=3 h=0.8 d=30 x=0 z=-15 y=44 rot=0 color=#c8a878 group=spin spin=120 mirror=0
+  part box w=3 h=0.8 d=30 x=12.99 z=7.5 y=44 rot=120 color=#c8a878 group=spin spin=120 mirror=0
+  part box w=3 h=0.8 d=30 x=-12.99 z=7.5 y=44 rot=240 color=#c8a878 group=spin spin=120 mirror=0
+  part light r=1 y=46 color=#ff6040
+
+# Radarstation (Radar Station): a structure on the ground, to be shot.
+model hc_radar
+  part box w=16 h=8 d=16 color=#7a5e40
+  part disc r=2 h=8 seg=8 y=8 color=#7a5e40
+  part box w=28 h=6 d=2 y=18 pitch=-15 color=#c8a878 group=spin spin=90
+  part light r=1 y=24 color=#ff6040
+
+# Hubschrauberplatz (Helipad): a structure on the ground, to be shot.
+model hc_helipad
+  part disc r=26 h=2 seg=16 color=#4a3626
+  part ring r=20 thick=1 seg=20 y=2 color=#ffc060
+  part box w=20 h=0.6 d=3 y=2 color=#ffc060
+  part box w=3 h=0.6 d=20 y=2 color=#ffc060
+  part light r=1 y=2.5 x=0 z=-24 color=#ffc060 mirror=0
+  part light r=1 y=2.5 x=16.97 z=-16.97 color=#ffc060 mirror=0
+  part light r=1 y=2.5 x=24 z=-0 color=#ffc060 mirror=0
+  part light r=1 y=2.5 x=16.97 z=16.97 color=#ffc060 mirror=0
+  part light r=1 y=2.5 x=0 z=24 color=#ffc060 mirror=0
+  part light r=1 y=2.5 x=-16.97 z=16.97 color=#ffc060 mirror=0
+  part light r=1 y=2.5 x=-24 z=0 color=#ffc060 mirror=0
+  part light r=1 y=2.5 x=-16.97 z=-16.97 color=#ffc060 mirror=0
+  part hull len=22 wid=7 hgt=6 shape=tear y=2 color=#c8a878
+  part box w=1.2 h=1.2 d=14 y=4 z=16 color=#c8a878
+  part box w=30 h=0.4 d=1.6 y=9 color=#2a2e34
+  part box w=1.6 h=0.4 d=30 y=9 color=#2a2e34
+
+# Förderband (Conveyor): a structure on the ground, to be shot.
+model hc_conveyor
+  part box w=10 h=6 d=64 y=4 color=#4a3626
+  part box w=12 h=1.5 d=64 y=10 color=#7a5e40
+  part box w=2 h=6 d=2 x=-5 z=-24 color=#7a5e40
+  part box w=2 h=6 d=2 x=-5 z=0 color=#7a5e40
+  part box w=2 h=6 d=2 x=-5 z=24 color=#7a5e40
+  part box w=2 h=6 d=2 x=5 z=-24 color=#7a5e40
+  part box w=2 h=6 d=2 x=5 z=0 color=#7a5e40
+  part box w=2 h=6 d=2 x=5 z=24 color=#7a5e40
+  part box w=14 h=10 d=14 z=-36 color=#7a5e40
+  part light r=1 y=12 z=-36 color=#ffb060
+
+# Silogruppe (Silo Row): a structure on the ground, to be shot.
+model hc_silos3
+  part disc r=6.5 h=30 seg=10 x=-14 color=#c8a878
+  part dome r=6.5 y=30 x=-14 color=#4a3626
+  part disc r=6.5 h=30 seg=10 x=0 color=#c8a878
+  part dome r=6.5 y=30 x=0 color=#4a3626
+  part disc r=6.5 h=30 seg=10 x=14 color=#c8a878
+  part dome r=6.5 y=30 x=14 color=#4a3626
+  part box w=34 h=3 d=4 y=26 z=7 color=#4a3626
+  part light r=1 y=38 color=#ff6040
+
+# Wohnmodul (Habitat Block): a structure on the ground, to be shot.
+model hc_habitat
+  part box w=30 h=10 d=14 color=#7a5e40
+  part box w=14 h=10 d=26 x=-8 z=6 color=#c8a878
+  part box w=16 h=8 d=12 y=10 x=4 color=#c8a878
+  part box w=30.4 h=1.4 d=14.4 y=5 color=#ffb060 emit=0.7
+  part greeble n=6 w=12 d=10 y=18 x=4 size=1.5 seed=29 color=#7a5e40
+
+# Antennenfeld (Antenna Farm): a structure on the ground, to be shot.
+model hc_antennas
+  part box w=30 h=2 d=26 color=#7a5e40
+  part disc r=1 h=34 seg=6 x=-10 z=-6 color=#7a5e40
+  part light r=1 x=-10 z=-6 y=35 color=#ff6040
+  part disc r=1 h=26 seg=6 x=8 z=-10 color=#7a5e40
+  part light r=1 x=8 z=-10 y=27 color=#ff6040
+  part disc r=1 h=40 seg=6 x=0 z=8 color=#7a5e40
+  part light r=1 x=0 z=8 y=41 color=#ff6040
+  part disc r=1 h=20 seg=6 x=12 z=10 color=#7a5e40
+  part light r=1 x=12 z=10 y=21 color=#ff6040
+
+# Lagerkuppeln (Storage Domes): a structure on the ground, to be shot.
+model hc_domes3
+  part box w=40 h=2 d=22 color=#4a3626
+  part dome r=9 x=-12 y=2 color=#c8a878
+  part dome r=11 x=5 y=2 color=#c8a878
+  part dome r=6 x=17 y=2 color=#c8a878
+  part light r=1 y=8 x=-20 color=#ffb060
+
+# Obelisk (Obelisk): a structure on the ground, to be shot.
+model hc_obelisk
+  part box w=18 h=4 d=18 color=#7a5e40
+  part box w=8 h=46 d=8 y=4 taper=0.55 color=#7a5e40
+  part box w=1.5 h=27.6 d=8.4 y=8 color=#ffb060 emit=0.8
+
+# Gittermast (Lattice Mast): a structure on the ground, to be shot.
+model hc_lattice_tower
+  part box w=14 h=56 d=14 taper=0.85 color=#c8a878 noise=0.3
+  part ring r=6.7375 thick=0.6 seg=4 y=10 rot=45 color=#c8a878
+  part ring r=5.675 thick=0.6 seg=4 y=20 rot=45 color=#c8a878
+  part ring r=4.6125 thick=0.6 seg=4 y=30 rot=45 color=#c8a878
+  part ring r=3.55 thick=0.6 seg=4 y=40 rot=45 color=#c8a878
+  part light r=1.4 y=57 color=#ff6040
+
+# Parkende Fähre (Parked Shuttle): a structure on the ground, to be shot.
+model hc_shuttle
+  part disc r=26 h=2 seg=16 color=#4a3626
+  part ring r=20 thick=1 seg=20 y=2 color=#ffc060
+  part box w=20 h=0.6 d=3 y=2 color=#ffc060
+  part box w=3 h=0.6 d=20 y=2 color=#ffc060
+  part light r=1 y=2.5 x=0 z=-24 color=#ffb060 mirror=0
+  part light r=1 y=2.5 x=16.97 z=-16.97 color=#ffb060 mirror=0
+  part light r=1 y=2.5 x=24 z=-0 color=#ffb060 mirror=0
+  part light r=1 y=2.5 x=16.97 z=16.97 color=#ffb060 mirror=0
+  part light r=1 y=2.5 x=0 z=24 color=#ffb060 mirror=0
+  part light r=1 y=2.5 x=-16.97 z=16.97 color=#ffb060 mirror=0
+  part light r=1 y=2.5 x=-24 z=0 color=#ffb060 mirror=0
+  part light r=1 y=2.5 x=-16.97 z=-16.97 color=#ffb060 mirror=0
+  part hull len=36 wid=10 hgt=7 shape=dart y=3 color=#c8a878
+  part wing span=14 root=14 tip=4 sweep=8 z=6 y=3 thick=1.2 color=#ffc060
+  part engine r=2.5 len=6 x=4 z=18 y=3 glow=#ffb060 color=#c8a878
+
+# Güterzug (Freight Train): a structure on the ground, to be shot.
+model hc_train
+  part box w=1 h=1 d=90 x=-4 color=#2a2a2a
+  part box w=1 h=1 d=90 x=4 color=#2a2a2a
+  part box w=10 h=8 d=22 y=1 z=-30 color=#7a5e40
+  part box w=10 h=8 d=22 y=1 z=-6 color=#c8a878
+  part box w=10 h=8 d=22 y=1 z=18 color=#c8a878
+  part light r=1 x=-3 y=6 z=-41.5 color=#ffb060 mirror=0
+  part light r=1 x=3 y=6 z=-41.5 color=#ffb060 mirror=0
+
+# Marktstände (Market Stalls): a structure on the ground, to be shot.
+model hc_stalls
+  part box w=10 h=6 d=8 x=-10 z=-8 taper=0.9 color=#ffc060
+  part box w=10 h=6 d=8 x=8 z=-9 taper=0.9 color=#c8a878
+  part box w=10 h=6 d=8 x=-9 z=9 taper=0.9 color=#7a5e40
+  part box w=10 h=6 d=8 x=10 z=8 taper=0.9 color=#ffc060
+  part light r=1 y=4 color=#ffb060
+
+# Pumpe (Pump Jack): a structure on the ground, to be shot.
+model hc_pumpjack
+  part box w=10 h=3 d=30 color=#7a5e40
+  part box w=3 h=14 d=3 color=#7a5e40
+  part box w=3 h=3 d=30 y=14 z=-2 pitch=-12 color=#4a3626
+  part box w=6 h=8 d=4 y=8 z=-17 color=#4a3626
+  part box w=8 h=6 d=8 z=12 y=3 color=#7a5e40
+  part light r=0.8 y=10 z=12 color=#ff6040
+
+# Erzhalde (Ore Heap): a structure on the ground, to be shot.
+model hc_oreheap
+  part sphere r=16 rx=18 ry=6 rz=14 color=#4a3626 noise=0.3
+  part sphere r=8 rx=9 ry=5 rz=8 x=10 z=6 y=2 color=#c8a878 noise=0.3
+  part box w=4 h=2.8 d=4 x=-10 z=8 y=2 rot=20 color=#c8a878 noise=0.3
+  part box w=3 h=2.1 d=3 x=12 z=-8 y=2 rot=40 color=#c8a878 noise=0.3
+  part box w=5 h=3.5 d=5 x=-4 z=-12 y=2 rot=10 color=#c8a878 noise=0.3
+
+# Förderturm (Headframe): a structure on the ground, to be shot.
+model hc_minehead
+  part box w=24 h=12 d=18 z=10 color=#7a5e40
+  part box w=3 h=40 d=3 x=-8 pitch=-10 color=#4a3626
+  part box w=3 h=40 d=3 x=8 pitch=-10 color=#4a3626
+  part ring r=7 thick=1 seg=16 y=40 z=-4 pitch=90 color=#c8a878
+  part box w=20 h=2 d=4 y=38 z=-4 color=#4a3626
+
+# Sperrblöcke (Barrier Blocks): a small thing on the ground, to be shot.
+model hc_barrier
+  part box w=7 h=4 d=4 x=-12 taper=0.3 color=#ffc060
+  part box w=7 h=4 d=4 x=-4 taper=0.3 color=#c8a878
+  part box w=7 h=4 d=4 x=4 taper=0.3 color=#ffc060
+  part box w=7 h=4 d=4 x=12 taper=0.3 color=#c8a878
+
+# Solarpaneel (Solar Panel): a small thing on the ground, to be shot.
+model hc_panel
+  part box w=16 h=0.8 d=10 y=5 pitch=-25 color=#3a5a8a emit=0.15
+  part box w=1.4 h=5 d=1.4 color=#4a3626
+
+# Geparkte Drohne (Parked Drone): a small thing on the ground, to be shot.
+model hc_drone
+  part box w=6 h=3 d=6 y=2 color=#c8a878
+  part disc r=3 h=0.8 seg=10 x=-6 z=-6 y=3 color=#c8a878
+  part disc r=3 h=0.8 seg=10 x=-6 z=6 y=3 color=#c8a878
+  part disc r=3 h=0.8 seg=10 x=6 z=-6 y=3 color=#c8a878
+  part disc r=3 h=0.8 seg=10 x=6 z=6 y=3 color=#c8a878
+  part box w=9 h=0.8 d=1 y=2.5 rot=45 color=#c8a878
+  part box w=9 h=0.8 d=1 y=2.5 rot=-45 color=#c8a878
+  part light r=0.7 y=4 color=#ff6040
+
+# Palette (Pallet): a small thing on the ground, to be shot.
+model hc_pallet
+  part box w=16 h=1.5 d=12 color=#4a3626
+  part box w=6 h=5 d=5 x=-4 z=-3 y=1.5 color=#ffc060
+  part box w=6 h=5 d=5 x=-4 z=3 y=1.5 color=#ffc060
+  part box w=6 h=5 d=5 x=4 z=-3 y=1.5 color=#ffc060
+  part box w=6 h=5 d=5 x=4 z=3 y=1.5 color=#ffc060
+
+# Ventilstock (Valve Stack): a small thing on the ground, to be shot.
+model hc_valve
+  part disc r=3 h=10 seg=8 color=#7a5e40
+  part ring r=3.5 thick=0.6 seg=10 y=10 color=#ffc060
+  part box w=10 h=2.4 d=2.4 y=5 color=#7a5e40
+
+# Kleine Schüssel (Small Dish): a small thing on the ground, to be shot.
+model hc_dish
+  part box w=6 h=3 d=6 color=#4a3626
+  part disc r=6 h=0.8 seg=12 y=6 pitch=45 color=#c8a878
+  part light r=0.6 y=8 color=#ff6040
+
+# Flakstellung (Flak Nest): a gun or launch pad on the ground.
+model hc_flak
+  part disc r=12 h=4 seg=12 color=#7a5e40
+  part box w=14 h=6 d=14 y=4 taper=0.3 color=#4a3626
+  part box w=10 h=5 d=10 y=10 color=#7a5e40 group=head pivot=0,0
+  part gun r=1.2 len=14 x=2.5 y=12 z=-8 color=#4a3626 group=head
+  part light r=1 y=15 color=#ff6040 group=head
+
+# Raketenstellung (Rocket Battery): a gun or launch pad on the ground.
+model hc_rockets
+  part box w=20 h=5 d=20 color=#4a3626
+  part box w=14 h=8 d=12 y=5 color=#7a5e40 group=head pivot=0,0
+  part gun r=1.8 len=10 x=3 y=8 z=-6 color=#4a3626 group=head
+  part gun r=1.8 len=10 x=3 y=12 z=-6 color=#4a3626 group=head
+  part light r=1 y=14 color=#ff6040 group=head
+
+# Startrampe (Launch Pad): a gun or launch pad on the ground.
+model hc_launchpad
+  part box w=34 h=3 d=34 color=#4a3626
+  part box w=22 h=0.6 d=22 y=3 color=#14161a
+  part ring r=13 thick=1 seg=4 y=3.2 rot=45 color=#ff6040 emit=0.8
+  part box w=3 h=14 d=3 x=-15 z=-15 color=#7a5e40
+  part box w=3 h=14 d=3 x=-15 z=15 color=#7a5e40
+  part box w=3 h=14 d=3 x=15 z=-15 color=#7a5e40
+  part box w=3 h=14 d=3 x=15 z=15 color=#7a5e40
+  part light r=1.2 x=-15 z=-15 y=15 color=#ff6040
+  part light r=1.2 x=-15 z=15 y=15 color=#ff6040
+  part light r=1.2 x=15 z=-15 y=15 color=#ff6040
+  part light r=1.2 x=15 z=15 y=15 color=#ff6040
+
+# Silogruppe (Silo Row): a structure on the ground, to be shot.
+model hd_silos3
+  part disc r=6.5 h=30 seg=10 x=-14 color=#d8b888
+  part dome r=6.5 y=30 x=-14 color=#5a4030
+  part disc r=6.5 h=30 seg=10 x=0 color=#d8b888
+  part dome r=6.5 y=30 x=0 color=#5a4030
+  part disc r=6.5 h=30 seg=10 x=14 color=#d8b888
+  part dome r=6.5 y=30 x=14 color=#5a4030
+  part box w=34 h=3 d=4 y=26 z=7 color=#5a4030
+  part light r=1 y=38 color=#ff5040
+
+# Förderband (Conveyor): a structure on the ground, to be shot.
+model hd_conveyor
+  part box w=10 h=6 d=64 y=4 color=#5a4030
+  part box w=12 h=1.5 d=64 y=10 color=#8a6a4a
+  part box w=2 h=6 d=2 x=-5 z=-24 color=#8a6a4a
+  part box w=2 h=6 d=2 x=-5 z=0 color=#8a6a4a
+  part box w=2 h=6 d=2 x=-5 z=24 color=#8a6a4a
+  part box w=2 h=6 d=2 x=5 z=-24 color=#8a6a4a
+  part box w=2 h=6 d=2 x=5 z=0 color=#8a6a4a
+  part box w=2 h=6 d=2 x=5 z=24 color=#8a6a4a
+  part box w=14 h=10 d=14 z=-36 color=#8a6a4a
+  part light r=1 y=12 z=-36 color=#ffd080
+
+# Förderturm (Headframe): a structure on the ground, to be shot.
+model hd_minehead
+  part box w=24 h=12 d=18 z=10 color=#8a6a4a
+  part box w=3 h=40 d=3 x=-8 pitch=-10 color=#5a4030
+  part box w=3 h=40 d=3 x=8 pitch=-10 color=#5a4030
+  part ring r=7 thick=1 seg=16 y=40 z=-4 pitch=90 color=#d8b888
+  part box w=20 h=2 d=4 y=38 z=-4 color=#5a4030
+
+# Erzhalde (Ore Heap): a structure on the ground, to be shot.
+model hd_oreheap
+  part sphere r=16 rx=18 ry=6 rz=14 color=#5a4030 noise=0.3
+  part sphere r=8 rx=9 ry=5 rz=8 x=10 z=6 y=2 color=#d8b888 noise=0.3
+  part box w=4 h=2.8 d=4 x=-10 z=8 y=2 rot=20 color=#d8b888 noise=0.3
+  part box w=3 h=2.1 d=3 x=12 z=-8 y=2 rot=40 color=#d8b888 noise=0.3
+  part box w=5 h=3.5 d=5 x=-4 z=-12 y=2 rot=10 color=#d8b888 noise=0.3
+
+# Pumpe (Pump Jack): a structure on the ground, to be shot.
+model hd_pumpjack
+  part box w=10 h=3 d=30 color=#8a6a4a
+  part box w=3 h=14 d=3 color=#8a6a4a
+  part box w=3 h=3 d=30 y=14 z=-2 pitch=-12 color=#5a4030
+  part box w=6 h=8 d=4 y=8 z=-17 color=#5a4030
+  part box w=8 h=6 d=8 z=12 y=3 color=#8a6a4a
+  part light r=0.8 y=10 z=12 color=#ff5040
+
+# Lagerhalle (Warehouse): a structure on the ground, to be shot.
+model hd_warehouse
+  part box w=60 h=12 d=26 color=#8a6a4a
+  part box w=8.8 h=2 d=27 y=12 x=-25 color=#5a4030
+  part box w=8.8 h=2 d=27 y=12 x=-15 color=#5a4030
+  part box w=8.8 h=2 d=27 y=12 x=-5 color=#5a4030
+  part box w=8.8 h=2 d=27 y=12 x=5 color=#5a4030
+  part box w=8.8 h=2 d=27 y=12 x=15 color=#5a4030
+  part box w=8.8 h=2 d=27 y=12 x=25 color=#5a4030
+  part box w=10 h=8 d=1 z=-13.4 x=-15 color=#ff8040
+  part box w=10 h=8 d=1 z=-13.4 x=15 color=#ff8040
+
+# Radarstation (Radar Station): a structure on the ground, to be shot.
+model hd_radar
+  part box w=16 h=8 d=16 color=#8a6a4a
+  part disc r=2 h=8 seg=8 y=8 color=#8a6a4a
+  part box w=28 h=6 d=2 y=18 pitch=-15 color=#d8b888 group=spin spin=90
+  part light r=1 y=24 color=#ff5040
+
+# Antennenfeld (Antenna Farm): a structure on the ground, to be shot.
+model hd_antennas
+  part box w=30 h=2 d=26 color=#8a6a4a
+  part disc r=1 h=34 seg=6 x=-10 z=-6 color=#8a6a4a
+  part light r=1 x=-10 z=-6 y=35 color=#ff5040
+  part disc r=1 h=26 seg=6 x=8 z=-10 color=#8a6a4a
+  part light r=1 x=8 z=-10 y=27 color=#ff5040
+  part disc r=1 h=40 seg=6 x=0 z=8 color=#8a6a4a
+  part light r=1 x=0 z=8 y=41 color=#ff5040
+  part disc r=1 h=20 seg=6 x=12 z=10 color=#8a6a4a
+  part light r=1 x=12 z=10 y=21 color=#ff5040
+
+# Gittermast (Lattice Mast): a structure on the ground, to be shot.
+model hd_lattice_tower
+  part box w=14 h=56 d=14 taper=0.85 color=#d8b888 noise=0.3
+  part ring r=6.7375 thick=0.6 seg=4 y=10 rot=45 color=#d8b888
+  part ring r=5.675 thick=0.6 seg=4 y=20 rot=45 color=#d8b888
+  part ring r=4.6125 thick=0.6 seg=4 y=30 rot=45 color=#d8b888
+  part ring r=3.55 thick=0.6 seg=4 y=40 rot=45 color=#d8b888
+  part light r=1.4 y=57 color=#ff5040
+
+# Wachturm (Watchtower): a structure on the ground, to be shot.
+model hd_watchtower
+  part box w=1.6 h=40 d=1.6 x=-6 z=-6 color=#8a6a4a
+  part box w=1.6 h=40 d=1.6 x=-6 z=6 color=#8a6a4a
+  part box w=1.6 h=40 d=1.6 x=6 z=-6 color=#8a6a4a
+  part box w=1.6 h=40 d=1.6 x=6 z=6 color=#8a6a4a
+  part box w=18 h=6 d=18 y=40 color=#5a4030
+  part box w=20 h=3 d=20 y=46 taper=0.6 color=#8a6a4a
+  part light r=1.4 y=50 color=#ff5040
+
+# Lagerkuppeln (Storage Domes): a structure on the ground, to be shot.
+model hd_domes3
+  part box w=40 h=2 d=22 color=#5a4030
+  part dome r=9 x=-12 y=2 color=#d8b888
+  part dome r=11 x=5 y=2 color=#d8b888
+  part dome r=6 x=17 y=2 color=#d8b888
+  part light r=1 y=8 x=-20 color=#ffd080
+
+# Wohnmodul (Habitat Block): a structure on the ground, to be shot.
+model hd_habitat
+  part box w=30 h=10 d=14 color=#8a6a4a
+  part box w=14 h=10 d=26 x=-8 z=6 color=#d8b888
+  part box w=16 h=8 d=12 y=10 x=4 color=#d8b888
+  part box w=30.4 h=1.4 d=14.4 y=5 color=#ffd080 emit=0.7
+  part greeble n=6 w=12 d=10 y=18 x=4 size=1.5 seed=29 color=#8a6a4a
+
+# Hubschrauberplatz (Helipad): a structure on the ground, to be shot.
+model hd_helipad
+  part disc r=26 h=2 seg=16 color=#5a4030
+  part ring r=20 thick=1 seg=20 y=2 color=#ff8040
+  part box w=20 h=0.6 d=3 y=2 color=#ff8040
+  part box w=3 h=0.6 d=20 y=2 color=#ff8040
+  part light r=1 y=2.5 x=0 z=-24 color=#ff8040 mirror=0
+  part light r=1 y=2.5 x=16.97 z=-16.97 color=#ff8040 mirror=0
+  part light r=1 y=2.5 x=24 z=-0 color=#ff8040 mirror=0
+  part light r=1 y=2.5 x=16.97 z=16.97 color=#ff8040 mirror=0
+  part light r=1 y=2.5 x=0 z=24 color=#ff8040 mirror=0
+  part light r=1 y=2.5 x=-16.97 z=16.97 color=#ff8040 mirror=0
+  part light r=1 y=2.5 x=-24 z=0 color=#ff8040 mirror=0
+  part light r=1 y=2.5 x=-16.97 z=-16.97 color=#ff8040 mirror=0
+  part hull len=22 wid=7 hgt=6 shape=tear y=2 color=#d8b888
+  part box w=1.2 h=1.2 d=14 y=4 z=16 color=#d8b888
+  part box w=30 h=0.4 d=1.6 y=9 color=#2a2e34
+  part box w=1.6 h=0.4 d=30 y=9 color=#2a2e34
+
+# Güterzug (Freight Train): a structure on the ground, to be shot.
+model hd_train
+  part box w=1 h=1 d=90 x=-4 color=#2a2a2a
+  part box w=1 h=1 d=90 x=4 color=#2a2a2a
+  part box w=10 h=8 d=22 y=1 z=-30 color=#8a6a4a
+  part box w=10 h=8 d=22 y=1 z=-6 color=#d8b888
+  part box w=10 h=8 d=22 y=1 z=18 color=#d8b888
+  part light r=1 x=-3 y=6 z=-41.5 color=#ffd080 mirror=0
+  part light r=1 x=3 y=6 z=-41.5 color=#ffd080 mirror=0
+
+# Wetterstation (Weather Station): a structure on the ground, to be shot.
+model hd_weather
+  part box w=12 h=4 d=12 color=#8a6a4a
+  part disc r=1 h=26 seg=6 y=4 color=#8a6a4a
+  part box w=1 h=0.8 d=12 x=0 z=-6 y=30 rot=0 color=#8a6a4a group=spin spin=200 mirror=0
+  part sphere r=1.8 x=0 z=-12 y=30 color=#d8b888 group=spin mirror=0
+  part box w=1 h=0.8 d=12 x=5.2 z=3 y=30 rot=120 color=#8a6a4a group=spin spin=200 mirror=0
+  part sphere r=1.8 x=10.4 z=6 y=30 color=#d8b888 group=spin mirror=0
+  part box w=1 h=0.8 d=12 x=-5.2 z=3 y=30 rot=240 color=#8a6a4a group=spin spin=200 mirror=0
+  part sphere r=1.8 x=-10.4 z=6 y=30 color=#d8b888 group=spin mirror=0
+  part light r=1 y=32 color=#ff5040
+
+# Gasballons (Gas Floats): a structure on the ground, to be shot.
+model hd_gastanks
+  part box w=36 h=2 d=14 color=#5a4030
+  part sphere r=7 x=-12 y=8 color=#d8b888
+  part sphere r=7 x=0 y=8 color=#d8b888
+  part sphere r=7 x=12 y=8 color=#d8b888
+  part light r=1 y=16 color=#ff5040
+
+# Obelisk (Obelisk): a structure on the ground, to be shot.
+model hd_obelisk
+  part box w=18 h=4 d=18 color=#8a6a4a
+  part box w=8 h=46 d=8 y=4 taper=0.55 color=#8a6a4a
+  part box w=1.5 h=27.6 d=8.4 y=8 color=#ffd080 emit=0.8
+
+# Windrad (Wind Rotor): a structure on the ground, to be shot.
+model hd_turbine
+  part box w=8 h=4 d=8 color=#8a6a4a
+  part disc r=1.6 h=40 seg=8 y=4 color=#8a6a4a
+  part sphere r=2.5 y=44 color=#8a6a4a
+  part box w=3 h=0.8 d=30 x=0 z=-15 y=44 rot=0 color=#d8b888 group=spin spin=120 mirror=0
+  part box w=3 h=0.8 d=30 x=12.99 z=7.5 y=44 rot=120 color=#d8b888 group=spin spin=120 mirror=0
+  part box w=3 h=0.8 d=30 x=-12.99 z=7.5 y=44 rot=240 color=#d8b888 group=spin spin=120 mirror=0
+  part light r=1 y=46 color=#ff5040
+
+# Parkende Fähre (Parked Shuttle): a structure on the ground, to be shot.
+model hd_shuttle
+  part disc r=26 h=2 seg=16 color=#5a4030
+  part ring r=20 thick=1 seg=20 y=2 color=#ff8040
+  part box w=20 h=0.6 d=3 y=2 color=#ff8040
+  part box w=3 h=0.6 d=20 y=2 color=#ff8040
+  part light r=1 y=2.5 x=0 z=-24 color=#ffd080 mirror=0
+  part light r=1 y=2.5 x=16.97 z=-16.97 color=#ffd080 mirror=0
+  part light r=1 y=2.5 x=24 z=-0 color=#ffd080 mirror=0
+  part light r=1 y=2.5 x=16.97 z=16.97 color=#ffd080 mirror=0
+  part light r=1 y=2.5 x=0 z=24 color=#ffd080 mirror=0
+  part light r=1 y=2.5 x=-16.97 z=16.97 color=#ffd080 mirror=0
+  part light r=1 y=2.5 x=-24 z=0 color=#ffd080 mirror=0
+  part light r=1 y=2.5 x=-16.97 z=-16.97 color=#ffd080 mirror=0
+  part hull len=36 wid=10 hgt=7 shape=dart y=3 color=#d8b888
+  part wing span=14 root=14 tip=4 sweep=8 z=6 y=3 thick=1.2 color=#ff8040
+  part engine r=2.5 len=6 x=4 z=18 y=3 glow=#ffd080 color=#d8b888
+
+# Hochbehälter (Water Tower): a structure on the ground, to be shot.
+model hd_watertank
+  part box w=1.6 h=22 d=1.6 x=-8 z=-8 color=#5a4030
+  part box w=1.6 h=22 d=1.6 x=-8 z=8 color=#5a4030
+  part box w=1.6 h=22 d=1.6 x=8 z=-8 color=#5a4030
+  part box w=1.6 h=22 d=1.6 x=8 z=8 color=#5a4030
+  part disc r=12 h=12 seg=14 y=22 color=#d8b888
+  part dome r=12 ry=4 y=34 color=#d8b888
+  part light r=1 y=39 color=#ff5040
+
+# Ventilstock (Valve Stack): a small thing on the ground, to be shot.
+model hd_valve
+  part disc r=3 h=10 seg=8 color=#8a6a4a
+  part ring r=3.5 thick=0.6 seg=10 y=10 color=#ff8040
+  part box w=10 h=2.4 d=2.4 y=5 color=#8a6a4a
+
+# Palette (Pallet): a small thing on the ground, to be shot.
+model hd_pallet
+  part box w=16 h=1.5 d=12 color=#5a4030
+  part box w=6 h=5 d=5 x=-4 z=-3 y=1.5 color=#ff8040
+  part box w=6 h=5 d=5 x=-4 z=3 y=1.5 color=#ff8040
+  part box w=6 h=5 d=5 x=4 z=-3 y=1.5 color=#ff8040
+  part box w=6 h=5 d=5 x=4 z=3 y=1.5 color=#ff8040
+
+# Sperrblöcke (Barrier Blocks): a small thing on the ground, to be shot.
+model hd_barrier
+  part box w=7 h=4 d=4 x=-12 taper=0.3 color=#ff8040
+  part box w=7 h=4 d=4 x=-4 taper=0.3 color=#d8b888
+  part box w=7 h=4 d=4 x=4 taper=0.3 color=#ff8040
+  part box w=7 h=4 d=4 x=12 taper=0.3 color=#d8b888
+
+# Energiezellen (Power Cells): a small thing on the ground, to be shot.
+model hd_fuelcells
+  part disc r=2.5 h=9 seg=8 x=-6 color=#5a4030
+  part disc r=2.5 h=9 seg=8 x=0 color=#5a4030
+  part disc r=2.5 h=9 seg=8 x=6 color=#5a4030
+  part ring r=2.7 thick=0.5 seg=8 x=-6 y=6 color=#ffd080 emit=0.8
+  part ring r=2.7 thick=0.5 seg=8 x=0 y=6 color=#ffd080 emit=0.8
+  part ring r=2.7 thick=0.5 seg=8 x=6 y=6 color=#ffd080 emit=0.8
+  part box w=18 h=1.5 d=7 color=#5a4030
+
+# Geparkte Drohne (Parked Drone): a small thing on the ground, to be shot.
+model hd_drone
+  part box w=6 h=3 d=6 y=2 color=#d8b888
+  part disc r=3 h=0.8 seg=10 x=-6 z=-6 y=3 color=#d8b888
+  part disc r=3 h=0.8 seg=10 x=-6 z=6 y=3 color=#d8b888
+  part disc r=3 h=0.8 seg=10 x=6 z=-6 y=3 color=#d8b888
+  part disc r=3 h=0.8 seg=10 x=6 z=6 y=3 color=#d8b888
+  part box w=9 h=0.8 d=1 y=2.5 rot=45 color=#d8b888
+  part box w=9 h=0.8 d=1 y=2.5 rot=-45 color=#d8b888
+  part light r=0.7 y=4 color=#ff5040
+
+# Flakstellung (Flak Nest): a gun or launch pad on the ground.
+model hd_flak
+  part disc r=12 h=4 seg=12 color=#8a6a4a
+  part box w=14 h=6 d=14 y=4 taper=0.3 color=#5a4030
+  part box w=10 h=5 d=10 y=10 color=#8a6a4a group=head pivot=0,0
+  part gun r=1.2 len=14 x=2.5 y=12 z=-8 color=#5a4030 group=head
+  part light r=1 y=15 color=#ff5040 group=head
+
+# Raketenstellung (Rocket Battery): a gun or launch pad on the ground.
+model hd_rockets
+  part box w=20 h=5 d=20 color=#5a4030
+  part box w=14 h=8 d=12 y=5 color=#8a6a4a group=head pivot=0,0
+  part gun r=1.8 len=10 x=3 y=8 z=-6 color=#5a4030 group=head
+  part gun r=1.8 len=10 x=3 y=12 z=-6 color=#5a4030 group=head
+  part light r=1 y=14 color=#ff5040 group=head
+
+# Startrampe (Launch Pad): a gun or launch pad on the ground.
+model hd_launchpad
+  part box w=34 h=3 d=34 color=#5a4030
+  part box w=22 h=0.6 d=22 y=3 color=#14161a
+  part ring r=13 thick=1 seg=4 y=3.2 rot=45 color=#ff5040 emit=0.8
+  part box w=3 h=14 d=3 x=-15 z=-15 color=#8a6a4a
+  part box w=3 h=14 d=3 x=-15 z=15 color=#8a6a4a
+  part box w=3 h=14 d=3 x=15 z=-15 color=#8a6a4a
+  part box w=3 h=14 d=3 x=15 z=15 color=#8a6a4a
+  part light r=1.2 x=-15 z=-15 y=15 color=#ff5040
+  part light r=1.2 x=-15 z=15 y=15 color=#ff5040
+  part light r=1.2 x=15 z=-15 y=15 color=#ff5040
+  part light r=1.2 x=15 z=15 y=15 color=#ff5040
+
+# Lagerhalle (Warehouse): a structure on the ground, to be shot.
+model hn_warehouse
+  part box w=60 h=12 d=26 color=#5a6478
+  part box w=8.8 h=2 d=27 y=12 x=-25 color=#343c4c
+  part box w=8.8 h=2 d=27 y=12 x=-15 color=#343c4c
+  part box w=8.8 h=2 d=27 y=12 x=-5 color=#343c4c
+  part box w=8.8 h=2 d=27 y=12 x=5 color=#343c4c
+  part box w=8.8 h=2 d=27 y=12 x=15 color=#343c4c
+  part box w=8.8 h=2 d=27 y=12 x=25 color=#343c4c
+  part box w=10 h=8 d=1 z=-13.4 x=-15 color=#ffc060
+  part box w=10 h=8 d=1 z=-13.4 x=15 color=#ffc060
+
+# Gewächshausreihe (Greenhouse Rows): a structure on the ground, to be shot.
+model hn_greenhouse
+  part box w=10 h=6 d=44 x=-13 color=#ffe0a0 emit=0.25
+  part box w=10 h=6 d=44 x=0 color=#ffe0a0 emit=0.25
+  part box w=10 h=6 d=44 x=13 color=#ffe0a0 emit=0.25
+  part box w=11 h=0.6 d=1.2 x=-13 y=6 z=-20 color=#343c4c
+  part box w=11 h=0.6 d=1.2 x=-13 y=6 z=-10 color=#343c4c
+  part box w=11 h=0.6 d=1.2 x=-13 y=6 z=0 color=#343c4c
+  part box w=11 h=0.6 d=1.2 x=-13 y=6 z=10 color=#343c4c
+  part box w=11 h=0.6 d=1.2 x=-13 y=6 z=20 color=#343c4c
+  part box w=11 h=0.6 d=1.2 x=0 y=6 z=-20 color=#343c4c
+  part box w=11 h=0.6 d=1.2 x=0 y=6 z=-10 color=#343c4c
+  part box w=11 h=0.6 d=1.2 x=0 y=6 z=0 color=#343c4c
+  part box w=11 h=0.6 d=1.2 x=0 y=6 z=10 color=#343c4c
+  part box w=11 h=0.6 d=1.2 x=0 y=6 z=20 color=#343c4c
+  part box w=11 h=0.6 d=1.2 x=13 y=6 z=-20 color=#343c4c
+  part box w=11 h=0.6 d=1.2 x=13 y=6 z=-10 color=#343c4c
+  part box w=11 h=0.6 d=1.2 x=13 y=6 z=0 color=#343c4c
+  part box w=11 h=0.6 d=1.2 x=13 y=6 z=10 color=#343c4c
+  part box w=11 h=0.6 d=1.2 x=13 y=6 z=20 color=#343c4c
+
+# Wachturm (Watchtower): a structure on the ground, to be shot.
+model hn_watchtower
+  part box w=1.6 h=40 d=1.6 x=-6 z=-6 color=#5a6478
+  part box w=1.6 h=40 d=1.6 x=-6 z=6 color=#5a6478
+  part box w=1.6 h=40 d=1.6 x=6 z=-6 color=#5a6478
+  part box w=1.6 h=40 d=1.6 x=6 z=6 color=#5a6478
+  part box w=18 h=6 d=18 y=40 color=#343c4c
+  part box w=20 h=3 d=20 y=46 taper=0.6 color=#5a6478
+  part light r=1.4 y=50 color=#ff6040
+
+# Hochbehälter (Water Tower): a structure on the ground, to be shot.
+model hn_watertank
+  part box w=1.6 h=22 d=1.6 x=-8 z=-8 color=#343c4c
+  part box w=1.6 h=22 d=1.6 x=-8 z=8 color=#343c4c
+  part box w=1.6 h=22 d=1.6 x=8 z=-8 color=#343c4c
+  part box w=1.6 h=22 d=1.6 x=8 z=8 color=#343c4c
+  part disc r=12 h=12 seg=14 y=22 color=#a8b4c8
+  part dome r=12 ry=4 y=34 color=#a8b4c8
+  part light r=1 y=39 color=#ff6040
+
+# Windrad (Wind Rotor): a structure on the ground, to be shot.
+model hn_turbine
+  part box w=8 h=4 d=8 color=#5a6478
+  part disc r=1.6 h=40 seg=8 y=4 color=#5a6478
+  part sphere r=2.5 y=44 color=#5a6478
+  part box w=3 h=0.8 d=30 x=0 z=-15 y=44 rot=0 color=#a8b4c8 group=spin spin=120 mirror=0
+  part box w=3 h=0.8 d=30 x=12.99 z=7.5 y=44 rot=120 color=#a8b4c8 group=spin spin=120 mirror=0
+  part box w=3 h=0.8 d=30 x=-12.99 z=7.5 y=44 rot=240 color=#a8b4c8 group=spin spin=120 mirror=0
+  part light r=1 y=46 color=#ff6040
+
+# Radarstation (Radar Station): a structure on the ground, to be shot.
+model hn_radar
+  part box w=16 h=8 d=16 color=#5a6478
+  part disc r=2 h=8 seg=8 y=8 color=#5a6478
+  part box w=28 h=6 d=2 y=18 pitch=-15 color=#a8b4c8 group=spin spin=90
+  part light r=1 y=24 color=#ff6040
+
+# Hubschrauberplatz (Helipad): a structure on the ground, to be shot.
+model hn_helipad
+  part disc r=26 h=2 seg=16 color=#343c4c
+  part ring r=20 thick=1 seg=20 y=2 color=#ffc060
+  part box w=20 h=0.6 d=3 y=2 color=#ffc060
+  part box w=3 h=0.6 d=20 y=2 color=#ffc060
+  part light r=1 y=2.5 x=0 z=-24 color=#ffc060 mirror=0
+  part light r=1 y=2.5 x=16.97 z=-16.97 color=#ffc060 mirror=0
+  part light r=1 y=2.5 x=24 z=-0 color=#ffc060 mirror=0
+  part light r=1 y=2.5 x=16.97 z=16.97 color=#ffc060 mirror=0
+  part light r=1 y=2.5 x=0 z=24 color=#ffc060 mirror=0
+  part light r=1 y=2.5 x=-16.97 z=16.97 color=#ffc060 mirror=0
+  part light r=1 y=2.5 x=-24 z=0 color=#ffc060 mirror=0
+  part light r=1 y=2.5 x=-16.97 z=-16.97 color=#ffc060 mirror=0
+  part hull len=22 wid=7 hgt=6 shape=tear y=2 color=#a8b4c8
+  part box w=1.2 h=1.2 d=14 y=4 z=16 color=#a8b4c8
+  part box w=30 h=0.4 d=1.6 y=9 color=#2a2e34
+  part box w=1.6 h=0.4 d=30 y=9 color=#2a2e34
+
+# Förderband (Conveyor): a structure on the ground, to be shot.
+model hn_conveyor
+  part box w=10 h=6 d=64 y=4 color=#343c4c
+  part box w=12 h=1.5 d=64 y=10 color=#5a6478
+  part box w=2 h=6 d=2 x=-5 z=-24 color=#5a6478
+  part box w=2 h=6 d=2 x=-5 z=0 color=#5a6478
+  part box w=2 h=6 d=2 x=-5 z=24 color=#5a6478
+  part box w=2 h=6 d=2 x=5 z=-24 color=#5a6478
+  part box w=2 h=6 d=2 x=5 z=0 color=#5a6478
+  part box w=2 h=6 d=2 x=5 z=24 color=#5a6478
+  part box w=14 h=10 d=14 z=-36 color=#5a6478
+  part light r=1 y=12 z=-36 color=#ffb060
+
+# Silogruppe (Silo Row): a structure on the ground, to be shot.
+model hn_silos3
+  part disc r=6.5 h=30 seg=10 x=-14 color=#a8b4c8
+  part dome r=6.5 y=30 x=-14 color=#343c4c
+  part disc r=6.5 h=30 seg=10 x=0 color=#a8b4c8
+  part dome r=6.5 y=30 x=0 color=#343c4c
+  part disc r=6.5 h=30 seg=10 x=14 color=#a8b4c8
+  part dome r=6.5 y=30 x=14 color=#343c4c
+  part box w=34 h=3 d=4 y=26 z=7 color=#343c4c
+  part light r=1 y=38 color=#ff6040
+
+# Wohnmodul (Habitat Block): a structure on the ground, to be shot.
+model hn_habitat
+  part box w=30 h=10 d=14 color=#5a6478
+  part box w=14 h=10 d=26 x=-8 z=6 color=#a8b4c8
+  part box w=16 h=8 d=12 y=10 x=4 color=#a8b4c8
+  part box w=30.4 h=1.4 d=14.4 y=5 color=#ffb060 emit=0.7
+  part greeble n=6 w=12 d=10 y=18 x=4 size=1.5 seed=29 color=#5a6478
+
+# Antennenfeld (Antenna Farm): a structure on the ground, to be shot.
+model hn_antennas
+  part box w=30 h=2 d=26 color=#5a6478
+  part disc r=1 h=34 seg=6 x=-10 z=-6 color=#5a6478
+  part light r=1 x=-10 z=-6 y=35 color=#ff6040
+  part disc r=1 h=26 seg=6 x=8 z=-10 color=#5a6478
+  part light r=1 x=8 z=-10 y=27 color=#ff6040
+  part disc r=1 h=40 seg=6 x=0 z=8 color=#5a6478
+  part light r=1 x=0 z=8 y=41 color=#ff6040
+  part disc r=1 h=20 seg=6 x=12 z=10 color=#5a6478
+  part light r=1 x=12 z=10 y=21 color=#ff6040
+
+# Lagerkuppeln (Storage Domes): a structure on the ground, to be shot.
+model hn_domes3
+  part box w=40 h=2 d=22 color=#343c4c
+  part dome r=9 x=-12 y=2 color=#a8b4c8
+  part dome r=11 x=5 y=2 color=#a8b4c8
+  part dome r=6 x=17 y=2 color=#a8b4c8
+  part light r=1 y=8 x=-20 color=#ffb060
+
+# Obelisk (Obelisk): a structure on the ground, to be shot.
+model hn_obelisk
+  part box w=18 h=4 d=18 color=#5a6478
+  part box w=8 h=46 d=8 y=4 taper=0.55 color=#5a6478
+  part box w=1.5 h=27.6 d=8.4 y=8 color=#ffb060 emit=0.8
+
+# Gittermast (Lattice Mast): a structure on the ground, to be shot.
+model hn_lattice_tower
+  part box w=14 h=56 d=14 taper=0.85 color=#a8b4c8 noise=0.3
+  part ring r=6.7375 thick=0.6 seg=4 y=10 rot=45 color=#a8b4c8
+  part ring r=5.675 thick=0.6 seg=4 y=20 rot=45 color=#a8b4c8
+  part ring r=4.6125 thick=0.6 seg=4 y=30 rot=45 color=#a8b4c8
+  part ring r=3.55 thick=0.6 seg=4 y=40 rot=45 color=#a8b4c8
+  part light r=1.4 y=57 color=#ff6040
+
+# Parkende Fähre (Parked Shuttle): a structure on the ground, to be shot.
+model hn_shuttle
+  part disc r=26 h=2 seg=16 color=#343c4c
+  part ring r=20 thick=1 seg=20 y=2 color=#ffc060
+  part box w=20 h=0.6 d=3 y=2 color=#ffc060
+  part box w=3 h=0.6 d=20 y=2 color=#ffc060
+  part light r=1 y=2.5 x=0 z=-24 color=#ffb060 mirror=0
+  part light r=1 y=2.5 x=16.97 z=-16.97 color=#ffb060 mirror=0
+  part light r=1 y=2.5 x=24 z=-0 color=#ffb060 mirror=0
+  part light r=1 y=2.5 x=16.97 z=16.97 color=#ffb060 mirror=0
+  part light r=1 y=2.5 x=0 z=24 color=#ffb060 mirror=0
+  part light r=1 y=2.5 x=-16.97 z=16.97 color=#ffb060 mirror=0
+  part light r=1 y=2.5 x=-24 z=0 color=#ffb060 mirror=0
+  part light r=1 y=2.5 x=-16.97 z=-16.97 color=#ffb060 mirror=0
+  part hull len=36 wid=10 hgt=7 shape=dart y=3 color=#a8b4c8
+  part wing span=14 root=14 tip=4 sweep=8 z=6 y=3 thick=1.2 color=#ffc060
+  part engine r=2.5 len=6 x=4 z=18 y=3 glow=#ffb060 color=#a8b4c8
+
+# Güterzug (Freight Train): a structure on the ground, to be shot.
+model hn_train
+  part box w=1 h=1 d=90 x=-4 color=#2a2a2a
+  part box w=1 h=1 d=90 x=4 color=#2a2a2a
+  part box w=10 h=8 d=22 y=1 z=-30 color=#5a6478
+  part box w=10 h=8 d=22 y=1 z=-6 color=#a8b4c8
+  part box w=10 h=8 d=22 y=1 z=18 color=#a8b4c8
+  part light r=1 x=-3 y=6 z=-41.5 color=#ffb060 mirror=0
+  part light r=1 x=3 y=6 z=-41.5 color=#ffb060 mirror=0
+
+# Marktstände (Market Stalls): a structure on the ground, to be shot.
+model hn_stalls
+  part box w=10 h=6 d=8 x=-10 z=-8 taper=0.9 color=#ffc060
+  part box w=10 h=6 d=8 x=8 z=-9 taper=0.9 color=#a8b4c8
+  part box w=10 h=6 d=8 x=-9 z=9 taper=0.9 color=#5a6478
+  part box w=10 h=6 d=8 x=10 z=8 taper=0.9 color=#ffc060
+  part light r=1 y=4 color=#ffb060
+
+# Förderturm (Headframe): a structure on the ground, to be shot.
+model hn_minehead
+  part box w=24 h=12 d=18 z=10 color=#5a6478
+  part box w=3 h=40 d=3 x=-8 pitch=-10 color=#343c4c
+  part box w=3 h=40 d=3 x=8 pitch=-10 color=#343c4c
+  part ring r=7 thick=1 seg=16 y=40 z=-4 pitch=90 color=#a8b4c8
+  part box w=20 h=2 d=4 y=38 z=-4 color=#343c4c
+
+# Wetterstation (Weather Station): a structure on the ground, to be shot.
+model hn_weather
+  part box w=12 h=4 d=12 color=#5a6478
+  part disc r=1 h=26 seg=6 y=4 color=#5a6478
+  part box w=1 h=0.8 d=12 x=0 z=-6 y=30 rot=0 color=#5a6478 group=spin spin=200 mirror=0
+  part sphere r=1.8 x=0 z=-12 y=30 color=#a8b4c8 group=spin mirror=0
+  part box w=1 h=0.8 d=12 x=5.2 z=3 y=30 rot=120 color=#5a6478 group=spin spin=200 mirror=0
+  part sphere r=1.8 x=10.4 z=6 y=30 color=#a8b4c8 group=spin mirror=0
+  part box w=1 h=0.8 d=12 x=-5.2 z=3 y=30 rot=240 color=#5a6478 group=spin spin=200 mirror=0
+  part sphere r=1.8 x=-10.4 z=6 y=30 color=#a8b4c8 group=spin mirror=0
+  part light r=1 y=32 color=#ff6040
+
+# Gasballons (Gas Floats): a structure on the ground, to be shot.
+model hn_gastanks
+  part box w=36 h=2 d=14 color=#343c4c
+  part sphere r=7 x=-12 y=8 color=#a8b4c8
+  part sphere r=7 x=0 y=8 color=#a8b4c8
+  part sphere r=7 x=12 y=8 color=#a8b4c8
+  part light r=1 y=16 color=#ff6040
+
+# Sperrblöcke (Barrier Blocks): a small thing on the ground, to be shot.
+model hn_barrier
+  part box w=7 h=4 d=4 x=-12 taper=0.3 color=#ffc060
+  part box w=7 h=4 d=4 x=-4 taper=0.3 color=#a8b4c8
+  part box w=7 h=4 d=4 x=4 taper=0.3 color=#ffc060
+  part box w=7 h=4 d=4 x=12 taper=0.3 color=#a8b4c8
+
+# Energiezellen (Power Cells): a small thing on the ground, to be shot.
+model hn_fuelcells
+  part disc r=2.5 h=9 seg=8 x=-6 color=#343c4c
+  part disc r=2.5 h=9 seg=8 x=0 color=#343c4c
+  part disc r=2.5 h=9 seg=8 x=6 color=#343c4c
+  part ring r=2.7 thick=0.5 seg=8 x=-6 y=6 color=#ffb060 emit=0.8
+  part ring r=2.7 thick=0.5 seg=8 x=0 y=6 color=#ffb060 emit=0.8
+  part ring r=2.7 thick=0.5 seg=8 x=6 y=6 color=#ffb060 emit=0.8
+  part box w=18 h=1.5 d=7 color=#343c4c
+
+# Geparkte Drohne (Parked Drone): a small thing on the ground, to be shot.
+model hn_drone
+  part box w=6 h=3 d=6 y=2 color=#a8b4c8
+  part disc r=3 h=0.8 seg=10 x=-6 z=-6 y=3 color=#a8b4c8
+  part disc r=3 h=0.8 seg=10 x=-6 z=6 y=3 color=#a8b4c8
+  part disc r=3 h=0.8 seg=10 x=6 z=-6 y=3 color=#a8b4c8
+  part disc r=3 h=0.8 seg=10 x=6 z=6 y=3 color=#a8b4c8
+  part box w=9 h=0.8 d=1 y=2.5 rot=45 color=#a8b4c8
+  part box w=9 h=0.8 d=1 y=2.5 rot=-45 color=#a8b4c8
+  part light r=0.7 y=4 color=#ff6040
+
+# Kleine Schüssel (Small Dish): a small thing on the ground, to be shot.
+model hn_dish
+  part box w=6 h=3 d=6 color=#343c4c
+  part disc r=6 h=0.8 seg=12 y=6 pitch=45 color=#a8b4c8
+  part light r=0.6 y=8 color=#ff6040
+
+# Palette (Pallet): a small thing on the ground, to be shot.
+model hn_pallet
+  part box w=16 h=1.5 d=12 color=#343c4c
+  part box w=6 h=5 d=5 x=-4 z=-3 y=1.5 color=#ffc060
+  part box w=6 h=5 d=5 x=-4 z=3 y=1.5 color=#ffc060
+  part box w=6 h=5 d=5 x=4 z=-3 y=1.5 color=#ffc060
+  part box w=6 h=5 d=5 x=4 z=3 y=1.5 color=#ffc060
+
+# Flakstellung (Flak Nest): a gun or launch pad on the ground.
+model hn_flak
+  part disc r=12 h=4 seg=12 color=#5a6478
+  part box w=14 h=6 d=14 y=4 taper=0.3 color=#343c4c
+  part box w=10 h=5 d=10 y=10 color=#5a6478 group=head pivot=0,0
+  part gun r=1.2 len=14 x=2.5 y=12 z=-8 color=#343c4c group=head
+  part light r=1 y=15 color=#ff6040 group=head
+
+# Raketenstellung (Rocket Battery): a gun or launch pad on the ground.
+model hn_rockets
+  part box w=20 h=5 d=20 color=#343c4c
+  part box w=14 h=8 d=12 y=5 color=#5a6478 group=head pivot=0,0
+  part gun r=1.8 len=10 x=3 y=8 z=-6 color=#343c4c group=head
+  part gun r=1.8 len=10 x=3 y=12 z=-6 color=#343c4c group=head
+  part light r=1 y=14 color=#ff6040 group=head
+
+# Startrampe (Launch Pad): a gun or launch pad on the ground.
+model hn_launchpad
+  part box w=34 h=3 d=34 color=#343c4c
+  part box w=22 h=0.6 d=22 y=3 color=#14161a
+  part ring r=13 thick=1 seg=4 y=3.2 rot=45 color=#ff6040 emit=0.8
+  part box w=3 h=14 d=3 x=-15 z=-15 color=#5a6478
+  part box w=3 h=14 d=3 x=-15 z=15 color=#5a6478
+  part box w=3 h=14 d=3 x=15 z=-15 color=#5a6478
+  part box w=3 h=14 d=3 x=15 z=15 color=#5a6478
+  part light r=1.2 x=-15 z=-15 y=15 color=#ff6040
+  part light r=1.2 x=-15 z=15 y=15 color=#ff6040
+  part light r=1.2 x=15 z=-15 y=15 color=#ff6040
+  part light r=1.2 x=15 z=15 y=15 color=#ff6040
+
+# Wetterstation (Weather Station): a structure on the ground, to be shot.
+model dw_weather
+  part box w=12 h=4 d=12 color=#5a3a30
+  part disc r=1 h=26 seg=6 y=4 color=#5a3a30
+  part box w=1 h=0.8 d=12 x=0 z=-6 y=30 rot=0 color=#5a3a30 group=spin spin=200 mirror=0
+  part sphere r=1.8 x=0 z=-12 y=30 color=#a87a60 group=spin mirror=0
+  part box w=1 h=0.8 d=12 x=5.2 z=3 y=30 rot=120 color=#5a3a30 group=spin spin=200 mirror=0
+  part sphere r=1.8 x=10.4 z=6 y=30 color=#a87a60 group=spin mirror=0
+  part box w=1 h=0.8 d=12 x=-5.2 z=3 y=30 rot=240 color=#5a3a30 group=spin spin=200 mirror=0
+  part sphere r=1.8 x=-10.4 z=6 y=30 color=#a87a60 group=spin mirror=0
+  part light r=1 y=32 color=#ffd060
+
+# Gasballons (Gas Floats): a structure on the ground, to be shot.
+model dw_gastanks
+  part box w=36 h=2 d=14 color=#3a2420
+  part sphere r=7 x=-12 y=8 color=#a87a60
+  part sphere r=7 x=0 y=8 color=#a87a60
+  part sphere r=7 x=12 y=8 color=#a87a60
+  part light r=1 y=16 color=#ffd060
+
+# Windrad (Wind Rotor): a structure on the ground, to be shot.
+model dw_turbine
+  part box w=8 h=4 d=8 color=#5a3a30
+  part disc r=1.6 h=40 seg=8 y=4 color=#5a3a30
+  part sphere r=2.5 y=44 color=#5a3a30
+  part box w=3 h=0.8 d=30 x=0 z=-15 y=44 rot=0 color=#a87a60 group=spin spin=120 mirror=0
+  part box w=3 h=0.8 d=30 x=12.99 z=7.5 y=44 rot=120 color=#a87a60 group=spin spin=120 mirror=0
+  part box w=3 h=0.8 d=30 x=-12.99 z=7.5 y=44 rot=240 color=#a87a60 group=spin spin=120 mirror=0
+  part light r=1 y=46 color=#ffd060
+
+# Hubschrauberplatz (Helipad): a structure on the ground, to be shot.
+model dw_helipad
+  part disc r=26 h=2 seg=16 color=#3a2420
+  part ring r=20 thick=1 seg=20 y=2 color=#ff8040
+  part box w=20 h=0.6 d=3 y=2 color=#ff8040
+  part box w=3 h=0.6 d=20 y=2 color=#ff8040
+  part light r=1 y=2.5 x=0 z=-24 color=#ff8040 mirror=0
+  part light r=1 y=2.5 x=16.97 z=-16.97 color=#ff8040 mirror=0
+  part light r=1 y=2.5 x=24 z=-0 color=#ff8040 mirror=0
+  part light r=1 y=2.5 x=16.97 z=16.97 color=#ff8040 mirror=0
+  part light r=1 y=2.5 x=0 z=24 color=#ff8040 mirror=0
+  part light r=1 y=2.5 x=-16.97 z=16.97 color=#ff8040 mirror=0
+  part light r=1 y=2.5 x=-24 z=0 color=#ff8040 mirror=0
+  part light r=1 y=2.5 x=-16.97 z=-16.97 color=#ff8040 mirror=0
+  part hull len=22 wid=7 hgt=6 shape=tear y=2 color=#a87a60
+  part box w=1.2 h=1.2 d=14 y=4 z=16 color=#a87a60
+  part box w=30 h=0.4 d=1.6 y=9 color=#2a2e34
+  part box w=1.6 h=0.4 d=30 y=9 color=#2a2e34
+
+# Radarstation (Radar Station): a structure on the ground, to be shot.
+model dw_radar
+  part box w=16 h=8 d=16 color=#5a3a30
+  part disc r=2 h=8 seg=8 y=8 color=#5a3a30
+  part box w=28 h=6 d=2 y=18 pitch=-15 color=#a87a60 group=spin spin=90
+  part light r=1 y=24 color=#ffd060
+
+# Wohnmodul (Habitat Block): a structure on the ground, to be shot.
+model dw_habitat
+  part box w=30 h=10 d=14 color=#5a3a30
+  part box w=14 h=10 d=26 x=-8 z=6 color=#a87a60
+  part box w=16 h=8 d=12 y=10 x=4 color=#a87a60
+  part box w=30.4 h=1.4 d=14.4 y=5 color=#ff6a3a emit=0.7
+  part greeble n=6 w=12 d=10 y=18 x=4 size=1.5 seed=29 color=#5a3a30
+
+# Trawler (Trawler): a structure on the ground, to be shot.
+model dw_trawler
+  part hull len=46 wid=14 hgt=6 shape=tear color=#a87a60
+  part box w=10 h=7 d=10 y=5 z=-6 color=#5a3a30
+  part box w=1 h=14 d=1 y=5 z=8 color=#5a3a30
+  part box w=1 h=1 d=16 y=18 z=12 pitch=30 color=#5a3a30
+  part light r=0.9 y=13 z=-6 color=#ff6a3a
+
+# Schwimmkran (Floating Crane): a structure on the ground, to be shot.
+model dw_floatcrane
+  part hull len=50 wid=24 hgt=6 shape=box round=2 color=#3a2420
+  part box w=10 h=10 d=10 y=6 z=12 color=#ff8040
+  part box w=3 h=3 d=46 y=16 z=-8 pitch=-18 color=#ff8040
+  part light r=1.2 y=26 z=-30 color=#ffd060
+
+# Antennenfeld (Antenna Farm): a structure on the ground, to be shot.
+model dw_antennas
+  part box w=30 h=2 d=26 color=#5a3a30
+  part disc r=1 h=34 seg=6 x=-10 z=-6 color=#5a3a30
+  part light r=1 x=-10 z=-6 y=35 color=#ffd060
+  part disc r=1 h=26 seg=6 x=8 z=-10 color=#5a3a30
+  part light r=1 x=8 z=-10 y=27 color=#ffd060
+  part disc r=1 h=40 seg=6 x=0 z=8 color=#5a3a30
+  part light r=1 x=0 z=8 y=41 color=#ffd060
+  part disc r=1 h=20 seg=6 x=12 z=10 color=#5a3a30
+  part light r=1 x=12 z=10 y=21 color=#ffd060
+
+# Parkende Fähre (Parked Shuttle): a structure on the ground, to be shot.
+model dw_shuttle
+  part disc r=26 h=2 seg=16 color=#3a2420
+  part ring r=20 thick=1 seg=20 y=2 color=#ff8040
+  part box w=20 h=0.6 d=3 y=2 color=#ff8040
+  part box w=3 h=0.6 d=20 y=2 color=#ff8040
+  part light r=1 y=2.5 x=0 z=-24 color=#ff6a3a mirror=0
+  part light r=1 y=2.5 x=16.97 z=-16.97 color=#ff6a3a mirror=0
+  part light r=1 y=2.5 x=24 z=-0 color=#ff6a3a mirror=0
+  part light r=1 y=2.5 x=16.97 z=16.97 color=#ff6a3a mirror=0
+  part light r=1 y=2.5 x=0 z=24 color=#ff6a3a mirror=0
+  part light r=1 y=2.5 x=-16.97 z=16.97 color=#ff6a3a mirror=0
+  part light r=1 y=2.5 x=-24 z=0 color=#ff6a3a mirror=0
+  part light r=1 y=2.5 x=-16.97 z=-16.97 color=#ff6a3a mirror=0
+  part hull len=36 wid=10 hgt=7 shape=dart y=3 color=#a87a60
+  part wing span=14 root=14 tip=4 sweep=8 z=6 y=3 thick=1.2 color=#ff8040
+  part engine r=2.5 len=6 x=4 z=18 y=3 glow=#ff6a3a color=#a87a60
+
+# Drehfeld (Spinning Array): a structure on the ground, to be shot.
+model dw_spinarms
+  part disc r=8 h=6 seg=12 color=#5a3a30
+  part sphere r=4 y=8 color=#ff6a3a emit=0.9
+  part box w=2 h=1.5 d=20 x=0 z=-12 y=8 rot=0 color=#5a3a30 group=spin spin=70 mirror=0
+  part light r=1.2 x=0 z=-21.6 y=9 color=#ff6a3a group=spin mirror=0
+  part box w=2 h=1.5 d=20 x=12 z=-0 y=8 rot=90 color=#5a3a30 group=spin spin=70 mirror=0
+  part light r=1.2 x=21.6 z=-0 y=9 color=#ff6a3a group=spin mirror=0
+  part box w=2 h=1.5 d=20 x=0 z=12 y=8 rot=180 color=#5a3a30 group=spin spin=70 mirror=0
+  part light r=1.2 x=0 z=21.6 y=9 color=#ff6a3a group=spin mirror=0
+  part box w=2 h=1.5 d=20 x=-12 z=0 y=8 rot=270 color=#5a3a30 group=spin spin=70 mirror=0
+  part light r=1.2 x=-21.6 z=0 y=9 color=#ff6a3a group=spin mirror=0
+
+# Kugelfeld (Orb Array): a structure on the ground, to be shot.
+model dw_orbs
+  part box w=30 h=2 d=30 color=#3a2420
+  part disc r=1 h=10 seg=6 x=-10 z=-10 y=2 color=#3a2420
+  part disc r=1 h=10 seg=6 x=-10 z=10 y=2 color=#3a2420
+  part disc r=1 h=10 seg=6 x=10 z=-10 y=2 color=#3a2420
+  part disc r=1 h=10 seg=6 x=10 z=10 y=2 color=#3a2420
+  part sphere r=4 x=-10 z=-10 y=14 color=#ff6a3a emit=0.8
+  part sphere r=4 x=-10 z=10 y=14 color=#ff6a3a emit=0.8
+  part sphere r=4 x=10 z=-10 y=14 color=#ff6a3a emit=0.8
+  part sphere r=4 x=10 z=10 y=14 color=#ff6a3a emit=0.8
+
+# Obelisk (Obelisk): a structure on the ground, to be shot.
+model dw_obelisk
+  part box w=18 h=4 d=18 color=#5a3a30
+  part box w=8 h=46 d=8 y=4 taper=0.55 color=#5a3a30
+  part box w=1.5 h=27.6 d=8.4 y=8 color=#ff6a3a emit=0.8
+
+# Lagerkuppeln (Storage Domes): a structure on the ground, to be shot.
+model dw_domes3
+  part box w=40 h=2 d=22 color=#3a2420
+  part dome r=9 x=-12 y=2 color=#a87a60
+  part dome r=11 x=5 y=2 color=#a87a60
+  part dome r=6 x=17 y=2 color=#a87a60
+  part light r=1 y=8 x=-20 color=#ff6a3a
+
+# Gittermast (Lattice Mast): a structure on the ground, to be shot.
+model dw_lattice_tower
+  part box w=14 h=56 d=14 taper=0.85 color=#a87a60 noise=0.3
+  part ring r=6.7375 thick=0.6 seg=4 y=10 rot=45 color=#a87a60
+  part ring r=5.675 thick=0.6 seg=4 y=20 rot=45 color=#a87a60
+  part ring r=4.6125 thick=0.6 seg=4 y=30 rot=45 color=#a87a60
+  part ring r=3.55 thick=0.6 seg=4 y=40 rot=45 color=#a87a60
+  part light r=1.4 y=57 color=#ffd060
+
+# Silogruppe (Silo Row): a structure on the ground, to be shot.
+model dw_silos3
+  part disc r=6.5 h=30 seg=10 x=-14 color=#a87a60
+  part dome r=6.5 y=30 x=-14 color=#3a2420
+  part disc r=6.5 h=30 seg=10 x=0 color=#a87a60
+  part dome r=6.5 y=30 x=0 color=#3a2420
+  part disc r=6.5 h=30 seg=10 x=14 color=#a87a60
+  part dome r=6.5 y=30 x=14 color=#3a2420
+  part box w=34 h=3 d=4 y=26 z=7 color=#3a2420
+  part light r=1 y=38 color=#ffd060
+
+# Förderband (Conveyor): a structure on the ground, to be shot.
+model dw_conveyor
+  part box w=10 h=6 d=64 y=4 color=#3a2420
+  part box w=12 h=1.5 d=64 y=10 color=#5a3a30
+  part box w=2 h=6 d=2 x=-5 z=-24 color=#5a3a30
+  part box w=2 h=6 d=2 x=-5 z=0 color=#5a3a30
+  part box w=2 h=6 d=2 x=-5 z=24 color=#5a3a30
+  part box w=2 h=6 d=2 x=5 z=-24 color=#5a3a30
+  part box w=2 h=6 d=2 x=5 z=0 color=#5a3a30
+  part box w=2 h=6 d=2 x=5 z=24 color=#5a3a30
+  part box w=14 h=10 d=14 z=-36 color=#5a3a30
+  part light r=1 y=12 z=-36 color=#ff6a3a
+
+# Hochbehälter (Water Tower): a structure on the ground, to be shot.
+model dw_watertank
+  part box w=1.6 h=22 d=1.6 x=-8 z=-8 color=#3a2420
+  part box w=1.6 h=22 d=1.6 x=-8 z=8 color=#3a2420
+  part box w=1.6 h=22 d=1.6 x=8 z=-8 color=#3a2420
+  part box w=1.6 h=22 d=1.6 x=8 z=8 color=#3a2420
+  part disc r=12 h=12 seg=14 y=22 color=#a87a60
+  part dome r=12 ry=4 y=34 color=#a87a60
+  part light r=1 y=39 color=#ffd060
+
+# Membrankuppel (Membrane Dome): a structure on the ground, to be shot.
+model dw_membrane
+  part disc r=16 h=2 seg=14 color=#3a2420
+  part dome r=14 y=2 glass=1 color=#ff6a3a emit=0.3
+  part sphere r=5 y=6 color=#ff6a3a emit=1
+  part ring r=14.5 thick=1 seg=16 y=2 color=#3a2420
+
+# Leuchtstiele (Glow Stalks): a structure on the ground, to be shot.
+model dw_stalks
+  part disc r=8 h=2 seg=10 color=#5a3a30
+  part disc r=0.8 h=24 seg=5 x=-4 z=-2 color=#5a3a30
+  part disc r=0.8 h=18 seg=5 x=4 z=-3 color=#5a3a30
+  part disc r=0.8 h=30 seg=5 x=0 z=4 color=#5a3a30
+  part sphere r=2.5 x=-4 z=-2 y=24 color=#ff6a3a emit=1
+  part sphere r=2.5 x=4 z=-3 y=18 color=#ff6a3a emit=1
+  part sphere r=2.5 x=0 z=4 y=30 color=#ff6a3a emit=1
+
+# Geparkte Drohne (Parked Drone): a small thing on the ground, to be shot.
+model dw_drone
+  part box w=6 h=3 d=6 y=2 color=#a87a60
+  part disc r=3 h=0.8 seg=10 x=-6 z=-6 y=3 color=#a87a60
+  part disc r=3 h=0.8 seg=10 x=-6 z=6 y=3 color=#a87a60
+  part disc r=3 h=0.8 seg=10 x=6 z=-6 y=3 color=#a87a60
+  part disc r=3 h=0.8 seg=10 x=6 z=6 y=3 color=#a87a60
+  part box w=9 h=0.8 d=1 y=2.5 rot=45 color=#a87a60
+  part box w=9 h=0.8 d=1 y=2.5 rot=-45 color=#a87a60
+  part light r=0.7 y=4 color=#ffd060
+
+# Energiezellen (Power Cells): a small thing on the ground, to be shot.
+model dw_fuelcells
+  part disc r=2.5 h=9 seg=8 x=-6 color=#3a2420
+  part disc r=2.5 h=9 seg=8 x=0 color=#3a2420
+  part disc r=2.5 h=9 seg=8 x=6 color=#3a2420
+  part ring r=2.7 thick=0.5 seg=8 x=-6 y=6 color=#ff6a3a emit=0.8
+  part ring r=2.7 thick=0.5 seg=8 x=0 y=6 color=#ff6a3a emit=0.8
+  part ring r=2.7 thick=0.5 seg=8 x=6 y=6 color=#ff6a3a emit=0.8
+  part box w=18 h=1.5 d=7 color=#3a2420
+
+# Markierungsboje (Marker Buoy): a small thing on the ground, to be shot.
+model dw_smallbuoy
+  part sphere r=4 color=#ff8040
+  part disc r=0.6 h=8 seg=5 y=2 color=#ff8040
+  part light r=1 y=10 color=#ffd060
+
+# Kleine Schüssel (Small Dish): a small thing on the ground, to be shot.
+model dw_dish
+  part box w=6 h=3 d=6 color=#3a2420
+  part disc r=6 h=0.8 seg=12 y=6 pitch=45 color=#a87a60
+  part light r=0.6 y=8 color=#ffd060
+
+# Kristallkiesel (Crystal Pebbles): a small thing on the ground, to be shot.
+model dw_pebble
+  part crystal r=2.4 len=9 pitch=70 y=4 seg=5 color=#ff6a3a emit=0.5
+  part crystal r=1.8 len=7 pitch=50 x=3 z=2 y=2 rot=120 seg=4 color=#ff6a3a emit=0.4
+  part box w=7 h=1.5 d=7 color=#3a2420
+
+# Flakstellung (Flak Nest): a gun or launch pad on the ground.
+model dw_flak
+  part disc r=12 h=4 seg=12 color=#5a3a30
+  part box w=14 h=6 d=14 y=4 taper=0.3 color=#3a2420
+  part box w=10 h=5 d=10 y=10 color=#5a3a30 group=head pivot=0,0
+  part gun r=1.2 len=14 x=2.5 y=12 z=-8 color=#3a2420 group=head
+  part light r=1 y=15 color=#ffd060 group=head
+
+# Raketenstellung (Rocket Battery): a gun or launch pad on the ground.
+model dw_rockets
+  part box w=20 h=5 d=20 color=#3a2420
+  part box w=14 h=8 d=12 y=5 color=#5a3a30 group=head pivot=0,0
+  part gun r=1.8 len=10 x=3 y=8 z=-6 color=#3a2420 group=head
+  part gun r=1.8 len=10 x=3 y=12 z=-6 color=#3a2420 group=head
+  part light r=1 y=14 color=#ffd060 group=head
+
+# Startrampe (Launch Pad): a gun or launch pad on the ground.
+model dw_launchpad
+  part box w=34 h=3 d=34 color=#3a2420
+  part box w=22 h=0.6 d=22 y=3 color=#14161a
+  part ring r=13 thick=1 seg=4 y=3.2 rot=45 color=#ffd060 emit=0.8
+  part box w=3 h=14 d=3 x=-15 z=-15 color=#5a3a30
+  part box w=3 h=14 d=3 x=-15 z=15 color=#5a3a30
+  part box w=3 h=14 d=3 x=15 z=-15 color=#5a3a30
+  part box w=3 h=14 d=3 x=15 z=15 color=#5a3a30
+  part light r=1.2 x=-15 z=-15 y=15 color=#ffd060
+  part light r=1.2 x=-15 z=15 y=15 color=#ffd060
+  part light r=1.2 x=15 z=-15 y=15 color=#ffd060
+  part light r=1.2 x=15 z=15 y=15 color=#ffd060
+
+# Lagerhalle (Warehouse): a structure on the ground, to be shot.
+model fg_warehouse
+  part box w=60 h=12 d=26 color=#4a3a34
+  part box w=8.8 h=2 d=27 y=12 x=-25 color=#2a1e1a
+  part box w=8.8 h=2 d=27 y=12 x=-15 color=#2a1e1a
+  part box w=8.8 h=2 d=27 y=12 x=-5 color=#2a1e1a
+  part box w=8.8 h=2 d=27 y=12 x=5 color=#2a1e1a
+  part box w=8.8 h=2 d=27 y=12 x=15 color=#2a1e1a
+  part box w=8.8 h=2 d=27 y=12 x=25 color=#2a1e1a
+  part box w=10 h=8 d=1 z=-13.4 x=-15 color=#c09030
+  part box w=10 h=8 d=1 z=-13.4 x=15 color=#c09030
+
+# Förderband (Conveyor): a structure on the ground, to be shot.
+model fg_conveyor
+  part box w=10 h=6 d=64 y=4 color=#2a1e1a
+  part box w=12 h=1.5 d=64 y=10 color=#4a3a34
+  part box w=2 h=6 d=2 x=-5 z=-24 color=#4a3a34
+  part box w=2 h=6 d=2 x=-5 z=0 color=#4a3a34
+  part box w=2 h=6 d=2 x=-5 z=24 color=#4a3a34
+  part box w=2 h=6 d=2 x=5 z=-24 color=#4a3a34
+  part box w=2 h=6 d=2 x=5 z=0 color=#4a3a34
+  part box w=2 h=6 d=2 x=5 z=24 color=#4a3a34
+  part box w=14 h=10 d=14 z=-36 color=#4a3a34
+  part light r=1 y=12 z=-36 color=#ff5a20
+
+# Silogruppe (Silo Row): a structure on the ground, to be shot.
+model fg_silos3
+  part disc r=6.5 h=30 seg=10 x=-14 color=#7a6050
+  part dome r=6.5 y=30 x=-14 color=#2a1e1a
+  part disc r=6.5 h=30 seg=10 x=0 color=#7a6050
+  part dome r=6.5 y=30 x=0 color=#2a1e1a
+  part disc r=6.5 h=30 seg=10 x=14 color=#7a6050
+  part dome r=6.5 y=30 x=14 color=#2a1e1a
+  part box w=34 h=3 d=4 y=26 z=7 color=#2a1e1a
+  part light r=1 y=38 color=#ff3a20
+
+# Förderturm (Headframe): a structure on the ground, to be shot.
+model fg_minehead
+  part box w=24 h=12 d=18 z=10 color=#4a3a34
+  part box w=3 h=40 d=3 x=-8 pitch=-10 color=#2a1e1a
+  part box w=3 h=40 d=3 x=8 pitch=-10 color=#2a1e1a
+  part ring r=7 thick=1 seg=16 y=40 z=-4 pitch=90 color=#7a6050
+  part box w=20 h=2 d=4 y=38 z=-4 color=#2a1e1a
+
+# Erzhalde (Ore Heap): a structure on the ground, to be shot.
+model fg_oreheap
+  part sphere r=16 rx=18 ry=6 rz=14 color=#2a1e1a noise=0.3
+  part sphere r=8 rx=9 ry=5 rz=8 x=10 z=6 y=2 color=#7a6050 noise=0.3
+  part box w=4 h=2.8 d=4 x=-10 z=8 y=2 rot=20 color=#7a6050 noise=0.3
+  part box w=3 h=2.1 d=3 x=12 z=-8 y=2 rot=40 color=#7a6050 noise=0.3
+  part box w=5 h=3.5 d=5 x=-4 z=-12 y=2 rot=10 color=#7a6050 noise=0.3
+
+# Hochbehälter (Water Tower): a structure on the ground, to be shot.
+model fg_watertank
+  part box w=1.6 h=22 d=1.6 x=-8 z=-8 color=#2a1e1a
+  part box w=1.6 h=22 d=1.6 x=-8 z=8 color=#2a1e1a
+  part box w=1.6 h=22 d=1.6 x=8 z=-8 color=#2a1e1a
+  part box w=1.6 h=22 d=1.6 x=8 z=8 color=#2a1e1a
+  part disc r=12 h=12 seg=14 y=22 color=#7a6050
+  part dome r=12 ry=4 y=34 color=#7a6050
+  part light r=1 y=39 color=#ff3a20
+
+# Güterzug (Freight Train): a structure on the ground, to be shot.
+model fg_train
+  part box w=1 h=1 d=90 x=-4 color=#2a2a2a
+  part box w=1 h=1 d=90 x=4 color=#2a2a2a
+  part box w=10 h=8 d=22 y=1 z=-30 color=#4a3a34
+  part box w=10 h=8 d=22 y=1 z=-6 color=#7a6050
+  part box w=10 h=8 d=22 y=1 z=18 color=#7a6050
+  part light r=1 x=-3 y=6 z=-41.5 color=#ff5a20 mirror=0
+  part light r=1 x=3 y=6 z=-41.5 color=#ff5a20 mirror=0
+
+# Gittermast (Lattice Mast): a structure on the ground, to be shot.
+model fg_lattice_tower
+  part box w=14 h=56 d=14 taper=0.85 color=#7a6050 noise=0.3
+  part ring r=6.7375 thick=0.6 seg=4 y=10 rot=45 color=#7a6050
+  part ring r=5.675 thick=0.6 seg=4 y=20 rot=45 color=#7a6050
+  part ring r=4.6125 thick=0.6 seg=4 y=30 rot=45 color=#7a6050
+  part ring r=3.55 thick=0.6 seg=4 y=40 rot=45 color=#7a6050
+  part light r=1.4 y=57 color=#ff3a20
+
+# Radarstation (Radar Station): a structure on the ground, to be shot.
+model fg_radar
+  part box w=16 h=8 d=16 color=#4a3a34
+  part disc r=2 h=8 seg=8 y=8 color=#4a3a34
+  part box w=28 h=6 d=2 y=18 pitch=-15 color=#7a6050 group=spin spin=90
+  part light r=1 y=24 color=#ff3a20
+
+# Antennenfeld (Antenna Farm): a structure on the ground, to be shot.
+model fg_antennas
+  part box w=30 h=2 d=26 color=#4a3a34
+  part disc r=1 h=34 seg=6 x=-10 z=-6 color=#4a3a34
+  part light r=1 x=-10 z=-6 y=35 color=#ff3a20
+  part disc r=1 h=26 seg=6 x=8 z=-10 color=#4a3a34
+  part light r=1 x=8 z=-10 y=27 color=#ff3a20
+  part disc r=1 h=40 seg=6 x=0 z=8 color=#4a3a34
+  part light r=1 x=0 z=8 y=41 color=#ff3a20
+  part disc r=1 h=20 seg=6 x=12 z=10 color=#4a3a34
+  part light r=1 x=12 z=10 y=21 color=#ff3a20
+
+# Lagerkuppeln (Storage Domes): a structure on the ground, to be shot.
+model fg_domes3
+  part box w=40 h=2 d=22 color=#2a1e1a
+  part dome r=9 x=-12 y=2 color=#7a6050
+  part dome r=11 x=5 y=2 color=#7a6050
+  part dome r=6 x=17 y=2 color=#7a6050
+  part light r=1 y=8 x=-20 color=#ff5a20
+
+# Wohnmodul (Habitat Block): a structure on the ground, to be shot.
+model fg_habitat
+  part box w=30 h=10 d=14 color=#4a3a34
+  part box w=14 h=10 d=26 x=-8 z=6 color=#7a6050
+  part box w=16 h=8 d=12 y=10 x=4 color=#7a6050
+  part box w=30.4 h=1.4 d=14.4 y=5 color=#ff5a20 emit=0.7
+  part greeble n=6 w=12 d=10 y=18 x=4 size=1.5 seed=29 color=#4a3a34
+
+# Parkende Fähre (Parked Shuttle): a structure on the ground, to be shot.
+model fg_shuttle
+  part disc r=26 h=2 seg=16 color=#2a1e1a
+  part ring r=20 thick=1 seg=20 y=2 color=#c09030
+  part box w=20 h=0.6 d=3 y=2 color=#c09030
+  part box w=3 h=0.6 d=20 y=2 color=#c09030
+  part light r=1 y=2.5 x=0 z=-24 color=#ff5a20 mirror=0
+  part light r=1 y=2.5 x=16.97 z=-16.97 color=#ff5a20 mirror=0
+  part light r=1 y=2.5 x=24 z=-0 color=#ff5a20 mirror=0
+  part light r=1 y=2.5 x=16.97 z=16.97 color=#ff5a20 mirror=0
+  part light r=1 y=2.5 x=0 z=24 color=#ff5a20 mirror=0
+  part light r=1 y=2.5 x=-16.97 z=16.97 color=#ff5a20 mirror=0
+  part light r=1 y=2.5 x=-24 z=0 color=#ff5a20 mirror=0
+  part light r=1 y=2.5 x=-16.97 z=-16.97 color=#ff5a20 mirror=0
+  part hull len=36 wid=10 hgt=7 shape=dart y=3 color=#7a6050
+  part wing span=14 root=14 tip=4 sweep=8 z=6 y=3 thick=1.2 color=#c09030
+  part engine r=2.5 len=6 x=4 z=18 y=3 glow=#ff5a20 color=#7a6050
+
+# Pumpe (Pump Jack): a structure on the ground, to be shot.
+model fg_pumpjack
+  part box w=10 h=3 d=30 color=#4a3a34
+  part box w=3 h=14 d=3 color=#4a3a34
+  part box w=3 h=3 d=30 y=14 z=-2 pitch=-12 color=#2a1e1a
+  part box w=6 h=8 d=4 y=8 z=-17 color=#2a1e1a
+  part box w=8 h=6 d=8 z=12 y=3 color=#4a3a34
+  part light r=0.8 y=10 z=12 color=#ff3a20
+
+# Obelisk (Obelisk): a structure on the ground, to be shot.
+model fg_obelisk
+  part box w=18 h=4 d=18 color=#4a3a34
+  part box w=8 h=46 d=8 y=4 taper=0.55 color=#4a3a34
+  part box w=1.5 h=27.6 d=8.4 y=8 color=#ff5a20 emit=0.8
+
+# Drehfeld (Spinning Array): a structure on the ground, to be shot.
+model fg_spinarms
+  part disc r=8 h=6 seg=12 color=#4a3a34
+  part sphere r=4 y=8 color=#ff5a20 emit=0.9
+  part box w=2 h=1.5 d=20 x=0 z=-12 y=8 rot=0 color=#4a3a34 group=spin spin=70 mirror=0
+  part light r=1.2 x=0 z=-21.6 y=9 color=#ff5a20 group=spin mirror=0
+  part box w=2 h=1.5 d=20 x=12 z=-0 y=8 rot=90 color=#4a3a34 group=spin spin=70 mirror=0
+  part light r=1.2 x=21.6 z=-0 y=9 color=#ff5a20 group=spin mirror=0
+  part box w=2 h=1.5 d=20 x=0 z=12 y=8 rot=180 color=#4a3a34 group=spin spin=70 mirror=0
+  part light r=1.2 x=0 z=21.6 y=9 color=#ff5a20 group=spin mirror=0
+  part box w=2 h=1.5 d=20 x=-12 z=0 y=8 rot=270 color=#4a3a34 group=spin spin=70 mirror=0
+  part light r=1.2 x=-21.6 z=0 y=9 color=#ff5a20 group=spin mirror=0
+
+# Kugelfeld (Orb Array): a structure on the ground, to be shot.
+model fg_orbs
+  part box w=30 h=2 d=30 color=#2a1e1a
+  part disc r=1 h=10 seg=6 x=-10 z=-10 y=2 color=#2a1e1a
+  part disc r=1 h=10 seg=6 x=-10 z=10 y=2 color=#2a1e1a
+  part disc r=1 h=10 seg=6 x=10 z=-10 y=2 color=#2a1e1a
+  part disc r=1 h=10 seg=6 x=10 z=10 y=2 color=#2a1e1a
+  part sphere r=4 x=-10 z=-10 y=14 color=#ff5a20 emit=0.8
+  part sphere r=4 x=-10 z=10 y=14 color=#ff5a20 emit=0.8
+  part sphere r=4 x=10 z=-10 y=14 color=#ff5a20 emit=0.8
+  part sphere r=4 x=10 z=10 y=14 color=#ff5a20 emit=0.8
+
+# Wetterstation (Weather Station): a structure on the ground, to be shot.
+model fg_weather
+  part box w=12 h=4 d=12 color=#4a3a34
+  part disc r=1 h=26 seg=6 y=4 color=#4a3a34
+  part box w=1 h=0.8 d=12 x=0 z=-6 y=30 rot=0 color=#4a3a34 group=spin spin=200 mirror=0
+  part sphere r=1.8 x=0 z=-12 y=30 color=#7a6050 group=spin mirror=0
+  part box w=1 h=0.8 d=12 x=5.2 z=3 y=30 rot=120 color=#4a3a34 group=spin spin=200 mirror=0
+  part sphere r=1.8 x=10.4 z=6 y=30 color=#7a6050 group=spin mirror=0
+  part box w=1 h=0.8 d=12 x=-5.2 z=3 y=30 rot=240 color=#4a3a34 group=spin spin=200 mirror=0
+  part sphere r=1.8 x=-10.4 z=6 y=30 color=#7a6050 group=spin mirror=0
+  part light r=1 y=32 color=#ff3a20
+
+# Gasballons (Gas Floats): a structure on the ground, to be shot.
+model fg_gastanks
+  part box w=36 h=2 d=14 color=#2a1e1a
+  part sphere r=7 x=-12 y=8 color=#7a6050
+  part sphere r=7 x=0 y=8 color=#7a6050
+  part sphere r=7 x=12 y=8 color=#7a6050
+  part light r=1 y=16 color=#ff3a20
+
+# Hubschrauberplatz (Helipad): a structure on the ground, to be shot.
+model fg_helipad
+  part disc r=26 h=2 seg=16 color=#2a1e1a
+  part ring r=20 thick=1 seg=20 y=2 color=#c09030
+  part box w=20 h=0.6 d=3 y=2 color=#c09030
+  part box w=3 h=0.6 d=20 y=2 color=#c09030
+  part light r=1 y=2.5 x=0 z=-24 color=#c09030 mirror=0
+  part light r=1 y=2.5 x=16.97 z=-16.97 color=#c09030 mirror=0
+  part light r=1 y=2.5 x=24 z=-0 color=#c09030 mirror=0
+  part light r=1 y=2.5 x=16.97 z=16.97 color=#c09030 mirror=0
+  part light r=1 y=2.5 x=0 z=24 color=#c09030 mirror=0
+  part light r=1 y=2.5 x=-16.97 z=16.97 color=#c09030 mirror=0
+  part light r=1 y=2.5 x=-24 z=0 color=#c09030 mirror=0
+  part light r=1 y=2.5 x=-16.97 z=-16.97 color=#c09030 mirror=0
+  part hull len=22 wid=7 hgt=6 shape=tear y=2 color=#7a6050
+  part box w=1.2 h=1.2 d=14 y=4 z=16 color=#7a6050
+  part box w=30 h=0.4 d=1.6 y=9 color=#2a2e34
+  part box w=1.6 h=0.4 d=30 y=9 color=#2a2e34
+
+# Sperrblöcke (Barrier Blocks): a small thing on the ground, to be shot.
+model fg_barrier
+  part box w=7 h=4 d=4 x=-12 taper=0.3 color=#c09030
+  part box w=7 h=4 d=4 x=-4 taper=0.3 color=#7a6050
+  part box w=7 h=4 d=4 x=4 taper=0.3 color=#c09030
+  part box w=7 h=4 d=4 x=12 taper=0.3 color=#7a6050
+
+# Ventilstock (Valve Stack): a small thing on the ground, to be shot.
+model fg_valve
+  part disc r=3 h=10 seg=8 color=#4a3a34
+  part ring r=3.5 thick=0.6 seg=10 y=10 color=#c09030
+  part box w=10 h=2.4 d=2.4 y=5 color=#4a3a34
+
+# Palette (Pallet): a small thing on the ground, to be shot.
+model fg_pallet
+  part box w=16 h=1.5 d=12 color=#2a1e1a
+  part box w=6 h=5 d=5 x=-4 z=-3 y=1.5 color=#c09030
+  part box w=6 h=5 d=5 x=-4 z=3 y=1.5 color=#c09030
+  part box w=6 h=5 d=5 x=4 z=-3 y=1.5 color=#c09030
+  part box w=6 h=5 d=5 x=4 z=3 y=1.5 color=#c09030
+
+# Energiezellen (Power Cells): a small thing on the ground, to be shot.
+model fg_fuelcells
+  part disc r=2.5 h=9 seg=8 x=-6 color=#2a1e1a
+  part disc r=2.5 h=9 seg=8 x=0 color=#2a1e1a
+  part disc r=2.5 h=9 seg=8 x=6 color=#2a1e1a
+  part ring r=2.7 thick=0.5 seg=8 x=-6 y=6 color=#ff5a20 emit=0.8
+  part ring r=2.7 thick=0.5 seg=8 x=0 y=6 color=#ff5a20 emit=0.8
+  part ring r=2.7 thick=0.5 seg=8 x=6 y=6 color=#ff5a20 emit=0.8
+  part box w=18 h=1.5 d=7 color=#2a1e1a
+
+# Geparkte Drohne (Parked Drone): a small thing on the ground, to be shot.
+model fg_drone
+  part box w=6 h=3 d=6 y=2 color=#7a6050
+  part disc r=3 h=0.8 seg=10 x=-6 z=-6 y=3 color=#7a6050
+  part disc r=3 h=0.8 seg=10 x=-6 z=6 y=3 color=#7a6050
+  part disc r=3 h=0.8 seg=10 x=6 z=-6 y=3 color=#7a6050
+  part disc r=3 h=0.8 seg=10 x=6 z=6 y=3 color=#7a6050
+  part box w=9 h=0.8 d=1 y=2.5 rot=45 color=#7a6050
+  part box w=9 h=0.8 d=1 y=2.5 rot=-45 color=#7a6050
+  part light r=0.7 y=4 color=#ff3a20
+
+# Flakstellung (Flak Nest): a gun or launch pad on the ground.
+model fg_flak
+  part disc r=12 h=4 seg=12 color=#4a3a34
+  part box w=14 h=6 d=14 y=4 taper=0.3 color=#2a1e1a
+  part box w=10 h=5 d=10 y=10 color=#4a3a34 group=head pivot=0,0
+  part gun r=1.2 len=14 x=2.5 y=12 z=-8 color=#2a1e1a group=head
+  part light r=1 y=15 color=#ff3a20 group=head
+
+# Raketenstellung (Rocket Battery): a gun or launch pad on the ground.
+model fg_rockets
+  part box w=20 h=5 d=20 color=#2a1e1a
+  part box w=14 h=8 d=12 y=5 color=#4a3a34 group=head pivot=0,0
+  part gun r=1.8 len=10 x=3 y=8 z=-6 color=#2a1e1a group=head
+  part gun r=1.8 len=10 x=3 y=12 z=-6 color=#2a1e1a group=head
+  part light r=1 y=14 color=#ff3a20 group=head
+
+# Startrampe (Launch Pad): a gun or launch pad on the ground.
+model fg_launchpad
+  part box w=34 h=3 d=34 color=#2a1e1a
+  part box w=22 h=0.6 d=22 y=3 color=#14161a
+  part ring r=13 thick=1 seg=4 y=3.2 rot=45 color=#ff3a20 emit=0.8
+  part box w=3 h=14 d=3 x=-15 z=-15 color=#4a3a34
+  part box w=3 h=14 d=3 x=-15 z=15 color=#4a3a34
+  part box w=3 h=14 d=3 x=15 z=-15 color=#4a3a34
+  part box w=3 h=14 d=3 x=15 z=15 color=#4a3a34
+  part light r=1.2 x=-15 z=-15 y=15 color=#ff3a20
+  part light r=1.2 x=-15 z=15 y=15 color=#ff3a20
+  part light r=1.2 x=15 z=-15 y=15 color=#ff3a20
+  part light r=1.2 x=15 z=15 y=15 color=#ff3a20
+
+# Drehfeld (Spinning Array): a structure on the ground, to be shot.
+model bg_spinarms
+  part disc r=8 h=6 seg=12 color=#2a2430
+  part sphere r=4 y=8 color=#ff5a30 emit=0.9
+  part box w=2 h=1.5 d=20 x=0 z=-12 y=8 rot=0 color=#2a2430 group=spin spin=70 mirror=0
+  part light r=1.2 x=0 z=-21.6 y=9 color=#ff5a30 group=spin mirror=0
+  part box w=2 h=1.5 d=20 x=12 z=-0 y=8 rot=90 color=#2a2430 group=spin spin=70 mirror=0
+  part light r=1.2 x=21.6 z=-0 y=9 color=#ff5a30 group=spin mirror=0
+  part box w=2 h=1.5 d=20 x=0 z=12 y=8 rot=180 color=#2a2430 group=spin spin=70 mirror=0
+  part light r=1.2 x=0 z=21.6 y=9 color=#ff5a30 group=spin mirror=0
+  part box w=2 h=1.5 d=20 x=-12 z=0 y=8 rot=270 color=#2a2430 group=spin spin=70 mirror=0
+  part light r=1.2 x=-21.6 z=0 y=9 color=#ff5a30 group=spin mirror=0
+
+# Kugelfeld (Orb Array): a structure on the ground, to be shot.
+model bg_orbs
+  part box w=30 h=2 d=30 color=#16121a
+  part disc r=1 h=10 seg=6 x=-10 z=-10 y=2 color=#16121a
+  part disc r=1 h=10 seg=6 x=-10 z=10 y=2 color=#16121a
+  part disc r=1 h=10 seg=6 x=10 z=-10 y=2 color=#16121a
+  part disc r=1 h=10 seg=6 x=10 z=10 y=2 color=#16121a
+  part sphere r=4 x=-10 z=-10 y=14 color=#ff5a30 emit=0.8
+  part sphere r=4 x=-10 z=10 y=14 color=#ff5a30 emit=0.8
+  part sphere r=4 x=10 z=-10 y=14 color=#ff5a30 emit=0.8
+  part sphere r=4 x=10 z=10 y=14 color=#ff5a30 emit=0.8
+
+# Obelisk (Obelisk): a structure on the ground, to be shot.
+model bg_obelisk
+  part box w=18 h=4 d=18 color=#2a2430
+  part box w=8 h=46 d=8 y=4 taper=0.55 color=#2a2430
+  part box w=1.5 h=27.6 d=8.4 y=8 color=#ff5a30 emit=0.8
+
+# Gittermast (Lattice Mast): a structure on the ground, to be shot.
+model bg_lattice_tower
+  part box w=14 h=56 d=14 taper=0.85 color=#4a4052 noise=0.3
+  part ring r=6.7375 thick=0.6 seg=4 y=10 rot=45 color=#4a4052
+  part ring r=5.675 thick=0.6 seg=4 y=20 rot=45 color=#4a4052
+  part ring r=4.6125 thick=0.6 seg=4 y=30 rot=45 color=#4a4052
+  part ring r=3.55 thick=0.6 seg=4 y=40 rot=45 color=#4a4052
+  part light r=1.4 y=57 color=#40e0ff
+
+# Membrankuppel (Membrane Dome): a structure on the ground, to be shot.
+model bg_membrane
+  part disc r=16 h=2 seg=14 color=#16121a
+  part dome r=14 y=2 glass=1 color=#ff5a30 emit=0.3
+  part sphere r=5 y=6 color=#ff5a30 emit=1
+  part ring r=14.5 thick=1 seg=16 y=2 color=#16121a
+
+# Lagerkuppeln (Storage Domes): a structure on the ground, to be shot.
+model bg_domes3
+  part box w=40 h=2 d=22 color=#16121a
+  part dome r=9 x=-12 y=2 color=#4a4052
+  part dome r=11 x=5 y=2 color=#4a4052
+  part dome r=6 x=17 y=2 color=#4a4052
+  part light r=1 y=8 x=-20 color=#ff5a30
+
+# Radarstation (Radar Station): a structure on the ground, to be shot.
+model bg_radar
+  part box w=16 h=8 d=16 color=#2a2430
+  part disc r=2 h=8 seg=8 y=8 color=#2a2430
+  part box w=28 h=6 d=2 y=18 pitch=-15 color=#4a4052 group=spin spin=90
+  part light r=1 y=24 color=#40e0ff
+
+# Leuchtstiele (Glow Stalks): a structure on the ground, to be shot.
+model bg_stalks
+  part disc r=8 h=2 seg=10 color=#2a2430
+  part disc r=0.8 h=24 seg=5 x=-4 z=-2 color=#2a2430
+  part disc r=0.8 h=18 seg=5 x=4 z=-3 color=#2a2430
+  part disc r=0.8 h=30 seg=5 x=0 z=4 color=#2a2430
+  part sphere r=2.5 x=-4 z=-2 y=24 color=#ff5a30 emit=1
+  part sphere r=2.5 x=4 z=-3 y=18 color=#ff5a30 emit=1
+  part sphere r=2.5 x=0 z=4 y=30 color=#ff5a30 emit=1
+
+# Antennenfeld (Antenna Farm): a structure on the ground, to be shot.
+model bg_antennas
+  part box w=30 h=2 d=26 color=#2a2430
+  part disc r=1 h=34 seg=6 x=-10 z=-6 color=#2a2430
+  part light r=1 x=-10 z=-6 y=35 color=#40e0ff
+  part disc r=1 h=26 seg=6 x=8 z=-10 color=#2a2430
+  part light r=1 x=8 z=-10 y=27 color=#40e0ff
+  part disc r=1 h=40 seg=6 x=0 z=8 color=#2a2430
+  part light r=1 x=0 z=8 y=41 color=#40e0ff
+  part disc r=1 h=20 seg=6 x=12 z=10 color=#2a2430
+  part light r=1 x=12 z=10 y=21 color=#40e0ff
+
+# Spiralschale (Spiral Shell): a structure on the ground, to be shot.
+model bg_shell
+  part ring r=12 thick=3 seg=14 y=2 color=#4a4052
+  part ring r=9 thick=2.25 seg=14 y=6 color=#4a4052
+  part ring r=6.5 thick=1.625 seg=14 y=9.5 color=#4a4052
+  part ring r=4.5 thick=1.125 seg=14 y=12.5 color=#4a4052
+  part sphere r=3 y=15 color=#ff5a30 emit=0.9
+
+# Rankenfeld (Tendrils): a structure on the ground, to be shot.
+model bg_tendrils
+  part sphere r=7 ry=4 color=#2a2430
+  part spike r=2 len=20 x=0 z=-5 y=3 pitch=25 rot=0 color=#2a2430 mirror=0
+  part sphere r=1.4 x=0 z=-18 y=6 color=#ff5a30 emit=0.9 mirror=0
+  part spike r=2 len=20 x=4.33 z=-2.5 y=3 pitch=25 rot=60 color=#2a2430 mirror=0
+  part sphere r=1.4 x=15.588 z=-9 y=6 color=#ff5a30 emit=0.9 mirror=0
+  part spike r=2 len=20 x=4.33 z=2.5 y=3 pitch=25 rot=120 color=#2a2430 mirror=0
+  part sphere r=1.4 x=15.588 z=9 y=6 color=#ff5a30 emit=0.9 mirror=0
+  part spike r=2 len=20 x=0 z=5 y=3 pitch=25 rot=180 color=#2a2430 mirror=0
+  part sphere r=1.4 x=0 z=18 y=6 color=#ff5a30 emit=0.9 mirror=0
+  part spike r=2 len=20 x=-4.33 z=2.5 y=3 pitch=25 rot=240 color=#2a2430 mirror=0
+  part sphere r=1.4 x=-15.588 z=9 y=6 color=#ff5a30 emit=0.9 mirror=0
+  part spike r=2 len=20 x=-4.33 z=-2.5 y=3 pitch=25 rot=300 color=#2a2430 mirror=0
+  part sphere r=1.4 x=-15.588 z=-9 y=6 color=#ff5a30 emit=0.9 mirror=0
+
+# Pusteln (Pustules): a structure on the ground, to be shot.
+model bg_pustules
+  part sphere r=7 ry=4.9 x=-6 z=-4 color=#2a2430
+  part sphere r=5 ry=3.5 x=6 z=-6 color=#2a2430
+  part sphere r=6 ry=4.2 x=2 z=7 color=#2a2430
+  part sphere r=4 ry=2.8 x=-9 z=8 color=#2a2430
+  part sphere r=2.45 x=-6 z=-4 y=4.2 color=#ff5a30 emit=0.9
+  part sphere r=1.75 x=6 z=-6 y=3 color=#ff5a30 emit=0.9
+  part sphere r=2.1 x=2 z=7 y=3.6 color=#ff5a30 emit=0.9
+  part sphere r=1.4 x=-9 z=8 y=2.4 color=#ff5a30 emit=0.9
+
+# Wurzelknoten (Root Knot): a structure on the ground, to be shot.
+model bg_rootknot
+  part ring r=12 thick=2 seg=12 y=1 x=0 color=#2a2430
+  part ring r=8 thick=2 seg=12 y=4 x=4 color=#2a2430
+  part ring r=6 thick=2 seg=12 y=7 x=-3 color=#2a2430
+  part sphere r=5 y=6 color=#2a2430
+  part sphere r=2 y=11 color=#ff5a30 emit=1
+
+# Silogruppe (Silo Row): a structure on the ground, to be shot.
+model bg_silos3
+  part disc r=6.5 h=30 seg=10 x=-14 color=#4a4052
+  part dome r=6.5 y=30 x=-14 color=#16121a
+  part disc r=6.5 h=30 seg=10 x=0 color=#4a4052
+  part dome r=6.5 y=30 x=0 color=#16121a
+  part disc r=6.5 h=30 seg=10 x=14 color=#4a4052
+  part dome r=6.5 y=30 x=14 color=#16121a
+  part box w=34 h=3 d=4 y=26 z=7 color=#16121a
+  part light r=1 y=38 color=#40e0ff
+
+# Förderband (Conveyor): a structure on the ground, to be shot.
+model bg_conveyor
+  part box w=10 h=6 d=64 y=4 color=#16121a
+  part box w=12 h=1.5 d=64 y=10 color=#2a2430
+  part box w=2 h=6 d=2 x=-5 z=-24 color=#2a2430
+  part box w=2 h=6 d=2 x=-5 z=0 color=#2a2430
+  part box w=2 h=6 d=2 x=-5 z=24 color=#2a2430
+  part box w=2 h=6 d=2 x=5 z=-24 color=#2a2430
+  part box w=2 h=6 d=2 x=5 z=0 color=#2a2430
+  part box w=2 h=6 d=2 x=5 z=24 color=#2a2430
+  part box w=14 h=10 d=14 z=-36 color=#2a2430
+  part light r=1 y=12 z=-36 color=#ff5a30
+
+# Hochbehälter (Water Tower): a structure on the ground, to be shot.
+model bg_watertank
+  part box w=1.6 h=22 d=1.6 x=-8 z=-8 color=#16121a
+  part box w=1.6 h=22 d=1.6 x=-8 z=8 color=#16121a
+  part box w=1.6 h=22 d=1.6 x=8 z=-8 color=#16121a
+  part box w=1.6 h=22 d=1.6 x=8 z=8 color=#16121a
+  part disc r=12 h=12 seg=14 y=22 color=#4a4052
+  part dome r=12 ry=4 y=34 color=#4a4052
+  part light r=1 y=39 color=#40e0ff
+
+# Lagerhalle (Warehouse): a structure on the ground, to be shot.
+model bg_warehouse
+  part box w=60 h=12 d=26 color=#2a2430
+  part box w=8.8 h=2 d=27 y=12 x=-25 color=#16121a
+  part box w=8.8 h=2 d=27 y=12 x=-15 color=#16121a
+  part box w=8.8 h=2 d=27 y=12 x=-5 color=#16121a
+  part box w=8.8 h=2 d=27 y=12 x=5 color=#16121a
+  part box w=8.8 h=2 d=27 y=12 x=15 color=#16121a
+  part box w=8.8 h=2 d=27 y=12 x=25 color=#16121a
+  part box w=10 h=8 d=1 z=-13.4 x=-15 color=#ff4a30
+  part box w=10 h=8 d=1 z=-13.4 x=15 color=#ff4a30
+
+# Wohnmodul (Habitat Block): a structure on the ground, to be shot.
+model bg_habitat
+  part box w=30 h=10 d=14 color=#2a2430
+  part box w=14 h=10 d=26 x=-8 z=6 color=#4a4052
+  part box w=16 h=8 d=12 y=10 x=4 color=#4a4052
+  part box w=30.4 h=1.4 d=14.4 y=5 color=#ff5a30 emit=0.7
+  part greeble n=6 w=12 d=10 y=18 x=4 size=1.5 seed=29 color=#2a2430
+
+# Förderturm (Headframe): a structure on the ground, to be shot.
+model bg_minehead
+  part box w=24 h=12 d=18 z=10 color=#2a2430
+  part box w=3 h=40 d=3 x=-8 pitch=-10 color=#16121a
+  part box w=3 h=40 d=3 x=8 pitch=-10 color=#16121a
+  part ring r=7 thick=1 seg=16 y=40 z=-4 pitch=90 color=#4a4052
+  part box w=20 h=2 d=4 y=38 z=-4 color=#16121a
+
+# Erzhalde (Ore Heap): a structure on the ground, to be shot.
+model bg_oreheap
+  part sphere r=16 rx=18 ry=6 rz=14 color=#16121a noise=0.3
+  part sphere r=8 rx=9 ry=5 rz=8 x=10 z=6 y=2 color=#4a4052 noise=0.3
+  part box w=4 h=2.8 d=4 x=-10 z=8 y=2 rot=20 color=#4a4052 noise=0.3
+  part box w=3 h=2.1 d=3 x=12 z=-8 y=2 rot=40 color=#4a4052 noise=0.3
+  part box w=5 h=3.5 d=5 x=-4 z=-12 y=2 rot=10 color=#4a4052 noise=0.3
+
+# Energiezellen (Power Cells): a small thing on the ground, to be shot.
+model bg_fuelcells
+  part disc r=2.5 h=9 seg=8 x=-6 color=#16121a
+  part disc r=2.5 h=9 seg=8 x=0 color=#16121a
+  part disc r=2.5 h=9 seg=8 x=6 color=#16121a
+  part ring r=2.7 thick=0.5 seg=8 x=-6 y=6 color=#ff5a30 emit=0.8
+  part ring r=2.7 thick=0.5 seg=8 x=0 y=6 color=#ff5a30 emit=0.8
+  part ring r=2.7 thick=0.5 seg=8 x=6 y=6 color=#ff5a30 emit=0.8
+  part box w=18 h=1.5 d=7 color=#16121a
+
+# Kleine Schüssel (Small Dish): a small thing on the ground, to be shot.
+model bg_dish
+  part box w=6 h=3 d=6 color=#16121a
+  part disc r=6 h=0.8 seg=12 y=6 pitch=45 color=#4a4052
+  part light r=0.6 y=8 color=#40e0ff
+
+# Kristallkiesel (Crystal Pebbles): a small thing on the ground, to be shot.
+model bg_pebble
+  part crystal r=2.4 len=9 pitch=70 y=4 seg=5 color=#ff5a30 emit=0.5
+  part crystal r=1.8 len=7 pitch=50 x=3 z=2 y=2 rot=120 seg=4 color=#ff5a30 emit=0.4
+  part box w=7 h=1.5 d=7 color=#16121a
+
+# Sporenballen (Spore Puffs): a small thing on the ground, to be shot.
+model bg_spore
+  part sphere r=3 x=0 z=0 y=3 color=#ff5a30 emit=0.7
+  part sphere r=2 x=5 z=-3 y=2 color=#ff5a30 emit=0.7
+  part sphere r=2.4 x=-4 z=4 y=2.4 color=#ff5a30 emit=0.7
+  part disc r=6 h=1 seg=8 color=#16121a
+
+# Pilzgruppe (Fungus Patch): a small thing on the ground, to be shot.
+model bg_fungus
+  part disc r=1.5 h=8 seg=6 color=#16121a
+  part dome r=7 ry=3 y=8 color=#2a2430
+  part light r=0.8 y=9 color=#ff5a30
+  part disc r=1 h=5 seg=6 x=6 z=3 color=#16121a
+  part dome r=4 ry=2 x=6 z=3 y=5 color=#2a2430
+
+# Kristallwerfer (Crystal Thrower): a gun or launch pad on the ground.
+model bg_emitter
+  part box w=16 h=4 d=16 color=#16121a
+  part crystal r=4 len=16 y=10 z=-2 color=#ff5a30 emit=0.7 group=head pivot=0,0
+  part ring r=8 thick=1 seg=14 y=6 color=#ff4a30 emit=0.6
+
+# Sporenkanone (Spore Cannon): a gun or launch pad on the ground.
+model bg_sporegun
+  part sphere r=10 ry=6 color=#2a2430
+  part sphere r=6 y=8 color=#16121a group=head pivot=0,0
+  part spike r=3 len=12 y=9 z=-6 color=#ff4a30 group=head
+  part sphere r=2 y=12 color=#ff5a30 emit=1 group=head
+
+# Brutsack (Hatchery): a gun or launch pad on the ground.
+model bg_hatchery
+  part sphere r=16 ry=7 color=#2a2430
+  part ring r=9 thick=2.5 seg=14 y=5 color=#2a2430
+  part disc r=7 h=1 seg=12 y=5 color=#ff5a30 emit=1
+  part spike r=2.5 len=10 x=0 z=-15 y=2 pitch=40 rot=0 color=#2a2430 mirror=0
+  part spike r=2.5 len=10 x=14.27 z=-4.64 y=2 pitch=40 rot=72 color=#2a2430 mirror=0
+  part spike r=2.5 len=10 x=8.82 z=12.14 y=2 pitch=40 rot=144 color=#2a2430 mirror=0
+  part spike r=2.5 len=10 x=-8.82 z=12.14 y=2 pitch=40 rot=216 color=#2a2430 mirror=0
+  part spike r=2.5 len=10 x=-14.27 z=-4.64 y=2 pitch=40 rot=288 color=#2a2430 mirror=0
+
+# Obelisk (Obelisk): a structure on the ground, to be shot.
+model ar_obelisk
+  part box w=18 h=4 d=18 color=#c8c4bc
+  part box w=8 h=46 d=8 y=4 taper=0.55 color=#c8c4bc
+  part box w=1.5 h=27.6 d=8.4 y=8 color=#ffd060 emit=0.8
+
+# Gittermast (Lattice Mast): a structure on the ground, to be shot.
+model ar_lattice_tower
+  part box w=14 h=56 d=14 taper=0.85 color=#e8e4dc noise=0.3
+  part ring r=6.7375 thick=0.6 seg=4 y=10 rot=45 color=#e8e4dc
+  part ring r=5.675 thick=0.6 seg=4 y=20 rot=45 color=#e8e4dc
+  part ring r=4.6125 thick=0.6 seg=4 y=30 rot=45 color=#e8e4dc
+  part ring r=3.55 thick=0.6 seg=4 y=40 rot=45 color=#e8e4dc
+  part light r=1.4 y=57 color=#c070ff
+
+# Lagerkuppeln (Storage Domes): a structure on the ground, to be shot.
+model ar_domes3
+  part box w=40 h=2 d=22 color=#8a8680
+  part dome r=9 x=-12 y=2 color=#e8e4dc
+  part dome r=11 x=5 y=2 color=#e8e4dc
+  part dome r=6 x=17 y=2 color=#e8e4dc
+  part light r=1 y=8 x=-20 color=#ffd060
+
+# Wohnmodul (Habitat Block): a structure on the ground, to be shot.
+model ar_habitat
+  part box w=30 h=10 d=14 color=#c8c4bc
+  part box w=14 h=10 d=26 x=-8 z=6 color=#e8e4dc
+  part box w=16 h=8 d=12 y=10 x=4 color=#e8e4dc
+  part box w=30.4 h=1.4 d=14.4 y=5 color=#ffd060 emit=0.7
+  part greeble n=6 w=12 d=10 y=18 x=4 size=1.5 seed=29 color=#c8c4bc
+
+# Antennenfeld (Antenna Farm): a structure on the ground, to be shot.
+model ar_antennas
+  part box w=30 h=2 d=26 color=#c8c4bc
+  part disc r=1 h=34 seg=6 x=-10 z=-6 color=#c8c4bc
+  part light r=1 x=-10 z=-6 y=35 color=#c070ff
+  part disc r=1 h=26 seg=6 x=8 z=-10 color=#c8c4bc
+  part light r=1 x=8 z=-10 y=27 color=#c070ff
+  part disc r=1 h=40 seg=6 x=0 z=8 color=#c8c4bc
+  part light r=1 x=0 z=8 y=41 color=#c070ff
+  part disc r=1 h=20 seg=6 x=12 z=10 color=#c8c4bc
+  part light r=1 x=12 z=10 y=21 color=#c070ff
+
+# Radarstation (Radar Station): a structure on the ground, to be shot.
+model ar_radar
+  part box w=16 h=8 d=16 color=#c8c4bc
+  part disc r=2 h=8 seg=8 y=8 color=#c8c4bc
+  part box w=28 h=6 d=2 y=18 pitch=-15 color=#e8e4dc group=spin spin=90
+  part light r=1 y=24 color=#c070ff
+
+# Kugelfeld (Orb Array): a structure on the ground, to be shot.
+model ar_orbs
+  part box w=30 h=2 d=30 color=#8a8680
+  part disc r=1 h=10 seg=6 x=-10 z=-10 y=2 color=#8a8680
+  part disc r=1 h=10 seg=6 x=-10 z=10 y=2 color=#8a8680
+  part disc r=1 h=10 seg=6 x=10 z=-10 y=2 color=#8a8680
+  part disc r=1 h=10 seg=6 x=10 z=10 y=2 color=#8a8680
+  part sphere r=4 x=-10 z=-10 y=14 color=#ffd060 emit=0.8
+  part sphere r=4 x=-10 z=10 y=14 color=#ffd060 emit=0.8
+  part sphere r=4 x=10 z=-10 y=14 color=#ffd060 emit=0.8
+  part sphere r=4 x=10 z=10 y=14 color=#ffd060 emit=0.8
+
+# Drehfeld (Spinning Array): a structure on the ground, to be shot.
+model ar_spinarms
+  part disc r=8 h=6 seg=12 color=#c8c4bc
+  part sphere r=4 y=8 color=#ffd060 emit=0.9
+  part box w=2 h=1.5 d=20 x=0 z=-12 y=8 rot=0 color=#c8c4bc group=spin spin=70 mirror=0
+  part light r=1.2 x=0 z=-21.6 y=9 color=#ffd060 group=spin mirror=0
+  part box w=2 h=1.5 d=20 x=12 z=-0 y=8 rot=90 color=#c8c4bc group=spin spin=70 mirror=0
+  part light r=1.2 x=21.6 z=-0 y=9 color=#ffd060 group=spin mirror=0
+  part box w=2 h=1.5 d=20 x=0 z=12 y=8 rot=180 color=#c8c4bc group=spin spin=70 mirror=0
+  part light r=1.2 x=0 z=21.6 y=9 color=#ffd060 group=spin mirror=0
+  part box w=2 h=1.5 d=20 x=-12 z=0 y=8 rot=270 color=#c8c4bc group=spin spin=70 mirror=0
+  part light r=1.2 x=-21.6 z=0 y=9 color=#ffd060 group=spin mirror=0
+
+# Lagerhalle (Warehouse): a structure on the ground, to be shot.
+model ar_warehouse
+  part box w=60 h=12 d=26 color=#c8c4bc
+  part box w=8.8 h=2 d=27 y=12 x=-25 color=#8a8680
+  part box w=8.8 h=2 d=27 y=12 x=-15 color=#8a8680
+  part box w=8.8 h=2 d=27 y=12 x=-5 color=#8a8680
+  part box w=8.8 h=2 d=27 y=12 x=5 color=#8a8680
+  part box w=8.8 h=2 d=27 y=12 x=15 color=#8a8680
+  part box w=8.8 h=2 d=27 y=12 x=25 color=#8a8680
+  part box w=10 h=8 d=1 z=-13.4 x=-15 color=#ffd060
+  part box w=10 h=8 d=1 z=-13.4 x=15 color=#ffd060
+
+# Silogruppe (Silo Row): a structure on the ground, to be shot.
+model ar_silos3
+  part disc r=6.5 h=30 seg=10 x=-14 color=#e8e4dc
+  part dome r=6.5 y=30 x=-14 color=#8a8680
+  part disc r=6.5 h=30 seg=10 x=0 color=#e8e4dc
+  part dome r=6.5 y=30 x=0 color=#8a8680
+  part disc r=6.5 h=30 seg=10 x=14 color=#e8e4dc
+  part dome r=6.5 y=30 x=14 color=#8a8680
+  part box w=34 h=3 d=4 y=26 z=7 color=#8a8680
+  part light r=1 y=38 color=#c070ff
+
+# Gewächshausreihe (Greenhouse Rows): a structure on the ground, to be shot.
+model ar_greenhouse
+  part box w=10 h=6 d=44 x=-13 color=#e0d0ff emit=0.25
+  part box w=10 h=6 d=44 x=0 color=#e0d0ff emit=0.25
+  part box w=10 h=6 d=44 x=13 color=#e0d0ff emit=0.25
+  part box w=11 h=0.6 d=1.2 x=-13 y=6 z=-20 color=#8a8680
+  part box w=11 h=0.6 d=1.2 x=-13 y=6 z=-10 color=#8a8680
+  part box w=11 h=0.6 d=1.2 x=-13 y=6 z=0 color=#8a8680
+  part box w=11 h=0.6 d=1.2 x=-13 y=6 z=10 color=#8a8680
+  part box w=11 h=0.6 d=1.2 x=-13 y=6 z=20 color=#8a8680
+  part box w=11 h=0.6 d=1.2 x=0 y=6 z=-20 color=#8a8680
+  part box w=11 h=0.6 d=1.2 x=0 y=6 z=-10 color=#8a8680
+  part box w=11 h=0.6 d=1.2 x=0 y=6 z=0 color=#8a8680
+  part box w=11 h=0.6 d=1.2 x=0 y=6 z=10 color=#8a8680
+  part box w=11 h=0.6 d=1.2 x=0 y=6 z=20 color=#8a8680
+  part box w=11 h=0.6 d=1.2 x=13 y=6 z=-20 color=#8a8680
+  part box w=11 h=0.6 d=1.2 x=13 y=6 z=-10 color=#8a8680
+  part box w=11 h=0.6 d=1.2 x=13 y=6 z=0 color=#8a8680
+  part box w=11 h=0.6 d=1.2 x=13 y=6 z=10 color=#8a8680
+  part box w=11 h=0.6 d=1.2 x=13 y=6 z=20 color=#8a8680
+
+# Hochbehälter (Water Tower): a structure on the ground, to be shot.
+model ar_watertank
+  part box w=1.6 h=22 d=1.6 x=-8 z=-8 color=#8a8680
+  part box w=1.6 h=22 d=1.6 x=-8 z=8 color=#8a8680
+  part box w=1.6 h=22 d=1.6 x=8 z=-8 color=#8a8680
+  part box w=1.6 h=22 d=1.6 x=8 z=8 color=#8a8680
+  part disc r=12 h=12 seg=14 y=22 color=#e8e4dc
+  part dome r=12 ry=4 y=34 color=#e8e4dc
+  part light r=1 y=39 color=#c070ff
+
+# Hubschrauberplatz (Helipad): a structure on the ground, to be shot.
+model ar_helipad
+  part disc r=26 h=2 seg=16 color=#8a8680
+  part ring r=20 thick=1 seg=20 y=2 color=#ffd060
+  part box w=20 h=0.6 d=3 y=2 color=#ffd060
+  part box w=3 h=0.6 d=20 y=2 color=#ffd060
+  part light r=1 y=2.5 x=0 z=-24 color=#ffd060 mirror=0
+  part light r=1 y=2.5 x=16.97 z=-16.97 color=#ffd060 mirror=0
+  part light r=1 y=2.5 x=24 z=-0 color=#ffd060 mirror=0
+  part light r=1 y=2.5 x=16.97 z=16.97 color=#ffd060 mirror=0
+  part light r=1 y=2.5 x=0 z=24 color=#ffd060 mirror=0
+  part light r=1 y=2.5 x=-16.97 z=16.97 color=#ffd060 mirror=0
+  part light r=1 y=2.5 x=-24 z=0 color=#ffd060 mirror=0
+  part light r=1 y=2.5 x=-16.97 z=-16.97 color=#ffd060 mirror=0
+  part hull len=22 wid=7 hgt=6 shape=tear y=2 color=#e8e4dc
+  part box w=1.2 h=1.2 d=14 y=4 z=16 color=#e8e4dc
+  part box w=30 h=0.4 d=1.6 y=9 color=#2a2e34
+  part box w=1.6 h=0.4 d=30 y=9 color=#2a2e34
+
+# Parkende Fähre (Parked Shuttle): a structure on the ground, to be shot.
+model ar_shuttle
+  part disc r=26 h=2 seg=16 color=#8a8680
+  part ring r=20 thick=1 seg=20 y=2 color=#ffd060
+  part box w=20 h=0.6 d=3 y=2 color=#ffd060
+  part box w=3 h=0.6 d=20 y=2 color=#ffd060
+  part light r=1 y=2.5 x=0 z=-24 color=#ffd060 mirror=0
+  part light r=1 y=2.5 x=16.97 z=-16.97 color=#ffd060 mirror=0
+  part light r=1 y=2.5 x=24 z=-0 color=#ffd060 mirror=0
+  part light r=1 y=2.5 x=16.97 z=16.97 color=#ffd060 mirror=0
+  part light r=1 y=2.5 x=0 z=24 color=#ffd060 mirror=0
+  part light r=1 y=2.5 x=-16.97 z=16.97 color=#ffd060 mirror=0
+  part light r=1 y=2.5 x=-24 z=0 color=#ffd060 mirror=0
+  part light r=1 y=2.5 x=-16.97 z=-16.97 color=#ffd060 mirror=0
+  part hull len=36 wid=10 hgt=7 shape=dart y=3 color=#e8e4dc
+  part wing span=14 root=14 tip=4 sweep=8 z=6 y=3 thick=1.2 color=#ffd060
+  part engine r=2.5 len=6 x=4 z=18 y=3 glow=#ffd060 color=#e8e4dc
+
+# Förderband (Conveyor): a structure on the ground, to be shot.
+model ar_conveyor
+  part box w=10 h=6 d=64 y=4 color=#8a8680
+  part box w=12 h=1.5 d=64 y=10 color=#c8c4bc
+  part box w=2 h=6 d=2 x=-5 z=-24 color=#c8c4bc
+  part box w=2 h=6 d=2 x=-5 z=0 color=#c8c4bc
+  part box w=2 h=6 d=2 x=-5 z=24 color=#c8c4bc
+  part box w=2 h=6 d=2 x=5 z=-24 color=#c8c4bc
+  part box w=2 h=6 d=2 x=5 z=0 color=#c8c4bc
+  part box w=2 h=6 d=2 x=5 z=24 color=#c8c4bc
+  part box w=14 h=10 d=14 z=-36 color=#c8c4bc
+  part light r=1 y=12 z=-36 color=#ffd060
+
+# Marktstände (Market Stalls): a structure on the ground, to be shot.
+model ar_stalls
+  part box w=10 h=6 d=8 x=-10 z=-8 taper=0.9 color=#ffd060
+  part box w=10 h=6 d=8 x=8 z=-9 taper=0.9 color=#e8e4dc
+  part box w=10 h=6 d=8 x=-9 z=9 taper=0.9 color=#c8c4bc
+  part box w=10 h=6 d=8 x=10 z=8 taper=0.9 color=#ffd060
+  part light r=1 y=4 color=#ffd060
+
+# Wetterstation (Weather Station): a structure on the ground, to be shot.
+model ar_weather
+  part box w=12 h=4 d=12 color=#c8c4bc
+  part disc r=1 h=26 seg=6 y=4 color=#c8c4bc
+  part box w=1 h=0.8 d=12 x=0 z=-6 y=30 rot=0 color=#c8c4bc group=spin spin=200 mirror=0
+  part sphere r=1.8 x=0 z=-12 y=30 color=#e8e4dc group=spin mirror=0
+  part box w=1 h=0.8 d=12 x=5.2 z=3 y=30 rot=120 color=#c8c4bc group=spin spin=200 mirror=0
+  part sphere r=1.8 x=10.4 z=6 y=30 color=#e8e4dc group=spin mirror=0
+  part box w=1 h=0.8 d=12 x=-5.2 z=3 y=30 rot=240 color=#c8c4bc group=spin spin=200 mirror=0
+  part sphere r=1.8 x=-10.4 z=6 y=30 color=#e8e4dc group=spin mirror=0
+  part light r=1 y=32 color=#c070ff
+
+# Membrankuppel (Membrane Dome): a structure on the ground, to be shot.
+model ar_membrane
+  part disc r=16 h=2 seg=14 color=#8a8680
+  part dome r=14 y=2 glass=1 color=#ffd060 emit=0.3
+  part sphere r=5 y=6 color=#ffd060 emit=1
+  part ring r=14.5 thick=1 seg=16 y=2 color=#8a8680
+
+# Spiralschale (Spiral Shell): a structure on the ground, to be shot.
+model ar_shell
+  part ring r=12 thick=3 seg=14 y=2 color=#e8e4dc
+  part ring r=9 thick=2.25 seg=14 y=6 color=#e8e4dc
+  part ring r=6.5 thick=1.625 seg=14 y=9.5 color=#e8e4dc
+  part ring r=4.5 thick=1.125 seg=14 y=12.5 color=#e8e4dc
+  part sphere r=3 y=15 color=#ffd060 emit=0.9
+
+# Wachturm (Watchtower): a structure on the ground, to be shot.
+model ar_watchtower
+  part box w=1.6 h=40 d=1.6 x=-6 z=-6 color=#c8c4bc
+  part box w=1.6 h=40 d=1.6 x=-6 z=6 color=#c8c4bc
+  part box w=1.6 h=40 d=1.6 x=6 z=-6 color=#c8c4bc
+  part box w=1.6 h=40 d=1.6 x=6 z=6 color=#c8c4bc
+  part box w=18 h=6 d=18 y=40 color=#8a8680
+  part box w=20 h=3 d=20 y=46 taper=0.6 color=#c8c4bc
+  part light r=1.4 y=50 color=#c070ff
+
+# Sperrblöcke (Barrier Blocks): a small thing on the ground, to be shot.
+model ar_barrier
+  part box w=7 h=4 d=4 x=-12 taper=0.3 color=#ffd060
+  part box w=7 h=4 d=4 x=-4 taper=0.3 color=#e8e4dc
+  part box w=7 h=4 d=4 x=4 taper=0.3 color=#ffd060
+  part box w=7 h=4 d=4 x=12 taper=0.3 color=#e8e4dc
+
+# Energiezellen (Power Cells): a small thing on the ground, to be shot.
+model ar_fuelcells
+  part disc r=2.5 h=9 seg=8 x=-6 color=#8a8680
+  part disc r=2.5 h=9 seg=8 x=0 color=#8a8680
+  part disc r=2.5 h=9 seg=8 x=6 color=#8a8680
+  part ring r=2.7 thick=0.5 seg=8 x=-6 y=6 color=#ffd060 emit=0.8
+  part ring r=2.7 thick=0.5 seg=8 x=0 y=6 color=#ffd060 emit=0.8
+  part ring r=2.7 thick=0.5 seg=8 x=6 y=6 color=#ffd060 emit=0.8
+  part box w=18 h=1.5 d=7 color=#8a8680
+
+# Geparkte Drohne (Parked Drone): a small thing on the ground, to be shot.
+model ar_drone
+  part box w=6 h=3 d=6 y=2 color=#e8e4dc
+  part disc r=3 h=0.8 seg=10 x=-6 z=-6 y=3 color=#e8e4dc
+  part disc r=3 h=0.8 seg=10 x=-6 z=6 y=3 color=#e8e4dc
+  part disc r=3 h=0.8 seg=10 x=6 z=-6 y=3 color=#e8e4dc
+  part disc r=3 h=0.8 seg=10 x=6 z=6 y=3 color=#e8e4dc
+  part box w=9 h=0.8 d=1 y=2.5 rot=45 color=#e8e4dc
+  part box w=9 h=0.8 d=1 y=2.5 rot=-45 color=#e8e4dc
+  part light r=0.7 y=4 color=#c070ff
+
+# Kleine Schüssel (Small Dish): a small thing on the ground, to be shot.
+model ar_dish
+  part box w=6 h=3 d=6 color=#8a8680
+  part disc r=6 h=0.8 seg=12 y=6 pitch=45 color=#e8e4dc
+  part light r=0.6 y=8 color=#c070ff
+
+# Solarpaneel (Solar Panel): a small thing on the ground, to be shot.
+model ar_panel
+  part box w=16 h=0.8 d=10 y=5 pitch=-25 color=#3a5a8a emit=0.15
+  part box w=1.4 h=5 d=1.4 color=#8a8680
+
+# Palette (Pallet): a small thing on the ground, to be shot.
+model ar_pallet
+  part box w=16 h=1.5 d=12 color=#8a8680
+  part box w=6 h=5 d=5 x=-4 z=-3 y=1.5 color=#ffd060
+  part box w=6 h=5 d=5 x=-4 z=3 y=1.5 color=#ffd060
+  part box w=6 h=5 d=5 x=4 z=-3 y=1.5 color=#ffd060
+  part box w=6 h=5 d=5 x=4 z=3 y=1.5 color=#ffd060
+
+# Flakstellung (Flak Nest): a gun or launch pad on the ground.
+model ar_flak
+  part disc r=12 h=4 seg=12 color=#c8c4bc
+  part box w=14 h=6 d=14 y=4 taper=0.3 color=#8a8680
+  part box w=10 h=5 d=10 y=10 color=#c8c4bc group=head pivot=0,0
+  part gun r=1.2 len=14 x=2.5 y=12 z=-8 color=#8a8680 group=head
+  part light r=1 y=15 color=#c070ff group=head
+
+# Kristallwerfer (Crystal Thrower): a gun or launch pad on the ground.
+model ar_emitter
+  part box w=16 h=4 d=16 color=#8a8680
+  part crystal r=4 len=16 y=10 z=-2 color=#ffd060 emit=0.7 group=head pivot=0,0
+  part ring r=8 thick=1 seg=14 y=6 color=#ffd060 emit=0.6
+
+# Startrampe (Launch Pad): a gun or launch pad on the ground.
+model ar_launchpad
+  part box w=34 h=3 d=34 color=#8a8680
+  part box w=22 h=0.6 d=22 y=3 color=#14161a
+  part ring r=13 thick=1 seg=4 y=3.2 rot=45 color=#c070ff emit=0.8
+  part box w=3 h=14 d=3 x=-15 z=-15 color=#c8c4bc
+  part box w=3 h=14 d=3 x=-15 z=15 color=#c8c4bc
+  part box w=3 h=14 d=3 x=15 z=-15 color=#c8c4bc
+  part box w=3 h=14 d=3 x=15 z=15 color=#c8c4bc
+  part light r=1.2 x=-15 z=-15 y=15 color=#c070ff
+  part light r=1.2 x=-15 z=15 y=15 color=#c070ff
+  part light r=1.2 x=15 z=-15 y=15 color=#c070ff
+  part light r=1.2 x=15 z=15 y=15 color=#c070ff
+
+# Gewächshausreihe (Greenhouse Rows): a structure on the ground, to be shot.
+model ga_greenhouse
+  part box w=10 h=6 d=44 x=-13 color=#d0c0ff emit=0.25
+  part box w=10 h=6 d=44 x=0 color=#d0c0ff emit=0.25
+  part box w=10 h=6 d=44 x=13 color=#d0c0ff emit=0.25
+  part box w=11 h=0.6 d=1.2 x=-13 y=6 z=-20 color=#44445a
+  part box w=11 h=0.6 d=1.2 x=-13 y=6 z=-10 color=#44445a
+  part box w=11 h=0.6 d=1.2 x=-13 y=6 z=0 color=#44445a
+  part box w=11 h=0.6 d=1.2 x=-13 y=6 z=10 color=#44445a
+  part box w=11 h=0.6 d=1.2 x=-13 y=6 z=20 color=#44445a
+  part box w=11 h=0.6 d=1.2 x=0 y=6 z=-20 color=#44445a
+  part box w=11 h=0.6 d=1.2 x=0 y=6 z=-10 color=#44445a
+  part box w=11 h=0.6 d=1.2 x=0 y=6 z=0 color=#44445a
+  part box w=11 h=0.6 d=1.2 x=0 y=6 z=10 color=#44445a
+  part box w=11 h=0.6 d=1.2 x=0 y=6 z=20 color=#44445a
+  part box w=11 h=0.6 d=1.2 x=13 y=6 z=-20 color=#44445a
+  part box w=11 h=0.6 d=1.2 x=13 y=6 z=-10 color=#44445a
+  part box w=11 h=0.6 d=1.2 x=13 y=6 z=0 color=#44445a
+  part box w=11 h=0.6 d=1.2 x=13 y=6 z=10 color=#44445a
+  part box w=11 h=0.6 d=1.2 x=13 y=6 z=20 color=#44445a
+
+# Lagerkuppeln (Storage Domes): a structure on the ground, to be shot.
+model ga_domes3
+  part box w=40 h=2 d=22 color=#44445a
+  part dome r=9 x=-12 y=2 color=#b8b8d0
+  part dome r=11 x=5 y=2 color=#b8b8d0
+  part dome r=6 x=17 y=2 color=#b8b8d0
+  part light r=1 y=8 x=-20 color=#c070ff
+
+# Membrankuppel (Membrane Dome): a structure on the ground, to be shot.
+model ga_membrane
+  part disc r=16 h=2 seg=14 color=#44445a
+  part dome r=14 y=2 glass=1 color=#c070ff emit=0.3
+  part sphere r=5 y=6 color=#c070ff emit=1
+  part ring r=14.5 thick=1 seg=16 y=2 color=#44445a
+
+# Leuchtstiele (Glow Stalks): a structure on the ground, to be shot.
+model ga_stalks
+  part disc r=8 h=2 seg=10 color=#6a6a80
+  part disc r=0.8 h=24 seg=5 x=-4 z=-2 color=#6a6a80
+  part disc r=0.8 h=18 seg=5 x=4 z=-3 color=#6a6a80
+  part disc r=0.8 h=30 seg=5 x=0 z=4 color=#6a6a80
+  part sphere r=2.5 x=-4 z=-2 y=24 color=#c070ff emit=1
+  part sphere r=2.5 x=4 z=-3 y=18 color=#c070ff emit=1
+  part sphere r=2.5 x=0 z=4 y=30 color=#c070ff emit=1
+
+# Kugelfeld (Orb Array): a structure on the ground, to be shot.
+model ga_orbs
+  part box w=30 h=2 d=30 color=#44445a
+  part disc r=1 h=10 seg=6 x=-10 z=-10 y=2 color=#44445a
+  part disc r=1 h=10 seg=6 x=-10 z=10 y=2 color=#44445a
+  part disc r=1 h=10 seg=6 x=10 z=-10 y=2 color=#44445a
+  part disc r=1 h=10 seg=6 x=10 z=10 y=2 color=#44445a
+  part sphere r=4 x=-10 z=-10 y=14 color=#c070ff emit=0.8
+  part sphere r=4 x=-10 z=10 y=14 color=#c070ff emit=0.8
+  part sphere r=4 x=10 z=-10 y=14 color=#c070ff emit=0.8
+  part sphere r=4 x=10 z=10 y=14 color=#c070ff emit=0.8
+
+# Rankenfeld (Tendrils): a structure on the ground, to be shot.
+model ga_tendrils
+  part sphere r=7 ry=4 color=#6a6a80
+  part spike r=2 len=20 x=0 z=-5 y=3 pitch=25 rot=0 color=#6a6a80 mirror=0
+  part sphere r=1.4 x=0 z=-18 y=6 color=#c070ff emit=0.9 mirror=0
+  part spike r=2 len=20 x=4.33 z=-2.5 y=3 pitch=25 rot=60 color=#6a6a80 mirror=0
+  part sphere r=1.4 x=15.588 z=-9 y=6 color=#c070ff emit=0.9 mirror=0
+  part spike r=2 len=20 x=4.33 z=2.5 y=3 pitch=25 rot=120 color=#6a6a80 mirror=0
+  part sphere r=1.4 x=15.588 z=9 y=6 color=#c070ff emit=0.9 mirror=0
+  part spike r=2 len=20 x=0 z=5 y=3 pitch=25 rot=180 color=#6a6a80 mirror=0
+  part sphere r=1.4 x=0 z=18 y=6 color=#c070ff emit=0.9 mirror=0
+  part spike r=2 len=20 x=-4.33 z=2.5 y=3 pitch=25 rot=240 color=#6a6a80 mirror=0
+  part sphere r=1.4 x=-15.588 z=9 y=6 color=#c070ff emit=0.9 mirror=0
+  part spike r=2 len=20 x=-4.33 z=-2.5 y=3 pitch=25 rot=300 color=#6a6a80 mirror=0
+  part sphere r=1.4 x=-15.588 z=-9 y=6 color=#c070ff emit=0.9 mirror=0
+
+# Pusteln (Pustules): a structure on the ground, to be shot.
+model ga_pustules
+  part sphere r=7 ry=4.9 x=-6 z=-4 color=#6a6a80
+  part sphere r=5 ry=3.5 x=6 z=-6 color=#6a6a80
+  part sphere r=6 ry=4.2 x=2 z=7 color=#6a6a80
+  part sphere r=4 ry=2.8 x=-9 z=8 color=#6a6a80
+  part sphere r=2.45 x=-6 z=-4 y=4.2 color=#c070ff emit=0.9
+  part sphere r=1.75 x=6 z=-6 y=3 color=#c070ff emit=0.9
+  part sphere r=2.1 x=2 z=7 y=3.6 color=#c070ff emit=0.9
+  part sphere r=1.4 x=-9 z=8 y=2.4 color=#c070ff emit=0.9
+
+# Wurzelknoten (Root Knot): a structure on the ground, to be shot.
+model ga_rootknot
+  part ring r=12 thick=2 seg=12 y=1 x=0 color=#6a6a80
+  part ring r=8 thick=2 seg=12 y=4 x=4 color=#6a6a80
+  part ring r=6 thick=2 seg=12 y=7 x=-3 color=#6a6a80
+  part sphere r=5 y=6 color=#6a6a80
+  part sphere r=2 y=11 color=#c070ff emit=1
+
+# Spiralschale (Spiral Shell): a structure on the ground, to be shot.
+model ga_shell
+  part ring r=12 thick=3 seg=14 y=2 color=#b8b8d0
+  part ring r=9 thick=2.25 seg=14 y=6 color=#b8b8d0
+  part ring r=6.5 thick=1.625 seg=14 y=9.5 color=#b8b8d0
+  part ring r=4.5 thick=1.125 seg=14 y=12.5 color=#b8b8d0
+  part sphere r=3 y=15 color=#c070ff emit=0.9
+
+# Drehfeld (Spinning Array): a structure on the ground, to be shot.
+model ga_spinarms
+  part disc r=8 h=6 seg=12 color=#6a6a80
+  part sphere r=4 y=8 color=#c070ff emit=0.9
+  part box w=2 h=1.5 d=20 x=0 z=-12 y=8 rot=0 color=#6a6a80 group=spin spin=70 mirror=0
+  part light r=1.2 x=0 z=-21.6 y=9 color=#c070ff group=spin mirror=0
+  part box w=2 h=1.5 d=20 x=12 z=-0 y=8 rot=90 color=#6a6a80 group=spin spin=70 mirror=0
+  part light r=1.2 x=21.6 z=-0 y=9 color=#c070ff group=spin mirror=0
+  part box w=2 h=1.5 d=20 x=0 z=12 y=8 rot=180 color=#6a6a80 group=spin spin=70 mirror=0
+  part light r=1.2 x=0 z=21.6 y=9 color=#c070ff group=spin mirror=0
+  part box w=2 h=1.5 d=20 x=-12 z=0 y=8 rot=270 color=#6a6a80 group=spin spin=70 mirror=0
+  part light r=1.2 x=-21.6 z=0 y=9 color=#c070ff group=spin mirror=0
+
+# Obelisk (Obelisk): a structure on the ground, to be shot.
+model ga_obelisk
+  part box w=18 h=4 d=18 color=#6a6a80
+  part box w=8 h=46 d=8 y=4 taper=0.55 color=#6a6a80
+  part box w=1.5 h=27.6 d=8.4 y=8 color=#c070ff emit=0.8
+
+# Hochbehälter (Water Tower): a structure on the ground, to be shot.
+model ga_watertank
+  part box w=1.6 h=22 d=1.6 x=-8 z=-8 color=#44445a
+  part box w=1.6 h=22 d=1.6 x=-8 z=8 color=#44445a
+  part box w=1.6 h=22 d=1.6 x=8 z=-8 color=#44445a
+  part box w=1.6 h=22 d=1.6 x=8 z=8 color=#44445a
+  part disc r=12 h=12 seg=14 y=22 color=#b8b8d0
+  part dome r=12 ry=4 y=34 color=#b8b8d0
+  part light r=1 y=39 color=#ffd060
+
+# Wetterstation (Weather Station): a structure on the ground, to be shot.
+model ga_weather
+  part box w=12 h=4 d=12 color=#6a6a80
+  part disc r=1 h=26 seg=6 y=4 color=#6a6a80
+  part box w=1 h=0.8 d=12 x=0 z=-6 y=30 rot=0 color=#6a6a80 group=spin spin=200 mirror=0
+  part sphere r=1.8 x=0 z=-12 y=30 color=#b8b8d0 group=spin mirror=0
+  part box w=1 h=0.8 d=12 x=5.2 z=3 y=30 rot=120 color=#6a6a80 group=spin spin=200 mirror=0
+  part sphere r=1.8 x=10.4 z=6 y=30 color=#b8b8d0 group=spin mirror=0
+  part box w=1 h=0.8 d=12 x=-5.2 z=3 y=30 rot=240 color=#6a6a80 group=spin spin=200 mirror=0
+  part sphere r=1.8 x=-10.4 z=6 y=30 color=#b8b8d0 group=spin mirror=0
+  part light r=1 y=32 color=#ffd060
+
+# Windrad (Wind Rotor): a structure on the ground, to be shot.
+model ga_turbine
+  part box w=8 h=4 d=8 color=#6a6a80
+  part disc r=1.6 h=40 seg=8 y=4 color=#6a6a80
+  part sphere r=2.5 y=44 color=#6a6a80
+  part box w=3 h=0.8 d=30 x=0 z=-15 y=44 rot=0 color=#b8b8d0 group=spin spin=120 mirror=0
+  part box w=3 h=0.8 d=30 x=12.99 z=7.5 y=44 rot=120 color=#b8b8d0 group=spin spin=120 mirror=0
+  part box w=3 h=0.8 d=30 x=-12.99 z=7.5 y=44 rot=240 color=#b8b8d0 group=spin spin=120 mirror=0
+  part light r=1 y=46 color=#ffd060
+
+# Wohnmodul (Habitat Block): a structure on the ground, to be shot.
+model ga_habitat
+  part box w=30 h=10 d=14 color=#6a6a80
+  part box w=14 h=10 d=26 x=-8 z=6 color=#b8b8d0
+  part box w=16 h=8 d=12 y=10 x=4 color=#b8b8d0
+  part box w=30.4 h=1.4 d=14.4 y=5 color=#c070ff emit=0.7
+  part greeble n=6 w=12 d=10 y=18 x=4 size=1.5 seed=29 color=#6a6a80
+
+# Antennenfeld (Antenna Farm): a structure on the ground, to be shot.
+model ga_antennas
+  part box w=30 h=2 d=26 color=#6a6a80
+  part disc r=1 h=34 seg=6 x=-10 z=-6 color=#6a6a80
+  part light r=1 x=-10 z=-6 y=35 color=#ffd060
+  part disc r=1 h=26 seg=6 x=8 z=-10 color=#6a6a80
+  part light r=1 x=8 z=-10 y=27 color=#ffd060
+  part disc r=1 h=40 seg=6 x=0 z=8 color=#6a6a80
+  part light r=1 x=0 z=8 y=41 color=#ffd060
+  part disc r=1 h=20 seg=6 x=12 z=10 color=#6a6a80
+  part light r=1 x=12 z=10 y=21 color=#ffd060
+
+# Radarstation (Radar Station): a structure on the ground, to be shot.
+model ga_radar
+  part box w=16 h=8 d=16 color=#6a6a80
+  part disc r=2 h=8 seg=8 y=8 color=#6a6a80
+  part box w=28 h=6 d=2 y=18 pitch=-15 color=#b8b8d0 group=spin spin=90
+  part light r=1 y=24 color=#ffd060
+
+# Wachturm (Watchtower): a structure on the ground, to be shot.
+model ga_watchtower
+  part box w=1.6 h=40 d=1.6 x=-6 z=-6 color=#6a6a80
+  part box w=1.6 h=40 d=1.6 x=-6 z=6 color=#6a6a80
+  part box w=1.6 h=40 d=1.6 x=6 z=-6 color=#6a6a80
+  part box w=1.6 h=40 d=1.6 x=6 z=6 color=#6a6a80
+  part box w=18 h=6 d=18 y=40 color=#44445a
+  part box w=20 h=3 d=20 y=46 taper=0.6 color=#6a6a80
+  part light r=1.4 y=50 color=#ffd060
+
+# Gittermast (Lattice Mast): a structure on the ground, to be shot.
+model ga_lattice_tower
+  part box w=14 h=56 d=14 taper=0.85 color=#b8b8d0 noise=0.3
+  part ring r=6.7375 thick=0.6 seg=4 y=10 rot=45 color=#b8b8d0
+  part ring r=5.675 thick=0.6 seg=4 y=20 rot=45 color=#b8b8d0
+  part ring r=4.6125 thick=0.6 seg=4 y=30 rot=45 color=#b8b8d0
+  part ring r=3.55 thick=0.6 seg=4 y=40 rot=45 color=#b8b8d0
+  part light r=1.4 y=57 color=#ffd060
+
+# Hubschrauberplatz (Helipad): a structure on the ground, to be shot.
+model ga_helipad
+  part disc r=26 h=2 seg=16 color=#44445a
+  part ring r=20 thick=1 seg=20 y=2 color=#ffd060
+  part box w=20 h=0.6 d=3 y=2 color=#ffd060
+  part box w=3 h=0.6 d=20 y=2 color=#ffd060
+  part light r=1 y=2.5 x=0 z=-24 color=#ffd060 mirror=0
+  part light r=1 y=2.5 x=16.97 z=-16.97 color=#ffd060 mirror=0
+  part light r=1 y=2.5 x=24 z=-0 color=#ffd060 mirror=0
+  part light r=1 y=2.5 x=16.97 z=16.97 color=#ffd060 mirror=0
+  part light r=1 y=2.5 x=0 z=24 color=#ffd060 mirror=0
+  part light r=1 y=2.5 x=-16.97 z=16.97 color=#ffd060 mirror=0
+  part light r=1 y=2.5 x=-24 z=0 color=#ffd060 mirror=0
+  part light r=1 y=2.5 x=-16.97 z=-16.97 color=#ffd060 mirror=0
+  part hull len=22 wid=7 hgt=6 shape=tear y=2 color=#b8b8d0
+  part box w=1.2 h=1.2 d=14 y=4 z=16 color=#b8b8d0
+  part box w=30 h=0.4 d=1.6 y=9 color=#2a2e34
+  part box w=1.6 h=0.4 d=30 y=9 color=#2a2e34
+
+# Pilzgruppe (Fungus Patch): a small thing on the ground, to be shot.
+model ga_fungus
+  part disc r=1.5 h=8 seg=6 color=#44445a
+  part dome r=7 ry=3 y=8 color=#6a6a80
+  part light r=0.8 y=9 color=#c070ff
+  part disc r=1 h=5 seg=6 x=6 z=3 color=#44445a
+  part dome r=4 ry=2 x=6 z=3 y=5 color=#6a6a80
+
+# Sporenballen (Spore Puffs): a small thing on the ground, to be shot.
+model ga_spore
+  part sphere r=3 x=0 z=0 y=3 color=#c070ff emit=0.7
+  part sphere r=2 x=5 z=-3 y=2 color=#c070ff emit=0.7
+  part sphere r=2.4 x=-4 z=4 y=2.4 color=#c070ff emit=0.7
+  part disc r=6 h=1 seg=8 color=#44445a
+
+# Kristallkiesel (Crystal Pebbles): a small thing on the ground, to be shot.
+model ga_pebble
+  part crystal r=2.4 len=9 pitch=70 y=4 seg=5 color=#c070ff emit=0.5
+  part crystal r=1.8 len=7 pitch=50 x=3 z=2 y=2 rot=120 seg=4 color=#c070ff emit=0.4
+  part box w=7 h=1.5 d=7 color=#44445a
+
+# Solarpaneel (Solar Panel): a small thing on the ground, to be shot.
+model ga_panel
+  part box w=16 h=0.8 d=10 y=5 pitch=-25 color=#3a5a8a emit=0.15
+  part box w=1.4 h=5 d=1.4 color=#44445a
+
+# Geparkte Drohne (Parked Drone): a small thing on the ground, to be shot.
+model ga_drone
+  part box w=6 h=3 d=6 y=2 color=#b8b8d0
+  part disc r=3 h=0.8 seg=10 x=-6 z=-6 y=3 color=#b8b8d0
+  part disc r=3 h=0.8 seg=10 x=-6 z=6 y=3 color=#b8b8d0
+  part disc r=3 h=0.8 seg=10 x=6 z=-6 y=3 color=#b8b8d0
+  part disc r=3 h=0.8 seg=10 x=6 z=6 y=3 color=#b8b8d0
+  part box w=9 h=0.8 d=1 y=2.5 rot=45 color=#b8b8d0
+  part box w=9 h=0.8 d=1 y=2.5 rot=-45 color=#b8b8d0
+  part light r=0.7 y=4 color=#ffd060
+
+# Sporenkanone (Spore Cannon): a gun or launch pad on the ground.
+model ga_sporegun
+  part sphere r=10 ry=6 color=#6a6a80
+  part sphere r=6 y=8 color=#44445a group=head pivot=0,0
+  part spike r=3 len=12 y=9 z=-6 color=#ffd060 group=head
+  part sphere r=2 y=12 color=#c070ff emit=1 group=head
+
+# Kristallwerfer (Crystal Thrower): a gun or launch pad on the ground.
+model ga_emitter
+  part box w=16 h=4 d=16 color=#44445a
+  part crystal r=4 len=16 y=10 z=-2 color=#c070ff emit=0.7 group=head pivot=0,0
+  part ring r=8 thick=1 seg=14 y=6 color=#ffd060 emit=0.6
+
+# Brutsack (Hatchery): a gun or launch pad on the ground.
+model ga_hatchery
+  part sphere r=16 ry=7 color=#6a6a80
+  part ring r=9 thick=2.5 seg=14 y=5 color=#6a6a80
+  part disc r=7 h=1 seg=12 y=5 color=#c070ff emit=1
+  part spike r=2.5 len=10 x=0 z=-15 y=2 pitch=40 rot=0 color=#6a6a80 mirror=0
+  part spike r=2.5 len=10 x=14.27 z=-4.64 y=2 pitch=40 rot=72 color=#6a6a80 mirror=0
+  part spike r=2.5 len=10 x=8.82 z=12.14 y=2 pitch=40 rot=144 color=#6a6a80 mirror=0
+  part spike r=2.5 len=10 x=-8.82 z=12.14 y=2 pitch=40 rot=216 color=#6a6a80 mirror=0
+  part spike r=2.5 len=10 x=-14.27 z=-4.64 y=2 pitch=40 rot=288 color=#6a6a80 mirror=0
+
+# Drehfeld (Spinning Array): a structure on the ground, to be shot.
+model nc_spinarms
+  part disc r=8 h=6 seg=12 color=#3a2a5a
+  part sphere r=4 y=8 color=#c090ff emit=0.9
+  part box w=2 h=1.5 d=20 x=0 z=-12 y=8 rot=0 color=#3a2a5a group=spin spin=70 mirror=0
+  part light r=1.2 x=0 z=-21.6 y=9 color=#c090ff group=spin mirror=0
+  part box w=2 h=1.5 d=20 x=12 z=-0 y=8 rot=90 color=#3a2a5a group=spin spin=70 mirror=0
+  part light r=1.2 x=21.6 z=-0 y=9 color=#c090ff group=spin mirror=0
+  part box w=2 h=1.5 d=20 x=0 z=12 y=8 rot=180 color=#3a2a5a group=spin spin=70 mirror=0
+  part light r=1.2 x=0 z=21.6 y=9 color=#c090ff group=spin mirror=0
+  part box w=2 h=1.5 d=20 x=-12 z=0 y=8 rot=270 color=#3a2a5a group=spin spin=70 mirror=0
+  part light r=1.2 x=-21.6 z=0 y=9 color=#c090ff group=spin mirror=0
+
+# Kugelfeld (Orb Array): a structure on the ground, to be shot.
+model nc_orbs
+  part box w=30 h=2 d=30 color=#22183a
+  part disc r=1 h=10 seg=6 x=-10 z=-10 y=2 color=#22183a
+  part disc r=1 h=10 seg=6 x=-10 z=10 y=2 color=#22183a
+  part disc r=1 h=10 seg=6 x=10 z=-10 y=2 color=#22183a
+  part disc r=1 h=10 seg=6 x=10 z=10 y=2 color=#22183a
+  part sphere r=4 x=-10 z=-10 y=14 color=#c090ff emit=0.8
+  part sphere r=4 x=-10 z=10 y=14 color=#c090ff emit=0.8
+  part sphere r=4 x=10 z=-10 y=14 color=#c090ff emit=0.8
+  part sphere r=4 x=10 z=10 y=14 color=#c090ff emit=0.8
+
+# Obelisk (Obelisk): a structure on the ground, to be shot.
+model nc_obelisk
+  part box w=18 h=4 d=18 color=#3a2a5a
+  part box w=8 h=46 d=8 y=4 taper=0.55 color=#3a2a5a
+  part box w=1.5 h=27.6 d=8.4 y=8 color=#c090ff emit=0.8
+
+# Gittermast (Lattice Mast): a structure on the ground, to be shot.
+model nc_lattice_tower
+  part box w=14 h=56 d=14 taper=0.85 color=#7a6aa0 noise=0.3
+  part ring r=6.7375 thick=0.6 seg=4 y=10 rot=45 color=#7a6aa0
+  part ring r=5.675 thick=0.6 seg=4 y=20 rot=45 color=#7a6aa0
+  part ring r=4.6125 thick=0.6 seg=4 y=30 rot=45 color=#7a6aa0
+  part ring r=3.55 thick=0.6 seg=4 y=40 rot=45 color=#7a6aa0
+  part light r=1.4 y=57 color=#ffd060
+
+# Membrankuppel (Membrane Dome): a structure on the ground, to be shot.
+model nc_membrane
+  part disc r=16 h=2 seg=14 color=#22183a
+  part dome r=14 y=2 glass=1 color=#c090ff emit=0.3
+  part sphere r=5 y=6 color=#c090ff emit=1
+  part ring r=14.5 thick=1 seg=16 y=2 color=#22183a
+
+# Lagerkuppeln (Storage Domes): a structure on the ground, to be shot.
+model nc_domes3
+  part box w=40 h=2 d=22 color=#22183a
+  part dome r=9 x=-12 y=2 color=#7a6aa0
+  part dome r=11 x=5 y=2 color=#7a6aa0
+  part dome r=6 x=17 y=2 color=#7a6aa0
+  part light r=1 y=8 x=-20 color=#c090ff
+
+# Radarstation (Radar Station): a structure on the ground, to be shot.
+model nc_radar
+  part box w=16 h=8 d=16 color=#3a2a5a
+  part disc r=2 h=8 seg=8 y=8 color=#3a2a5a
+  part box w=28 h=6 d=2 y=18 pitch=-15 color=#7a6aa0 group=spin spin=90
+  part light r=1 y=24 color=#ffd060
+
+# Leuchtstiele (Glow Stalks): a structure on the ground, to be shot.
+model nc_stalks
+  part disc r=8 h=2 seg=10 color=#3a2a5a
+  part disc r=0.8 h=24 seg=5 x=-4 z=-2 color=#3a2a5a
+  part disc r=0.8 h=18 seg=5 x=4 z=-3 color=#3a2a5a
+  part disc r=0.8 h=30 seg=5 x=0 z=4 color=#3a2a5a
+  part sphere r=2.5 x=-4 z=-2 y=24 color=#c090ff emit=1
+  part sphere r=2.5 x=4 z=-3 y=18 color=#c090ff emit=1
+  part sphere r=2.5 x=0 z=4 y=30 color=#c090ff emit=1
+
+# Antennenfeld (Antenna Farm): a structure on the ground, to be shot.
+model nc_antennas
+  part box w=30 h=2 d=26 color=#3a2a5a
+  part disc r=1 h=34 seg=6 x=-10 z=-6 color=#3a2a5a
+  part light r=1 x=-10 z=-6 y=35 color=#ffd060
+  part disc r=1 h=26 seg=6 x=8 z=-10 color=#3a2a5a
+  part light r=1 x=8 z=-10 y=27 color=#ffd060
+  part disc r=1 h=40 seg=6 x=0 z=8 color=#3a2a5a
+  part light r=1 x=0 z=8 y=41 color=#ffd060
+  part disc r=1 h=20 seg=6 x=12 z=10 color=#3a2a5a
+  part light r=1 x=12 z=10 y=21 color=#ffd060
+
+# Spiralschale (Spiral Shell): a structure on the ground, to be shot.
+model nc_shell
+  part ring r=12 thick=3 seg=14 y=2 color=#7a6aa0
+  part ring r=9 thick=2.25 seg=14 y=6 color=#7a6aa0
+  part ring r=6.5 thick=1.625 seg=14 y=9.5 color=#7a6aa0
+  part ring r=4.5 thick=1.125 seg=14 y=12.5 color=#7a6aa0
+  part sphere r=3 y=15 color=#c090ff emit=0.9
+
+# Wurzelknoten (Root Knot): a structure on the ground, to be shot.
+model nc_rootknot
+  part ring r=12 thick=2 seg=12 y=1 x=0 color=#3a2a5a
+  part ring r=8 thick=2 seg=12 y=4 x=4 color=#3a2a5a
+  part ring r=6 thick=2 seg=12 y=7 x=-3 color=#3a2a5a
+  part sphere r=5 y=6 color=#3a2a5a
+  part sphere r=2 y=11 color=#c090ff emit=1
+
+# Rankenfeld (Tendrils): a structure on the ground, to be shot.
+model nc_tendrils
+  part sphere r=7 ry=4 color=#3a2a5a
+  part spike r=2 len=20 x=0 z=-5 y=3 pitch=25 rot=0 color=#3a2a5a mirror=0
+  part sphere r=1.4 x=0 z=-18 y=6 color=#c090ff emit=0.9 mirror=0
+  part spike r=2 len=20 x=4.33 z=-2.5 y=3 pitch=25 rot=60 color=#3a2a5a mirror=0
+  part sphere r=1.4 x=15.588 z=-9 y=6 color=#c090ff emit=0.9 mirror=0
+  part spike r=2 len=20 x=4.33 z=2.5 y=3 pitch=25 rot=120 color=#3a2a5a mirror=0
+  part sphere r=1.4 x=15.588 z=9 y=6 color=#c090ff emit=0.9 mirror=0
+  part spike r=2 len=20 x=0 z=5 y=3 pitch=25 rot=180 color=#3a2a5a mirror=0
+  part sphere r=1.4 x=0 z=18 y=6 color=#c090ff emit=0.9 mirror=0
+  part spike r=2 len=20 x=-4.33 z=2.5 y=3 pitch=25 rot=240 color=#3a2a5a mirror=0
+  part sphere r=1.4 x=-15.588 z=9 y=6 color=#c090ff emit=0.9 mirror=0
+  part spike r=2 len=20 x=-4.33 z=-2.5 y=3 pitch=25 rot=300 color=#3a2a5a mirror=0
+  part sphere r=1.4 x=-15.588 z=-9 y=6 color=#c090ff emit=0.9 mirror=0
+
+# Silogruppe (Silo Row): a structure on the ground, to be shot.
+model nc_silos3
+  part disc r=6.5 h=30 seg=10 x=-14 color=#7a6aa0
+  part dome r=6.5 y=30 x=-14 color=#22183a
+  part disc r=6.5 h=30 seg=10 x=0 color=#7a6aa0
+  part dome r=6.5 y=30 x=0 color=#22183a
+  part disc r=6.5 h=30 seg=10 x=14 color=#7a6aa0
+  part dome r=6.5 y=30 x=14 color=#22183a
+  part box w=34 h=3 d=4 y=26 z=7 color=#22183a
+  part light r=1 y=38 color=#ffd060
+
+# Förderband (Conveyor): a structure on the ground, to be shot.
+model nc_conveyor
+  part box w=10 h=6 d=64 y=4 color=#22183a
+  part box w=12 h=1.5 d=64 y=10 color=#3a2a5a
+  part box w=2 h=6 d=2 x=-5 z=-24 color=#3a2a5a
+  part box w=2 h=6 d=2 x=-5 z=0 color=#3a2a5a
+  part box w=2 h=6 d=2 x=-5 z=24 color=#3a2a5a
+  part box w=2 h=6 d=2 x=5 z=-24 color=#3a2a5a
+  part box w=2 h=6 d=2 x=5 z=0 color=#3a2a5a
+  part box w=2 h=6 d=2 x=5 z=24 color=#3a2a5a
+  part box w=14 h=10 d=14 z=-36 color=#3a2a5a
+  part light r=1 y=12 z=-36 color=#c090ff
+
+# Wohnmodul (Habitat Block): a structure on the ground, to be shot.
+model nc_habitat
+  part box w=30 h=10 d=14 color=#3a2a5a
+  part box w=14 h=10 d=26 x=-8 z=6 color=#7a6aa0
+  part box w=16 h=8 d=12 y=10 x=4 color=#7a6aa0
+  part box w=30.4 h=1.4 d=14.4 y=5 color=#c090ff emit=0.7
+  part greeble n=6 w=12 d=10 y=18 x=4 size=1.5 seed=29 color=#3a2a5a
+
+# Hochbehälter (Water Tower): a structure on the ground, to be shot.
+model nc_watertank
+  part box w=1.6 h=22 d=1.6 x=-8 z=-8 color=#22183a
+  part box w=1.6 h=22 d=1.6 x=-8 z=8 color=#22183a
+  part box w=1.6 h=22 d=1.6 x=8 z=-8 color=#22183a
+  part box w=1.6 h=22 d=1.6 x=8 z=8 color=#22183a
+  part disc r=12 h=12 seg=14 y=22 color=#7a6aa0
+  part dome r=12 ry=4 y=34 color=#7a6aa0
+  part light r=1 y=39 color=#ffd060
+
+# Wetterstation (Weather Station): a structure on the ground, to be shot.
+model nc_weather
+  part box w=12 h=4 d=12 color=#3a2a5a
+  part disc r=1 h=26 seg=6 y=4 color=#3a2a5a
+  part box w=1 h=0.8 d=12 x=0 z=-6 y=30 rot=0 color=#3a2a5a group=spin spin=200 mirror=0
+  part sphere r=1.8 x=0 z=-12 y=30 color=#7a6aa0 group=spin mirror=0
+  part box w=1 h=0.8 d=12 x=5.2 z=3 y=30 rot=120 color=#3a2a5a group=spin spin=200 mirror=0
+  part sphere r=1.8 x=10.4 z=6 y=30 color=#7a6aa0 group=spin mirror=0
+  part box w=1 h=0.8 d=12 x=-5.2 z=3 y=30 rot=240 color=#3a2a5a group=spin spin=200 mirror=0
+  part sphere r=1.8 x=-10.4 z=6 y=30 color=#7a6aa0 group=spin mirror=0
+  part light r=1 y=32 color=#ffd060
+
+# Gasballons (Gas Floats): a structure on the ground, to be shot.
+model nc_gastanks
+  part box w=36 h=2 d=14 color=#22183a
+  part sphere r=7 x=-12 y=8 color=#7a6aa0
+  part sphere r=7 x=0 y=8 color=#7a6aa0
+  part sphere r=7 x=12 y=8 color=#7a6aa0
+  part light r=1 y=16 color=#ffd060
+
+# Hubschrauberplatz (Helipad): a structure on the ground, to be shot.
+model nc_helipad
+  part disc r=26 h=2 seg=16 color=#22183a
+  part ring r=20 thick=1 seg=20 y=2 color=#ffd060
+  part box w=20 h=0.6 d=3 y=2 color=#ffd060
+  part box w=3 h=0.6 d=20 y=2 color=#ffd060
+  part light r=1 y=2.5 x=0 z=-24 color=#ffd060 mirror=0
+  part light r=1 y=2.5 x=16.97 z=-16.97 color=#ffd060 mirror=0
+  part light r=1 y=2.5 x=24 z=-0 color=#ffd060 mirror=0
+  part light r=1 y=2.5 x=16.97 z=16.97 color=#ffd060 mirror=0
+  part light r=1 y=2.5 x=0 z=24 color=#ffd060 mirror=0
+  part light r=1 y=2.5 x=-16.97 z=16.97 color=#ffd060 mirror=0
+  part light r=1 y=2.5 x=-24 z=0 color=#ffd060 mirror=0
+  part light r=1 y=2.5 x=-16.97 z=-16.97 color=#ffd060 mirror=0
+  part hull len=22 wid=7 hgt=6 shape=tear y=2 color=#7a6aa0
+  part box w=1.2 h=1.2 d=14 y=4 z=16 color=#7a6aa0
+  part box w=30 h=0.4 d=1.6 y=9 color=#2a2e34
+  part box w=1.6 h=0.4 d=30 y=9 color=#2a2e34
+
+# Parkende Fähre (Parked Shuttle): a structure on the ground, to be shot.
+model nc_shuttle
+  part disc r=26 h=2 seg=16 color=#22183a
+  part ring r=20 thick=1 seg=20 y=2 color=#ffd060
+  part box w=20 h=0.6 d=3 y=2 color=#ffd060
+  part box w=3 h=0.6 d=20 y=2 color=#ffd060
+  part light r=1 y=2.5 x=0 z=-24 color=#c090ff mirror=0
+  part light r=1 y=2.5 x=16.97 z=-16.97 color=#c090ff mirror=0
+  part light r=1 y=2.5 x=24 z=-0 color=#c090ff mirror=0
+  part light r=1 y=2.5 x=16.97 z=16.97 color=#c090ff mirror=0
+  part light r=1 y=2.5 x=0 z=24 color=#c090ff mirror=0
+  part light r=1 y=2.5 x=-16.97 z=16.97 color=#c090ff mirror=0
+  part light r=1 y=2.5 x=-24 z=0 color=#c090ff mirror=0
+  part light r=1 y=2.5 x=-16.97 z=-16.97 color=#c090ff mirror=0
+  part hull len=36 wid=10 hgt=7 shape=dart y=3 color=#7a6aa0
+  part wing span=14 root=14 tip=4 sweep=8 z=6 y=3 thick=1.2 color=#ffd060
+  part engine r=2.5 len=6 x=4 z=18 y=3 glow=#c090ff color=#7a6aa0
+
+# Energiezellen (Power Cells): a small thing on the ground, to be shot.
+model nc_fuelcells
+  part disc r=2.5 h=9 seg=8 x=-6 color=#22183a
+  part disc r=2.5 h=9 seg=8 x=0 color=#22183a
+  part disc r=2.5 h=9 seg=8 x=6 color=#22183a
+  part ring r=2.7 thick=0.5 seg=8 x=-6 y=6 color=#c090ff emit=0.8
+  part ring r=2.7 thick=0.5 seg=8 x=0 y=6 color=#c090ff emit=0.8
+  part ring r=2.7 thick=0.5 seg=8 x=6 y=6 color=#c090ff emit=0.8
+  part box w=18 h=1.5 d=7 color=#22183a
+
+# Kleine Schüssel (Small Dish): a small thing on the ground, to be shot.
+model nc_dish
+  part box w=6 h=3 d=6 color=#22183a
+  part disc r=6 h=0.8 seg=12 y=6 pitch=45 color=#7a6aa0
+  part light r=0.6 y=8 color=#ffd060
+
+# Kristallkiesel (Crystal Pebbles): a small thing on the ground, to be shot.
+model nc_pebble
+  part crystal r=2.4 len=9 pitch=70 y=4 seg=5 color=#c090ff emit=0.5
+  part crystal r=1.8 len=7 pitch=50 x=3 z=2 y=2 rot=120 seg=4 color=#c090ff emit=0.4
+  part box w=7 h=1.5 d=7 color=#22183a
+
+# Sporenballen (Spore Puffs): a small thing on the ground, to be shot.
+model nc_spore
+  part sphere r=3 x=0 z=0 y=3 color=#c090ff emit=0.7
+  part sphere r=2 x=5 z=-3 y=2 color=#c090ff emit=0.7
+  part sphere r=2.4 x=-4 z=4 y=2.4 color=#c090ff emit=0.7
+  part disc r=6 h=1 seg=8 color=#22183a
+
+# Geparkte Drohne (Parked Drone): a small thing on the ground, to be shot.
+model nc_drone
+  part box w=6 h=3 d=6 y=2 color=#7a6aa0
+  part disc r=3 h=0.8 seg=10 x=-6 z=-6 y=3 color=#7a6aa0
+  part disc r=3 h=0.8 seg=10 x=-6 z=6 y=3 color=#7a6aa0
+  part disc r=3 h=0.8 seg=10 x=6 z=-6 y=3 color=#7a6aa0
+  part disc r=3 h=0.8 seg=10 x=6 z=6 y=3 color=#7a6aa0
+  part box w=9 h=0.8 d=1 y=2.5 rot=45 color=#7a6aa0
+  part box w=9 h=0.8 d=1 y=2.5 rot=-45 color=#7a6aa0
+  part light r=0.7 y=4 color=#ffd060
+
+# Kristallwerfer (Crystal Thrower): a gun or launch pad on the ground.
+model nc_emitter
+  part box w=16 h=4 d=16 color=#22183a
+  part crystal r=4 len=16 y=10 z=-2 color=#c090ff emit=0.7 group=head pivot=0,0
+  part ring r=8 thick=1 seg=14 y=6 color=#ffd060 emit=0.6
+
+# Flakstellung (Flak Nest): a gun or launch pad on the ground.
+model nc_flak
+  part disc r=12 h=4 seg=12 color=#3a2a5a
+  part box w=14 h=6 d=14 y=4 taper=0.3 color=#22183a
+  part box w=10 h=5 d=10 y=10 color=#3a2a5a group=head pivot=0,0
+  part gun r=1.2 len=14 x=2.5 y=12 z=-8 color=#22183a group=head
+  part light r=1 y=15 color=#ffd060 group=head
+
+# Startrampe (Launch Pad): a gun or launch pad on the ground.
+model nc_launchpad
+  part box w=34 h=3 d=34 color=#22183a
+  part box w=22 h=0.6 d=22 y=3 color=#14161a
+  part ring r=13 thick=1 seg=4 y=3.2 rot=45 color=#ffd060 emit=0.8
+  part box w=3 h=14 d=3 x=-15 z=-15 color=#3a2a5a
+  part box w=3 h=14 d=3 x=-15 z=15 color=#3a2a5a
+  part box w=3 h=14 d=3 x=15 z=-15 color=#3a2a5a
+  part box w=3 h=14 d=3 x=15 z=15 color=#3a2a5a
+  part light r=1.2 x=-15 z=-15 y=15 color=#ffd060
+  part light r=1.2 x=-15 z=15 y=15 color=#ffd060
+  part light r=1.2 x=15 z=-15 y=15 color=#ffd060
+  part light r=1.2 x=15 z=15 y=15 color=#ffd060

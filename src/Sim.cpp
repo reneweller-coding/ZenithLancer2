@@ -102,7 +102,7 @@ LevelDef bossRush( const Catalog &cat )
     // The great bosses: those of each episode's middle, its last but one and its last mission, in order, each
     // episode over its own ground.
     std::vector<std::pair<const EnemyDef *, std::string>> bosses;
-    const char *grounds[] = { "space", "foundry", "ocean", "asteroid", "jungle", "corona", "e6_storm" };
+    const char *grounds[] = { "space", "comet_field", "hesper_dusk", "dwarf_bands", "nadir_core", "space", "space" };
     for ( const auto &[id, ep] : cat.m_episodes )
         for ( const char *m : { "_05", "_09", "_10" } )
             if ( const LevelDef *lv = cat.level( "e" + std::to_string( id ) + m ) )

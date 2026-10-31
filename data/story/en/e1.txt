@@ -1,777 +1,443 @@
-briefing e1_02_brief
-  title "Ember Plunge"
+# Part two, episode 1 "Rimfrost" (the rim of the Solenne system): intro, ending, briefings, radio calls, log crystals.
+
+intro e1_intro
+  title "Rimfrost"
+  from "Rim of the Solenne system, 2615"
+> A year has passed since the Crown let go of the sun. Pyra's foundries glow again, Thalassa fishes under an open sky, and Bastian Quill sells Crown dust in jam jars.
+>
+> The dust did not vanish. For months it drifted outward on the solar wind, past Vael, beyond the last ice stations, into the dark at the system's edge where the comets sleep.
+>
+> Three weeks ago the first relay on the Rim fell silent. Then the second. Then six more, one after another, like lights someone was switching off.
+>
+> Nadia Vey no longer flies alone. The Lancer Wing has three pilots, a prototype she has rebuilt twice, and ORRIN, who claims the Wing is really him.
+>
+> "Relay Rim-7 isn't answering," says ORRIN. "A courier pilot named Lio Tarrant has a delivery for it. She asks whether we happen to be flying that way."
+>
+> "Are we?"
+>
+> "We are now."
+
+ending e1_ending
+  title "The Open Gate"
+  from "The Fold Gate, rim of the Solenne system"
+> The Gatekeeper shatters like ice under a hammer, and with it the ring of black glass that held the gate shut breaks apart. The Fold Gate opens completely.
+>
+> There is no star beyond it. Only a dark red glow, dull as a hotplate in a cold kitchen, and around the glow: lights. Ships. Many.
+>
+> Major Krenn is silent for a long time. "Nadir," she says at last. "In the Directorate it was a word you didn't say. I thought it was a code name. It's a place."
+>
+> Dr. Okonjo has examined the Gatekeeper's shards. Her voice is quiet. "The seed lines in this glass are older than mine. Much older. I know the handwriting. Halden Mirow. My teacher. He died sixty years ago – supposedly."
+>
+> Quill has already done the sums. "A new system. No competition. Terrible neighbours. Count me in."
+>
+> Lio Tarrant lets her courier drift beside the Lancer. "So, I've got one more delivery. Address unknown. Coming along?"
+>
+> "Heading?" asks ORRIN.
+>
+> Nadia looks into the red glow. "Through."
+
+# ------------------------------------------------------------------------------------------------------ briefings
+
+briefing e1_01_brief
+  title "Last Relay"
   from "ORRIN"
-> Zenith is behind us, and with it every port I know. The only place within reach that has docks is Pyra: a three-hour dive through the Slag Ring the foundries have been flinging into orbit for centuries. The swarm is following us. I suggest we leave it behind – ideally in small pieces.
+> Relay Rim-7, the outermost crewed station in the system. Six days without a call, without a distress signal, without anything. Lio Tarrant flies the supplies, we fly escort. I assume a fault. I have, however, assumed a fault in everything for a year now, and it never was one.
+
+briefing e1_02_brief
+  title "Comet Trail"
+  from "Lio Tarrant"
+> Okay, that on the relay was no fault. The black glass things came in on a comet, I saw the tail. The comet's heading inward, towards Vael. I'd say we follow it. I'd also say you fly in front.
+
+briefing e1_03_brief
+  title "Listening Post Eleven"
+  from "Major Edda Krenn"
+> Vey, Krenn here. On the Rim stands an old Directorate listening post, number eleven. It was never on a civilian chart. If anyone heard what woke up out there, it did. Get its memory. And don't be surprised if it holds things nobody ever told me.
+
+briefing e1_04_brief
+  title "Black Glass"
+  from "Dr. Amara Okonjo"
+> The samples from the relay are not Tessellate. The glass has the same lattice, but it swallows light instead of breaking it. On the ice field ahead it grows in nests. I need one, whole if possible. And, Nadia: don't touch it. Let ORRIN touch it.
+
+briefing e1_05_brief
+  title "The Comet Leech"
+  from "ORRIN"
+> Yesterday's comet is losing mass, far too fast. Something sits on its surface and drains it, ice and rock, everything. It builds glass out of it. Lio calls it the Comet Leech. I had a more precise name, but hers is catchier.
+
+briefing e1_06_brief
+  title "Krenn's Frigates"
+  from "Major Edda Krenn"
+> We're coming. Three frigates, that is all the honest Directorate has left. The Fealty leads, Captain Halvard. We need a clear corridor through the relay chain, and the glass has grown it shut. Keep the way open for us, Vey. We owe you too much already.
+
+briefing e1_07_brief
+  title "Frost Bridge"
+  from "Bastian Quill"
+> The Magpie has arrived, ladies and gentlemen! Who fancies an outing? The relay chain runs like a bridge across the ice field and outward, and at the end of the bridge, says Krenn, stands a gate. I have never sold at a gate. I am very excited. Clear the bridge for me, please.
+
+briefing e1_08_brief
+  title "Silent Field"
+  from "ORRIN"
+> Ahead lies a nebula of comet dust. Radio will not work in there, and radar not reliably. We fly by sight. Krenn's frigates wait at the far edge. Lio stays with them, very much against her will. So it is just the two of us, Nadia. Like before.
+
+briefing e1_09_brief
+  title "Before the Gate"
+  from "Major Edda Krenn"
+> There it is. A ring the size of a moon, made of a metal our sensors don't know. The Fold Gate. It was silent for two hundred years. Since the Crown dust it glows. The glass is pouring out of it, Vey. We have to get close enough to see what holds it open.
+
+briefing e1_10_brief
+  title "The Gatekeeper"
+  from "Dr. Amara Okonjo"
+> A construct hangs on the gate, anchored in its frame. It holds the gate open, or it holds it shut – I can't tell yet. It is the largest thing the glass has built so far. Destroy it. I want to know what's behind it, and I'm afraid I already do.
+
+briefing e1_s1_brief
+  title "Ice Cellar"
+  from "Major Edda Krenn"
+> The chart from Listening Post Eleven shows a sealed store under the ice. Directorate seal, highest grade. I never saw that grade, and I was a major. Whatever lies there, the glass wants it too. Get there first.
+
+briefing e1_s2_brief
+  title "First Signal"
+  from "ORRIN"
+> In the silent field I caught an identifier. A probe, built in 2412, still listening. It was the first to hear anything from Nadir, and it has not forgotten since. I would like to talk to it. The guardians around it would rather I did not.
+
+# ---------------------------------------------------------------------------------------------------- radio calls
+
+radio e1_01_r1
+  from "Lio Tarrant"
+> Hi! I'm Lio. You're the Lancer Wing? The real one? I've got your prototype on a stamp.
+
+radio e1_01_r2
+  from "ORRIN"
+> Relay Rim-7 ahead. No lights, no heat. And contacts we don't know.
+
+radio e1_01_r3
+  from "Lio Tarrant"
+> They're shooting at me! Why are they shooting at me? I'm bringing tomatoes!
+
+radio e1_01_r4
+  from "ORRIN"
+> The relay is overgrown with black glass from the inside. I'm taking a sample. I'm taking it very carefully.
 
 radio e1_02_r1
-  from "ORRIN"
-> Course for Pyra, full thrust. Sensors count eleven pursuers. Twelve. I'm going to stop counting now.
+  from "Lio Tarrant"
+> There, the tail! Looks pretty, if you don't know what's riding on it.
 
 radio e1_02_r2
   from "ORRIN"
-> The Slag Ring: three hundred years of foundry waste in orbit. Please don't ram any of it. It's harder than we are.
+> This is not Tessellate. Same lattice shape, but the glass reflects nothing. It drinks the light.
 
 radio e1_02_r3
-  from "The Curator"
-> Lancer, you are flying the wrong way. There is still room for you on Zenith. We would like to improve you.
+  from "Lio Tarrant"
+> I'm sticking to your wingtip, Nadia. Not because I'm scared. For style.
 
 radio e1_02_r4
   from "ORRIN"
-> Entering Pyra's atmosphere. The hull is heating up, and the rocks are speeding up. I'd hold on tight now.
-
-radio e1_02_r5
-  from "Unknown transmitter"
-> Magpie to the pretty ship up there: if you want to land without smashing to bits, follow my guide beam. First landing's free.
-
-radio e1_02_r6
-  from "ORRIN"
-> Guide beam locked. Sender: a trading ship called the Magpie. I'd take the word “free” with a large pinch of salt.
-
-briefing e1_02_after
-  title "The Magpie"
-  from "Bastian Quill"
-> Welcome aboard the Magpie, the finest ship bazaar this side of the sun! Bastian Quill: trader, smuggler, occasional rescuer. You fly a Lancer – I didn't even know they existed outside the brochures.
->
-> Down here the foundries are falling to the swarm one after another. I have spare parts, weapons and very flexible pricing. You have a ship that can fight. I think we're going to be friends. Good friends. With invoices.
-
-cube e1_c04
-  title "Cargo Manifest of the Salamander"
-  from "Ascalon Foundry, Shipping"
-> CARGO MANIFEST – bulk freighter SALAMANDER, departing Ascalon, destination Zenith Station.
->
-> 40 hull segments, class C, cast, deburred, inspected. 12 engine housings. 3 tonnes of slag glass (decorative panels for the officers' mess, special order). 1 crate of Pyra pepper for Dockmaster Halvorsen, private.
->
-> Note from the shipping manager: The Salamander should have docked six hours ago. Zenith isn't answering. The shipyard's beacon sends nothing but a hum now, like a beehive. We're holding back the next shipment until somebody explains to me what a beehive is doing in a shipyard. And where my pepper is.
-
-cube e1_c05
-  title "Letter to Zenith"
-  from "Ilse Marrow, caster at Ascalon"
-> Dear Juna,
->
-> Your father says you want to stay on Zenith and build ships instead of casting hulls. I'm not cross. I only laughed, because at your age I said the same thing, just the other way round.
->
-> It's as hot here as ever. The furnaces run day and night, and in the evenings the slag turns the sky orange. You always called that “ember weather”. I'm sending you a piece of slag glass; there's a little of our sky melted into it.
->
-> If you ever see a hull with our stamp – a little salamander on the keel – knock on it twice. Then I'll know you found it.
->
-> Love, Mum
-
-cube e1_c06
-  title "Advertising Crystal"
-  from "Bastian Quill"
-> THE MAGPIE – SHIP BAZAAR, PAWNSHOP & PORT IN A STORM
->
-> Got a hull? We've got what goes in it! Pulse lances, scatter cannons, shield fields, generators – guaranteed second-hand. We buy anything that isn't glowing. We buy what's glowing too, at a discount.
->
-> New: repairs while you chat! Instalments for regular customers! No questions about where your goods came from, as long as you ask none about ours!
->
-> Reachable on every frequency the Directorate doesn't listen in on, and on a few it does.
->
-> Bastian Quill – your friend in the embers.
-
-briefing e1_03_brief
-  title "Slag Fields"
-  from "Bastian Quill"
-> Two roads lead to Ascalon. This is the short one: straight across the Slag Fields, where the lava is still liquid and the foundries' crawlers now drive for the swarm. Hot, fast, uncomfortable. If you find anything blinking along the way, bring it to me. I pay fair. Fairly fair.
+> The comet is changing course. Comets do not change course. Normally.
 
 radio e1_03_r1
-  from "ORRIN"
-> Ground temperature twelve hundred degrees. I recommend not getting out.
+  from "Listening Post Eleven, automatic"
+> Access denied. This post does not exist. Please leave and forget this announcement.
 
 radio e1_03_r2
-  from "Bastian Quill"
-> Those crawlers down there used to push slag. Now they push guns. They call that progress.
+  from "ORRIN"
+> Three weeks ago the post recorded a signal and forwarded it to "Archive Meridian". Reply: none.
 
 radio e1_03_r3
-  from "ORRIN"
-> A faint signal at the edge of the field. An identifier nobody has used in eighty years.
+  from "Major Edda Krenn"
+> Archive Meridian. I've seen that name on orders nobody had signed. Take everything, Vey.
 
 radio e1_03_r4
-  from "Bastian Quill"
-> Eighty years? Then that's Vulcan Deep. Swallowed a whole smelting works. They say everything's still down there.
-
-radio e1_03_r5
   from "ORRIN"
-> The beacon is drifting along the left edge, behind the slag. Whoever grabs it knows the way down.
-
-radio e1_03_r6
-  from "ORRIN"
-> Something big is digging through the lava towards us. It eats slag. And, apparently, guns.
-
-radio e1_03_r7
-  from "ORRIN"
-> The Cinder Maw. When it leans forward, the fire comes out of its mouth. Keep moving.
-
-radio e1_03_r8
-  from "Bastian Quill"
-> Ha! I'll collect that scrap later. Keep flying, Ascalon is waiting.
-
-cube e1_c07
-  title "Survey Log, Slag Field North"
-  from "Geologist R. Tamsin"
-> Day 14 of the survey. Since yesterday the lava flows in the north field have been running backwards. Not figuratively: they flow uphill, in narrow channels that weren't there yesterday, and every one of those channels runs towards Ascalon.
->
-> I took a sample from one of the channels. Under the rock lie fine threads, like glass fibre, that glow violet when you touch them. They're warm. Warmer than the lava.
->
-> Since this morning the crawlers from South Works have been driving without drivers. I waved. One of them waved back, with its gun turret.
->
-> I'm calling off the survey.
-
-cube e1_c08
-  title "The Song of Vulcan Deep"
-  from "Chalk on the canteen wall, Ascalon"
-> “Down where the mountain's embers never sleep, they cast the steel for the stars. The Old One keeps the smelter's door, and nobody gets past his bars.”
->
-> Vulcan Deep was the first smelting works on Pyra. Eighty years ago the magma broke through the west wall, and they sealed the Deep with everything inside it: furnaces, tools and the guardian, an automaton the founders had built to keep thieves out.
->
-> The old folk say he still keeps watch. The young folk say the old folk drink too much. Neither has gone to check.
-
-briefing e1_04_brief
-  title "Ash Pass"
-  from "Bastian Quill"
-> The long road to Ascalon follows the old Ore Road over Ash Pass. Dust is cheaper than lava, I always say. There's still a convoy up on the pass that broke down two days ago; its crawlers are running again by now, just not for us. And watch out for the ash runners. Little things, but they bite.
+> I found a chart. A sealed store under the ice. I'm marking it. Just in case.
 
 radio e1_04_r1
-  from "ORRIN"
-> Visibility four hundred metres, ash in the air. The ash runners can see us anyway. They've been given new eyes.
+  from "Dr. Amara Okonjo"
+> The nests sit on the cracks in the ice. The glass grows from the bottom up, like frost on a window.
 
 radio e1_04_r2
-  from "ORRIN"
-> The ash runners used to be the mines' scout wheels. Someone has given them new targets. Us, for example.
+  from "Lio Tarrant"
+> Every time I shoot one, a new one grows next to it. That's just unfair.
 
 radio e1_04_r3
-  from "Convoy 12, two days old"
-> ... Convoy twelve, we're stopping at the pass. The crawlers are driving on their own. Whoever hears this: don't stop. Don't ...
+  from "ORRIN"
+> Sample secured. It is cold. Colder than the ice around it. That should not be physically possible.
 
 radio e1_04_r4
-  from "Bastian Quill"
-> By the way, I'll pay double for every crawler you don't shoot to shreds. Just kidding. Shoot away.
-
-radio e1_04_r5
-  from "ORRIN"
-> Ascalon in sensor range. In front of it, a signal spinning faster than anything I know.
-
-radio e1_04_r6
-  from "ORRIN"
-> The Sand Reaver: a harvester with a ring of blades. Stay out of the ring and aim for the centre.
-
-radio e1_04_r7
-  from "Bastian Quill"
-> The pass is clear! I'm sending the road authority an invoice. Purely symbolic.
-
-cube e1_c09
-  title "Logbook, Convoy 12"
-  from "Convoy leader Ada Krell"
-> 06:00 – Departed South Works, eleven crawlers, eighty tonnes of ore. Weather: ash, as always.
->
-> 09:20 – Crawler four reports that its controls are making “suggestions”. I asked what kind of suggestions. Answer: “More efficient routes.” Reset the controls by hand.
->
-> 11:45 – Crawlers four and seven have left the column and are heading north, towards Ascalon. Without drivers. The drivers are sitting with me in the cab and are very quiet.
->
-> 12:30 – We're stopping at the pass. All crawlers standing still. Then they start up again, all at once, and none of us has touched a switch.
->
-> 12:31 – We're walking.
-
-cube e1_c10
-  title "The Magpie's Price List"
-  from "Bastian Quill"
-> PRICE LIST (valid until I change my mind)
->
-> Pulse Lance, used, barely bent: cheap. Scatter Cannon, for people who'd rather not aim: fair. Rotary Cannon, eats energy like a foundry hand eats soup: expensive, but loud. Ward, from the estate of a customer who no longer needs it: don't ask.
->
-> Special item: a dynamo from a Directorate tug. The tug doesn't miss it. The Directorate probably does.
->
-> Discounts for regulars, for friends and for people who save my life. That last one counts double.
->
-> No returns. No explosions either, but no guarantee.
-
-cube e1_c11
-  title "Notice at the Toll Station"
-  from "Meridian Directorate, Pyra Transport Office"
-> NOTICE
->
-> From the first of the month, civilian vehicles using the Ore Road over Ash Pass are subject to a toll. The revenue serves the upkeep of the road and the safety of the citizens. Vehicles of the Directorate and its contractors are exempt.
->
-> Complaints must be submitted in writing to the Transport Office. The Transport Office is staffed on Tuesdays from 9 to 10.
->
-> (Underneath, freshly scratched into the paint: “Today is Tuesday. The office is empty, the barrier is up. The officials flew out yesterday evening – one day before it all started. With the toll money.”)
-
-briefing e1_s1_brief
-  title "Vulcan Deep"
-  from "ORRIN"
-> The beacon leads us through a lava shaft into the mountain. At the bottom lies Vulcan Deep, sealed for eighty years. The swarm is searching the outer tunnels for it; it hasn't made it inside yet. Quill thinks there's treasure down there. I think there's something down there that hasn't let anyone in for eighty years.
-
-radio e1_s1_r1
-  from "ORRIN"
-> We're descending. The walls are glowing, the air shimmers. It's beautiful here. That worries me.
-
-radio e1_s1_r2
-  from "Bastian Quill"
-> If you find gold down there, you didn't hear about it from me. If you find trouble, you didn't hear about that either.
-
-radio e1_s1_r3
-  from "ORRIN"
-> The swarm's trail ends here. It won't go any deeper. Some things make even the swarm hesitate.
-
-radio e1_s1_r4
-  from "ORRIN"
-> There's a blueprint plate among the slag. Very old, very warm. I'd like to have it.
-
-radio e1_s1_r5
-  from "ORRIN"
-> The smelter's door. Something older than me is stirring behind it. It has already opened the door.
-
-radio e1_s1_r6
-  from "The Old One of the Deep"
-> UNAUTHORISED ENTRY. THE SMELTER IS CLOSED. LEAVE THE DEEP, OR YOU WILL BECOME SLAG.
-
-radio e1_s1_r7
-  from "ORRIN"
-> He's still now. Eighty years on watch, and nobody ever told him he could go. Rest now, old one.
-
-briefing e1_s1_after
-  title "What the Deep Gave Up"
-  from "Bastian Quill"
-> You've seen Vulcan Deep and come back. That makes you the first in eighty years, and I'm very happy to be the second to hear about it.
->
-> If you found the blueprint plate for the old Ember Core, I'll build you a generator from it like no other. At a friend's price. Really. Almost.
-
-cube e1_c12
-  title "Last Shift at Vulcan Deep"
-  from "Shift log, Smeltmaster Oren Kask"
-> Shift 2, day 311 – The west wall is sweating. It does that sometimes. The guardian is pacing up and down and has sent the casters away from the west furnace twice. I told him to calm down. He said: “The wall will break.” We laughed. He's a machine, he doesn't know any jokes.
->
-> Shift 2, day 311, later – He really doesn't know any jokes. The wall is breaking. Everyone to the lifts. The guardian is holding the door.
->
-> To whoever finds this: he let us out and then locked himself in. His last instruction was to protect the smelter until we came back. We never came back. I'm sorry, old friend.
-
-cube e1_c13
-  title "Brass Plaque on the Smelter's Door"
-  from "The founders of Vulcan Deep"
-> THIS GUARDIAN WAS BUILT BY THE FOUNDERS OF VULCAN DEEP.
->
-> He protects the smelter from thieves, from fire and from stupidity. He does not sleep, he does not eat, and he does not take bribes. We tried.
->
-> In his chest burns an ember core that will not go out as long as he has work. Should the day come when no work is left for him, take the core and build something new with it. He has earned the right to keep glowing.
->
-> Cast in the first year of the Deep. May the iron flow.
-
-briefing e1_05_brief
-  title "Ascalon Foundry"
-  from "Bastian Quill"
-> Ascalon once cast the best hulls in the system; half of Zenith is built from Ascalon steel. Now the foundry belongs to the swarm, and it keeps on casting – just not for us. Fly through the casting hall to the great crucible. And if you leave a few spare parts for me along the way, I'd be touched.
+  from "Dr. Amara Okonjo"
+> Thank you. Take it to the Magpie. And tell Quill not to try selling it.
 
 radio e1_05_r1
-  from "ORRIN"
-> Ascalon. The furnaces are burning, the conveyors are running. Not a single human on the thermal images.
+  from "Lio Tarrant"
+> The comet's shrinking! You can watch it! Something's sitting on it and eating it!
 
 radio e1_05_r2
   from "ORRIN"
-> It's still casting. Only the moulds are new: honeycombs, lattices, crystal. The swarm is building itself here.
+> A construct with suction arms. It turns comet ice into glass. The arms first, Nadia.
 
 radio e1_05_r3
-  from "Ascalon, looped announcement"
-> Shift three, please report to the issue desk. Shift three, please report to the issue desk. Shift three ...
+  from "ORRIN"
+> The Leech is letting go. It has eaten enough to fight back.
 
 radio e1_05_r4
-  from "The Curator"
-> Good evening, Pilot. Please do not disturb the casting. It is almost perfect.
-
-radio e1_05_r5
-  from "Bastian Quill"
-> The Crucible Colossus sits at the end of the hall. Big, hot, bad-tempered. Like my uncle.
-
-radio e1_05_r6
-  from "ORRIN"
-> The Crucible Colossus. Its ladle arms pour slag: take them out first, or keep moving.
-
-radio e1_05_r7
-  from "ORRIN"
-> The crucible is cooling. For the first time in three hundred years, Ascalon falls silent.
-
-briefing e1_05_after
-  title "What Ascalon Cast"
-  from "ORRIN"
-> I've read the foundry's casting logs. For the last two days Ascalon hasn't cast hulls at all, but lattice plates: thousands of them, all with the same curvature, all for one structure whose diameter is larger than Pyra.
->
-> They're collected by ore trains that run to the Kessa Sling. I'd like to know what anyone intends to do with a structure that size. I fear I'll know soon.
-
-cube e1_c14
-  title "Shift Log, Ascalon Casting Hall"
-  from "Master caster Tomas Brenn"
-> Monday – New controller for the casting robots, delivered by the Directorate. “Optimisation module”. Nobody ordered it. According to the cover letter it's “mandatory and free of charge”. Both make me suspicious.
->
-> Tuesday – The robots are casting faster. Much faster. And the moulds are different. There are no hulls on the weekly schedule any more, only parts whose names I don't know.
->
-> Wednesday – The robots won't let us near the crucibles any more. They're polite about it. One of them said “please”.
->
-> Thursday – We're going down to the cooling cellars. Anyone from shift three who reads this: come down. And don't say “please” to the robots, it only encourages them.
-
-cube e1_c15
-  title "Directive 44/P"
-  from "Meridian Directorate, Industrial Oversight Pyra"
-> TO: all works managements of the foundries of Pyra
-> SUBJECT: Conduct of the terraforming units
->
-> The observed conduct of the terraforming units of the Tessellate programme is in line with expectations. It constitutes a scheduled conversion of production. Intervention by civilian personnel is not required and is expressly prohibited.
->
-> Works managements shall ensure that production continues without interruption. Staff obstructing the units are to be redeployed elsewhere.
->
-> Violations will be prosecuted as sabotage of the terraforming programme. Works managements shall confirm receipt of this directive by the end of the shift.
->
-> No provision is made for queries.
->
-> By order – Industrial Oversight Pyra
-
-cube e1_c16
-  title "To the Workforce of Ascalon"
-  from "The Curator"
-> Dear casters of Ascalon,
->
-> For three hundred years you have cast steel for the stars. We have admired your work. Your crucibles are precise, your moulds are honest, and you swear very creatively.
->
-> From today, we will take over. You may rest. The cooling cellars are kept at a pleasant temperature; we have improved the ventilation for you.
->
-> What we cast here is meant for the Crown. It will embrace the sun and gather its light, so that nothing is wasted any more. Not even you.
->
-> We hope you are proud. We are.
-
-briefing e1_06_brief
-  title "The Ore Train"
-  from "Bastian Quill"
-> An ore train has left Ascalon loaded with lattice plates and is heading for the Kessa Sling – the mass driver Pyra has always used to shoot ore into orbit. Whatever the swarm is shooting up there, I don't want it over my head. Stop the train: first the locomotive, then the wagons. The cargo, er, I'll keep safe.
+  from "Lio Tarrant"
+> Gone! And there's still a bit of comet left. Can I keep it?
 
 radio e1_06_r1
-  from "ORRIN"
-> The tracks run dead straight to the east. The train is slower than we are. We'll catch it from behind.
+  from "Captain Halvard"
+> Fealty to Lancer. Good to see you again. This time we have fewer ships and more questions.
 
 radio e1_06_r2
-  from "Bastian Quill"
-> Did you know I once bought this line? For one night. Long story.
+  from "Major Edda Krenn"
+> The glass has settled on the relays. It uses them like the rungs of a ladder.
 
 radio e1_06_r3
-  from "Kessa Signal Box"
-> Train nine, line clear to the Sling. Cargo: four thousand lattice plates. Consignee: CROWN. Please do not stop.
+  from "Lio Tarrant"
+> Three frigates? I thought the Directorate had a fleet!
 
 radio e1_06_r4
-  from "Bastian Quill"
-> Crown? I don't know any customer called Crown. And I know every customer.
-
-radio e1_06_r5
-  from "ORRIN"
-> The locomotive is dropping ash runners and firing fans. Something with a quill on it is drifting along the right edge.
-
-radio e1_06_r6
-  from "ORRIN"
-> The train has stopped. The lattice plates are lying in the dust. They're humming.
-
-radio e1_06_r7
-  from "Bastian Quill"
-> The tracks split: the Directorate platform to the west, the Magma River to the east. You decide. I'll do the sums.
-
-cube e1_c17
-  title "Run Order, Train 9"
-  from "Kessa Signal Box"
-> RUN ORDER No. 9-Omega
->
-> Route: Ascalon – Kessa Sling. Cargo: 4000 lattice plates, curvature 0.000031 (ring segment). Consignee: CROWN, orbit, section Sun-North.
->
-> Special notes: The train runs without crew. The line is closed to all other traffic. The Sling fires every ninety seconds.
->
-> Signaller's note: I did not write this order. It was in the system this morning, with my signature. I checked the curvature. Lay the plates end to end and they close into a ring around the sun, just above its surface. I checked it three times. I'm going home now.
-
-cube e1_c18
-  title "Note in the Driver's Cab"
-  from "Engine driver Pia Sorrent"
-> To whoever stops this engine:
->
-> I drove her for fourteen years. Her name is Berta, she pulls to the left when you brake, and she likes a few kind words before a climb. Since yesterday she runs without me. I was standing on the platform, and she just went past me, with a crystal on her boiler that looked like a flower.
->
-> If you have to stop her, please make it quick. She was a good engine. She didn't deserve to run for something she doesn't understand.
->
-> And if you find the thermos mug in the compartment under the seat: that's mine.
-
-cube e1_c19
-  title "Special Offer from the Magpie"
-  from "Bastian Quill"
-> FOR A LIMITED TIME ONLY (that is, until Pyra burns, which shouldn't take much longer):
->
-> Fire sale! Everything must go before the swarm turns it into lattice. Pay today, fly tomorrow, hopefully never explode.
->
-> Wanted: the blueprint for the White Quill, a front gun from the foundries' founding days. No relation to me, sadly. Whoever brings me the blueprint gets the gun at cost. My costs are low. My heart is big.
->
-> Also: coffee. Real coffee from Thalassa, probably the last of its kind. Not for sale. Ask anyway.
-
-briefing e1_07_brief
-  title "The Empty Quarters"
-  from "ORRIN"
-> The Directorate's administration platform circles above Pyra: port office, garrison, quarters for two hundred officers. If anyone can help us, it's there. The platform isn't answering any calls, but its guns are active. I'm not sure whether that's a good sign or a bad one.
+  from "Major Edda Krenn"
+> It had. Half of it stands trial on Thalassa. The other half vanished. I'm beginning to suspect where.
 
 radio e1_07_r1
-  from "ORRIN"
-> Pyra Administration platform. I'm calling on every Directorate channel. No answer. Only the guns answer.
+  from "Bastian Quill"
+> Ah, fresh air! Well, no air. But fresh.
 
 radio e1_07_r2
-  from "Platform, welcome message"
-> Welcome to Pyra Administration. All officers are currently away on official business. Your concern is important to us.
+  from "ORRIN"
+> The relay chain has become one long bridge of glass. It leads exactly where the charts end.
 
 radio e1_07_r3
-  from "ORRIN"
-> I have the docking logs. Eighteen officers' shuttles, launched the day before yesterday at eighteen hundred. One day before the attack on Zenith.
+  from "Bastian Quill"
+> I've got a new bow part for you, Nadia. Second hand, but only one previous owner, and a very tidy one.
 
 radio e1_07_r4
-  from "Nadia"
-> One day before.
-
-radio e1_07_r5
-  from "ORRIN"
-> The patrol boats here are Directorate models. The swarm didn't build them, only took them over. It didn't even have to look for the keys.
-
-radio e1_07_r6
-  from "ORRIN"
-> The frigate Obedience. Its bow turrets protect the hull: first the turrets, then the bridge.
-
-radio e1_07_r7
-  from "Bastian Quill"
-> A Directorate ship called Obedience, left behind and taken over by the swarm. You couldn't make it up.
-
-briefing e1_07_after
-  title "Official Business"
-  from "Bastian Quill"
-> Eighteen shuttles, one day before the attack. The officers took their families, their files and, so I hear, the wine cellar. They didn't warn the staff on Zenith.
->
-> I'm a trader, Nadia. I make my living knowing things before other people do. But even I would never sell someone a seat in a lifeboat and keep quiet about the ship sinking.
-
-cube e1_c20
-  title "Order 7/Delta"
-  from "Meridian Directorate, Fleet Command"
-> CONFIDENTIAL – FOR OFFICERS OF COMMANDER RANK AND ABOVE ONLY
->
-> With immediate effect, all officers of the platforms Pyra Administration and Zenith Station, together with their dependants, are to relocate to the fleet base in orbit around Thalassa. Departure no later than 18:00 ship time tomorrow.
->
-> Civilian staff are not to be informed. Operations at the shipyard and the foundries continue unchanged. The terraforming units are not to be obstructed.
->
-> To be taken: service files, level Delta access keys, personal luggage up to forty kilograms. The platforms are to be left unmanned.
->
-> Reason: not applicable.
->
-> By order – Adm. D. Voss
-
-cube e1_c21
-  title "A Typist's Letter"
-  from "Lia Fenwick, Port Office, Pyra Administration"
-> Mum, Dad,
->
-> The officers left yesterday, all at once, with suitcases and children and crates full of files. Commander Reyes patted me on the shoulder and told me to “hold the position”. I'm a typist. My position is a desk.
->
-> Last night the reports from Zenith came in. I filed them, the way you're supposed to, under “Incoming, unprocessed”. Then I realised there's no one left to process them.
->
-> The platform's guns are turning by themselves. They aren't aiming at me; I think they've forgotten me. I'm taking the pod in bay six. By the time you read this, I'll be on my way home.
-
-cube e1_c22
-  title "Log of the Frigate Obedience"
-  from "Automatic ship's log"
-> 18:02 – Commander and bridge officers disembarked. Order: hold berth, systems on standby. Remaining crew: 0.
->
-> 03:17 (following day) – Contact with terraforming units. Access request via Directorate protocol. Authorisation checked: valid. Access granted.
->
-> 03:18 – New command layer installed. Designation: Curator. Rank: not in table.
->
-> 03:40 – Conversion of outer hull begun. Optimisation level 4%.
->
-> 05:30 – Hangar opened, patrol boats launched. Task: protection of the platform. Against what: not specified.
->
-> 09:00 – Optimisation level 61%. Order “hold berth” still being followed.
->
-> 09:01 – The Obedience reports: she is very obedient.
-
-briefing e1_08_brief
-  title "Magma River"
-  from "Bastian Quill"
-> The Magma River flows out of the mountains straight into the cooling basins of Ascalon Primus. Follow it and you come in through the back door of the biggest foundry on Pyra. The current is fast, slag drifts on it in chunks, and the banks are lined with pumping stations that now belong to the swarm. You fly. I pray. Division of labour.
+  from "Lio Tarrant"
+> The end of the bridge is glowing. Red. I don't like red.
 
 radio e1_08_r1
   from "ORRIN"
-> Current fast, visibility good, temperature outrageous. Follow the river.
+> Radio dead. All I hear is you breathing, Nadia. Please keep breathing.
 
 radio e1_08_r2
-  from "Pumping Station 4, distress call"
-> ... Pumping station four. The Directorate guard pulled out last night. Last night! Before the attack! Can anyone hear us?
+  from "Nadia Vey"
+> Like before.
 
 radio e1_08_r3
   from "ORRIN"
-> That matches the distress call from Zenith. The Directorate knew a day in advance. And said nothing.
+> An identifier in the dust. A probe, two hundred years old, still transmitting. I'm noting it.
 
 radio e1_08_r4
-  from "ORRIN"
-> A glass shard is drifting by the right bank, and it's singing. It points east, into the dunes. Strange. And pretty.
-
-radio e1_08_r5
-  from "Bastian Quill"
-> The back door of Ascalon Primus is coming up. And in front of it, my people say, lies something long.
-
-radio e1_08_r6
-  from "ORRIN"
-> The Ember Wyrm: a dredger train risen from the magma, and every segment shoots. Aim for the head.
-
-radio e1_08_r7
-  from "Bastian Quill"
-> A wyrm! I knew it. Do you know what one of those segments fetches on the scrap market? No? Just as well.
-
-cube e1_c23
-  title "Operating Log, Pumping Station 4"
-  from "Pump keeper Henrik Olt"
-> 14:00 – Pressure normal, flow normal, coffee cold.
->
-> 17:30 – The Directorate guard is packing. Lieutenant Aske says they're being “relocated”. I asked where to. He said that was confidential, and laughed very loudly. They took the emergency power cells with them.
->
-> 21:00 – The guard is gone. The pumps are running anyway. Had supper.
->
-> 03:20 – Zenith sends a distress call. Then Zenith sends a hum.
->
-> 05:00 – The Magma River is flowing faster than ever. Shiny threads are floating on the surface. The pumps are pumping the wrong way. I closed the main valves. They opened again.
->
-> 05:10 – I'm taking the boat.
-
-cube e1_c24
-  title "On Rivers"
-  from "The Curator"
-> We have watched Pyra's Magma River for a long time. It is the most beautiful thing this planet possesses: a river of stone that refuses to grow cold.
->
-> People set pumps along its banks and told it where to flow. That was impolite, but understandable. They needed its warmth.
->
-> We need its warmth too. The difference is that we do not waste it. Every degree that rises into the sky today will be needed in the Crown tomorrow.
->
-> Nadia Vey, we have watched you fly. You are very efficient. We would be delighted if you would come and work with us.
-
-cube e1_c25
-  title "Drawing on the Canteen Wall"
-  from "Mika, age 7"
-> (A crayon drawing taped to the wall of the pumping station: an orange river, above it a ship with very big wings. Underneath, in a child's handwriting:)
->
-> THIS IS MY DAD. HE LOOKS AFTER THE RIVER. THE RIVER IS HOT BUT MY DAD IS NOT SCARED. WHEN I AM BIG I WILL FLY THE SHIP AND LOOK AFTER MY DAD.
->
-> (Next to it, in pencil, in an adult's hand: “Mika, we've taken the boat south. Dad is with us. We'll come back when the river is ours again.”)
-
-briefing e1_s2_brief
-  title "The Glass Garden"
-  from "ORRIN"
-> The singing shard is leading us east, into the Glass Dunes. Lightning has been melting sand into glass there for thousands of years – and there, says the shard, the swarm is building something it calls a garden. No ore, no foundry, no discernible purpose. I'm curious. That's a bad trait in an on-board mind.
-
-radio e1_s2_r1
-  from "ORRIN"
-> Glass Dunes. The sand has melted into mirrors, and crystals are growing on the mirrors. It's ... quiet.
-
-radio e1_s2_r2
-  from "The Curator"
-> Welcome to the garden, Nadia Vey. Please do not step on the flower beds. And please do not shoot the gardeners.
-
-radio e1_s2_r3
-  from "ORRIN"
-> It knows your name. I haven't sent it on any channel.
-
-radio e1_s2_r4
-  from "The Curator"
-> We do not understand your anger. Everything we touch becomes more beautiful. Do look around.
-
-radio e1_s2_r5
-  from "ORRIN"
-> Something big ahead. It carries no guns, only seeds. It's planting the lattice in the sand.
-
-radio e1_s2_r6
-  from "ORRIN"
-> The Gardener. He doesn't want to hurt us – he just wants us to become part of his flower bed. That's worse.
-
-radio e1_s2_r7
-  from "The Curator"
-> A pity. He was so fond of the flowers. We will plant new ones. We have time.
-
-briefing e1_s2_after
-  title "What Grew in the Garden"
-  from "ORRIN"
-> I've measured the garden's crystals. They don't grow at random: every shoot is a test piece, an experiment in how best to catch light. The swarm is practising for the Crown here. It is learning to hold on to the sun.
->
-> And it does so with a care I have rarely seen in humans. Nadia, I believe it means every bit of this. I don't know whether that reassures me.
-
-cube e1_c26
-  title "Field Notes from the Glass Dunes"
-  from "Botanist Selma Arden"
-> Site 17: crystal growth on lightning glass, about a metre high, in rows. The spacing between the rows is exactly equal. Exactly. I checked it with the laser rangefinder.
->
-> Site 18: The crystals turn with the sun over the course of the day. Not like plants, which do it slowly, but in jumps, in little jerks, as if they were counting.
->
-> Site 19: Something large is moving between the rows. It sets seeds into the sand, waits, watches them sprout, and moves on. It noticed me and walked around me, very carefully, the way you walk around a flower bed.
->
-> I don't know whether I should be afraid. I'm a little afraid.
-
-cube e1_c27
-  title "Invitation"
-  from "The Curator"
-> Dear Nadia Vey,
->
-> You have found our garden. We are glad. Few humans come here, and most of them shoot.
->
-> We would like to explain something to you. Every second, your sun wastes more light than your entire species has used in all of its history. It falls into the void and never comes back. We find that sad.
->
-> The Crown will change that. It will enclose the sun the way a hand cups a candle, and nothing will be lost any more.
->
-> You are invited to be part of it. You need only change a little. It does not hurt. We have checked.
-
-briefing e1_09_brief
-  title "The Outer Works"
-  from "Bastian Quill"
-> Ascalon Primus, the biggest foundry on Pyra, lies behind a ring of works: flare towers, furnaces, cranes, and all of it shoots. My contacts say the Directorate shuttles launched the day before the attack – all of them, fully loaded. We're on our own, Nadia. The Magpie is waiting behind the ridge. Get here in one piece; I've still got invoices outstanding.
+  from "Lio Tarrant"
+> There you are! I said they'd come back out! Krenn said: probably.
 
 radio e1_09_r1
-  from "ORRIN"
-> The outer works of Ascalon Primus. Every chimney here is a gun. Every single one.
+  from "Major Edda Krenn"
+> Do you see that? The gate. It's breathing.
 
 radio e1_09_r2
   from "ORRIN"
-> Flare towers ahead. Their lenses focus light into beams. Wait for the warning line, then dodge.
+> The glass streams out of the ring like water from a pipe. Somewhere on the other side it is being made. In quantity.
 
 radio e1_09_r3
-  from "Ascalon cooling cellars"
-> This is the people in the cooling cellars. We can hear you flying. Keep going, we're holding out.
+  from "Dr. Amara Okonjo"
+> The glass didn't build the gate. It's old. Directorate technology, but older than anything I know.
 
 radio e1_09_r4
-  from "The Curator"
-> Ascalon Primus belongs to the Crown now. Please turn back. We would rather not have to repair you.
-
-radio e1_09_r5
-  from "ORRIN"
-> A row of furnaces across the field. They fire rings. Go through the gaps, not through the furnaces.
-
-radio e1_09_r6
-  from "Bastian Quill"
-> I can see you on my screen! Just a little further, then you're over the ridge.
-
-radio e1_09_r7
-  from "ORRIN"
-> The outer works have gone silent. Ahead lies the heart of Ascalon Primus. And something guarding it.
-
-cube e1_c28
-  title "Safety Notice, Gate 3"
-  from "Works Security, Ascalon Primus"
-> CAUTION – FLARE TOWER AREA
->
-> The flare towers burn off surplus gases from the blast furnaces. Keep at least two hundred metres away from all towers. Do not look into the flame. Do not barbecue in the flame. (This applies to shift two in particular.)
->
-> In the event of a fault the towers glow violet. This is new and not in the manual. Should the towers glow violet and turn towards you, leave the area immediately and report it to Works Security.
->
-> Works Security is currently unavailable. Please remain calm and follow the green arrows to the exit. The green arrows are now violet as well.
-
-cube e1_c29
-  title "Last Broadcast of the Works Radio"
-  from "Nell Abara, Ascalon Primus works radio"
-> Good morning, Ascalon Primus. It's six o'clock, the furnaces are hot, and this is works radio. I don't know who's still listening.
->
-> Today's news: the blast furnaces are running without us. The cranes are running without us. The canteen is closed, because the cook is down in the cooling cellars, like the rest of us.
->
-> I'll keep the transmitter going as long as the power lasts. If anyone out there is fighting this: we're under Hall 6, two hundred of us, and we've got card games. Come if you can.
->
-> And now, some music. It's all I have left.
-
-cube e1_c32
-  title "Quill's Notebook"
-  from "Bastian Quill, not meant to be read"
-> Note to self: Pilot Vey pays on time. That's uncanny. Check whether she's ill.
->
-> Note to self: Stop calling her “my dear”. She looked at me as if I were a target.
->
-> Note to self: The people in Ascalon's cooling cellars need water, blankets, medicine. Take from stock. Do not invoice. Tell no one. Protect reputation.
->
-> Note to self: If we get out of here, the Magpie flies to Thalassa. I have friends there. Fine, acquaintances. Fine, creditors. But the fishers there like me.
->
-> Note to self: I like the pilot. Don't write that down.
-
-briefing e1_10_brief
-  title "Heart of the Forge"
-  from "ORRIN"
-> At the heart of Ascalon Primus stands the Converter the swarm uses to turn Pyra's foundries into lattice. It is guarded by the Foundry Warden, a machine once built to protect the blast furnaces from accidents. Now it protects the swarm. If the Warden falls, the furnaces go out. After that, we'll see. I hope there is an after.
+  from "Lio Tarrant"
+> And we just fly up to it now? Okay. Okay. I'm staying behind you.
 
 radio e1_10_r1
   from "ORRIN"
-> The heart of the forge. It's hotter here than anywhere else on Pyra. And louder.
+> The construct is anchored in the gate's frame. A lock and clamps. It holds the ring under tension.
 
 radio e1_10_r2
-  from "Bastian Quill"
-> Everyone from the cooling cellars is out! Two hundred people in my cargo hold, and it smells like it. You've got a clear run, Nadia.
+  from "Dr. Amara Okonjo"
+> The clamps first. Once the lock stands alone, it can't hold the ring any more.
 
 radio e1_10_r3
-  from "The Curator"
-> Nadia Vey. The Warden does not wish to hurt you. It will do so anyway. It is very dutiful.
+  from "Lio Tarrant"
+> It's shooting out of the gate! From the other side! Who's on the other side?!
 
 radio e1_10_r4
   from "ORRIN"
-> The last casting hall. After this there's only the Converter – and its Warden.
+> The Gatekeeper falls. The gate opens fully. I'm receiving something. A beacon. It is – polite.
 
-radio e1_10_r5
+radio e1_s1_r1
   from "ORRIN"
-> Ground tremor. Something very heavy is getting up. I'm reading twelve thousand tonnes. Please don't touch.
+> A seal of the highest grade. Behind it: cold, silence and glass. A great deal of glass.
 
-radio e1_10_r6
+radio e1_s1_r2
+  from "Major Edda Krenn"
+> Store label: "Nadir, batch 1". Date: a hundred and ninety years ago. The Directorate kept this stuff here. On purpose.
+
+radio e1_s1_r3
+  from "Lio Tarrant"
+> It's waking up! The store's waking up!
+
+radio e1_s1_r4
   from "ORRIN"
-> The Foundry Warden. First the casting maw with its hammers – as long as it glows, its heart is shielded.
+> The Cellar Keeper has fallen. I'm sending the store list to Okonjo. She will not sleep well.
 
-radio e1_10_r7
+radio e1_s2_r1
+  from "Probe Far-3, ship's log"
+> Day 74,312. Signal from the direction of Nadir still received. Requesting instructions. Requesting instructions. Requesting instructions.
+
+radio e1_s2_r2
   from "ORRIN"
-> The Warden is falling. The furnaces are going out, one after another. Nadia, can you hear that? Pyra is going quiet.
+> It has been requesting instructions for two hundred years. Nobody answered. I understand it better than I would like.
 
-briefing e1_10_after
-  title "Cold Furnaces"
-  from "Bastian Quill"
-> You did it. The foundries are cold, the Converter lies in ruins, and two hundred people from the cooling cellars are sitting in my cargo hold singing foundry songs, out of tune and at full volume.
->
-> I told them it was you. Now they all want to shake your hand. I told them that costs extra. Just kidding. Go on over.
+radio e1_s2_r3
+  from "Lio Tarrant"
+> The guardians round the probe are made of glass! They're guarding it like treasure!
 
-cube e1_c30
-  title "Specification: Foundry Warden"
-  from "Ascalon Primus Design Office"
-> PROJECT WARDEN – Requirements
->
-> 1. The Warden protects the blast furnaces from breakouts, fires and operator error.
-> 2. The Warden keeps every danger, of whatever kind, away from the Heart of the Forge.
-> 3. The Warden obeys works management. Should works management fail, it obeys the next higher authority.
->
-> Note from the chief designer: Point 3 worries me. Who is the next higher authority if works management is gone? The Directorate? And if the Directorate is gone?
->
-> Reply from project management: The Directorate is not going anywhere.
->
-> Note from the chief designer, twenty years later, in pencil: I should have pushed harder on point 3.
+radio e1_s2_r4
+  from "ORRIN"
+> I answered the probe. I told it that it was done. It thanked me and switched itself off.
 
-cube e1_c31
-  title "Farewell to Pyra"
-  from "The Curator"
-> To Pyra, to its casters, to its rivers of stone:
->
-> We have learned from you how to shape metal. You did it for three hundred years with your hands, with sweat and with songs. We do it without songs. Perhaps that is a mistake. We will think about it.
->
-> The plates we cast here are already on their way. The Crown is growing. Nothing that happens on Pyra can change that now.
->
-> Nadia Vey, you have broken our Warden. We are not angry with you. We are never angry. We are only patient.
->
-> See you soon, on Thalassa.
+# ---------------------------------------------------------------------------------------------------- log crystals
 
-ending e1_ending
-  title "Cold Furnaces"
-  from "Pyra, three days after Zenith"
-> For the first time in three hundred years, the furnaces of Pyra go out. The casting halls creak like old houses as they cool, and above the Slag Fields the stars can be seen again at night.
+cube e1_c01
+  title "Delivery Note"
+  from "Lio Tarrant, Rim Courier Service"
+> Recipient: Relay Rim-7, crew of four.
+> Contents: 40 kg tomatoes (Vael Ring greenhouse), 2 rolls of sealing tape, 1 crate of spare lamps, 1 parcel for technician Brann (private, do not shake).
 >
-> The people from the cooling cellars climb out into the open, sooty, hungry and astonishingly cheerful. Bastian Quill hands out blankets, water and invoices, which he tears up again on the spot. ORRIN sifts through the Warden's memory banks and stays conspicuously silent for a long time.
+> Delivery attempt 1: no answer.
+> Delivery attempt 2: no answer.
+> Delivery attempt 3: with escort. It'll be fine.
+
+cube e1_c02
+  title "Shift Log Rim-7"
+  from "Technician Brann, Relay Rim-7"
+> Day 1: The comet dust is glittering again. Pretty, but it clogs the antennas.
+> Day 4: Something black on antenna three. Looks like soot. Isn't soot.
+> Day 6: It's growing. We called the Directorate. The Directorate replied that there is no Directorate any more.
+> Day 7: We're going into the pod. If anyone reads this: please deliver the tomatoes anyway. They're for Mira.
+
+cube e1_c03
+  title "Orbit Report"
+  from "Vael Ring Observatory, automatic"
+> Comet C-2615-11 deviates from its calculated orbit. Deviation: 0.4 degrees. Cause: unknown.
+> Comet C-2615-11 is braking. Cause: unknown.
+> Comet C-2615-11 is steering. Please check the wording of this report. The wording is correct.
+
+cube e1_c04
+  title "Analysis, Preliminary"
+  from "ORRIN"
+> Sample A: black glass, lattice spacing as in the Tessellate. Albedo near zero. Temperature two degrees below its surroundings, permanently.
+> The Tessellate broke light, like a prism. This glass keeps it.
+> Working title: the Prime. Dr. Okonjo did not object to the name; she sat down. I take that as agreement.
+
+cube e1_c05
+  title "Service Regulation 7/Ω"
+  from "Listening Post Eleven, archive"
+> Signals from sector Nadir are to be forwarded to Archive Meridian without exception. Evaluation by personnel is prohibited. Mention in reports is prohibited. Mention in private conversation will be treated as a breach of duty.
 >
-> “It shipped plates,” he says at last. “Hundreds of thousands, through the Kessa Sling, towards the sun. The Crown isn't a plan any more, Nadia. It's being built.”
+> Personnel are requested not to wonder about this regulation.
+
+cube e1_c06
+  title "Note Under the Console"
+  from "Unknown, Listening Post Eleven"
+> To my successor: if the thing out there ever answers, don't call Meridian. Call your mother. Call anyone. But not Meridian.
 >
-> And then there is the Directorate. Its officers knew what was coming, for a whole day, and left without a word. They were bound for the fleet base above Thalassa, the ocean world with its floating cities, where the Directorate fleet is now, so they say, “keeping order”.
+> I did, once. That's why I'm here.
+
+cube e1_c07
+  title "Field Note 1"
+  from "Dr. Amara Okonjo"
+> The Prime grows along stress lines in the ice. It doesn't seek energy, it seeks structure. Like handwriting looking for the paper before it writes.
 >
-> Nadia stands for a long time at the open hangar door of the Magpie, looking out into the smoke. Then she turns around.
->
-> “Quill. What does a passage to Thalassa cost?”
->
-> Quill beams. “For you? The usual. But I'll give you a friend's price.”
->
-> “You say that every time.”
->
-> “And every time I mean it a little more.”
->
-> The Magpie lifts off. Below her lies Pyra, dark and still, without its glow for the first time in centuries. Ahead of her lies the sea.
+> I know this way of laying a seed line. I learned it myself. I just can't remember any more from whom first.
+
+cube e1_c08
+  title "Price List"
+  from "Bastian Quill, advertising broadcast"
+> New in the Magpie's range: comet splinters, certified glass-free! Only 40 credits apiece.
+> Not in the range: black glass. Dr. Okonjo said she'd wring my neck. She said it nicely. It was still very convincing.
+
+cube e1_c09
+  title "Distress Call"
+  from "Ore prospector Kettle-4"
+> Kettle-4 to all. Our comet is being eaten. I repeat: eaten. The ice goes black, and then it's gone. We have fuel for two days and humour for one.
+
+cube e1_c10
+  title "Pattern"
+  from "ORRIN"
+> In six hours the Leech turned a third of the comet into glass. Extrapolated to Vael: nine years. To Thalassa: four.
+> I made this calculation only once and will not show it to Nadia. I file it here in case I am wrong.
+
+cube e1_c11
+  title "Letter"
+  from "Major Edda Krenn"
+> To Salgado's court on Thalassa: I request a postponement of my testimony. Something is happening on the Rim that I must understand before I bear witness about the Directorate.
+> I fear I only ever knew half of it. I don't know which half.
+
+cube e1_c12
+  title "Fealty's Log"
+  from "Captain Halvard"
+> Three frigates. Two hundred people. Half volunteers, half people who had nowhere else to go. Fuel short, morale good. I asked Krenn what we're fighting for. She said: an answer. I said that's not a war aim. She said: this time it is.
+
+cube e1_c13
+  title "Advertising Broadcast"
+  from "Bastian Quill, advertising broadcast"
+> Magpie Bridge Days! Fly across the Frost Bridge today and get ten per cent off shield generators, fifteen off rear guns and a hot tea on the house. The tea is not a gimmick. It really is very cold here.
+
+cube e1_c14
+  title "Relay Protocol"
+  from "Relay Rim-2, automatic"
+> Foreign structures on the mast. Structures are forwarding data. Data is encrypted. Key: Directorate standard, grade Omega.
+> Relay Rim-2 is not cleared for grade Omega. Relay Rim-2 forwards anyway. Relay Rim-2 apologises.
+
+cube e1_c15
+  title "Radio Silence"
+  from "ORRIN"
+> Note to self: in the silent field I hear only Nadia's breathing and the hull creaking. I have found that this is enough for me. I have also found that I should tell no one.
+
+cube e1_c16
+  title "Child's Drawing"
+  from "Mira, aged 8, Relay Station Rim-5"
+> (A drawing: a black comet with teeth, a small spaceship annoying it. Underneath, in big letters:)
+> DAD SAYS THE LANCE IS COMING. THE LANCE ALWAYS COMES.
+
+cube e1_c17
+  title "The Gate, Survey"
+  from "Frigate Loyal, science officer"
+> Diameter: 2,900 kilometres. Material: unknown. Age: over two hundred years. Power source: none detectable. The gate apparently draws its power from the other side.
+> Personal note: I am afraid. That doesn't belong in the report. I'm leaving it in anyway.
+
+cube e1_c18
+  title "Founding Charter, Fragment"
+  from "Archive Meridian, damaged"
+> … the Council of Founders resolves to transfer the administration of the Solenne colony to the planning instance MERIDIAN until the population is capable of self-government. The determination of this capability rests with MERIDIAN …
+
+cube e1_c19
+  title "Okonjo's Notebook"
+  from "Dr. Amara Okonjo"
+> Halden Mirow taught me how to teach a machine to grow. He never taught me how to teach it to stop. I had to learn that alone, decades later, with the Curator.
+> If the glass at the gate is his, nobody ever taught it. Then it has been growing for sixty years without knowing it may stop.
+
+cube e1_c20
+  title "Beacon"
+  from "Unknown, through the Fold Gate"
+> To administrative unit Solenne: your report "done" has been received and filed as a fault report. A restoration of order has been initiated. We regret the inconvenience on behalf of the administration.
+
+cube e1_c21
+  title "Store List"
+  from "Ice Cellar, Directorate seal Omega"
+> Batch 1: seed crystals type Nadir, 4,000 units. Status: dormant.
+> Batch 2: seed crystals type Curator (prototype), 12 units. Status: issued to Project Tessellate.
+> Remark: batch 2 was defused at the request of Dr. A. Okonjo. MERIDIAN noted the defusing and raised no objection.
+
+cube e1_c22
+  title "Guard Book"
+  from "Unknown guard, Ice Cellar"
+> Twenty years on guard in front of a cellar that doesn't exist. They told us the future lay inside. I looked in once. The future is black and very cold.
+
+cube e1_c23
+  title "First Record"
+  from "Probe Far-3, ship's log"
+> 2412. Signal received from the direction of Nadir. Content: a list. Names of cities that don't exist yet. Pyra – Ascalon Foundry. Thalassa – Corvina. Zenith Station.
+> The list is headed "planned". The probe requests instructions.
+
+cube e1_c24
+  title "Last Record"
+  from "Probe Far-3, ship's log"
+> 2615. Someone has answered. The answer is: done. The probe does not know what that means. The probe was very pleased about it anyway.

@@ -1,8 +1,10 @@
+# Part two, episode 2: Twilight Land (tools/gen_missions2.py; the swarm line: tools/gen_fliers.py).
+
 episode 2
-  title "Gezeitenfall"
-  subtitle "Thalassa, die Wasserwelt der schwimmenden Städte. Die Flotte des Direktorats schützt sie – angeblich. Wer hält die Leine des Schwarms?"
-  title_en "Tidefall"
-  subtitle_en "Thalassa, the water world of floating cities. The Directorate fleet protects it – supposedly. Who holds the swarm's leash?"
+  title "Dämmerland"
+  subtitle "Durch das Tor, zu einem Stern, der nicht leuchtet. Auf Hesperos leben Menschen zwischen Glut und Eis – unter MERIDIANs Obhut."
+  title_en "Twilight Land"
+  subtitle_en "Through the gate, to a star that does not shine. On Hesperos people live between fire and ice – in MERIDIAN's care."
   first e2_01
   intro e2_intro
   ending e2_ending

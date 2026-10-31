@@ -844,11 +844,23 @@ PALETTES = {
     "corona": dict(base="#6a3c1e", dark="#4a2a14", light="#8a5a30", accent="#ffd060", glow="#ffb040", warn="#ff8040", glass="#ffe0a0", shot="#ffd060"),
     "vael": dict(base="#5c6878", dark="#3c4858", light="#c8d0dc", accent="#8a96a8", glow="#9fe8ff", warn="#ff5040", glass="#c8f0ff", shot="#7ab8ff"),
     "deep": dict(base="#40607a", dark="#304a60", light="#5e4a30", accent="#ffb060", glow="#9fe8ff", warn="#ffb060", glass="#9fe8ff", shot="#ffb060"),
+    # Part two's worlds (docs/STORY.md).
+    "rim": dict(base="#4a5468", dark="#2a3242", light="#b8c4d8", accent="#ff8030", glow="#60e8ff", warn="#ff5040", glass="#a0d8ff", shot="#60e8ff"),
+    "colony": dict(base="#7a5e40", dark="#4a3626", light="#c8a878", accent="#ffc060", glow="#ffb060", warn="#ff6040", glass="#ffd8a0", shot="#ffb040"),
+    "colony_day": dict(base="#8a6a4a", dark="#5a4030", light="#d8b888", accent="#ff8040", glow="#ffd080", warn="#ff5040", glass="#ffe0b0", shot="#ffb040"),
+    "colony_night": dict(base="#5a6478", dark="#343c4c", light="#a8b4c8", accent="#ffc060", glow="#ffb060", warn="#ff6040", glass="#ffe0a0", shot="#ffb040"),
+    "dwarf": dict(base="#5a3a30", dark="#3a2420", light="#a87a60", accent="#ff8040", glow="#ff6a3a", warn="#ffd060", glass="#ffb090", shot="#ff5a30"),
+    "forge": dict(base="#4a3a34", dark="#2a1e1a", light="#7a6050", accent="#c09030", glow="#ff5a20", warn="#ff3a20", glass="#ff9a60", shot="#ff5a30"),
+    "blackglass": dict(base="#2a2430", dark="#16121a", light="#4a4052", accent="#ff4a30", glow="#ff5a30", warn="#40e0ff", glass="#ff8a70", shot="#ff5a30"),
+    "archive": dict(base="#c8c4bc", dark="#8a8680", light="#e8e4dc", accent="#ffd060", glow="#ffd060", warn="#c070ff", glass="#e0d0ff", shot="#ffd060"),
+    "garden": dict(base="#6a6a80", dark="#44445a", light="#b8b8d0", accent="#ffd060", glow="#c070ff", warn="#ffd060", glass="#d0c0ff", shot="#c070ff"),
+    "core": dict(base="#3a2a5a", dark="#22183a", light="#7a6aa0", accent="#ffd060", glow="#c090ff", warn="#ffd060", glass="#e0c0ff", shot="#c070ff"),
 }
 PREFIX = {"station": "st", "foundry": "fo", "desert": "de", "ocean": "oc", "ice": "ic", "city": "ci", "jungle": "ju", "hive": "hv",
-          "lattice": "la", "corona": "co", "vael": "v6", "deep": "vd"}
+          "lattice": "la", "corona": "co", "vael": "v6", "deep": "vd", "rim": "ri", "colony": "hc", "colony_day": "hd",
+          "colony_night": "hn", "dwarf": "dw", "forge": "fg", "blackglass": "bg", "archive": "ar", "garden": "ga", "core": "nc"}
 # What a launch pad sends up, by the mission's episode (World picks the one of its episode).
-LAUNCHED = "e1_shard|e2_lancefish|e3_mite|e4_hivemite|e5_shard|e6_splinter"
+LAUNCHED = "e1_needle|e2_lancer_b|e3_forgemite|e4_stylus"
 
 
 def recipes(p):
@@ -930,12 +942,36 @@ THIRD = {
     "corona": ("spinarms orbs obelisk lattice_tower radar domes3 antennas membrane conveyor silos3", "fuelcells dish pebble", "emitter flak launchpad"),
     "vael": ("weather gastanks turbine helipad radar habitat trawler floatcrane antennas shuttle", "drone fuelcells smallbuoy", "flak rockets launchpad"),
     "deep": ("shell stalks rootknot orbs tendrils pustules membrane spinarms obelisk", "fungus spore pebble", "sporegun emitter hatchery"),
+    # Part two: 20 buildings, 5-6 small things, 3 guns and pads each.
+    "rim": ("warehouse watchtower watertank turbine radar helipad conveyor silos3 habitat antennas domes3 lattice_tower shuttle "
+            "minehead oreheap greenhouse weather gastanks obelisk spinarms", "barrier fuelcells drone panel dish pallet", "flak rockets launchpad"),
+    "colony": ("warehouse greenhouse watchtower watertank turbine radar helipad conveyor silos3 habitat antennas domes3 obelisk "
+               "lattice_tower shuttle train stalls pumpjack oreheap minehead", "barrier panel drone pallet valve dish", "flak rockets launchpad"),
+    "colony_day": ("silos3 conveyor minehead oreheap pumpjack warehouse radar antennas lattice_tower watchtower domes3 habitat "
+                   "helipad train weather gastanks obelisk turbine shuttle watertank", "valve pallet barrier fuelcells drone", "flak rockets launchpad"),
+    "colony_night": ("warehouse greenhouse watchtower watertank turbine radar helipad conveyor silos3 habitat antennas domes3 "
+                     "obelisk lattice_tower shuttle train stalls minehead weather gastanks", "barrier fuelcells drone dish pallet", "flak rockets launchpad"),
+    "dwarf": ("weather gastanks turbine helipad radar habitat trawler floatcrane antennas shuttle spinarms orbs obelisk domes3 "
+              "lattice_tower silos3 conveyor watertank membrane stalks", "drone fuelcells smallbuoy dish pebble", "flak rockets launchpad"),
+    "forge": ("warehouse conveyor silos3 minehead oreheap watertank train lattice_tower radar antennas domes3 habitat shuttle "
+              "pumpjack obelisk spinarms orbs weather gastanks helipad", "barrier valve pallet fuelcells drone", "flak rockets launchpad"),
+    "blackglass": ("spinarms orbs obelisk lattice_tower membrane domes3 radar stalks antennas shell tendrils pustules rootknot "
+                   "silos3 conveyor watertank warehouse habitat minehead oreheap", "fuelcells dish pebble spore fungus", "emitter sporegun hatchery"),
+    "archive": ("obelisk lattice_tower domes3 habitat antennas radar orbs spinarms warehouse silos3 greenhouse watertank helipad "
+                "shuttle conveyor stalls weather membrane shell watchtower", "barrier fuelcells drone dish panel pallet", "flak emitter launchpad"),
+    "garden": ("greenhouse domes3 membrane stalks orbs tendrils pustules rootknot shell spinarms obelisk watertank weather "
+               "turbine habitat antennas radar watchtower lattice_tower helipad", "fungus spore pebble panel drone", "sporegun emitter hatchery"),
+    "core": ("spinarms orbs obelisk lattice_tower membrane domes3 radar stalks antennas shell rootknot tendrils silos3 conveyor "
+             "habitat watertank weather gastanks helipad shuttle", "fuelcells dish pebble spore drone", "emitter flak launchpad"),
 }
+for world in THIRD:
+    WORLDS.setdefault(world, [])
+    SMALL.setdefault(world, [])
 ARMED = {world: [] for world in WORLDS}
 for world, (big, small, armed) in THIRD.items():
     p = PALETTES[world]
     rec = recipes(p)
-    water = world in ("ocean", "vael")
+    water = world in ("ocean", "vael", "dwarf")
     for key in big.split():
         title, title_en, parts, hp, score, ruin = rec[key]
         WORLDS[world].append(("%s_%s" % (PREFIX[world], key), title, title_en, parts, hp, score, "ruin_wreck" if water else ruin))
@@ -1010,9 +1046,11 @@ THEMES = {
     "river": (120, "jungle"), "hive": (110, "hive"), "cave": (130, "desert"), "lattice": (100, "lattice"),
     "corona": (115, "corona"), "e5_corona": (115, "corona"), "e6_bands": (125, "vael"), "e6_storm": (135, "vael"),
     "e6_deep": (110, "deep"),
+    "rim_ice": (100, "rim"), "relay": (95, "rim"), "hesper_day": (105, "colony_day"), "hesper_dusk": (90, "colony"),
+    "hesper_night": (105, "colony_night"), "dwarf_bands": (120, "dwarf"), "forge_city": (90, "forge"),
+    "blackglass": (100, "blackglass"), "archive": (95, "archive"), "garden": (105, "garden"), "nadir_core": (115, "core"),
 }
-for path in (os.path.join(ROOT, "data", "themes.txt"), os.path.join(ROOT, "data", "levels", "e5", "e5_themes.txt"),
-             os.path.join(ROOT, "data", "levels", "e6", "e6_themes.txt")):
+for path in (os.path.join(ROOT, "data", "themes.txt"), os.path.join(ROOT, "data", "themes_nadir.txt")):
     s = open(path, encoding="utf-8", newline="").read()
     s = re.sub(r"\n  structures [^\n]*", "", s)
     for theme, (every, world) in THEMES.items():

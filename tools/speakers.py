@@ -34,6 +34,11 @@ CAST = [
     ("Krenn", "krenn", "krenn"),
     ("Halvard", "halvard", "halvard"),
     ("Mika, 7", "radio", "child"),
+    # Part two.
+    ("Tarrant", "tarrant", "tarrant"),
+    ("Karr", "karr", "karr"),
+    ("Varga", "varga", "varga"),
+    ("MERIDIAN", "meridian", "meridian"),
 ]
 MACHINE = ("Durchsage", "Ansage", "Automatik", "Automatisch", "Satellit", "Sonde", "Drohne", "Bordlogbuch", "Stellwerk",
            "Kühlkeller", "Hafenmeisterei", "Hafenamt", "Verkehrsamt", "Industrieaufsicht", "Versand", "Rundfunk",
