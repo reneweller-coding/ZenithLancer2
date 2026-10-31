@@ -64,15 +64,15 @@ takes them itself in a hidden window of the settings' size (1600 x 900 when none
 
 | File | What | How |
 |---|---|---|
-| `hero.png` | a mission over the foundries of Pyra | `ZenithLancer2 --level e1_05 --at 40 --shot docs/shots/hero.png` |
+| `hero.png` | a mission at the rim of the system | `ZenithLancer2 --level e1_01 --at 40 --shot docs/shots/hero.png` |
 | `workshop.png` | Quill's workshop | `ZenithLancer2 --screen shop --shot docs/shots/workshop.png` |
 | `plan.png` | the mission plan with a fork | `ZenithLancer2 --screen plan --shot docs/shots/plan.png` |
-| `boss.png` | a boss fight (the Foundry Warden) | `ZenithLancer2 --level e1_10 --at 160 --shot docs/shots/boss.png` |
-| `thalassa.png` | the storm belts of Thalassa | `ZenithLancer2 --level e2_03 --at 55 --shot docs/shots/thalassa.png` |
-| `shatter.png` | the asteroid belt of the Shatter | `ZenithLancer2 --level e3_01 --at 40 --shot docs/shots/shatter.png` |
-| `sylvara.png` | the jungle moon Sylvara | `ZenithLancer2 --level e4_01 --at 55 --shot docs/shots/sylvara.png` |
-| `corona.png` | the corona of Solenne | `ZenithLancer2 --level e5_03 --at 40 --shot docs/shots/corona.png` |
-| `coop.png` | the campaign for two | `ZenithLancer2 --level e2_03 --arcade --pilots 2 --at 30 --shot docs/shots/coop.png` |
+| `boss.png` | a boss fight (the Gatekeeper) | `ZenithLancer2 --level e1_10 --at 160 --shot docs/shots/boss.png` |
+| `thalassa.png` | the twilight cities of Hesperos | `ZenithLancer2 --level e2_03 --at 45 --shot docs/shots/thalassa.png` |
+| `shatter.png` | the comet fields of the Rim | `ZenithLancer2 --level e1_02 --at 40 --shot docs/shots/shatter.png` |
+| `sylvara.png` | the forge cities of the Underforge | `ZenithLancer2 --level e3_02 --at 45 --shot docs/shots/sylvara.png` |
+| `corona.png` | the archive moon Kalliope | `ZenithLancer2 --level e4_01 --at 45 --shot docs/shots/corona.png` |
+| `coop.png` | the campaign for two | `ZenithLancer2 --level e2_06 --arcade --pilots 2 --at 30 --shot docs/shots/coop.png` |
 | `radio.png` | a radio call with its speaker's portrait | `ZenithLancer2 --level e1_01 --at 2 --shot docs/shots/radio.png` |
 | `logbook.png` | the log book and its crystals | `ZenithLancer2 --screen logbook --shot docs/shots/logbook.png` |
 

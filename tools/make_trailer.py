@@ -27,23 +27,23 @@ FPS = 60
 # What the trailer shows, in order: ("card", title, subtitle, seconds) / ("clip", name, game arguments, seconds) /
 # ("still", name, game arguments, seconds).
 SHOTS = [
-    ("card", "ZENITH LANCER II", "A vertical shooter with a workshop", 3.0),
-    ("clip", "pyra", ["--level", "e1_01", "--from", "18"], 5.0),
-    ("clip", "thalassa", ["--level", "e2_05", "--from", "40"], 4.0),
-    ("card", "Six episodes across the Solenne system", "", 2.2),
-    ("clip", "quarry", ["--level", "e3_10", "--boss"], 5.0),
-    ("clip", "sylvara", ["--level", "e4_04", "--from", "30"], 4.0),
-    ("clip", "crown", ["--level", "e5_09", "--from", "60"], 4.0),
+    ("card", "ZENITH LANCER II", "Nadir", 3.0),
+    ("clip", "rim", ["--level", "e1_01", "--from", "18"], 5.0),
+    ("clip", "gatekeeper", ["--level", "e1_10", "--boss"], 5.0),
+    ("card", "Through the gate, to the mind that built the swarm", "", 2.4),
+    ("clip", "hesperos", ["--level", "e2_03", "--from", "40"], 4.0),
+    ("clip", "terminator", ["--level", "e2_10", "--boss"], 5.0),
+    ("clip", "forge", ["--level", "e3_02", "--from", "40"], 4.0),
     ("card", "Build your ship between the missions", "", 2.2),
     ("still", "workshop", ["--screen", "shop"], 3.0),
-    ("clip", "curator", ["--level", "e5_10", "--boss"], 6.0),
+    ("clip", "verdict", ["--level", "e3_10", "--boss"], 5.0),
     ("card", "Arcade for one or two", "", 2.0),
-    ("clip", "coop", ["--level", "e2_03", "--arcade", "--pilots", "2", "--from", "30"], 5.0),
-    ("clip", "vael", ["--level", "e6_04", "--from", "30"], 4.0),
-    ("clip", "echo", ["--level", "e6_10", "--boss"], 6.0),
-    ("card", "ZENITH LANCER II", "Free and open source  ·  Windows  ·  Linux  ·  Steam Deck", 4.0),
+    ("clip", "coop", ["--level", "e2_06", "--arcade", "--pilots", "2", "--from", "30"], 5.0),
+    ("clip", "kalliope", ["--level", "e4_01", "--from", "30"], 4.0),
+    ("clip", "meridian", ["--level", "e4_10", "--boss"], 6.0),
+    ("card", "ZENITH LANCER II: NADIR", "Free and open source  ·  Windows  ·  Linux  ·  Steam Deck", 4.0),
 ]
-GIFS = [("motion_curator", "curator", 3.5), ("motion_vael", "vael", 3.5), ("motion_coop", "coop", 3.5)]
+GIFS = [("motion_curator", "gatekeeper", 3.5), ("motion_vael", "hesperos", 3.5), ("motion_coop", "coop", 3.5)]
 
 
 def run(cmd, cwd=None):
