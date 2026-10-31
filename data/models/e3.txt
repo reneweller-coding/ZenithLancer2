@@ -150,6 +150,15 @@ model e3_forgetitan
   part light r=4.62 y=31.68 color=#ffffff
   part engine r=7.92 len=15.84 x=23.76 z=66 glow=#ff6020 color=#3a2a24
   part ring r=42.24 thick=1.584 y=29.04 seg=24 color=#ff6020 emit=0.7 group=spin spin=32
+  part disc r=18.48 h=2.64 y=25.08 z=-33 seg=14 color=#08080a
+  part spike r=3.96 len=39.6 x=0 z=-62.04 y=10.56 pitch=10 rot=0 color=#5a3a2c mirror=0
+  part spike r=3.96 len=39.6 x=20.5344 z=-53.5344 y=10.56 pitch=10 rot=45 color=#5a3a2c mirror=0
+  part spike r=3.96 len=39.6 x=29.04 z=-33 y=10.56 pitch=10 rot=90 color=#5a3a2c mirror=0
+  part spike r=3.96 len=39.6 x=20.5344 z=-12.4656 y=10.56 pitch=10 rot=135 color=#5a3a2c mirror=0
+  part spike r=3.96 len=39.6 x=3.55637e-15 z=-3.96 y=10.56 pitch=10 rot=180 color=#5a3a2c mirror=0
+  part spike r=3.96 len=39.6 x=-20.5344 z=-12.4656 y=10.56 pitch=10 rot=225 color=#5a3a2c mirror=0
+  part spike r=3.96 len=39.6 x=-29.04 z=-33 y=10.56 pitch=10 rot=270 color=#5a3a2c mirror=0
+  part spike r=3.96 len=39.6 x=-20.5344 z=-53.5344 y=10.56 pitch=10 rot=315 color=#5a3a2c mirror=0
 
 # Sturmhund (Storm Hound): fleet, boss_reaper.
 model e3_stormhound
@@ -161,6 +170,7 @@ model e3_stormhound
   part light r=4.62 y=31.68 color=#ffffff
   part engine r=7.92 len=15.84 x=23.76 z=66 glow=#ff3a40 color=#262a30
   part ring r=42.24 thick=1.584 y=29.04 seg=24 color=#ff3a40 emit=0.7 group=spin spin=42
+  part wing span=79.2 root=59.4 tip=6.6 sweep=72.6 z=13.2 thick=3.3 color=#3c424c stripe=#ff3a40
 
 # Das Schmiedeherz (The Forge Heart): prime_red, boss_heart.
 model e3_forgeheart
@@ -177,6 +187,13 @@ model e3_forgeheart
   part crystal r=6.33543 len=28.7974 x=-4.12816 y=19.8 z=9.47592 pitch=55 rot=111.558 color=#ff4a30 emit=0.85
   part crystal r=5.82527 len=26.4785 x=-35.83 y=19.8 z=-35.8223 pitch=55 rot=26.9092 color=#ff4a30 emit=0.85
   part crystal r=7.02088 len=31.9131 x=32.0827 y=19.8 z=-4.12047 pitch=55 rot=175.125 color=#ff4a30 emit=0.85
+  part disc r=8.8 h=19.8 x=0 z=-38.5 y=5.5 seg=10 color=#33222a
+  part disc r=8.8 h=19.8 x=33.342 z=-19.25 y=5.5 seg=10 color=#33222a
+  part disc r=8.8 h=19.8 x=33.342 z=19.25 y=5.5 seg=10 color=#33222a
+  part disc r=8.8 h=19.8 x=4.71489e-15 z=38.5 y=5.5 seg=10 color=#33222a
+  part disc r=8.8 h=19.8 x=-33.342 z=19.25 y=5.5 seg=10 color=#33222a
+  part disc r=8.8 h=19.8 x=-33.342 z=-19.25 y=5.5 seg=10 color=#33222a
+  part sphere r=22 y=16.5 color=#ff4a30 emit=0.9
 
 # Herzklappe (Heart Valve): prime_red, part_clamp.
 model e3_forgeheart_valve
@@ -206,6 +223,12 @@ model e3_ringanchor
   part crystal r=6.60736 len=30.0335 x=6.46532 y=28.512 z=-20.4929 pitch=55 rot=187.357 color=#ff4a30 emit=0.85
   part crystal r=9.80584 len=44.572 x=-39.1853 y=28.512 z=25.1577 pitch=55 rot=335.573 color=#ff4a30 emit=0.85
   part crystal r=7.34576 len=33.3898 x=-13.1135 y=28.512 z=-0.91412 pitch=55 rot=123.789 color=#ff4a30 emit=0.85
+  part ring r=98.208 thick=7.92 y=7.92 seg=32 color=#33222a
+  part ring r=87.12 thick=1.9008 y=12.672 seg=32 color=#ff4a30 emit=0.8 group=spin spin=15
+  part box w=19.008 h=15.84 d=19.008 x=69.4435 z=-69.4435 y=7.92 color=#181214
+  part box w=19.008 h=15.84 d=19.008 x=69.4435 z=69.4435 y=7.92 color=#181214
+  part box w=19.008 h=15.84 d=19.008 x=-69.4435 z=69.4435 y=7.92 color=#181214
+  part box w=19.008 h=15.84 d=19.008 x=-69.4435 z=-69.4435 y=7.92 color=#181214
 
 # Ankergeschütz (Anchor Gun): prime_red, part_gun.
 model e3_ringanchor_gun
@@ -227,6 +250,14 @@ model e3_verdict
   part light r=3.08 x=38.5 y=18.48 z=-46.2 color=#ff3a40 mirror=1
   part light r=3.08 x=38.5 y=18.48 z=0 color=#ff3a40 mirror=1
   part light r=3.08 x=38.5 y=18.48 z=46.2 color=#ff3a40 mirror=1
+  part box w=77 h=10.78 d=107.8 y=18.48 z=15.4 color=#262a30
+  part box w=61.6 h=10.78 d=84.7 y=29.26 z=15.4 color=#3c424c
+  part box w=46.2 h=10.78 d=61.6 y=40.04 z=15.4 color=#262a30
+  part box w=21.56 h=18.48 d=18.48 y=50.82 z=43.12 color=#3c424c
+  part light r=3.08 y=70.84 z=43.12 color=#ffffff
+  part gun r=3.08 len=33.88 x=33.88 y=21.56 z=-38.5 color=#3c424c
+  part gun r=3.08 len=33.88 x=33.88 y=21.56 z=-7.7 color=#3c424c
+  part gun r=3.08 len=33.88 x=33.88 y=21.56 z=23.1 color=#3c424c
 
 # Urteilsbatterie (Verdict Battery): fleet, part_gun.
 model e3_verdict_battery

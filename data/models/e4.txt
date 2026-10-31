@@ -184,6 +184,15 @@ model e4_archivist
   part light r=3.465 y=23.76 color=#ffffff
   part engine r=5.94 len=11.88 x=17.82 z=49.5 glow=#ffd060 color=#d8d4cc
   part ring r=31.68 thick=1.188 y=21.78 seg=24 color=#ffd060 emit=0.7 group=spin spin=38
+  part disc r=6.93 h=31.68 x=-35.64 z=-31.68 seg=8 color=#9a948a
+  part disc r=6.93 h=31.68 x=-35.64 z=31.68 seg=8 color=#9a948a
+  part disc r=6.93 h=31.68 x=35.64 z=-31.68 seg=8 color=#9a948a
+  part disc r=6.93 h=31.68 x=35.64 z=31.68 seg=8 color=#9a948a
+  part light r=2.97 x=-35.64 y=33.66 z=-31.68 color=#ffd060
+  part light r=2.97 x=-35.64 y=33.66 z=31.68 color=#ffd060
+  part light r=2.97 x=35.64 y=33.66 z=-31.68 color=#ffd060
+  part light r=2.97 x=35.64 y=33.66 z=31.68 color=#ffd060
+  part disc r=15.84 h=1.98 y=29.7 z=21.78 pitch=40 seg=16 color=#9a948a group=spin spin=25
 
 # Federhalter (Pen Holder): archive, part_gun.
 model e4_archivist_pen
@@ -211,6 +220,14 @@ model e4_lastword
   part light r=2.2 x=27.5 y=13.2 z=-33 color=#ff3a40 mirror=1
   part light r=2.2 x=27.5 y=13.2 z=0 color=#ff3a40 mirror=1
   part light r=2.2 x=27.5 y=13.2 z=33 color=#ff3a40 mirror=1
+  part box w=55 h=7.7 d=77 y=13.2 z=11 color=#262a30
+  part box w=44 h=7.7 d=60.5 y=20.9 z=11 color=#3c424c
+  part box w=33 h=7.7 d=44 y=28.6 z=11 color=#262a30
+  part box w=15.4 h=13.2 d=13.2 y=36.3 z=30.8 color=#3c424c
+  part light r=2.2 y=50.6 z=30.8 color=#ffffff
+  part gun r=2.2 len=24.2 x=24.2 y=15.4 z=-27.5 color=#3c424c
+  part gun r=2.2 len=24.2 x=24.2 y=15.4 z=-5.5 color=#3c424c
+  part gun r=2.2 len=24.2 x=24.2 y=15.4 z=16.5 color=#3c424c
 
 # Schwenkbatterie (Swing Battery): fleet, part_clamp.
 model e4_lastword_arm
@@ -239,6 +256,13 @@ model e4_foundersguard
   part crystal r=4.98756 len=22.6707 x=-13.0901 y=15.84 z=12.653 pitch=55 rot=38.3851 color=#ffd060 emit=0.85
   part crystal r=3.89293 len=17.6951 x=12.2714 y=15.84 z=-12.7084 pitch=55 rot=123.034 color=#ffd060 emit=0.85
   part crystal r=5.25964 len=23.9075 x=15.8786 y=15.84 z=-16.3157 pitch=55 rot=334.818 color=#ffd060 emit=0.85
+  part disc r=7.04 h=15.84 x=0 z=-30.8 y=4.4 seg=10 color=#9a948a
+  part disc r=7.04 h=15.84 x=26.6736 z=-15.4 y=4.4 seg=10 color=#9a948a
+  part disc r=7.04 h=15.84 x=26.6736 z=15.4 y=4.4 seg=10 color=#9a948a
+  part disc r=7.04 h=15.84 x=3.77191e-15 z=30.8 y=4.4 seg=10 color=#9a948a
+  part disc r=7.04 h=15.84 x=-26.6736 z=15.4 y=4.4 seg=10 color=#9a948a
+  part disc r=7.04 h=15.84 x=-26.6736 z=-15.4 y=4.4 seg=10 color=#9a948a
+  part sphere r=17.6 y=13.2 color=#ffd060 emit=0.9
 
 # Wachknoten (Guard Node): archive, part_core.
 model e4_foundersguard_node
@@ -264,6 +288,20 @@ model e4_meridian
   part box w=18.48 h=66 d=18.48 y=19.8 taper=0.7 color=#d8d4cc
   part box w=2.64 h=55.44 d=19.14 y=23.76 color=#ffd060 emit=1
   part ring r=63.36 thick=1.32 y=39.6 seg=32 color=#ffd060 emit=0.8 group=spin spin=-20
+  part box w=47.52 h=10.56 d=47.52 y=13.2 color=#d8d4cc
+  part box w=36.96 h=10.56 d=36.96 y=23.76 color=#d8d4cc
+  part box w=26.4 h=10.56 d=26.4 y=34.32 color=#d8d4cc
+  part box w=15.84 h=10.56 d=15.84 y=44.88 color=#d8d4cc
+  part ring r=79.2 thick=1.584 y=33 seg=40 color=#c070ff emit=0.8 group=spin spin=35
+  part ring r=92.4 thick=1.056 y=26.4 seg=40 color=#ffd060 emit=0.7
+  part light r=3.96 x=0 z=-79.2 y=33 color=#ffd060 group=spin
+  part light r=3.96 x=56.0029 z=-56.0029 y=33 color=#ffd060 group=spin
+  part light r=3.96 x=79.2 z=-4.8496e-15 y=33 color=#ffd060 group=spin
+  part light r=3.96 x=56.0029 z=56.0029 y=33 color=#ffd060 group=spin
+  part light r=3.96 x=9.6992e-15 z=79.2 y=33 color=#ffd060 group=spin
+  part light r=3.96 x=-56.0029 z=56.0029 y=33 color=#ffd060 group=spin
+  part light r=3.96 x=-79.2 z=1.45488e-14 y=33 color=#ffd060 group=spin
+  part light r=3.96 x=-56.0029 z=-56.0029 y=33 color=#ffd060 group=spin
 
 # Ring der Ordnung (Ring of Order): prime_violet, part_clamp.
 model e4_meridian_ring

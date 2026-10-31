@@ -2048,10 +2048,19 @@ void App::screenShot()
         if ( f.open( m_assets + "/film/" + m_opt.m_screen.substr( 5 ), 0.0f ) )
             for ( float t = 0; t <= m_opt.m_at; t += 1.0f / 25.0f )
                 if ( !f.update( 1.0f / 25.0f ) ) break;
+        // Into a picture of its own (a hidden window's screen cannot be read back reliably).
+        RenderTexture2D rt = LoadRenderTexture( GetScreenWidth(), GetScreenHeight() );
         BeginDrawing();
+        BeginTextureMode( rt );
         f.draw( GetScreenWidth(), GetScreenHeight() );
+        EndTextureMode();
         EndDrawing();
-        saveScreen( m_opt.m_shot );
+        Image img = LoadImageFromTexture( rt.texture );
+        ImageFlipVertical( &img );
+        ImageFormat( &img, PIXELFORMAT_UNCOMPRESSED_R8G8B8 );
+        ExportImage( img, m_opt.m_shot.c_str() );
+        UnloadImage( img );
+        UnloadRenderTexture( rt );
         return;
     }
     // The state a screen needs: a fresh campaign in episode 1, a mission flown a little.

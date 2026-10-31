@@ -140,6 +140,8 @@ model e2_inquisitor
   part light r=3.85 y=26.4 color=#ffffff
   part engine r=6.6 len=13.2 x=19.8 z=55 glow=#ff3a40 color=#262a30
   part ring r=35.2 thick=1.32 y=24.2 seg=24 color=#ff3a40 emit=0.7 group=spin spin=36
+  part wing span=49.5 root=55 tip=16.5 sweep=27.5 z=5.5 thick=3.3 color=#3c424c stripe=#ff3a40
+  part gun r=5.5 len=60.5 x=33 y=8.8 z=-27.5 color=#3c424c
 
 # Richtgeschütz (Judgement Gun): fleet, part_gun.
 model e2_inquisitor_gun
@@ -161,6 +163,13 @@ model e2_edict
   part light r=3.08 x=38.5 y=18.48 z=-46.2 color=#ff3a40 mirror=1
   part light r=3.08 x=38.5 y=18.48 z=0 color=#ff3a40 mirror=1
   part light r=3.08 x=38.5 y=18.48 z=46.2 color=#ff3a40 mirror=1
+  part box w=77 h=10.78 d=107.8 y=18.48 z=15.4 color=#262a30
+  part box w=61.6 h=10.78 d=84.7 y=29.26 z=15.4 color=#3c424c
+  part box w=21.56 h=18.48 d=18.48 y=40.04 z=43.12 color=#3c424c
+  part light r=3.08 y=60.06 z=43.12 color=#ffffff
+  part gun r=3.08 len=33.88 x=33.88 y=21.56 z=-38.5 color=#3c424c
+  part gun r=3.08 len=33.88 x=33.88 y=21.56 z=-7.7 color=#3c424c
+  part gun r=3.08 len=33.88 x=33.88 y=21.56 z=23.1 color=#3c424c
 
 # Erlassbatterie (Edict Battery): fleet, part_gun.
 model e2_edict_turret
@@ -183,6 +192,19 @@ model e2_terminator
   part light r=2.552 x=31.9 y=15.312 z=0 color=#ffc060 mirror=1
   part light r=2.552 x=31.9 y=15.312 z=38.28 color=#ffc060 mirror=1
   part box w=12.76 h=15.312 d=127.6 x=48.488 color=#1a1c20 mirror=1
+  part box w=114.84 h=12.76 d=15.312 y=6.38 z=-70.18 color=#5a4630
+  part spike r=3.19 len=15.312 x=-51.04 z=-76.56 y=6.38 color=#5a4630
+  part spike r=3.19 len=15.312 x=-38.28 z=-76.56 y=6.38 color=#5a4630
+  part spike r=3.19 len=15.312 x=-25.52 z=-76.56 y=6.38 color=#5a4630
+  part spike r=3.19 len=15.312 x=-12.76 z=-76.56 y=6.38 color=#5a4630
+  part spike r=3.19 len=15.312 x=0 z=-76.56 y=6.38 color=#5a4630
+  part spike r=3.19 len=15.312 x=12.76 z=-76.56 y=6.38 color=#5a4630
+  part spike r=3.19 len=15.312 x=25.52 z=-76.56 y=6.38 color=#5a4630
+  part spike r=3.19 len=15.312 x=38.28 z=-76.56 y=6.38 color=#5a4630
+  part spike r=3.19 len=15.312 x=51.04 z=-76.56 y=6.38 color=#5a4630
+  part sphere r=10.208 x=-31.9 y=25.52 z=31.9 color=#ffc060 emit=0.6
+  part sphere r=10.208 x=0 y=25.52 z=31.9 color=#ffc060 emit=0.6
+  part sphere r=10.208 x=31.9 y=25.52 z=31.9 color=#ffc060 emit=0.6
 
 # Mähwerk (Harvester Deck): colony, part_clamp.
 model e2_terminator_deck
@@ -206,6 +228,7 @@ model e2_sunbreaker
   part light r=4.62 y=31.68 color=#ffffff
   part engine r=7.92 len=15.84 x=23.76 z=66 glow=#ff3a40 color=#262a30
   part ring r=42.24 thick=1.584 y=29.04 seg=24 color=#ff3a40 emit=0.7 group=spin spin=53
+  part wing span=79.2 root=59.4 tip=6.6 sweep=72.6 z=13.2 thick=3.3 color=#3c424c stripe=#ff3a40
 
 # Bunkerwächter (Bunker Guard): colony, boss_station.
 model e2_bunkerguard
@@ -217,6 +240,15 @@ model e2_bunkerguard
   part light r=3.08 y=21.12 color=#ffffff
   part engine r=5.28 len=10.56 x=15.84 z=44 glow=#ffc060 color=#8a6a40
   part ring r=28.16 thick=1.056 y=19.36 seg=24 color=#ffc060 emit=0.7 group=spin spin=32
+  part disc r=6.16 h=28.16 x=-31.68 z=-28.16 seg=8 color=#5a4630
+  part disc r=6.16 h=28.16 x=-31.68 z=28.16 seg=8 color=#5a4630
+  part disc r=6.16 h=28.16 x=31.68 z=-28.16 seg=8 color=#5a4630
+  part disc r=6.16 h=28.16 x=31.68 z=28.16 seg=8 color=#5a4630
+  part light r=2.64 x=-31.68 y=29.92 z=-28.16 color=#ffc060
+  part light r=2.64 x=-31.68 y=29.92 z=28.16 color=#ffc060
+  part light r=2.64 x=31.68 y=29.92 z=-28.16 color=#ffc060
+  part light r=2.64 x=31.68 y=29.92 z=28.16 color=#ffc060
+  part disc r=14.08 h=1.76 y=26.4 z=19.36 pitch=40 seg=16 color=#5a4630 group=spin spin=25
 
 # Wächterlinse (Guard Lens): colony, part_core.
 model e2_bunker_lens
@@ -239,3 +271,10 @@ model e2_linekeeper
   part crystal r=5.25502 len=23.8864 x=-15.5643 y=17.82 z=-3.32061 pitch=55 rot=280.819 color=#ffb040 emit=0.85
   part crystal r=4.79587 len=21.7994 x=25.2041 y=17.82 z=25.211 pitch=55 rot=196.171 color=#ffb040 emit=0.85
   part crystal r=5.87192 len=26.6905 x=17.0255 y=17.82 z=-15.5574 pitch=55 rot=344.387 color=#ffb040 emit=0.85
+  part spike r=2.97 len=34.65 x=0 z=-21.78 y=7.92 pitch=10 rot=0 color=#ffb040 mirror=0
+  part spike r=2.97 len=34.65 x=18.862 z=-10.89 y=7.92 pitch=10 rot=60 color=#ffb040 mirror=0
+  part spike r=2.97 len=34.65 x=18.862 z=10.89 y=7.92 pitch=10 rot=120 color=#ffb040 mirror=0
+  part spike r=2.97 len=34.65 x=2.66728e-15 z=21.78 y=7.92 pitch=10 rot=180 color=#ffb040 mirror=0
+  part spike r=2.97 len=34.65 x=-18.862 z=10.89 y=7.92 pitch=10 rot=240 color=#ffb040 mirror=0
+  part spike r=2.97 len=34.65 x=-18.862 z=-10.89 y=7.92 pitch=10 rot=300 color=#ffb040 mirror=0
+  part dome r=34.65 y=7.92 glass=1 color=#ffb040 emit=0.3

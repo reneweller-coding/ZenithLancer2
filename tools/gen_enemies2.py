@@ -183,6 +183,12 @@ def H(r, n=0):
     return (h % 10007) / 10007.0
 
 
+def around_spikes(L, n, length, color, z0):
+    """n spikes in a ring around (0, z0), pointing outward (a maw's teeth, a leech's tendrils)."""
+    return [("spike r=%g len=%g x=%g z=%g y=%g pitch=10 rot=%g color=%s mirror=0" % (L * 0.03, length, L * 0.22 * math.sin(a),
+             z0 - L * 0.22 * math.cos(a), L * 0.08, math.degrees(a), color)) for a in [i * 2 * math.pi / n for i in range(n)]]
+
+
 def build(name, shape, fac, radius):
     body, plate, glow, _ = FACTION[fac]
     prime = fac.startswith("prime")
@@ -316,6 +322,50 @@ def build(name, shape, fac, radius):
             p += ["light r=%g x=%g y=%g z=%g color=%s mirror=1" % (L * 0.02, L * 0.25, L * 0.12, z, glow) for z in (-L * 0.3, 0, L * 0.3)]
         if shape == "boss_crawler":
             p += ["box w=%g h=%g d=%g x=%g color=#1a1c20 mirror=1" % (L * 0.1, L * 0.12, L * 1.0, L * 0.38)]
+        # Each kind of boss its own outline, so no two look alike.
+        if shape == "boss_station":
+            p += [("disc r=%g h=%g x=%g z=%g seg=8 color=%s" % (L * 0.07, L * 0.32, x, z, plate)) for x in (-L * 0.36, L * 0.36) for z in (-L * 0.32, L * 0.32)]
+            p += [("light r=%g x=%g y=%g z=%g color=%s" % (L * 0.03, x, L * 0.34, z, glow)) for x in (-L * 0.36, L * 0.36) for z in (-L * 0.32, L * 0.32)]
+            p += ["disc r=%g h=%g y=%g z=%g pitch=40 seg=16 color=%s group=spin spin=25" % (L * 0.16, L * 0.02, L * 0.3, L * 0.22, plate)]
+        elif shape in ("boss_frigate", "boss_flagship"):
+            decks = 3 if shape == "boss_flagship" else 2
+            p += [("box w=%g h=%g d=%g y=%g z=%g color=%s" % (L * (0.5 - 0.1 * i), L * 0.07, L * (0.7 - 0.15 * i), L * (0.12 + 0.07 * i), L * 0.1, plate if i % 2 else body)) for i in range(decks)]
+            p += ["box w=%g h=%g d=%g y=%g z=%g color=%s" % (L * 0.14, L * 0.12, L * 0.12, L * (0.12 + 0.07 * decks), L * 0.28, plate),
+                  "light r=%g y=%g z=%g color=#ffffff" % (L * 0.02, L * (0.25 + 0.07 * decks), L * 0.28)]
+            p += [("gun r=%g len=%g x=%g y=%g z=%g color=%s" % (L * 0.02, L * 0.22, L * 0.22, L * 0.14, z, plate)) for z in (-L * 0.25, -L * 0.05, L * 0.15)]
+        elif shape == "boss_gunship":
+            p += ["wing span=%g root=%g tip=%g sweep=%g z=%g thick=%g color=%s stripe=%s" % (L * 0.45, L * 0.5, L * 0.15, L * 0.25, L * 0.05, L * 0.03, plate, glow),
+                  "gun r=%g len=%g x=%g y=%g z=%g color=%s" % (L * 0.05, L * 0.55, L * 0.3, L * 0.08, -L * 0.25, plate)]
+        elif shape == "boss_crawler":
+            p += ["box w=%g h=%g d=%g y=%g z=%g color=%s" % (L * 0.9, L * 0.1, L * 0.12, L * 0.05, -L * 0.55, plate)]
+            p += [("spike r=%g len=%g x=%g z=%g y=%g color=%s" % (L * 0.025, L * 0.12, x, -L * 0.6, L * 0.05, plate)) for x in [(-0.4 + 0.1 * i) * L for i in range(9)]]
+            p += [("sphere r=%g x=%g y=%g z=%g color=%s emit=0.6" % (L * 0.08, x, L * 0.2, L * 0.25, glow)) for x in (-L * 0.25, 0, L * 0.25)]
+        elif shape == "boss_maw":
+            p += ["disc r=%g h=%g y=%g z=%g seg=14 color=#08080a" % (L * 0.14, L * 0.02, L * 0.19, -L * 0.25)]
+            p += around_spikes(L, 8, L * 0.3, plate, -L * 0.25)
+        elif shape == "boss_reaper":
+            p += ["wing span=%g root=%g tip=%g sweep=%g z=%g thick=%g color=%s stripe=%s" % (L * 0.6, L * 0.45, L * 0.05, L * 0.55, L * 0.1, L * 0.025, plate, glow)]
+        elif shape in ("boss_leech", "boss_ghost"):
+            p += around_spikes(L, 10 if shape == "boss_leech" else 6, L * 0.55 if shape == "boss_leech" else L * 0.35, plate if shape == "boss_leech" else glow, 0)
+            if shape == "boss_ghost":
+                p += ["dome r=%g y=%g glass=1 color=%s emit=0.3" % (L * 0.35, L * 0.08, glow)]
+        elif shape == "boss_wyrm":
+            p += [("ring r=%g thick=%g z=%g y=%g pitch=90 color=%s emit=0.5" % (L * 0.2, L * 0.025, z, L * 0.05, glow)) for z in (-L * 0.35, -L * 0.15, L * 0.05, L * 0.25)]
+        elif shape == "boss_gate":
+            p += ["ring r=%g thick=%g y=%g seg=32 color=%s" % (L * 0.62, L * 0.05, L * 0.05, plate),
+                  "ring r=%g thick=%g y=%g seg=32 color=%s emit=0.8 group=spin spin=15" % (L * 0.55, L * 0.012, L * 0.08, glow)]
+            p += [("box w=%g h=%g d=%g x=%g z=%g y=%g color=%s" % (L * 0.12, L * 0.1, L * 0.12, L * 0.62 * math.sin(a), -L * 0.62 * math.cos(a), L * 0.05, body))
+                  for a in [i * math.pi / 2 + math.pi / 4 for i in range(4)]]
+        elif shape == "boss_heart":
+            p += [("disc r=%g h=%g x=%g z=%g y=%g seg=10 color=%s" % (L * 0.08, L * 0.18, L * 0.35 * math.sin(a), -L * 0.35 * math.cos(a), L * 0.05, plate))
+                  for a in [i * math.pi / 3 for i in range(6)]]
+            p += ["sphere r=%g y=%g color=%s emit=0.9" % (L * 0.2, L * 0.15, glow)]
+        elif shape == "boss_meridian":
+            # A white stepped obelisk in rings of gold and violet, turning against each other.
+            p += [("box w=%g h=%g d=%g y=%g color=%s" % (L * (0.36 - 0.08 * i), L * 0.08, L * (0.36 - 0.08 * i), L * (0.1 + 0.08 * i), body)) for i in range(4)]
+            p += ["ring r=%g thick=%g y=%g seg=40 color=#c070ff emit=0.8 group=spin spin=35" % (L * 0.6, L * 0.012, L * 0.25),
+                  "ring r=%g thick=%g y=%g seg=40 color=#ffd060 emit=0.7" % (L * 0.7, L * 0.008, L * 0.2)]
+            p += [("light r=%g x=%g z=%g y=%g color=#ffd060 group=spin" % (L * 0.03, L * 0.6 * math.sin(a), -L * 0.6 * math.cos(a), L * 0.25)) for a in [i * math.pi / 4 for i in range(8)]]
     else:
         p += ["sphere r=%g color=%s" % (L * 0.3, body)]
     return p
