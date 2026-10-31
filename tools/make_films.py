@@ -134,7 +134,7 @@ def cut():
                      "alpha='if(lt(t,%.2f),0,min(1,(t-%.2f)/1.0))'" % (font, TITLE[film], total - 4.0, total - 4.0))
             tail += (",drawtext=fontfile='%s':text='%s':fontcolor=0xff7a4a:fontsize=58:x=(w-text_w)/2:y=(h/2)+40:"
                      "alpha='if(lt(t,%.2f),0,min(1,(t-%.2f)/1.0))'" % (font, SUBTITLE[film], total - 3.4, total - 3.4))
-        flt.append("%s%s,format=yuv420p[out]" % (last if len(clips) > 1 else "[0:v]", "," + tail))
+        flt.append("%s%s,format=yuv420p[out]" % (last if len(clips) > 1 else "[0:v]", tail))
         joined = os.path.join(WORK, film + "_joined.mp4")
         subprocess.run(["ffmpeg", "-y", "-v", "error"] + inputs + ["-filter_complex", ";".join(flt), "-map", "[out]", "-r", str(FPS),
                         "-c:v", "libx264", "-crf", "16", joined], check=True)

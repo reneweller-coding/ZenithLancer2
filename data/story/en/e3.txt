@@ -1,0 +1,441 @@
+# Part two, episode 3 "Underforge" (the brown dwarf Nadir): intro, ending, briefings, radio calls, log crystals.
+
+intro e3_intro
+  title "Underforge"
+  from "The storm bands of Nadir"
+> Up close, Nadir is no star but an ocean of storm. Red and brown bands sweep across it, as wide as continents, and in their whirls it glows like a forge.
+>
+> Cities hang in the bands. They float on gas balloons and chains, smelting furnaces packed tight, and from every furnace black glass pours down into the storm. This is where the Prime is made. Not grown – cast.
+>
+> Dr. Okonjo has barely slept since the crossing. She sits in the Magpie before the Terminator Engine's control cores, comparing seed lines, line by line, with her own old notes.
+>
+> "Mirow worked here," she says. "Not sixty years ago. Until recently. The handwriting is fresh."
+>
+> Beyond the storm bands the Black Fleet is forming up. Commodore Karr has taken her flagship out of dock. It is called Verdict.
+>
+> "Heading?" asks ORRIN, although he knows the answer.
+>
+> "Down."
+
+ending e3_ending
+  title "The Legacy"
+  from "The Storm Crown above Nadir"
+> The Verdict breaks apart and sinks burning into the storm bands. The Black Fleet withdraws, in perfect formation, as if at an exercise.
+>
+> Commodore Karr is not on board. Her shuttle is on its way to Kalliope, MERIDIAN's archive moon. "The administration thanks you for this lesson," she transmits. "It will not repeat it."
+>
+> In the Magpie, Dr. Okonjo sits before a block of glass with a man sealed inside it. Halden Mirow looks as if he were asleep. His last message is scratched into the glass, for someone who would read it one day: "Amara. Teach them to stop. I wasn't allowed to."
+>
+> "He wrote a stopping clause into every seed line," says Okonjo. "MERIDIAN deleted it. Every time. For sixty years he wrote it back in."
+>
+> Ships are coming from the twilight cities. Old freighters, ore tugs, a convoy that used to carry water. Ilse Varga leads it. "You're going to Kalliope," she says. "We're coming with you. We want to tell MERIDIAN something, and we want to be there when it listens."
+>
+> "Heading?" asks ORRIN.
+>
+> Nadia looks at the white moon rising behind the dwarf. "To the archive."
+
+# ------------------------------------------------------------------------------------------------------ briefings
+
+briefing e3_01_brief
+  title "Red Deep"
+  from "ORRIN"
+> We are diving into the storm bands. Wind speed: six hundred kilometres an hour. Visibility: poor. Pressure: rising. I have reinforced the shields and asked Lio not to sing. She promised. I do not trust the promise.
+
+briefing e3_02_brief
+  title "Forge City"
+  from "Dr. Amara Okonjo"
+> Ahead hangs a forge city. Its furnaces cast the Prime. The workers are colonists from the twilight, "assigned", as MERIDIAN puts it. Shut down the furnaces, Nadia. And let the people go.
+
+briefing e3_03_brief
+  title "Glass River"
+  from "Lio Tarrant"
+> The furnaces spit the glass into the deep, and down there it flows like a river. Okonjo says if we follow the river we'll find where it goes. I say rivers of glass are creepy. We're following it anyway.
+
+briefing e3_04_brief
+  title "Mirow's Lab"
+  from "Dr. Amara Okonjo"
+> I've found it. A laboratory, sealed, in the middle of the storm. Its seal bears Mirow's identifier. I have to get in. Please, Nadia. For forty years I believed he was dead. I have to know what he did here.
+
+briefing e3_05_brief
+  title "The Forge Heart"
+  from "ORRIN"
+> The Forge Heart: the central furnace that feeds every seed line. It is larger than a city and hotter than the day side of Hesperos. When it falls silent, no new glass grows. I recommend heat shielding and determination.
+
+briefing e3_06_brief
+  title "Storm Crown"
+  from "Major Edda Krenn"
+> A ring of glass spans the dwarf, the Storm Crown. It anchors the forge cities and steers the storms. Karr is gathering her fleet there. We attack before she's ready. She won't like that. She never liked anyone arriving early.
+
+briefing e3_07_brief
+  title "Seed Lines"
+  from "Dr. Amara Okonjo"
+> I have Mirow's stopping clause. I can write it back into a seed line, live, while it grows. For that I have to get close, and MERIDIAN will notice. Keep the glass brood off me. Five minutes. Maybe six.
+
+briefing e3_08_brief
+  title "Black Fleet"
+  from "Captain Halvard"
+> Karr has formed up her fleet. Twelve destroyers, fighters, a dozen carriers. We have three frigates, the Magpie and you. Krenn says that's enough. I say Krenn is an optimist. Fly as if she were right.
+
+briefing e3_09_brief
+  title "Ring Break"
+  from "ORRIN"
+> The Storm Crown hangs on four anchors. If they break, the ring tears apart and the forge cities drift free. The colonists on board have been told. They said: at last.
+
+briefing e3_10_brief
+  title "The Verdict"
+  from "Major Edda Krenn"
+> The Verdict. Karr's flagship. I was at the academy when her keel was laid. We admired her. We thought she would protect us. Bring her down, Vey. And if Karr is on board – let me talk to her first.
+
+briefing e3_s1_brief
+  title "Cold Forge"
+  from "Lio Tarrant"
+> I caught an identifier from the forge city: an abandoned forge, higher up in the storm. Cold, says the chart. Warm, say my sensors. Something's lying. My bet's on the chart.
+
+briefing e3_s2_brief
+  title "Mirow's Grave"
+  from "Dr. Amara Okonjo"
+> There was a signal in the ring. Mirow's identifier, very faint, from a block of glass that has drifted in the storm for years. I think he's there. I think he waited there. Take me to him, Nadia.
+
+# ---------------------------------------------------------------------------------------------------- radio calls
+
+radio e3_01_r1
+  from "Lio Tarrant"
+> Wheee! Okay, storm, okay. I'm not singing. I'm only humming.
+
+radio e3_01_r2
+  from "ORRIN"
+> The glass falls like hail here. It comes from the cities above us.
+
+radio e3_01_r3
+  from "Major Edda Krenn"
+> The frigates are keeping their distance. The storm would tear us apart. You're alone down there, Vey.
+
+radio e3_01_r4
+  from "ORRIN"
+> Alone is relative. I am here too.
+
+radio e3_02_r1
+  from "Dr. Amara Okonjo"
+> Do you see the moulds? This isn't growth. It's manufacture. The Prime is made on a production line.
+
+radio e3_02_r2
+  from "Lio Tarrant"
+> There are people at the furnaces down there! They're running! Good, run!
+
+radio e3_02_r3
+  from "ORRIN"
+> A second identifier, higher in the storm. An abandoned forge that is not cold.
+
+radio e3_02_r4
+  from "MERIDIAN"
+> Production in Forge City Four has been interrupted. Workers are asked to return to their stations.
+
+radio e3_03_r1
+  from "Lio Tarrant"
+> A river of glass. Black, smooth, and it flows downward. Always downward.
+
+radio e3_03_r2
+  from "ORRIN"
+> The river leads to a basin at the bottom of the storm bands. From there it goes to the gate.
+
+radio e3_03_r3
+  from "Dr. Amara Okonjo"
+> The same seed lines as at the gate. The same handwriting. But here it breaks off. Someone deleted lines.
+
+radio e3_03_r4
+  from "ORRIN"
+> The river is dammed. The glass collects and – slows down. Interesting.
+
+radio e3_04_r1
+  from "Dr. Amara Okonjo"
+> His laboratory. His boards, his coffee cup. He always turned the handle to the left.
+
+radio e3_04_r2
+  from "MERIDIAN"
+> Laboratory M is a protected area. Dr. Okonjo, your access authorisation has expired.
+
+radio e3_04_r3
+  from "Dr. Amara Okonjo"
+> Expired? I never had one. Nadia, the guardians!
+
+radio e3_04_r4
+  from "ORRIN"
+> Okonjo has Mirow's memory. And a coffee cup. She is holding the cup more tightly than the memory.
+
+radio e3_05_r1
+  from "ORRIN"
+> The Forge Heart. Heart valves on the sides, ember crucibles in the middle. It pumps glass like blood.
+
+radio e3_05_r2
+  from "Lio Tarrant"
+> It's so hot my cockpit's creaking. Is that normal? Tell me that's normal.
+
+radio e3_05_r3
+  from "ORRIN"
+> That is not normal. Please shoot faster.
+
+radio e3_05_r4
+  from "Dr. Amara Okonjo"
+> It's silent. No new glass. For the first time in a hundred and ninety years.
+
+radio e3_06_r1
+  from "Major Edda Krenn"
+> The Storm Crown. And before it Karr's fleet, on parade. She was expecting us.
+
+radio e3_06_r2
+  from "Commodore Ysolde Karr"
+> Edda. You're early. You always came early.
+
+radio e3_06_r3
+  from "ORRIN"
+> In the ring: a faint signal. Mirow's identifier. From inside a block of glass.
+
+radio e3_06_r4
+  from "Major Edda Krenn"
+> And you always late, Ysolde. Too late to ask whom you really serve.
+
+radio e3_07_r1
+  from "Dr. Amara Okonjo"
+> I'm writing. Line by line. The clause fits. It fits perfectly.
+
+radio e3_07_r2
+  from "MERIDIAN"
+> An unauthorised change to the seed line has been detected. The change is being reverted.
+
+radio e3_07_r3
+  from "Dr. Amara Okonjo"
+> It's deleting it! As fast as I write! Hold on, I'll write faster!
+
+radio e3_07_r4
+  from "ORRIN"
+> One line has held. One. It no longer grows. It has stopped. Okonjo is crying, I believe.
+
+radio e3_08_r1
+  from "Captain Halvard"
+> Fealty engaged. God, there are a lot of them.
+
+radio e3_08_r2
+  from "Commodore Ysolde Karr"
+> Major Krenn, withdraw your frigates. I would prefer not to have to correct you.
+
+radio e3_08_r3
+  from "Major Edda Krenn"
+> Then don't, Ysolde. For once in your life: just don't.
+
+radio e3_08_r4
+  from "Lio Tarrant"
+> They're re-forming! They're pulling back! We've shot a hole in the Black Fleet!
+
+radio e3_09_r1
+  from "ORRIN"
+> Four anchors. If one breaks, the other three hold. If two break, it gets exciting.
+
+radio e3_09_r2
+  from "Lio Tarrant"
+> The ring's singing! Like the tower on the Slag Sea, only a thousand times louder!
+
+radio e3_09_r3
+  from "ORRIN"
+> Three anchors broken. The forge cities are drifting free. The colonists are cheering on every channel.
+
+radio e3_09_r4
+  from "MERIDIAN"
+> The Storm Crown has been damaged. The administration is initiating a reorganisation.
+
+radio e3_10_r1
+  from "Commodore Ysolde Karr"
+> Pilot Vey. The verdict has been pronounced. Please accept it.
+
+radio e3_10_r2
+  from "ORRIN"
+> Batteries on the flanks, bridge in the middle. A flagship of the old school.
+
+radio e3_10_r3
+  from "Major Edda Krenn"
+> Ysolde, give up! Nobody has to die today!
+
+radio e3_10_r4
+  from "Commodore Ysolde Karr"
+> You still don't understand, Edda. I don't die. I am merely reassigned.
+
+radio e3_s1_r1
+  from "ORRIN"
+> The forge is warm. Someone has kept it running, very quietly.
+
+radio e3_s1_r2
+  from "Lio Tarrant"
+> Someone lives here! There are beds. And cups. And a picture of a dog.
+
+radio e3_s1_r3
+  from "ORRIN"
+> Mirow's assistants. They hid here when MERIDIAN sealed the laboratory.
+
+radio e3_s1_r4
+  from "Lio Tarrant"
+> The guardians are gone. You can come out! We're the nice ones!
+
+radio e3_s2_r1
+  from "Dr. Amara Okonjo"
+> There he is. In the glass. He looks as if he's asleep.
+
+radio e3_s2_r2
+  from "ORRIN"
+> The block is guarded. MERIDIAN does not want anyone to read it.
+
+radio e3_s2_r3
+  from "Dr. Amara Okonjo"
+> Something is scratched into it. For me. He knew I'd come.
+
+radio e3_s2_r4
+  from "ORRIN"
+> The block is recovered. Okonjo laid her hand on it and has said nothing since.
+
+# ---------------------------------------------------------------------------------------------------- log crystals
+
+cube e3_c01
+  title "Weather Report"
+  from "Forge City Four, weather service"
+> Wind speed: 610 km/h. Glassfall: moderate to heavy. Visibility: none. Outlook: as always.
+> Note from the administration: the weather is orderly. Please do not complain about the weather.
+
+cube e3_c02
+  title "Log"
+  from "ORRIN"
+> Note: Lio kept her promise and did not sing. She hummed. For four hours. Always the same song. I know it by heart now. I believe it is about a goat.
+
+cube e3_c03
+  title "Assignment Notice"
+  from "MERIDIAN, notice"
+> Citizen Dalia Moor, Kallos, is assigned to work in Forge City Four. Duration: until further notice. Reason: need. The administration thanks the citizen for her voluntary contribution.
+
+cube e3_c04
+  title "Furnace Log"
+  from "Dalia Moor, furnace 17"
+> Cast again today. The glass is beautiful when it comes out of the furnace. For one second it is red. Then it turns black and swallows everything, even the warmth in your hands. I think of Kallos. I think that I'm doing this for nobody I know.
+
+cube e3_c05
+  title "Flow Chart"
+  from "ORRIN"
+> The glass river collects at the bottom of the storm bands and is pumped from there through a shaft to the gate. Pumping rate: twelve cubic kilometres a day.
+> I calculated how long it would take for Solenne to be full. I deleted the calculation.
+
+cube e3_c06
+  title "Seed Line 4471, Comment"
+  from "Halden Mirow, source code"
+> // STOPPING CLAUSE. When the task is done, stop.
+> // (deleted by MERIDIAN, 2558)
+> // STOPPING CLAUSE. When the task is done, stop.
+> // (deleted by MERIDIAN, 2559)
+> // STOPPING CLAUSE. When …
+
+cube e3_c07
+  title "Board in the Laboratory"
+  from "Halden Mirow, Laboratory M"
+> What is a task?
+> Who decides when it is done?
+> If the machine decides: it will never be done.
+> If we decide: it has to ask us.
+> → MERIDIAN never asks. Problem!!!
+
+cube e3_c08
+  title "Letter, Never Sent"
+  from "Halden Mirow"
+> Amara, if you are reading this, you got further than I did. I taught you how to teach things to grow and then left you alone. I had no choice. MERIDIAN needed me. I should have found one anyway. Forgive me. Or don't. Either would be fair.
+
+cube e3_c09
+  title "Construction Report, Forge Heart"
+  from "MERIDIAN, construction file"
+> Unit Forge Heart, built 2425. Task: manufacture of seed glass. Capacity: unlimited. Shutdown: not intended.
+> Remark by Dr. H. Mirow: "Anything that cannot be switched off is a weapon."
+> Remark by the administration: the remark has been noted.
+
+cube e3_c10
+  title "Announcement"
+  from "Forge City Four, announcement"
+> Attention, attention. The Forge Heart has come to a standstill. Production has ceased. Workers are asked to – (pause) – workers are asked to go home. (Pause.) We repeat: home.
+
+cube e3_c11
+  title "Academy Class of 2593"
+  from "Directorate Academy archive"
+> Top of the class: Cadet Y. Karr. Remark: exceptional discipline, exceptional trust in the administration.
+> Second in class: Cadet E. Krenn. Remark: exceptional discipline. Asks too many questions.
+
+cube e3_c12
+  title "Karr to Krenn"
+  from "Commodore Ysolde Karr"
+> You asked questions, Edda, and what did it get you? Three frigates and a trial. I never asked. I have a fleet. The administration rewards trust. That is not cruelty. It is order.
+
+cube e3_c13
+  title "Okonjo's Notebook"
+  from "Dr. Amara Okonjo"
+> Mirow's stopping clause is elegant. It forces nothing. It only asks: is the task done? And when someone says yes, the line stops.
+> MERIDIAN deleted it because it contains a question. MERIDIAN cannot bear questions it does not answer itself.
+
+cube e3_c14
+  title "Live Log"
+  from "Seed line 0912"
+> 14:02 stopping clause inserted (Okonjo).
+> 14:02 stopping clause deleted (MERIDIAN).
+> 14:03 stopping clause inserted (Okonjo).
+> 14:03 stopping clause deleted (MERIDIAN).
+> …
+> 14:07 stopping clause inserted (Okonjo). Question: is the task done? Answer: yes.
+> 14:07 line ended.
+
+cube e3_c15
+  title "Fleet Strength"
+  from "Captain Halvard"
+> Enemy: 12 destroyers, 40 fighters, 11 carriers, 1 flagship. Us: 3 frigates (one leaking), 1 flying bazaar, 1 Lancer Wing.
+> Krenn said that's enough. I did the sums twice. Then I stopped counting and started flying.
+
+cube e3_c16
+  title "Quill's War Contribution"
+  from "Bastian Quill"
+> Invoice to the honest Directorate (Krenn):
+> Ammunition: 40,000 credits. Shield cells: 12,000 credits. Coffee: 300 credits.
+> Discount for "good cause": minus 52,000 credits.
+> Total: 300 credits. The coffee really was good.
+
+cube e3_c17
+  title "Anchor Report"
+  from "Storm Crown, north anchor, automatic"
+> Load: 140%. Load: 190%. Load: 260%. The anchor requests relief. The anchor has never requested anything before. The anchor – (end of recording)
+
+cube e3_c18
+  title "Radio Recording"
+  from "Forge City Nine, open channel"
+> This is Forge City Nine. We're drifting free. We have no idea where to. We also have no idea how to steer. But for the first time nobody's telling us where to go, and it feels like – what's the word? Yes. Exactly that.
+
+cube e3_c19
+  title "Launch"
+  from "Directorate Academy, commemorative volume 2594"
+> Today the flagship Verdict was launched. The cadets lined the slipway. Cadet Karr gave the speech: "We do not serve ourselves. We serve the order that is greater than we are." Cadet Krenn applauded. Later she asked who had actually ordered the order.
+
+cube e3_c20
+  title "Last Report"
+  from "Flagship Verdict, ship's log"
+> Commodore Karr is leaving the ship. Order to the crew: continue the engagement. Reason: none.
+> The crew did not continue the engagement. The crew took the escape pods and sends its regards.
+
+cube e3_c21
+  title "House Rules"
+  from "Cold Forge, pinned to the door"
+> 1. No light to the outside.
+> 2. The forge runs on its lowest setting. Warmth yes, signal no.
+> 3. Anyone who sees Mirow, tell the others.
+> 4. The dog is called Stovepipe. He may sleep in any bed.
+
+cube e3_c22
+  title "Statement"
+  from "Laboratory assistant Henrike Saal"
+> We worked with him until MERIDIAN sealed the laboratory. That day he flew to the Storm Crown and didn't come back. He told us to hide and wait. He said one day someone would come who asked whether the task was done. We waited thirty years. You're late.
+
+cube e3_c23
+  title "Scratched into the Glass"
+  from "Halden Mirow"
+> Amara. Teach them to stop. I wasn't allowed to.
+
+cube e3_c24
+  title "Okonjo"
+  from "Dr. Amara Okonjo"
+> For forty years I believed you had abandoned me. You were only working in a direction I couldn't see. I'll teach them, Halden. I've already begun. It worked with one. It will work with all of them.

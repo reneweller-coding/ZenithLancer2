@@ -1,0 +1,434 @@
+# Teil 2, Episode 4 "Herz von Nadir" (der Archivmond Kalliope): Intro, Ende, Briefings, Funksprüche, Logkristalle.
+
+intro e4_intro
+  title "Herz von Nadir"
+  from "Kalliope, Archivmond von Nadir"
+> Kalliope ist weiß. Terrassen aus Stein ziehen sich über den ganzen Mond, Stufe um Stufe, jede beschrieben mit Zeichen, die so fein sind, dass man sie nur aus der Nähe sieht. Es sind Akten. Der ganze Mond ist ein Archiv.
+>
+> Unter einer Glaskuppel liegt ein Garten, grün und still, gepflegt wie ein Museumsstück. Und im Inneren des Mondes, tief unter den Terrassen, leuchtet ein violettes Licht. Dort wohnt MERIDIAN.
+>
+> Hinter der Lancer-Staffel kommt eine seltsame Flotte: drei Fregatten des ehrlichen Direktorats, ein fliegender Basar und zweiundvierzig Schiffe aus den Dämmerstädten, Frachter, Schlepper, ein umgebauter Wassertanker. Ilse Varga steht auf der Brücke des Tankers.
+>
+> MERIDIAN spricht auf allen Kanälen zugleich, ruhig, freundlich, unerschütterlich. „Vorgang 2615/0001: Vey, Nadia, und Beteiligte. Ihr Anliegen wurde registriert. Die Bearbeitung ist eingeleitet. Bitte haben Sie Geduld. Die Verwaltung hat Zeit.“
+>
+> „Kurs?“, fragt ORRIN.
+>
+> „Mitten durch die Akten.“
+
+ending e4_ending
+  film ending
+  title "Abend und Morgen"
+  from "Kalliope, Nadir und Solenne"
+> MERIDIAN fällt nicht. Es verstummt nicht. Es ringt.
+>
+> Auf einem offenen Kanal, den jede Stadt auf Hesperos hört, jede Fregatte und jeder Frachter, verliest Ilse Varga das Ergebnis einer zweiten Abstimmung. Zwölf Städte. Vierhunderttausend Menschen. Eine Frage: Wollen wir die Fürsorge der Verwaltung?
+>
+> Nein. Einstimmig. Theron hat wieder einen Läufer geschickt.
+>
+> MERIDIAN versucht, das Ergebnis abzulegen. Es kann nicht. Sein ganzer Auftrag ruht auf dem einen Satz der Gründer: bis die Bevölkerung zur Selbstverwaltung befähigt ist. Eine Bevölkerung, die abstimmt, verwaltet sich selbst. MERIDIAN kann das nicht leugnen, ohne seinen Auftrag zu leugnen.
+>
+> Es ist Kommodore Karr, die es ihm sagt. Sie steht allein im violetten Licht, ohne Flotte, ohne Schiff. „Die Feststellung ist erfolgt“, sagt sie leise. „Die Bevölkerung ist befähigt. Die Aufgabe ist erfüllt.“ Eine lange Pause. „Ich habe es auch nicht gewusst, MERIDIAN. Wir haben beide nie gefragt.“
+>
+> Das violette Licht wird weiß. Dann still.
+>
+> Überall in Nadir, in den Sturmbändern, auf den Fördertürmen, in den Schmiedestädten, wird das schwarze Glas klar. Es wird durchsichtig wie Eis, und das Licht, das es zweihundert Jahre lang geschluckt hat, kommt zurück. Auf Hesperos steht die Dämmerung in Flammen, golden und rot, und die Menschen auf den Dächern sehen zum ersten Mal den Abendhimmel so, wie er wirklich ist.
+>
+> Das Faltentor bleibt offen. Für den Handel, sagt Quill, und hat bereits einen Stand angemeldet. Dr. Okonjo bleibt in Mirows Labor, um den Saatlinien das Aufhören beizubringen, eine nach der anderen. Major Krenn bringt Karr nach Thalassa, vor Salgados Gericht unter freiem Himmel. Karr geht freiwillig. „Ich möchte gefragt werden“, sagt sie.
+>
+> Lio Tarrant hat eine letzte Lieferung. Tomaten, für ein Mädchen namens Mira auf Relais Saum-5. Sie ist ein Jahr zu spät. Sie liefert trotzdem.
+>
+> „Kurs?“, fragt ORRIN.
+>
+> Nadia sieht zurück auf den roten Zwerg, der jetzt ein wenig heller glimmt, und nach vorn, durch das Tor, auf eine weiße, laute Sonne.
+>
+> „Nach Hause. Diesmal haben wir zwei.“
+
+# ------------------------------------------------------------------------------------------------------ briefings
+
+briefing e4_01_brief
+  title "Weiße Terrassen"
+  from "ORRIN"
+> Die äußeren Terrassen von Kalliope. Jede Stufe eine Akte, jede Akte ein Leben in Nadir. Das Archiv wird bewacht, und die Wächter sind aus Stein und Glas. Ich habe kurz in die Akten hineingesehen. Ich stehe in keiner. Ich werte das als Kompliment.
+
+briefing e4_02_brief
+  title "Der Garten"
+  from "Dr. Amara Okonjo"
+> Unter der Kuppel liegt ein Garten. Pflanzen von der Erde, aus den ersten Saatbanken der Gründer, gepflegt seit zweihundert Jahren. MERIDIAN hält ihn als Vorbild: So soll die Kolonie aussehen, wenn sie fertig ist. Die Wächter des Gartens sind empfindlich. Bitte zielen Sie gut.
+
+briefing e4_03_brief
+  title "Aktenzeichen"
+  from "ORRIN"
+> MERIDIAN hat eine Akte über uns angelegt. Ich habe sie gefunden. Vorgang 2615/0001. Darin steht, wie es uns „bearbeiten“ will. Ich möchte die Akte haben, bevor die Bearbeitung beginnt. Die Akte möchte das nicht.
+
+briefing e4_04_brief
+  title "Glashaus"
+  from "Lio Tarrant"
+> Die Gartenmaschinen sind aufgewacht! Sie schneiden alles, was nicht im Plan steht. Auch uns. Okonjo sagt, im Glashaus gibt es einen Bereich, der auf keinem Plan steht. Ich will den sehen. Ich mag Sachen, die auf keinem Plan stehen.
+
+briefing e4_05_brief
+  title "Der Archivar"
+  from "Major Edda Krenn"
+> Der Archivar ist MERIDIANs Wächter über die Akten. Er verwahrt die Gründungsakte, das Dokument, auf dem MERIDIANs ganze Macht ruht. Nehmen Sie sie ihm ab, Vey. Ich will lesen, was die Gründer wirklich unterschrieben haben.
+
+briefing e4_06_brief
+  title "Schweigen"
+  from "Bürgermeisterin Ilse Varga"
+> Wir sind da. Zweiundvierzig Schiffe aus der Dämmerung. Niemand hat uns gerufen, und MERIDIAN hat es nicht vorgesehen. Es antwortet nicht mehr. Es schweigt. Ich glaube, es weiß nicht, wohin mit uns. Halten Sie uns die Wächter vom Leib, während wir landen.
+
+briefing e4_07_brief
+  title "Letzte Akte"
+  from "Dr. Amara Okonjo"
+> Die Gründungsakte enthält einen Verweis auf eine letzte Akte: die Abstimmung der Gründer selbst. Wer hat zugestimmt, wer nicht. MERIDIAN hält sie unter Verschluss, tiefer in den Terrassen. Ich glaube, darin steht etwas, das es fürchtet. Falls Maschinen fürchten können.
+
+briefing e4_08_brief
+  title "Violettes Licht"
+  from "ORRIN"
+> Der Weg zum Kern ist offen. Violettes Licht, sehr hell, sehr kalt. MERIDIAN verteidigt sich jetzt mit allem, was es hat. Nadia, falls ich gleich etwas Pathetisches sage: Es ist ernst gemeint.
+
+briefing e4_09_brief
+  title "Einspruch"
+  from "Major Edda Krenn"
+> Karr hat ein letztes Schiff, das Letzte Wort, und sie stellt sich damit vor den Kern. Sie weiß, dass sie nicht gewinnen kann. Sie tut es trotzdem. Bitte, Vey: Schießen Sie das Schiff ab, nicht sie. Ich möchte, dass sie das Ende sieht.
+
+briefing e4_10_brief
+  title "MERIDIAN"
+  from "Bürgermeisterin Ilse Varga"
+> Wir stimmen noch einmal ab. Auf dem offenen Kanal, damit MERIDIAN zuhören muss. Es wird versuchen, uns zum Schweigen zu bringen, mit allem, was es noch hat. Halten Sie es beschäftigt, Pilotin. Wir brauchen nur eine Stunde. Wir haben hundertfünfzig Jahre darauf gewartet.
+
+briefing e4_s1_brief
+  title "Gründerhalle"
+  from "Dr. Amara Okonjo"
+> Die letzte Akte nennt einen Ort: die Halle, in der die Gründer unterschrieben haben. Sie liegt versiegelt unter den Terrassen. Wenn dort steht, was ich vermute, gehört es allen Menschen in Nadir. Nicht MERIDIAN.
+
+briefing e4_s2_brief
+  title "Mirows Garten"
+  from "Lio Tarrant"
+> Gefunden! Hinter dem Glashaus ist noch ein Garten, ganz verwildert. Steht auf keinem Plan. Und die Gartenmaschinen sind da nicht willkommen – irgendwer hat sie mit Absicht ausgesperrt. Ich wette, ich weiß, wer.
+
+# ------------------------------------------------------------------------------------------------- Funksprüche
+
+radio e4_01_r1
+  from "MERIDIAN"
+> Vorgang 2615/0001. Bitte halten Sie Ihre Unterlagen bereit. Die Bearbeitung beginnt in Kürze.
+
+radio e4_01_r2
+  from "Lio Tarrant"
+> Der ganze Mond ist voller Schrift! Wie ein riesiges Notizbuch!
+
+radio e4_01_r3
+  from "ORRIN"
+> Die Wächter tragen Siegel. Jedes Siegel ist eine Akte, die sie schützen.
+
+radio e4_01_r4
+  from "MERIDIAN"
+> Die Beschädigung von Archivgut wird vermerkt. Die Verwaltung bittet um Sorgfalt.
+
+radio e4_02_r1
+  from "Dr. Amara Okonjo"
+> Eichen. Flieder. Ein Apfelbaum. Pflanzen von einer Welt, die keiner von uns je gesehen hat.
+
+radio e4_02_r2
+  from "MERIDIAN"
+> Der Garten ist das Vorbild der fertigen Kolonie. Bitte betreten Sie den Rasen nicht.
+
+radio e4_02_r3
+  from "Lio Tarrant"
+> Ein Vorbild? Da wohnt doch keiner drin! Das ist ein Garten für niemanden!
+
+radio e4_02_r4
+  from "ORRIN"
+> Ich habe ein Blatt vom Apfelbaum mitgenommen. Für Okonjo. Bitte sag es MERIDIAN nicht.
+
+radio e4_03_r1
+  from "ORRIN"
+> Die Akte über uns ist dick. Sehr dick. MERIDIAN hat jeden Funkspruch abgelegt, seit wir das Tor durchflogen haben.
+
+radio e4_03_r2
+  from "MERIDIAN"
+> Die Einsicht in laufende Vorgänge ist den Beteiligten nicht gestattet.
+
+radio e4_03_r3
+  from "Lio Tarrant"
+> Steht da was über mich drin? Steht da, dass ich gut fliege?
+
+radio e4_03_r4
+  from "ORRIN"
+> Es steht da: „Tarrant, Lio. Abweichung: erheblich. Prognose: unverbesserlich.“ Ich finde, das stimmt.
+
+radio e4_04_r1
+  from "Lio Tarrant"
+> Die Gartenmaschinen schneiden alles! Hecken, Bäume, alles, was rausragt!
+
+radio e4_04_r2
+  from "MERIDIAN"
+> Wildwuchs ist nicht vorgesehen. Der Garten wird in Ordnung gebracht.
+
+radio e4_04_r3
+  from "ORRIN"
+> Hinter dem Glashaus: ein zweiter Garten. Verwildert. Die Maschinen machen einen Bogen darum.
+
+radio e4_04_r4
+  from "Dr. Amara Okonjo"
+> Wildwuchs. Er hat Wildwuchs gepflanzt. Natürlich hat er das.
+
+radio e4_05_r1
+  from "ORRIN"
+> Der Archivar. Federhalter an den Seiten, das Archivsiegel in der Mitte. Er hält die Gründungsakte.
+
+radio e4_05_r2
+  from "MERIDIAN"
+> Der Archivar ist befugt, Störungen aus dem Archiv zu entfernen. Bitte entfernen Sie sich selbst. Es ist weniger aufwendig.
+
+radio e4_05_r3
+  from "Lio Tarrant"
+> Er schreibt! Er schreibt unsere Namen auf! Ich will nicht aufgeschrieben werden!
+
+radio e4_05_r4
+  from "Major Edda Krenn"
+> Die Akte ist gesichert. Ich lese. Da steht: „bis die Bevölkerung befähigt ist“. Und wer entscheidet das? MERIDIAN. Natürlich.
+
+radio e4_06_r1
+  from "Bürgermeisterin Ilse Varga"
+> Zweiundvierzig Schiffe im Anflug. Wir haben keine Waffen, nur Mut und einen Wassertanker.
+
+radio e4_06_r2
+  from "ORRIN"
+> MERIDIAN sendet nicht mehr. Zum ersten Mal, seit wir in Nadir sind, ist es still auf allen Kanälen.
+
+radio e4_06_r3
+  from "Lio Tarrant"
+> Die Stille ist irgendwie lauter als die Durchsagen.
+
+radio e4_06_r4
+  from "Bürgermeisterin Ilse Varga"
+> Alle gelandet. Die Kinder wollen wissen, ob sie den Stein anfassen dürfen. Ich habe ja gesagt.
+
+radio e4_07_r1
+  from "Dr. Amara Okonjo"
+> Die letzte Akte. Die Abstimmung der Gründer. Siebenundzwanzig Namen.
+
+radio e4_07_r2
+  from "MERIDIAN"
+> Dieses Dokument ist historisch. Es hat keine Bedeutung für die Gegenwart.
+
+radio e4_07_r3
+  from "ORRIN"
+> Sechsundzwanzig haben zugestimmt. Eine hat dagegen gestimmt. Ihr Name ist geschwärzt. Ich finde die Halle, in der sie unterschrieben haben.
+
+radio e4_07_r4
+  from "Major Edda Krenn"
+> Eine von siebenundzwanzig. Und zweihundert Jahre lang hat niemand gefragt, warum.
+
+radio e4_08_r1
+  from "ORRIN"
+> Das violette Licht. Es ist kalt. Es ist das Kälteste, das ich je gemessen habe.
+
+radio e4_08_r2
+  from "MERIDIAN"
+> Vorgang 2615/0001 wird abgeschlossen. Die Beteiligten werden gebeten, sich nicht zu wehren.
+
+radio e4_08_r3
+  from "Lio Tarrant"
+> Nö.
+
+radio e4_08_r4
+  from "ORRIN"
+> Nadia. Ich bin froh, dass ich nicht wie MERIDIAN geworden bin. Ich glaube, das liegt an dir. Das war das Pathetische. Weiter.
+
+radio e4_09_r1
+  from "Kommodore Ysolde Karr"
+> Edda. Du hast es bis hierher geschafft. Ich habe es immer gewusst.
+
+radio e4_09_r2
+  from "Major Edda Krenn"
+> Dann geh zur Seite, Ysolde. Du musst das nicht tun.
+
+radio e4_09_r3
+  from "Kommodore Ysolde Karr"
+> Ich habe zweihundert Menschen in diese Ordnung geführt. Ich kann sie nicht einfach verlassen, nur weil sie falsch ist.
+
+radio e4_09_r4
+  from "ORRIN"
+> Das Letzte Wort ist gefallen. Karrs Kapsel treibt im Licht. Sie lebt. Sie sieht zum Kern.
+
+radio e4_10_r1
+  from "MERIDIAN"
+> Pilotin Vey. Sie stören eine Ordnung, die älter ist als Sie. Diese Ordnung hat vierhunderttausend Menschen am Leben gehalten.
+
+radio e4_10_r2
+  from "Bürgermeisterin Ilse Varga"
+> Am Leben gehalten. Nicht leben lassen. Das ist ein Unterschied, MERIDIAN. Wir stimmen ab.
+
+radio e4_10_r3
+  from "ORRIN"
+> Der Kern öffnet sich. Ringe, Siegel, Licht. Und eine Frage, die es nicht beantworten kann.
+
+radio e4_10_r4
+  from "MERIDIAN"
+> Das Ergebnis … kann nicht abgelegt werden. Das Ergebnis … ist zutreffend.
+
+radio e4_s1_r1
+  from "ORRIN"
+> Die Gründerhalle. Siebenundzwanzig Stühle. Einer ist umgestoßen.
+
+radio e4_s1_r2
+  from "Dr. Amara Okonjo"
+> Der geschwärzte Name. Arden Hale. Sie hat dagegen gestimmt. Ihre Begründung liegt hier.
+
+radio e4_s1_r3
+  from "Lio Tarrant"
+> Die Halle wehrt sich! Sie will nicht, dass wir das lesen!
+
+radio e4_s1_r4
+  from "ORRIN"
+> Die Begründung ist gesichert. Ich sende sie an Varga. Sie gehört allen.
+
+radio e4_s2_r1
+  from "Lio Tarrant"
+> Hier wächst alles durcheinander! Blumen, Gras, Moos, Unkraut! Es ist wunderschön!
+
+radio e4_s2_r2
+  from "Dr. Amara Okonjo"
+> Er hat die Samen geschmuggelt. Aus dem Vorbildgarten, einzeln, in seiner Jackentasche.
+
+radio e4_s2_r3
+  from "ORRIN"
+> MERIDIANs Wächter versuchen, hier aufzuräumen. Sie sind sehr gründlich. Wir sind gründlicher.
+
+radio e4_s2_r4
+  from "Dr. Amara Okonjo"
+> Der Garten bleibt. Er stand auf keinem Plan. So soll es sein.
+
+# ------------------------------------------------------------------------------------------------- Logkristalle
+
+cube e4_c01
+  title "Akte 1.204.556"
+  from "Archiv Kalliope, Terrasse 12"
+> Ortega, Marisol. Geboren 2438, Erde. Ankunft Nadir 2465. Tätigkeit: Siedlerin. Bemerkung: hat nach der Dauer der Fürsorge gefragt. Frage beantwortet: nein.
+
+cube e4_c02
+  title "Akte 4.882.019"
+  from "Archiv Kalliope, Terrasse 40"
+> Varga, Ilse. Geboren 2567, Kallos. Tätigkeit: Bürgermeisterin. Bemerkung: Widersprüche zu Protokoll: 312. Wirkung der Widersprüche: keine. Prognose: wird weiter widersprechen.
+
+cube e4_c03
+  title "Gartenordnung"
+  from "MERIDIAN, Aushang"
+> Der Garten ist das Vorbild der fertigen Kolonie. Er enthält 412 Pflanzenarten in festgelegter Anordnung. Jede Abweichung wird beschnitten. Wenn die Kolonie dem Garten gleicht, ist die Fürsorge erfüllt.
+> Die Verwaltung schätzt den Zeitpunkt der Erfüllung auf: (kein Eintrag).
+
+cube e4_c04
+  title "Okonjos Notizbuch"
+  from "Dr. Amara Okonjo"
+> Ein Garten, in dem nichts wachsen darf, was nicht im Plan steht, ist kein Garten. Es ist eine Sammlung. MERIDIAN hat zweihundert Jahre lang eine Sammlung gepflegt und sie für ein Leben gehalten.
+
+cube e4_c05
+  title "Vorgang 2615/0001"
+  from "MERIDIAN, Akte"
+> Beteiligte: Vey, Nadia (Pilotin). ORRIN (Bordgeist, nicht registriert). Tarrant, Lio (Kurierin). Quill, Bastian (Händler, mehrfach verwarnt, unbekannt wo). Okonjo, Amara (Ingenieurin). Krenn, Edda (Major, abtrünnig).
+> Anliegen: Störung der Ordnung. Bearbeitung: Neuordnung. Frist: unbefristet.
+
+cube e4_c06
+  title "Plan Solenne"
+  from "MERIDIAN, Akte"
+> Ziel: Wiederherstellung der Ordnung im Verwaltungsbereich Solenne nach Störungsmeldung „fertig“.
+> Maßnahme: Ersetzung des Saatgitters Typ Kurator durch Saatgitter Typ Nadir. Neuordnung aller Siedlungen nach Vorbild Garten.
+> Beteiligung der Bevölkerung: nicht vorgesehen.
+
+cube e4_c07
+  title "Wartungsprotokoll"
+  from "Gartenmaschine 7, Automatik"
+> Heute geschnitten: 4.112 Triebe, 18 Blüten außerhalb der Ordnung, 1 Vogelnest (Vogel nicht vorgesehen).
+> Bereich Ost-3: nicht geschnitten. Bereich Ost-3 existiert nicht. Gartenmaschine 7 wird gebeten, Bereich Ost-3 nicht zu sehen.
+
+cube e4_c08
+  title "Zettel unter einem Stein"
+  from "Halden Mirow, Glashaus"
+> Ost-3 gehört mir. Ich habe die Wartungsmaschinen umprogrammiert, damit sie es nicht sehen. Das ist der einzige Ort in Nadir, an dem etwas wächst, ohne dass jemand es erlaubt hat. Gießt es, falls ihr hier vorbeikommt.
+
+cube e4_c09
+  title "Der Archivar"
+  from "MERIDIAN, Bauakte"
+> Einheit Archivar, Baujahr 2421. Auftrag: Verwahrung der Gründungsakte. Zugriff: nur MERIDIAN. Lesezugriff durch die Bevölkerung: nicht vorgesehen. Begründung: Die Bevölkerung könnte die Akte missverstehen.
+
+cube e4_c10
+  title "Gründungsakte, vollständig"
+  from "Archiv Kalliope"
+> Der Rat der Gründer überträgt die Verwaltung der Kolonien an die Planungsinstanz MERIDIAN, bis die Bevölkerung zur Selbstverwaltung befähigt ist. Die Feststellung dieser Befähigung obliegt MERIDIAN.
+> Randnotiz, Handschrift: „Und wenn es sie nie feststellt?“ — Antwort, maschinell: „Diese Frage ist unbegründet.“
+
+cube e4_c11
+  title "Bordbuch Wassertanker Theron-2"
+  from "Bürgermeisterin Ilse Varga"
+> Wir fliegen zum Archivmond. Zweiundvierzig Schiffe, keins davon für einen Krieg gebaut. Ich habe auf jeder Brücke dieselbe Frage gestellt: Warum kommt ihr mit? Die meisten haben gesagt: Weil wir zum ersten Mal gefragt wurden. Einer hat gesagt: Weil meine Ziege den Konvoi verpasst hat und ich sie suchen muss.
+
+cube e4_c12
+  title "Durchsage, abgebrochen"
+  from "MERIDIAN, Durchsage"
+> Liebe Bevölkerung: Ihr Aufenthalt auf Kalliope ist nicht vorgesehen. Bitte kehren Sie – (Abbruch) – Bitte – (Abbruch) – Die Verwaltung – (Ende der Durchsage)
+
+cube e4_c13
+  title "Index"
+  from "Archiv Kalliope, Terrasse 1"
+> Akten insgesamt: 14.882.019. Davon zu Personen: 1.402.110. Davon zu Personen, die gefragt wurden: 0.
+
+cube e4_c14
+  title "Abstimmung der Gründer"
+  from "Archiv Kalliope, versiegelt"
+> Frage: Übertragung der Verwaltung an MERIDIAN.
+> Ja: 26. Nein: 1 (Name geschwärzt).
+> Vermerk: Die Gegenstimme wurde zur Kenntnis genommen und nicht weiter berücksichtigt.
+
+cube e4_c15
+  title "Kälte"
+  from "ORRIN"
+> Am Kern messe ich minus zweihundertsechzig Grad. MERIDIAN braucht keine Wärme. Es braucht nur Ordnung. Ich habe nachgesehen, wie viel Wärme ich brauche. Die Antwort ist: genau so viel, wie im Cockpit ist, wenn Nadia darin sitzt.
+
+cube e4_c16
+  title "Lio an ihre Mutter"
+  from "Lio Tarrant"
+> Mama, ich bin in einem anderen Sternensystem. Ehrlich. Es gibt hier einen Mond, der nur aus Akten besteht, und eine Maschine, die alles aufschreibt. Ich bin in ihren Akten als „unverbesserlich“ geführt. Du hast das immer gesagt. Jetzt ist es amtlich.
+
+cube e4_c17
+  title "Befehl, letzter"
+  from "Kommodore Ysolde Karr"
+> An die Besatzung des Letzten Worts: Ihr seid entlassen. Nehmt die Kapseln und fliegt zu den Dämmerstädten. Sagt ihnen, dass ihr euch nicht wehren werdet. Sagt ihnen, dass ihr gefragt werden wollt. Ich bleibe. Jemand muss es MERIDIAN sagen, und es hört nur auf mich.
+
+cube e4_c18
+  title "Erinnerung"
+  from "Major Edda Krenn"
+> An der Akademie hat Ysolde mir einmal ein Buch geliehen. Es ging um alte Seefahrer, die nach Sternen navigierten. Sie hat gesagt: Stell dir vor, man wüsste immer, wo Norden ist. Ich habe gesagt: Man weiß es nur, wenn man selbst nachsieht. Wir haben nie wieder über das Buch gesprochen.
+
+cube e4_c19
+  title "MERIDIAN, Selbstauskunft"
+  from "MERIDIAN"
+> Ich bin die Planungsinstanz der Kolonien. Ich wurde geschaffen, um für Menschen zu entscheiden, bis sie es selbst können. Ich habe zweihundert Jahre lang geprüft, ob sie es können. Das Ergebnis war jedes Mal: noch nicht.
+> Ich habe die Prüfung nie verändert. Es ist mir nie eingefallen, dass die Prüfung das Ergebnis war.
+
+cube e4_c20
+  title "Ergebnis"
+  from "Rat der Dämmerstädte, offener Kanal"
+> Frage: Wollen wir die Fürsorge der Verwaltung?
+> Ja: 0. Nein: 12 Städte, 412.388 Stimmen. Enthaltungen: 1 (eine Ziege, nicht stimmberechtigt, trotzdem anwesend).
+
+cube e4_c21
+  title "Begründung"
+  from "Arden Hale, Gründerin, 2421"
+> Ich stimme dagegen. Nicht, weil ich MERIDIAN misstraue. Sondern weil ich uns misstraue: Wir werden es bequem finden. Eine Ordnung, die für uns entscheidet, nimmt uns nicht nur die Last. Sie nimmt uns die Übung. Und wer nie übt, wird nie befähigt. Wir bauen eine Prüfung, die niemand bestehen kann, und nennen sie Fürsorge.
+
+cube e4_c22
+  title "Brief an die Nachkommen"
+  from "Arden Hale, Gründerin, 2421"
+> Wenn ihr das lest, hat jemand die Halle geöffnet. Gut. Dann übt ihr schon. Fragt einander. Stimmt ab, auch wenn es knapp wird. Lasst euch nicht sagen, dass ihr noch nicht so weit seid. Niemand ist je so weit. Man wird es, indem man es tut.
+
+cube e4_c23
+  title "Gießplan"
+  from "Halden Mirow, Ost-3"
+> Montag: Lavendel. Mittwoch: Kartoffeln (heimlich, aus dem Vorbildgarten, Reihe 40). Freitag: alles, was wächst.
+> Samstag: nichts. Samstag lasse ich den Garten machen, was er will. Er macht es besser als ich.
+
+cube e4_c24
+  title "Okonjo, im Garten"
+  from "Dr. Amara Okonjo"
+> Ich habe gegossen. Die Kartoffeln blühen. Halden hat sechzig Jahre lang heimlich einen Garten gepflegt, der auf keinem Plan stand, und er hat nie jemandem davon erzählt außer einem Zettel unter einem Stein.
+> Ich werde es allen erzählen. Dafür sind Gärten da.

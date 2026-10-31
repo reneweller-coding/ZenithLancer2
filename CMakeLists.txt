@@ -29,10 +29,11 @@ FetchContent_Declare( raylib
     URL https://github.com/raysan5/raylib/archive/refs/tags/5.5.tar.gz
     ${ZENITH_EXTRACT_TIMESTAMP} )
 FetchContent_MakeAvailable( raylib )
+include( ${CMAKE_SOURCE_DIR}/cmake/dav1d.cmake )
 
 file( GLOB ZENITH_SOURCES CONFIGURE_DEPENDS ${CMAKE_SOURCE_DIR}/src/*.cpp ${CMAKE_SOURCE_DIR}/src/*.h )
 add_executable( ZenithLancer2 WIN32 ${ZENITH_SOURCES} )
-target_link_libraries( ZenithLancer2 PRIVATE raylib )
+target_link_libraries( ZenithLancer2 PRIVATE raylib dav1d )
 # The data (models, enemies, weapons, missions, texts) and the assets are read from beside the program, else from
 # the source tree; --data DIR points elsewhere.
 target_compile_definitions( ZenithLancer2 PRIVATE ZENITH_ROOT="${CMAKE_SOURCE_DIR}"
@@ -81,7 +82,7 @@ foreach( flow campaign arcade boss modes )
     add_test( NAME app_${flow} COMMAND ZenithLancer2 --apptest ${CMAKE_SOURCE_DIR}/tools/apptest_${flow}.txt )
     set_tests_properties( app_${flow} PROPERTIES ENVIRONMENT "ZENITH_HOME=${CMAKE_BINARY_DIR}/testhome_${flow}" )
 endforeach()
-# The campaign's end and the epilogue: episode 5's last mission flown with strong gear, then the slot continued.
-add_test( NAME app_epilogue COMMAND ZenithLancer2 --apptest ${CMAKE_SOURCE_DIR}/tools/apptest_epilogue.txt --level e5_10
+# The campaign's end: episode 4's last mission flown with strong gear, the ending film and text, the scores.
+add_test( NAME app_finale COMMAND ZenithLancer2 --apptest ${CMAKE_SOURCE_DIR}/tools/apptest_finale.txt --level e4_10
           --difficulty 1 --loadout "front=tempest:11,rear=hailstorm:9,gen=singularity,shield=halo_s" )
-set_tests_properties( app_epilogue PROPERTIES ENVIRONMENT "ZENITH_HOME=${CMAKE_BINARY_DIR}/testhome_epilogue" )
+set_tests_properties( app_finale PROPERTIES ENVIRONMENT "ZENITH_HOME=${CMAKE_BINARY_DIR}/testhome_finale" )

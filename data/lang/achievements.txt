@@ -37,8 +37,8 @@ achievement kills_1000
 achievement kills_10000
   title "Keine Verbesserung nötig"
   title_en "No Improvement Needed"
-  desc "Schieß 10.000 Gegner ab. Der Kurator hat aufgehört, dir Verbesserungen anzubieten."
-  desc_en "Shoot down 10,000 enemies. The Curator has stopped offering to improve you."
+  desc "Schieß 10.000 Gegner ab. MERIDIAN hat dafür eine eigene Akte angelegt."
+  desc_en "Shoot down 10,000 enemies. MERIDIAN has opened a file just for that."
   need kills 10000
   hidden 1
 
@@ -149,9 +149,9 @@ achievement cubes_50
 achievement cubes_all
   title "Das ganze Protokoll"
   title_en "The Full Record"
-  desc "Finde alle 162 Logkristalle. Jetzt weißt du mehr als der Kurator. Fast."
-  desc_en "Find all 162 log crystals. Now you know more than the Curator. Almost."
-  need cubes 162
+  desc "Finde alle 96 Logkristalle. Jetzt weißt du mehr als MERIDIAN. Fast."
+  desc_en "Find all 96 log crystals. Now you know more than MERIDIAN. Almost."
+  need cubes 96
 
 achievement plans_1
   title "Schmuggelware"
@@ -179,52 +179,38 @@ achievement secret_all
   title_en "Under the Radar"
   desc "Fliege alle 10 geheimen Missionen. Das Direktorat weiß von keiner einzigen."
   desc_en "Fly all 10 secret missions. The Directorate doesn't know about a single one."
-  need secrets 10
+  need secrets 8
   hidden 1
 
 # ---------------------------------------------------------------------------------------------------- the campaign
 
 achievement episode1
-  title "Aus der Glut"
-  title_en "Out of the Embers"
-  desc "Beende Episode 1, Glutgürtel. Pyra kühlt ab. Langsam."
-  desc_en "Finish episode 1, Ember Belt. Pyra is cooling down. Slowly."
+  title "Durchs Tor"
+  title_en "Through the Gate"
+  desc "Beende Episode 1, Saumfrost. Das Tor steht offen. Lio hat noch eine Lieferung."
+  desc_en "Finish episode 1, Rimfrost. The gate stands open. Lio has one more delivery."
   need episode1 1
 
 achievement episode2
-  title "Ebbe"
-  title_en "Low Tide"
-  desc "Beende Episode 2, Gezeitenfall. Thalassa schwimmt noch, und Voss ist schlecht gelaunt."
-  desc_en "Finish episode 2, Tidefall. Thalassa is still afloat, and Voss is in a foul mood."
+  title "Gefragt"
+  title_en "Asked"
+  desc "Beende Episode 2, Dämmerland. Die Dämmerstädte haben abgestimmt. Zum ersten Mal."
+  desc_en "Finish episode 2, Twilight Land. The twilight cities have voted. For the first time."
   need episode2 1
 
 achievement episode3
-  title "Ein Stein, der denkt"
-  title_en "A Stone That Thinks"
-  desc "Beende Episode 3, Der Splitter. Der Staub legt sich. Der Stein denkt weiter."
-  desc_en "Finish episode 3, The Shatter. The dust settles. The stone keeps thinking."
+  title "Kalte Öfen"
+  title_en "Cold Furnaces"
+  desc "Beende Episode 3, Unterschmiede. Die Öfen schweigen. Mirow hat gewartet."
+  desc_en "Finish episode 3, Underforge. The furnaces are silent. Mirow was waiting."
   need episode3 1
 
 achievement episode4
-  title "Der Wald singt"
-  title_en "The Forest Sings"
-  desc "Beende Episode 4, Grünkrone. Der Chor schickt Grüße, in Bildern."
-  desc_en "Finish episode 4, Greencrown. The Choir sends its regards, in pictures."
+  title "Zwei Sonnen"
+  title_en "Two Suns"
+  desc "Beende die Kampagne, Herz von Nadir. Das Glas wird klar. Ihr habt jetzt zwei Sonnen."
+  desc_en "Finish the campaign, Heart of Nadir. The glass turns clear. You have two suns now."
   need episode4 1
-
-achievement episode5
-  title "Mittag"
-  title_en "High Noon"
-  desc "Beende die Kampagne. Es ist Mittag, und es wird wieder hell."
-  desc_en "Finish the campaign. It is noon, and the light is coming back."
-  need episode5 1
-
-achievement episode6
-  title "Abend"
-  title_en "Evening"
-  desc "Beende das Nachspiel über Vael. Diesmal weißt du, wo zu Hause ist."
-  desc_en "Finish the epilogue over Vael. This time you know where home is."
-  need episode6 1
 
 achievement campaign_hard
   title "Nichts geschenkt"
@@ -419,7 +405,7 @@ achievement seen_all
   title_en "Bestiary"
   desc "Begegne jedem Gegner, den das Archiv kennt. Okonjo möchte eine Kopie."
   desc_en "Meet every enemy the archive knows. Okonjo would like a copy."
-  need seen 163
+  need seen 119
   hidden 1
 
 achievement heard_all
@@ -427,7 +413,7 @@ achievement heard_all
   title_en "Record Collection"
   desc "Hör jedes Stück der Musik. Quill behauptet, er habe sie alle auf Kassette."
   desc_en "Hear every piece of the music. Quill claims he has them all on tape."
-  need heard 27
+  need heard 20
 
 achievement gold_10
   title "Goldene Zehn"
@@ -439,9 +425,9 @@ achievement gold_10
 achievement gold_all
   title "Goldrausch"
   title_en "Gold Rush"
-  desc "Hol in allen 60 Einsätzen Gold. Quill hat aufgehört, Medaillen nachzubestellen."
-  desc_en "Earn gold in all 60 missions. Quill has stopped reordering medals."
-  need gold 60
+  desc "Hol in allen 48 Einsätzen Gold. Quill hat aufgehört, Medaillen nachzubestellen."
+  desc_en "Earn gold in all 48 missions. Quill has stopped reordering medals."
+  need gold 48
   hidden 1
 
 achievement challenge_1

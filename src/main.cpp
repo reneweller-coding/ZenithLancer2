@@ -22,6 +22,7 @@
  *   ZenithLancer2 --dumpsfx DIR                     every sound effect as a WAV
  * @author Rene Weller
  */
+#include "Film.h"
 #include "Achieve.h"
 #include "App.h"
 #include "Audio.h"
@@ -31,6 +32,7 @@
 #include "Sim.h"
 #include "Survival.h"
 
+#include <chrono>
 #include <raylib.h>
 
 #include <algorithm>
@@ -539,6 +541,7 @@ int main( int argc, char **argv )
     uint32_t    seed = 1;
     int         episode = 0;
     std::string replayLevel = "-";   // "-": no --replaytest
+    std::string filmCheck;
     std::string goldenMakeDir, goldenTestDir;
     for ( int i = 1; i < argc; ++i )
     {
@@ -606,6 +609,26 @@ int main( int argc, char **argv )
             if ( i + 1 < argc && std::string( argv[i + 1] ) == "all" ) o.m_benchAll = true, ++i;
         }
         else if ( a == "--replaytest" ) replayLevel = i + 1 < argc && argv[i + 1][0] != '-' ? next() : "";
+        else if ( a == "--filmcheck" ) filmCheck = next();
+    }
+    if ( !filmCheck.empty() )
+    {
+        // Every picture of a film decoded as fast as it goes (no window, no sound): does it play, and how fast?
+        Film        f;
+        std::string assets = o.m_assets.empty() ? std::string( ZENITH_ROOT ) + "/assets" : o.m_assets;
+        double      t0 = GetTime();
+        if ( !f.open( assets + "/film/" + filmCheck, 0.0f ) )
+        {
+            printf( "%s: cannot be opened or decoded\n", filmCheck.c_str() );
+            return 1;
+        }
+        auto start = std::chrono::steady_clock::now();
+        while ( f.update( 1.0f / f.fps() ) ) {}
+        double s = std::chrono::duration<double>( std::chrono::steady_clock::now() - start ).count();
+        printf( "%s: %d pictures, %.1f s of film, decoded in %.2f s (%.0f pictures a second)\n", filmCheck.c_str(), f.frames(),
+                f.frames() / f.fps(), s, f.frames() / std::max( 0.001, s ) );
+        (void)t0;
+        return f.frames() > 10 ? 0 : 1;
     }
     if ( replayLevel != "-" )
         return replayTest( dataDir( o.m_data ), replayLevel, o.m_difficulty, seed, mortal, loadout );

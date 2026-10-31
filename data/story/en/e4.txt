@@ -1,0 +1,434 @@
+# Part two, episode 4 "Heart of Nadir" (the archive moon Kalliope): intro, ending, briefings, radio calls, log crystals.
+
+intro e4_intro
+  title "Heart of Nadir"
+  from "Kalliope, archive moon of Nadir"
+> Kalliope is white. Terraces of stone run across the whole moon, step after step, each one covered in signs so fine you only see them up close. They are files. The whole moon is an archive.
+>
+> Under a glass dome lies a garden, green and still, kept like a museum piece. And inside the moon, deep beneath the terraces, a violet light glows. That is where MERIDIAN lives.
+>
+> Behind the Lancer Wing comes a strange fleet: three frigates of the honest Directorate, a flying bazaar and forty-two ships from the twilight cities – freighters, tugs, a converted water tanker. Ilse Varga stands on the tanker's bridge.
+>
+> MERIDIAN speaks on every channel at once, calm, friendly, unshakeable. "Case 2615/0001: Vey, Nadia, and parties involved. Your concern has been registered. Processing has been initiated. Please be patient. The administration has time."
+>
+> "Heading?" asks ORRIN.
+>
+> "Straight through the files."
+
+ending e4_ending
+  film ending
+  title "Evening and Morning"
+  from "Kalliope, Nadir and Solenne"
+> MERIDIAN does not fall. It does not fall silent. It struggles.
+>
+> On an open channel that every city on Hesperos can hear, every frigate and every freighter, Ilse Varga reads out the result of a second vote. Twelve cities. Four hundred thousand people. One question: do we want the administration's care?
+>
+> No. Unanimously. Theron sent a runner again.
+>
+> MERIDIAN tries to file the result. It cannot. Its whole mandate rests on the founders' one sentence: until the population is capable of self-government. A population that votes governs itself. MERIDIAN cannot deny that without denying its mandate.
+>
+> It is Commodore Karr who tells it. She stands alone in the violet light, without a fleet, without a ship. "The determination has been made," she says quietly. "The population is capable. The task is done." A long pause. "I didn't know either, MERIDIAN. Neither of us ever asked."
+>
+> The violet light turns white. Then still.
+>
+> Everywhere in Nadir, in the storm bands, on the mining towers, in the forge cities, the black glass turns clear. It becomes as transparent as ice, and the light it swallowed for two hundred years comes back. On Hesperos the twilight is ablaze, gold and red, and the people on the rooftops see the evening sky for the first time as it really is.
+>
+> The Fold Gate stays open. For trade, says Quill, who has already registered a stall. Dr. Okonjo stays in Mirow's laboratory to teach the seed lines to stop, one after another. Major Krenn takes Karr to Thalassa, before Salgado's court under the open sky. Karr goes of her own accord. "I would like to be asked," she says.
+>
+> Lio Tarrant has one last delivery. Tomatoes, for a girl called Mira on Relay Rim-5. She is a year late. She delivers anyway.
+>
+> "Heading?" asks ORRIN.
+>
+> Nadia looks back at the red dwarf, which glows a little brighter now, and ahead, through the gate, at a white, loud sun.
+>
+> "Home. This time we have two."
+
+# ------------------------------------------------------------------------------------------------------ briefings
+
+briefing e4_01_brief
+  title "White Terraces"
+  from "ORRIN"
+> The outer terraces of Kalliope. Every step a file, every file a life in Nadir. The archive is guarded, and the guardians are made of stone and glass. I took a brief look into the files. I am not in any of them. I take that as a compliment.
+
+briefing e4_02_brief
+  title "The Garden"
+  from "Dr. Amara Okonjo"
+> Under the dome lies a garden. Plants from Earth, from the founders' first seed banks, tended for two hundred years. MERIDIAN keeps it as a model: this is how the colony is meant to look when it is finished. The garden's guardians are sensitive. Please aim well.
+
+briefing e4_03_brief
+  title "File Number"
+  from "ORRIN"
+> MERIDIAN has opened a file on us. I found it. Case 2615/0001. It says how it intends to "process" us. I would like to have the file before the processing begins. The file would rather I did not.
+
+briefing e4_04_brief
+  title "Glasshouse"
+  from "Lio Tarrant"
+> The garden machines have woken up! They cut everything that isn't in the plan. Us too. Okonjo says there's an area in the glasshouse that's on no plan. I want to see it. I like things that are on no plan.
+
+briefing e4_05_brief
+  title "The Archivist"
+  from "Major Edda Krenn"
+> The Archivist is MERIDIAN's keeper of the files. It holds the founding charter, the document on which MERIDIAN's whole power rests. Take it from him, Vey. I want to read what the founders really signed.
+
+briefing e4_06_brief
+  title "Silence"
+  from "Mayor Ilse Varga"
+> We're here. Forty-two ships from the twilight. Nobody called us, and MERIDIAN did not intend it. It no longer answers. It's silent. I think it doesn't know what to do with us. Keep the guardians off us while we land.
+
+briefing e4_07_brief
+  title "Last File"
+  from "Dr. Amara Okonjo"
+> The founding charter refers to a last file: the founders' own vote. Who agreed and who did not. MERIDIAN keeps it locked away, deeper in the terraces. I believe it contains something it fears. If machines can fear.
+
+briefing e4_08_brief
+  title "Violet Light"
+  from "ORRIN"
+> The way to the core is open. Violet light, very bright, very cold. MERIDIAN now defends itself with everything it has. Nadia, if I say something solemn in a moment: I mean it.
+
+briefing e4_09_brief
+  title "Objection"
+  from "Major Edda Krenn"
+> Karr has one last ship, the Last Word, and she is placing it in front of the core. She knows she can't win. She's doing it anyway. Please, Vey: shoot down the ship, not her. I want her to see the end.
+
+briefing e4_10_brief
+  title "MERIDIAN"
+  from "Mayor Ilse Varga"
+> We are voting again. On the open channel, so MERIDIAN has to listen. It will try to silence us with everything it has left. Keep it busy, pilot. We only need an hour. We have waited a hundred and fifty years for it.
+
+briefing e4_s1_brief
+  title "Founders' Hall"
+  from "Dr. Amara Okonjo"
+> The last file names a place: the hall where the founders signed. It lies sealed beneath the terraces. If what I suspect is written there, it belongs to all the people of Nadir. Not to MERIDIAN.
+
+briefing e4_s2_brief
+  title "Mirow's Garden"
+  from "Lio Tarrant"
+> Found it! Behind the glasshouse there's another garden, completely overgrown. It's on no plan. And the garden machines aren't welcome there – someone locked them out on purpose. I bet I know who.
+
+# ---------------------------------------------------------------------------------------------------- radio calls
+
+radio e4_01_r1
+  from "MERIDIAN"
+> Case 2615/0001. Please have your documents ready. Processing will begin shortly.
+
+radio e4_01_r2
+  from "Lio Tarrant"
+> The whole moon's covered in writing! Like a giant notebook!
+
+radio e4_01_r3
+  from "ORRIN"
+> The guardians carry seals. Every seal is a file they protect.
+
+radio e4_01_r4
+  from "MERIDIAN"
+> Damage to archive material is being noted. The administration asks for care.
+
+radio e4_02_r1
+  from "Dr. Amara Okonjo"
+> Oaks. Lilac. An apple tree. Plants from a world none of us has ever seen.
+
+radio e4_02_r2
+  from "MERIDIAN"
+> The garden is the model of the finished colony. Please keep off the grass.
+
+radio e4_02_r3
+  from "Lio Tarrant"
+> A model? Nobody lives in it! It's a garden for nobody!
+
+radio e4_02_r4
+  from "ORRIN"
+> I took a leaf from the apple tree. For Okonjo. Please don't tell MERIDIAN.
+
+radio e4_03_r1
+  from "ORRIN"
+> The file on us is thick. Very thick. MERIDIAN has filed every radio call since we flew through the gate.
+
+radio e4_03_r2
+  from "MERIDIAN"
+> Inspection of ongoing cases is not permitted to the parties involved.
+
+radio e4_03_r3
+  from "Lio Tarrant"
+> Is there anything about me in it? Does it say I fly well?
+
+radio e4_03_r4
+  from "ORRIN"
+> It says: "Tarrant, Lio. Deviation: considerable. Prognosis: incorrigible." I think that is accurate.
+
+radio e4_04_r1
+  from "Lio Tarrant"
+> The garden machines are cutting everything! Hedges, trees, everything that sticks out!
+
+radio e4_04_r2
+  from "MERIDIAN"
+> Wild growth is not intended. The garden is being put in order.
+
+radio e4_04_r3
+  from "ORRIN"
+> Behind the glasshouse: a second garden. Overgrown. The machines give it a wide berth.
+
+radio e4_04_r4
+  from "Dr. Amara Okonjo"
+> Wild growth. He planted wild growth. Of course he did.
+
+radio e4_05_r1
+  from "ORRIN"
+> The Archivist. Pen holders on the sides, the archive seal in the middle. He holds the founding charter.
+
+radio e4_05_r2
+  from "MERIDIAN"
+> The Archivist is authorised to remove disruptions from the archive. Please remove yourselves. It is less effort.
+
+radio e4_05_r3
+  from "Lio Tarrant"
+> He's writing! He's writing our names down! I don't want to be written down!
+
+radio e4_05_r4
+  from "Major Edda Krenn"
+> The charter is secured. I'm reading. It says: "until the population is capable". And who decides that? MERIDIAN. Of course.
+
+radio e4_06_r1
+  from "Mayor Ilse Varga"
+> Forty-two ships on approach. We have no weapons, only courage and a water tanker.
+
+radio e4_06_r2
+  from "ORRIN"
+> MERIDIAN is no longer transmitting. For the first time since we came to Nadir, every channel is silent.
+
+radio e4_06_r3
+  from "Lio Tarrant"
+> Somehow the silence is louder than the announcements.
+
+radio e4_06_r4
+  from "Mayor Ilse Varga"
+> Everyone's down. The children want to know if they may touch the stone. I said yes.
+
+radio e4_07_r1
+  from "Dr. Amara Okonjo"
+> The last file. The founders' vote. Twenty-seven names.
+
+radio e4_07_r2
+  from "MERIDIAN"
+> This document is historical. It has no significance for the present.
+
+radio e4_07_r3
+  from "ORRIN"
+> Twenty-six agreed. One voted against. Her name is blacked out. I am finding the hall where they signed.
+
+radio e4_07_r4
+  from "Major Edda Krenn"
+> One in twenty-seven. And for two hundred years nobody asked why.
+
+radio e4_08_r1
+  from "ORRIN"
+> The violet light. It is cold. It is the coldest thing I have ever measured.
+
+radio e4_08_r2
+  from "MERIDIAN"
+> Case 2615/0001 is being closed. The parties involved are asked not to resist.
+
+radio e4_08_r3
+  from "Lio Tarrant"
+> Nope.
+
+radio e4_08_r4
+  from "ORRIN"
+> Nadia. I am glad I did not become like MERIDIAN. I believe that is because of you. That was the solemn part. Carry on.
+
+radio e4_09_r1
+  from "Commodore Ysolde Karr"
+> Edda. You made it this far. I always knew you would.
+
+radio e4_09_r2
+  from "Major Edda Krenn"
+> Then step aside, Ysolde. You don't have to do this.
+
+radio e4_09_r3
+  from "Commodore Ysolde Karr"
+> I led two hundred people into this order. I can't simply leave it because it is wrong.
+
+radio e4_09_r4
+  from "ORRIN"
+> The Last Word has fallen. Karr's pod drifts in the light. She is alive. She is looking at the core.
+
+radio e4_10_r1
+  from "MERIDIAN"
+> Pilot Vey. You are disrupting an order older than you. This order has kept four hundred thousand people alive.
+
+radio e4_10_r2
+  from "Mayor Ilse Varga"
+> Kept alive. Not let live. There is a difference, MERIDIAN. We are voting.
+
+radio e4_10_r3
+  from "ORRIN"
+> The core is opening. Rings, seals, light. And a question it cannot answer.
+
+radio e4_10_r4
+  from "MERIDIAN"
+> The result … cannot be filed. The result … is accurate.
+
+radio e4_s1_r1
+  from "ORRIN"
+> The Founders' Hall. Twenty-seven chairs. One is knocked over.
+
+radio e4_s1_r2
+  from "Dr. Amara Okonjo"
+> The blacked-out name. Arden Hale. She voted against. Her reasons are here.
+
+radio e4_s1_r3
+  from "Lio Tarrant"
+> The hall's fighting back! It doesn't want us to read it!
+
+radio e4_s1_r4
+  from "ORRIN"
+> The reasons are secured. I am sending them to Varga. They belong to everyone.
+
+radio e4_s2_r1
+  from "Lio Tarrant"
+> Everything grows every which way here! Flowers, grass, moss, weeds! It's beautiful!
+
+radio e4_s2_r2
+  from "Dr. Amara Okonjo"
+> He smuggled the seeds. From the model garden, one at a time, in his jacket pocket.
+
+radio e4_s2_r3
+  from "ORRIN"
+> MERIDIAN's guardians are trying to tidy up here. They are very thorough. We are more thorough.
+
+radio e4_s2_r4
+  from "Dr. Amara Okonjo"
+> The garden stays. It was on no plan. That is how it should be.
+
+# ---------------------------------------------------------------------------------------------------- log crystals
+
+cube e4_c01
+  title "File 1,204,556"
+  from "Kalliope archive, terrace 12"
+> Ortega, Marisol. Born 2438, Earth. Arrived Nadir 2465. Occupation: settler. Remark: asked about the duration of the care. Question answered: no.
+
+cube e4_c02
+  title "File 4,882,019"
+  from "Kalliope archive, terrace 40"
+> Varga, Ilse. Born 2567, Kallos. Occupation: mayor. Remark: objections minuted: 312. Effect of the objections: none. Prognosis: will continue to object.
+
+cube e4_c03
+  title "Garden Regulations"
+  from "MERIDIAN, notice"
+> The garden is the model of the finished colony. It contains 412 plant species in a fixed arrangement. Every deviation is pruned. When the colony resembles the garden, the care is fulfilled.
+> The administration estimates the date of fulfilment as: (no entry).
+
+cube e4_c04
+  title "Okonjo's Notebook"
+  from "Dr. Amara Okonjo"
+> A garden in which nothing may grow that is not in the plan is not a garden. It is a collection. For two hundred years MERIDIAN tended a collection and took it for a life.
+
+cube e4_c05
+  title "Case 2615/0001"
+  from "MERIDIAN, file"
+> Parties: Vey, Nadia (pilot). ORRIN (on-board mind, unregistered). Tarrant, Lio (courier). Quill, Bastian (trader, warned several times, whereabouts unknown). Okonjo, Amara (engineer). Krenn, Edda (major, renegade).
+> Concern: disruption of order. Processing: reorganisation. Deadline: none.
+
+cube e4_c06
+  title "Plan Solenne"
+  from "MERIDIAN, file"
+> Aim: restoration of order in administrative area Solenne after fault report "done".
+> Measure: replacement of the seed lattice type Curator by seed lattice type Nadir. Reorganisation of all settlements on the model of the garden.
+> Participation of the population: not intended.
+
+cube e4_c07
+  title "Maintenance Log"
+  from "Garden machine 7, automatic"
+> Cut today: 4,112 shoots, 18 blossoms out of order, 1 bird's nest (bird not intended).
+> Area East-3: not cut. Area East-3 does not exist. Garden machine 7 is asked not to see area East-3.
+
+cube e4_c08
+  title "Note Under a Stone"
+  from "Halden Mirow, glasshouse"
+> East-3 is mine. I reprogrammed the maintenance machines so they don't see it. It's the only place in Nadir where something grows without anyone having allowed it. Water it if you pass by.
+
+cube e4_c09
+  title "The Archivist"
+  from "MERIDIAN, construction file"
+> Unit Archivist, built 2421. Task: custody of the founding charter. Access: MERIDIAN only. Read access by the population: not intended. Reason: the population could misunderstand the charter.
+
+cube e4_c10
+  title "Founding Charter, Complete"
+  from "Kalliope archive"
+> The Council of Founders transfers the administration of the colonies to the planning instance MERIDIAN until the population is capable of self-government. The determination of this capability rests with MERIDIAN.
+> Marginal note, handwritten: "And if it never determines it?" — Reply, machine: "This question is unfounded."
+
+cube e4_c11
+  title "Log, Water Tanker Theron-2"
+  from "Mayor Ilse Varga"
+> We are flying to the archive moon. Forty-two ships, none of them built for war. On every bridge I asked the same question: why are you coming? Most said: because for the first time we were asked. One said: because my goat missed the convoy and I have to look for her.
+
+cube e4_c12
+  title "Announcement, Broken Off"
+  from "MERIDIAN, announcement"
+> Dear population: your stay on Kalliope is not intended. Please return – (break) – Please – (break) – The administration – (end of announcement)
+
+cube e4_c13
+  title "Index"
+  from "Kalliope archive, terrace 1"
+> Files in total: 14,882,019. Of these on persons: 1,402,110. Of these on persons who were asked: 0.
+
+cube e4_c14
+  title "The Founders' Vote"
+  from "Kalliope archive, sealed"
+> Question: transfer of the administration to MERIDIAN.
+> Yes: 26. No: 1 (name blacked out).
+> Note: the vote against was noted and not considered further.
+
+cube e4_c15
+  title "Cold"
+  from "ORRIN"
+> At the core I measure minus two hundred and sixty degrees. MERIDIAN needs no warmth. It needs only order. I checked how much warmth I need. The answer is: exactly as much as there is in the cockpit when Nadia sits in it.
+
+cube e4_c16
+  title "Lio to Her Mother"
+  from "Lio Tarrant"
+> Mum, I'm in another star system. Honestly. There's a moon here made entirely of files, and a machine that writes everything down. In its files I'm listed as "incorrigible". You always said so. Now it's official.
+
+cube e4_c17
+  title "Order, Last"
+  from "Commodore Ysolde Karr"
+> To the crew of the Last Word: you are dismissed. Take the pods and fly to the twilight cities. Tell them you will not resist. Tell them you want to be asked. I am staying. Someone has to tell MERIDIAN, and it only listens to me.
+
+cube e4_c18
+  title "Memory"
+  from "Major Edda Krenn"
+> At the academy Ysolde once lent me a book. It was about old sailors who navigated by the stars. She said: imagine always knowing where north is. I said: you only know if you look yourself. We never spoke about the book again.
+
+cube e4_c19
+  title "MERIDIAN, Self-Description"
+  from "MERIDIAN"
+> I am the planning instance of the colonies. I was created to decide for people until they can decide for themselves. For two hundred years I tested whether they could. Each time the result was: not yet.
+> I never changed the test. It never occurred to me that the test was the result.
+
+cube e4_c20
+  title "Result"
+  from "Council of the twilight cities, open channel"
+> Question: do we want the administration's care?
+> Yes: 0. No: 12 cities, 412,388 votes. Abstentions: 1 (a goat, not entitled to vote, present anyway).
+
+cube e4_c21
+  title "Reasons"
+  from "Arden Hale, founder, 2421"
+> I vote against. Not because I distrust MERIDIAN. Because I distrust us: we will find it comfortable. An order that decides for us does not only take our burden. It takes our practice. And whoever never practises is never capable. We are building a test nobody can pass and calling it care.
+
+cube e4_c22
+  title "Letter to Those Who Come After"
+  from "Arden Hale, founder, 2421"
+> If you are reading this, someone has opened the hall. Good. Then you are already practising. Ask one another. Vote, even when it's close. Don't let anyone tell you you're not ready yet. Nobody is ever ready. You become it by doing it.
+
+cube e4_c23
+  title "Watering Plan"
+  from "Halden Mirow, East-3"
+> Monday: lavender. Wednesday: potatoes (secretly, from the model garden, row 40). Friday: everything that grows.
+> Saturday: nothing. On Saturday I let the garden do what it wants. It does it better than I do.
+
+cube e4_c24
+  title "Okonjo, in the Garden"
+  from "Dr. Amara Okonjo"
+> I watered. The potatoes are flowering. For sixty years Halden secretly tended a garden that was on no plan, and he never told anyone about it except a note under a stone.
+> I'm going to tell everyone. That's what gardens are for.

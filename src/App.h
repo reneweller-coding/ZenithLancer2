@@ -8,6 +8,7 @@
  */
 #pragma once
 
+#include "Film.h"
 #include "Achieve.h"
 #include "Audio.h"
 #include "Data.h"
@@ -304,6 +305,9 @@ private:
     bool             m_enter = false;         ///< the screen's first frame (go() sets it, its first frame clears it)
     std::deque<std::string> m_stories;        ///< story entries to show
     float            m_storyT = 0.0f;
+    Film             m_film;               ///< a story entry's film, while it plays
+    std::string      m_filmFor;            ///< the story entry whose film has played
+    float            m_filmMusic = 0.0f;   ///< the music's volume, held while a film plays
     bool             m_running = true;
 
     // How the game is played.

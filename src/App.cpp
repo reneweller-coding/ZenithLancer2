@@ -963,6 +963,37 @@ void App::story( float dt )
         m_stories.pop_front();
         return;
     }
+    // A film before the text, once; any key skips it. The game's music is silent meanwhile.
+    if ( !s->m_film.empty() && m_filmFor != m_stories.front() )
+    {
+        if ( !m_film.playing() )
+        {
+            if ( !m_film.open( m_assets + "/film/" + s->m_film, m_audio.m_on ? m_audio.m_musicVolume : 0.0f ) )
+            {
+                m_filmFor = m_stories.front();
+                return;
+            }
+            m_filmMusic = m_audio.m_musicVolume;
+            m_audio.m_musicVolume = 0.0f;
+        }
+        bool on = m_film.update( dt );
+        m_film.draw( GetScreenWidth(), GetScreenHeight() );
+        // Accept ends the film (its text follows), back skips the film and every text after it, as on this screen.
+        bool skipAll = m_in.back();
+        if ( !on || skipAll || m_in.accept() || IsMouseButtonPressed( MOUSE_BUTTON_LEFT ) )
+        {
+            m_film.close();
+            m_audio.m_musicVolume = m_filmMusic;
+            m_filmFor = m_stories.front();
+            m_storyT = 0;
+            if ( skipAll )
+            {
+                m_stories.clear();
+                m_audio.play( SfxE::BACK );
+            }
+        }
+        return;
+    }
     float k = ui::k(), W = (float)GetScreenWidth(), H = (float)GetScreenHeight();
     m_storyT += dt;
     // The voice of this entry, once.
@@ -2010,6 +2041,19 @@ int App::appTest()
 
 void App::screenShot()
 {
+    // A film at a time (film:<name>, --at seconds): played frame by frame to there, then the picture.
+    if ( m_opt.m_screen.rfind( "film:", 0 ) == 0 )
+    {
+        Film f;
+        if ( f.open( m_assets + "/film/" + m_opt.m_screen.substr( 5 ), 0.0f ) )
+            for ( float t = 0; t <= m_opt.m_at; t += 1.0f / 25.0f )
+                if ( !f.update( 1.0f / 25.0f ) ) break;
+        BeginDrawing();
+        f.draw( GetScreenWidth(), GetScreenHeight() );
+        EndDrawing();
+        saveScreen( m_opt.m_shot );
+        return;
+    }
     // The state a screen needs: a fresh campaign in episode 1, a mission flown a little.
     const std::string &s = m_opt.m_screen;
     m_mode = s == "pilots" || s == "continue" ? ModeE::ARCADE : ModeE::CAMPAIGN;

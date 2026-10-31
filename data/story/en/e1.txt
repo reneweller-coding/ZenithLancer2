@@ -1,6 +1,7 @@
 # Part two, episode 1 "Rimfrost" (the rim of the Solenne system): intro, ending, briefings, radio calls, log crystals.
 
 intro e1_intro
+  film intro
   title "Rimfrost"
   from "Rim of the Solenne system, 2615"
 > A year has passed since the Crown let go of the sun. Pyra's foundries glow again, Thalassa fishes under an open sky, and Bastian Quill sells Crown dust in jam jars.

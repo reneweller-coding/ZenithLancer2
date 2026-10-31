@@ -788,6 +788,7 @@ bool Catalog::load( const std::string &dir, const std::vector<std::string> &mods
                 if ( l.m_key == "title" ) s.m_title = l.arg( 0 );
                 else if ( l.m_key == "from" ) s.m_from = l.arg( 0 );
                 else if ( l.m_key == "portrait" ) s.m_portrait = l.arg( 0 );
+                else if ( l.m_key == "film" ) s.m_film = l.arg( 0 );
                 else unknown( b, l, m_errors );
             }
         }
@@ -859,6 +860,7 @@ bool Catalog::load( const std::string &dir, const std::vector<std::string> &mods
             if ( l.m_key == "title" ) s.m_title = l.arg( 0 );
             else if ( l.m_key == "from" ) s.m_from = l.arg( 0 );
             else if ( l.m_key == "portrait" ) s.m_portrait = l.arg( 0 );
+            else if ( l.m_key == "film" ) s.m_film = l.arg( 0 );
             else unknown( b, l, m_errors );
         }
         if ( !m_story.count( b.m_name ) )

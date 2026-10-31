@@ -1,260 +1,143 @@
 # Who speaks the story texts (written by tools/speakers.py): <portrait> <voice> <the "from" as written>.
 # The portrait is assets/portraits/<portrait>.png (- none), the voice tools/voices.json's figure.
-machine announcer Archiv der Ersten
-machine announcer Archiv der Ersten, Liedersammlung
-machine announcer Archiv der Ersten, Tafel 1
-machine announcer Archive of the First
-machine announcer Archive of the First, Tablet 1
-machine announcer Archive of the First, song collection
-machine announcer Ascalon Foundry, Shipping
-machine announcer Ascalon Primus Design Office
-machine announcer Ascalon cooling cellars
-machine announcer Ascalon, Durchsage in Schleife
-machine announcer Ascalon, looped announcement
-machine announcer Automatic ship's log
-machine announcer Automatische Sonde der Kooperative
-machine announcer Automatisches Bordlogbuch
-machine announcer Cold Chamber, automated system
-machine announcer Cooperative automatic probe
-machine announcer Cooperative survey drone
-machine announcer Corvina Harbour Office
-machine announcer Engineering Department, Greyband
-machine announcer Gießerei Ascalon, Versand
-machine announcer Hafenmeisterei Corvina
-machine announcer Kaltkammer, Automatik
-machine announcer Kessa Signal Box
-machine announcer Konstruktionsbüro Ascalon Primus
-machine announcer Kühlkeller Ascalon
-machine announcer Lancer Programme
-machine announcer Lancer-Programm
-machine announcer Platform, welcome message
-machine announcer Plattform, Begrüßungsansage
-machine announcer Radio Corvina
-machine announcer Rundfunk Corvina
-machine announcer Stellwerk Kessa
-machine announcer Technische Abteilung, Grauband
-machine announcer Vermessungsdrohne der Kooperative
-machine announcer Weather satellite WB-7, Corvina Meteorological Service
-machine announcer Werksicherheit Ascalon Primus
-machine announcer Wettersatellit WB-7, Meteorologischer Dienst Corvina
-machine announcer Works Security, Ascalon Primus
-machine announcer Zenith Station, automatic log
-machine announcer Zenith-Station, automatisches Logbuch
-radio child Lio, 8 Jahre, Neu-Maren
-radio child Lio, age 8, New Maren
-radio child Mika, 7 Jahre
-radio child Mika, age 7
-radio child Mila, 9 Jahre
-radio child Mila, aged 9
-choir choir Der Chor
-choir choir The Choir
-curator curator Das Echo
-curator curator Der Kurator
-curator curator The Curator
-curator curator The Echo
-halvard halvard Captain Imre Halvard
-halvard halvard Captain Imre Halvard, frigate Fealty
-halvard halvard Kapitänin Imre Halvard
-halvard halvard Kapitänin Imre Halvard, Fregatte Treue
-krenn krenn Fleet Archive: Major Edda Krenn
-krenn krenn Flottenarchiv: Major Edda Krenn
+machine announcer Archiv Meridian, beschädigt
+machine announcer Archive Meridian, damaged
+machine announcer Beobachtungsstation Vael-Ring, Automatik
+machine announcer Black Fleet, ship's archive
+machine announcer Eiswerke, Automatik
+machine announcer Flaggschiff Urteil, Bordlogbuch
+machine announcer Flagship Verdict, ship's log
+machine announcer Forge City Four, announcement
+machine announcer Förderturm Glut-12, Automatik
+machine announcer Garden machine 7, automatic
+machine announcer Gartenmaschine 7, Automatik
+machine announcer Horchposten Elf, Archiv
+machine announcer Horchposten Elf, Automatik
+machine announcer Ice Works, automatic
+machine announcer Listening Post Eleven, archive
+machine announcer Listening Post Eleven, automatic
+machine announcer Mining tower Ember-12, automatic
+machine announcer Probe Far-3, ship's log
+machine announcer Relais Saum-2, Automatik
+machine announcer Relay Rim-2, automatic
+machine announcer Schmiedestadt Vier, Durchsage
+machine announcer Schwarze Flotte, Bordarchiv
+machine announcer Sonde Ferne-3, Bordlogbuch
+machine announcer Storm Crown, north anchor, automatic
+machine announcer Sturmkrone, Anker Nord, Automatik
+machine announcer Vael Ring Observatory, automatic
+radio child Mira, 8 Jahre, Relaisstation Saum-5
+radio child Mira, aged 8, Relay Station Rim-5
+radio child Nell, 9 Jahre, Kallos
+radio child Nell, aged 9, Kallos
+halvard halvard Captain Halvard
+halvard halvard Kapitänin Halvard
+karr karr Commodore Ysolde Karr
+karr karr Kommodore Ysolde Karr
 krenn krenn Major Edda Krenn
-radio man Chalk on the canteen wall, Ascalon
-radio man Convoy 12, two days old
-radio man Die Gründer der Vulkantiefe
-radio man Distress call, prospector Pell
-radio man Dr. Lio Marchetti, Sonnenwarte Zenith
-radio man Dr. Lio Marchetti, Zenith Solar Observatory
-radio man Grauband-Kooperative, Feld 9
-radio man Greyband Cooperative, Field 9
-radio man Konvoi 12, zwei Tage alt
-radio man Kreide an der Kantinenwand, Ascalon
-radio man Notruf, Schürfer Pell
-radio man Odile Shaft
-radio man Pump keeper Henrik Olt
-radio man Pumpwart Henrik Olt
-radio man Schacht Odile
-radio man Schichtbuch, Schmelzmeister Oren Kask
-radio man Shift log, Smeltmaster Oren Kask
-radio man Teodor, Hafenarbeiter in Corvina
-radio man Teodor, dock worker in Corvina
-radio man The founders of Vulcan Deep
-radio man Transport Kalla Green
-radio man Transport Kalla Grün
-radio man Zenith Station, Shipyard Management
-radio man Zenith Station, shipyard management
-radio man Zenith-Station, Werftleitung
-radio man2 Arche Langmut, Siedlungsjahr 1
-radio man2 Ark Forbearance, Settlement Year 1
-radio man2 Aschenschleier
-radio man2 Bohrmeister Jakob Ilić, Grauband
-radio man2 C.
-radio man2 Cold Chamber, Lab 3
-radio man2 Crewman Piet Hollander, Aster
-radio man2 Der erste Keim
-radio man2 Distress call, Deck 4
-radio man2 Distress call, Hangar 3
-radio man2 Drill Master Jakob Ilić, Greyband
-radio man2 Flaggschiff Aster, vor neun Jahren
-radio man2 Flagship Aster, nine years ago
-radio man2 Gießmeister Tomas Brenn
-radio man2 Kalmar Command
-radio man2 Kaltkammer, Labor 3
-radio man2 Kommandantur Kalmar
-radio man2 Master caster Tomas Brenn
-radio man2 Matrose Piet Hollander, Aster
-radio man2 Notruf, Deck 4
-radio man2 Notruf, Hangar 3
-radio man2 Pumping Station 4, distress call
-radio man2 Pumpstation 4, Notruf
-radio man2 The Ash Veil
-radio man2 The First Seed
-radio man2 U.
-radio man2 Unbekannt
-radio man2 Unbekannter Sender
-radio man2 Unknown
-radio man2 Unknown transmitter
-- narrator Colony ship Dawncall, 2391
-- narrator Corvina, Thalassa
-- narrator Kolonieschiff Morgenruf, 2391
-- narrator Orbit above Sylvara
-- narrator Orbit über Sylvara
-- narrator Pyra, drei Tage nach Zenith
-- narrator Pyra, three days after Zenith
-- narrator Solenne System
-- narrator Solenne system, 2614
-- narrator Solenne-System
-- narrator Solenne-System, 2614
-- narrator Sylvara, Mond des Vael
-- narrator Sylvara, moon of Vael
-- narrator Thalassa, 2614
-- narrator Vael
-- narrator Vael, drei Wochen später
-- narrator Vael, three weeks later
-directorate officer Admiralstab des Direktorats
-directorate officer Brandtrupp 4
-directorate officer Burn Crew 4
-directorate officer Chief Petty Officer K. Ruhl, Northwatch Station
-directorate officer Corporal Ben Arlo, Burn Crew 4
-directorate officer Cruiser Mandate
-directorate officer Directorate Admiralty Staff
-directorate officer Directorate Fleet Command
-directorate officer Directorate supply freighter
-directorate officer Directorate, Occupation Authority
-directorate officer Directorate, Salvage Command
-directorate officer Directorate, Special Projects Division
-directorate officer Direktorat, Abteilung Sonderprojekte
-directorate officer Direktorat, Bergungskommando
-directorate officer Direktorat, Besatzungsverwaltung
-directorate officer Festung Kalmar
-directorate officer Flottenführung des Direktorats
-directorate officer Flusspatrouille Kalmar
-directorate officer Fort Kalmar
-directorate officer Fregatte Treue
-directorate officer Fregatte Treue, Brücke
-directorate officer Frigate Fealty
-directorate officer Frigate Fealty, bridge
-directorate officer Gefreiter Tomas Wendl, Quarantänekommando
-directorate officer Jagdstaffel Weißdorn
-directorate officer Kalmar River Patrol
-directorate officer Kreuzer Mandat
-directorate officer Leutnant Esra Vohl, Brandroder
-directorate officer Lieutenant Esra Vohl, the Scorcher
-directorate officer Meridian Directorate, Fleet Command
-directorate officer Meridian Directorate, Industrial Oversight Pyra
-directorate officer Meridian Directorate, Planning Department
-directorate officer Meridian Directorate, Pyra Transport Office
-directorate officer Meridian Directorate, Zenith Custody Office
-directorate officer Meridian-Direktorat, Abteilung Planung
-directorate officer Meridian-Direktorat, Flottenkommando
-directorate officer Meridian-Direktorat, Industrieaufsicht Pyra
-directorate officer Meridian-Direktorat, Verkehrsamt Pyra
-directorate officer Meridian-Direktorat, Verwahrstelle Zenith
-directorate officer Obermaat K. Ruhl, Station Nordwacht
-directorate officer Private Tomas Wendl, Quarantine Command
-directorate officer Quarantänekommando Sylvara
-directorate officer Sylvara Quarantine Command
-directorate officer Unteroffizier Ben Arlo, Brandtrupp 4
-directorate officer Versorgungsfrachter des Direktorats
-directorate officer Whitethorn Hunt Squadron
-okonjo okonjo Amara Okonjo
-okonjo okonjo Amara Okonjo, 19 Jahre
-okonjo okonjo Amara Okonjo, age 19
-okonjo okonjo Dr. A. Okonjo, Terraforming Programme
-okonjo okonjo Dr. A. Okonjo, Terraforming-Programm
+radio man Arbeiter Toma Reyes, Glutseite
+radio man Bürgermeister von Theron
+radio man Council of Kallos
+radio man Council of the twilight cities, open channel
+radio man Erzschürfer Kessel-4
+radio man Forge City Four, weather service
+radio man Forge City Nine, open channel
+radio man Halden Mirow
+radio man Halden Mirow, Glashaus
+radio man Halden Mirow, Labor M
+radio man Halden Mirow, Laboratory M
+radio man Halden Mirow, Quellcode
+radio man Halden Mirow, glasshouse
+radio man Halden Mirow, source code
+radio man Mayor of Theron
+radio man Ore prospector Kettle-4
+radio man Rat der Dämmerstädte, offener Kanal
+radio man Rat von Kallos
+radio man Schmiedestadt Neun, offener Kanal
+radio man Schmiedestadt Vier, Wetterdienst
+radio man Worker Toma Reyes, ember side
+radio man2 Cold Forge, pinned to the door
+radio man2 Convoy Kallos–Theron
+radio man2 Council of the twilight cities
+radio man2 Halden Mirow, East-3
+radio man2 Halden Mirow, Ost-3
+radio man2 Kalte Esse, an die Tür geheftet
+radio man2 Konvoi Kallos–Theron
+radio man2 Rat der Dämmerstädte
+radio man2 Technician Brann, Relay Rim-7
+radio man2 Techniker Brann, Relais Saum-7
+radio man2 Unbekannt, Horchposten Elf
+radio man2 Unbekannter Wachsoldat, Eiskeller
+radio man2 Unknown guard, Ice Cellar
+radio man2 Unknown, Listening Post Eleven
+meridian meridian MERIDIAN
+meridian meridian MERIDIAN, Akte
+meridian meridian MERIDIAN, Aushang
+meridian meridian MERIDIAN, Bauakte
+meridian meridian MERIDIAN, Bescheid
+meridian meridian MERIDIAN, Durchsage
+meridian meridian MERIDIAN, announcement
+meridian meridian MERIDIAN, construction file
+meridian meridian MERIDIAN, file
+meridian meridian MERIDIAN, notice
+- narrator Archiv Kalliope
+- narrator Archiv Kalliope, Terrasse 1
+- narrator Archiv Kalliope, Terrasse 12
+- narrator Archiv Kalliope, Terrasse 40
+- narrator Archiv Kalliope, versiegelt
+- narrator Arden Hale, Gründerin, 2421
+- narrator Arden Hale, founder, 2421
+- narrator Councillor of Selene, 2585
+- narrator Das Faltentor, Rand des Solenne-Systems
+- narrator Die Sturmbänder von Nadir
+- narrator Die Sturmkrone über Nadir
+- narrator Directorate Academy, commemorative volume 2594
+- narrator Direktoratsakademie, Festschrift 2594
+- narrator Dämmerstadt Kallos, Hesperos
+- narrator Kalliope archive
+- narrator Kalliope archive, sealed
+- narrator Kalliope archive, terrace 1
+- narrator Kalliope archive, terrace 12
+- narrator Kalliope archive, terrace 40
+- narrator Kalliope, Archivmond von Nadir
+- narrator Kalliope, Nadir and Solenne
+- narrator Kalliope, Nadir und Solenne
+- narrator Kalliope, archive moon of Nadir
+- narrator Nadir, five light years beyond the gate
+- narrator Nadir, fünf Lichtjahre hinter dem Tor
+- narrator Rand des Solenne-Systems, 2615
+- narrator Ratsherr von Selene, 2585
+- narrator Rim of the Solenne system, 2615
+- narrator Saatlinie 0912
+- narrator Seed line 0912
+- narrator Settler Marisol Ortega, Sun Bunker, 2465
+- narrator Siedlerin Marisol Ortega, Sonnenbunker, 2465
+- narrator The Fold Gate, rim of the Solenne system
+- narrator The Storm Crown above Nadir
+- narrator The storm bands of Nadir
+- narrator Twilight city of Kallos, Hesperos
+- narrator Unbekannt, durch das Faltentor
+- narrator Unknown, through the Fold Gate
+directorate officer Archiv der Direktoratsakademie
+directorate officer Directorate Academy archive
+directorate officer Eiskeller, Direktoratssiegel Omega
+directorate officer Fregatte Treue, Wissenschaftsoffizier
+directorate officer Frigate Loyal, science officer
+directorate officer Ice Cellar, Directorate seal Omega
 okonjo okonjo Dr. Amara Okonjo
-radio oldman Der Alte der Tiefe
-radio oldman Der Archivar
-radio oldman Prof. Tobias Arnfeld, fifty years ago
-radio oldman Prof. Tobias Arnfeld, vor fünfzig Jahren
-radio oldman The Archivist
-radio oldman The Old One of the Deep
-choir orrin Der Chor (übertragen von ORRIN)
 orrin orrin ORRIN
-choir orrin The Choir (translated by ORRIN)
 quill quill Bastian Quill
-quill quill Bastian Quill, Elster
-quill quill Bastian Quill, Magpie
 quill quill Bastian Quill, Werbefunk
-quill quill Bastian Quill, nicht zum Lesen bestimmt
-quill quill Bastian Quill, not meant to be read
-quill quill Bastian Quill, radio advert
-quill quill Die Elster, Bastian Quill
-quill quill Quill's Magpie, Purchasing
-quill quill Quill's Magpie, flying bazaar
-quill quill Quills Elster, Ankauf
-quill quill Quills Elster, fliegender Basar
-quill quill The Magpie, Bastian Quill
-salgado salgado Bootsmann Iker, Salgados Crew
-salgado salgado Bosun Iker, Salgado's crew
-salgado salgado Captain Rui Salgado
-salgado salgado Funkerin Dalia, Salgados Crew
-salgado salgado Kapitän Rui Salgado
-salgado salgado Radio operator Dalia, Salgado's crew
-salgado salgado Rui Salgado
-salgado salgado Rui Salgado, Kapitän
-salgado salgado Rui Salgado, captain
-tosk tosk Forewoman Mirela Tosk
-tosk tosk Obfrau Mirela Tosk
-vey vey Nadia
-voss voss Admiral D. Voss an alle Einheiten
-voss voss Admiral D. Voss to all units
-voss voss Admiral Dacian Voss
-voss voss Flottenkommando Meridian, Admiral D. Voss
-voss voss Meridian Fleet Command, Admiral D. Voss
-radio woman Bürgermeisterin Hanne Corvo
-radio woman Captain Ilona Marek
-radio woman Commander S. Arvelo, Zenith Station
-radio woman Convoy leader Ada Krell
-radio woman Der Glockenstein
-radio woman Engine driver Pia Sorrent
-radio woman Ilse Marrow, Gießerin in Ascalon
-radio woman Ilse Marrow, caster at Ascalon
-radio woman Kapitänin zur See Ilona Marek
-radio woman Kommandantin S. Arvelo, Zenith-Station
-radio woman Konvoiführerin Ada Krell
-radio woman Lia Fenwick, Hafenamt Pyra-Verwaltung
-radio woman Lia Fenwick, Port Office, Pyra Administration
-radio woman Lokführerin Pia Sorrent
-radio woman Marisol City Council, emergency radio
-radio woman Mayor Hanne Corvo
-radio woman Schichtleiter K. Imre, Zenith-Station
-radio woman Shift Supervisor K. Imre, Zenith Station
-radio woman Stadtrat Marisol, Notfunk
-radio woman The Bellstone
-radio woman2 Bootsführerin Mara Kesk, Neu-Maren
-radio woman2 Botanikerin Selma Arden
-radio woman2 Botanist Selma Arden
-radio woman2 Dr. Henrike Saal, Polarforschung
-radio woman2 Dr. Henrike Saal, polar research
-radio woman2 Engineer Bryn Halloway
-radio woman2 Forewoman T. Ansel
-radio woman2 Geologin R. Tamsin
-radio woman2 Geologist R. Tamsin
-radio woman2 Ingenieurin Bryn Halloway
-radio woman2 Meteorologin S. Varga
-radio woman2 Meteorologist S. Varga
-radio woman2 Nell Abara, Ascalon Primus works radio
-radio woman2 Nell Abara, Werksfunk Ascalon Primus
-radio woman2 Skipper Mara Kesk, New Maren
-radio woman2 Vorarbeiterin T. Ansel
+quill quill Bastian Quill, advertising broadcast
+tarrant tarrant Lio Tarrant
+tarrant tarrant Lio Tarrant, Kurierdienst Saum
+tarrant tarrant Lio Tarrant, Rim Courier Service
+varga varga Bürgermeisterin Ilse Varga
+varga varga Mayor Ilse Varga
+vey vey Nadia Vey
+radio woman Dalia Moor, Ofen 17
+radio woman Dalia Moor, furnace 17
+radio woman Laborassistentin Henrike Saal
+radio woman Laboratory assistant Henrike Saal
+radio woman Tower master Ada Lenk, Slag Sea
+radio woman Turmmeisterin Ada Lenk, Schlackenmeer

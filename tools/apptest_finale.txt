@@ -1,0 +1,13 @@
+# The campaign's end (ZenithLancer2 --apptest tools/apptest_finale.txt --level e4_10 with ZENITH_HOME set; CTest passes
+# the gear and difficulty): the last mission flown to its end, the ending film and its text skipped, the score list.
+until:play:5
+until:results:900       # MERIDIAN falls (the autopilot flies, two seconds a frame)
+wait wait wait wait wait wait
+accept                  # the debriefing, the ending
+expect:story
+back                    # the ending film and every text after it skipped
+until:name:30           # the campaign's score
+accept
+expect:scores
+back
+expect:main

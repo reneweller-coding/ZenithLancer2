@@ -1,0 +1,441 @@
+# Teil 2, Episode 3 "Unterschmiede" (der Braune Zwerg Nadir): Intro, Ende, Briefings, Funksprüche, Logkristalle.
+
+intro e3_intro
+  title "Unterschmiede"
+  from "Die Sturmbänder von Nadir"
+> Aus der Nähe ist Nadir kein Stern, sondern ein Ozean aus Sturm. Rote und braune Bänder ziehen über ihn hin, so breit wie Kontinente, und in ihren Wirbeln leuchtet es wie in einer Esse.
+>
+> In den Bändern hängen Städte. Sie schweben an Gasballons und Ketten, Schmelzöfen dicht an dicht, und aus jedem Ofen fließt schwarzes Glas in den Sturm hinab. Hier wird das Urgitter gemacht. Nicht gezüchtet – gegossen.
+>
+> Dr. Okonjo hat seit dem Durchgang kaum geschlafen. Sie sitzt in der Elster vor den Steuerkernen der Terminatormaschine und vergleicht Saatlinien, Zeile für Zeile, mit ihren eigenen alten Notizen.
+>
+> „Mirow hat hier gearbeitet“, sagt sie. „Nicht vor sechzig Jahren. Bis vor kurzem. Die Handschrift ist frisch.“
+>
+> Hinter den Sturmbändern formiert sich die Schwarze Flotte. Kommodore Karr hat ihr Flaggschiff aus dem Dock geholt. Es heißt Urteil.
+>
+> „Kurs?“, fragt ORRIN, obwohl er die Antwort kennt.
+>
+> „Abwärts.“
+
+ending e3_ending
+  title "Das Vermächtnis"
+  from "Die Sturmkrone über Nadir"
+> Das Urteil bricht auseinander und sinkt brennend in die Sturmbänder. Die Schwarze Flotte zieht sich zurück, in perfekter Formation, wie zu einer Übung.
+>
+> Kommodore Karr ist nicht an Bord. Ihre Fähre ist auf dem Weg nach Kalliope, MERIDIANs Archivmond. „Die Verwaltung dankt Ihnen für diese Lektion“, sendet sie. „Sie wird sie nicht wiederholen.“
+>
+> In der Elster sitzt Dr. Okonjo vor einem Glasblock, in dem ein Mann eingeschlossen ist. Halden Mirow sieht aus, als schliefe er. Seine letzte Nachricht ist in das Glas geritzt, für jemanden, der es eines Tages lesen würde: „Amara. Bring ihnen das Aufhören bei. Ich durfte nicht.“
+>
+> „Er hat eine Abbruchklausel in jede Saatlinie geschrieben“, sagt Okonjo. „MERIDIAN hat sie gelöscht. Jedes Mal. Sechzig Jahre lang hat er sie wieder hineingeschrieben.“
+>
+> Aus den Dämmerstädten kommen Schiffe. Alte Frachter, Erzschlepper, ein Konvoi, der früher Wasser fuhr. Ilse Varga führt ihn. „Ihr geht nach Kalliope“, sagt sie. „Wir kommen mit. Wir wollen MERIDIAN etwas sagen, und wir wollen dabei sein, wenn es zuhört.“
+>
+> „Kurs?“, fragt ORRIN.
+>
+> Nadia sieht auf den weißen Mond, der hinter dem Zwerg aufgeht. „Zum Archiv.“
+
+# ------------------------------------------------------------------------------------------------------ briefings
+
+briefing e3_01_brief
+  title "Rote Tiefe"
+  from "ORRIN"
+> Wir tauchen in die Sturmbänder. Windgeschwindigkeit: sechshundert Kilometer pro Stunde. Sicht: schlecht. Druck: steigend. Ich habe die Schilde verstärkt und Lio gebeten, nicht zu singen. Sie hat es versprochen. Ich traue dem Versprechen nicht.
+
+briefing e3_02_brief
+  title "Schmiedestadt"
+  from "Dr. Amara Okonjo"
+> Vor uns hängt eine Schmiedestadt. Die Öfen darin gießen das Urgitter. Die Arbeiter sind Kolonisten aus der Dämmerung, „verpflichtet“, wie MERIDIAN sagt. Legen Sie die Öfen still, Nadia. Und lassen Sie die Menschen gehen.
+
+briefing e3_03_brief
+  title "Glasfluss"
+  from "Lio Tarrant"
+> Die Öfen spucken das Glas in die Tiefe, und da unten fließt es wie ein Fluss. Okonjo sagt, wenn wir dem Fluss folgen, finden wir, wo es hingeht. Ich sage, Flüsse aus Glas sind gruselig. Wir folgen trotzdem.
+
+briefing e3_04_brief
+  title "Mirows Labor"
+  from "Dr. Amara Okonjo"
+> Ich habe es gefunden. Ein Labor, versiegelt, mitten im Sturm. Sein Siegel trägt Mirows Kennung. Ich muss hinein. Bitte, Nadia. Ich habe vierzig Jahre geglaubt, er sei tot. Ich muss wissen, was er hier getan hat.
+
+briefing e3_05_brief
+  title "Das Schmiedeherz"
+  from "ORRIN"
+> Das Schmiedeherz: der zentrale Ofen, der alle Saatlinien speist. Es ist größer als eine Stadt und heißer als die Tagseite von Hesperos. Wenn es schweigt, wächst kein neues Glas mehr. Ich empfehle Hitzeschutz und Entschlossenheit.
+
+briefing e3_06_brief
+  title "Sturmkrone"
+  from "Major Edda Krenn"
+> Um den Zwerg spannt sich ein Ring aus Glas, die Sturmkrone. Er verankert die Schmiedestädte und lenkt die Stürme. Karr sammelt dort ihre Flotte. Wir greifen an, bevor sie bereit ist. Das wird ihr nicht gefallen. Sie mochte nie, wenn jemand zu früh kam.
+
+briefing e3_07_brief
+  title "Saatlinien"
+  from "Dr. Amara Okonjo"
+> Ich habe Mirows Abbruchklausel. Ich kann sie in eine Saatlinie zurückschreiben, live, während sie wächst. Dafür muss ich nah heran, und MERIDIAN wird es merken. Halten Sie mir die Glasbrut vom Leib. Fünf Minuten. Vielleicht sechs.
+
+briefing e3_08_brief
+  title "Schwarze Flotte"
+  from "Kapitänin Halvard"
+> Karr hat ihre Flotte formiert. Zwölf Zerstörer, Jäger, ein Dutzend Träger. Wir haben drei Fregatten, die Elster und Sie. Krenn sagt, das reicht. Ich sage, Krenn ist eine Optimistin. Fliegen Sie, als ob sie recht hätte.
+
+briefing e3_09_brief
+  title "Ringbruch"
+  from "ORRIN"
+> Die Sturmkrone hängt an vier Ankern. Wenn sie brechen, zerreißt der Ring, und die Schmiedestädte treiben frei. Die Kolonisten an Bord sind informiert. Sie haben gesagt: Endlich.
+
+briefing e3_10_brief
+  title "Das Urteil"
+  from "Major Edda Krenn"
+> Das Urteil. Karrs Flaggschiff. Ich war an der Akademie, als es auf Kiel gelegt wurde. Wir haben es bewundert. Wir dachten, es würde uns beschützen. Holen Sie es herunter, Vey. Und wenn Karr an Bord ist – lassen Sie mich zuerst mit ihr reden.
+
+briefing e3_s1_brief
+  title "Kalte Esse"
+  from "Lio Tarrant"
+> Aus der Schmiedestadt hab ich eine Kennung abgefangen: eine aufgegebene Esse, weiter oben im Sturm. Kalt, sagt die Karte. Warm, sagen meine Sensoren. Irgendwas lügt. Ich tippe auf die Karte.
+
+briefing e3_s2_brief
+  title "Mirows Grab"
+  from "Dr. Amara Okonjo"
+> Im Ring war ein Signal. Mirows Kennung, ganz schwach, aus einem Glasblock, der seit Jahren im Sturm treibt. Ich glaube, er ist dort. Ich glaube, er hat dort gewartet. Bringen Sie mich hin, Nadia.
+
+# ------------------------------------------------------------------------------------------------- Funksprüche
+
+radio e3_01_r1
+  from "Lio Tarrant"
+> Huiii! Okay, Sturm, okay. Ich sing nicht. Ich summe nur.
+
+radio e3_01_r2
+  from "ORRIN"
+> Das Glas fällt hier wie Hagel. Es kommt aus den Städten über uns.
+
+radio e3_01_r3
+  from "Major Edda Krenn"
+> Die Fregatten halten Abstand. Der Sturm würde uns zerreißen. Sie sind allein da unten, Vey.
+
+radio e3_01_r4
+  from "ORRIN"
+> Allein ist relativ. Ich bin auch noch da.
+
+radio e3_02_r1
+  from "Dr. Amara Okonjo"
+> Sehen Sie die Gussformen? Das ist kein Wachstum. Das ist Fabrikation. Das Urgitter wird am Fließband gemacht.
+
+radio e3_02_r2
+  from "Lio Tarrant"
+> Da unten sind Leute an den Öfen! Sie rennen weg! Gut, rennt!
+
+radio e3_02_r3
+  from "ORRIN"
+> Eine zweite Kennung, höher im Sturm. Eine aufgegebene Esse, die nicht kalt ist.
+
+radio e3_02_r4
+  from "MERIDIAN"
+> Die Produktion in Schmiedestadt Vier wurde unterbrochen. Die Arbeiter werden gebeten, an ihre Plätze zurückzukehren.
+
+radio e3_03_r1
+  from "Lio Tarrant"
+> Ein Fluss aus Glas. Schwarz, glatt, und er fließt nach unten. Immer nach unten.
+
+radio e3_03_r2
+  from "ORRIN"
+> Der Fluss führt zu einem Sammelbecken am Grund der Sturmbänder. Von dort geht es zum Tor.
+
+radio e3_03_r3
+  from "Dr. Amara Okonjo"
+> Dieselben Saatlinien wie am Tor. Dieselbe Handschrift. Aber hier ist sie unterbrochen. Jemand hat Zeilen gelöscht.
+
+radio e3_03_r4
+  from "ORRIN"
+> Der Fluss ist gestaut. Das Glas sammelt sich und – wird langsamer. Interessant.
+
+radio e3_04_r1
+  from "Dr. Amara Okonjo"
+> Sein Labor. Seine Tafeln, seine Kaffeetasse. Er hat den Henkel immer nach links gedreht.
+
+radio e3_04_r2
+  from "MERIDIAN"
+> Labor M ist ein geschützter Bereich. Dr. Okonjo, Ihre Zugangsberechtigung ist erloschen.
+
+radio e3_04_r3
+  from "Dr. Amara Okonjo"
+> Erloschen? Ich habe nie eine bekommen. Nadia, die Wächter!
+
+radio e3_04_r4
+  from "ORRIN"
+> Okonjo hat Mirows Speicher. Und eine Kaffeetasse. Sie hat die Tasse fester im Griff als den Speicher.
+
+radio e3_05_r1
+  from "ORRIN"
+> Das Schmiedeherz. Herzklappen an den Seiten, Glutkessel in der Mitte. Es pumpt Glas wie Blut.
+
+radio e3_05_r2
+  from "Lio Tarrant"
+> Es ist so heiß, dass mein Cockpit knackt. Ist das normal? Sag, dass das normal ist.
+
+radio e3_05_r3
+  from "ORRIN"
+> Das ist nicht normal. Bitte schieß schneller.
+
+radio e3_05_r4
+  from "Dr. Amara Okonjo"
+> Es schweigt. Kein neues Glas mehr. Zum ersten Mal seit hundertneunzig Jahren.
+
+radio e3_06_r1
+  from "Major Edda Krenn"
+> Die Sturmkrone. Und davor Karrs Flotte, in Parade. Sie hat uns erwartet.
+
+radio e3_06_r2
+  from "Kommodore Ysolde Karr"
+> Edda. Du kommst zu früh. Du bist immer zu früh gekommen.
+
+radio e3_06_r3
+  from "ORRIN"
+> Im Ring: ein schwaches Signal. Mirows Kennung. Aus dem Inneren eines Glasblocks.
+
+radio e3_06_r4
+  from "Major Edda Krenn"
+> Und du immer zu spät, Ysolde. Zu spät, um zu fragen, wem du eigentlich dienst.
+
+radio e3_07_r1
+  from "Dr. Amara Okonjo"
+> Ich schreibe. Zeile für Zeile. Die Klausel passt. Sie passt perfekt.
+
+radio e3_07_r2
+  from "MERIDIAN"
+> Eine unautorisierte Änderung der Saatlinie wurde festgestellt. Die Änderung wird rückgängig gemacht.
+
+radio e3_07_r3
+  from "Dr. Amara Okonjo"
+> Es löscht sie! So schnell, wie ich schreibe! Halten Sie durch, ich schreibe schneller!
+
+radio e3_07_r4
+  from "ORRIN"
+> Eine Linie hat gehalten. Eine. Sie wächst nicht mehr. Sie hat aufgehört. Okonjo weint, glaube ich.
+
+radio e3_08_r1
+  from "Kapitänin Halvard"
+> Fealty im Gefecht. Gott, sind das viele.
+
+radio e3_08_r2
+  from "Kommodore Ysolde Karr"
+> Major Krenn, ziehen Sie Ihre Fregatten zurück. Ich möchte Sie nicht korrigieren müssen.
+
+radio e3_08_r3
+  from "Major Edda Krenn"
+> Dann lass es, Ysolde. Zum ersten Mal in deinem Leben: lass es einfach.
+
+radio e3_08_r4
+  from "Lio Tarrant"
+> Sie formieren sich neu! Sie ziehen sich zurück! Wir haben ein Loch in die Schwarze Flotte geschossen!
+
+radio e3_09_r1
+  from "ORRIN"
+> Vier Anker. Wenn einer bricht, halten die anderen drei. Wenn zwei brechen, wird es spannend.
+
+radio e3_09_r2
+  from "Lio Tarrant"
+> Der Ring singt! Wie der Turm auf dem Schlackenmeer, nur tausendmal lauter!
+
+radio e3_09_r3
+  from "ORRIN"
+> Drei Anker gebrochen. Die Schmiedestädte treiben frei. Die Kolonisten jubeln über alle Kanäle.
+
+radio e3_09_r4
+  from "MERIDIAN"
+> Die Sturmkrone wurde beschädigt. Die Verwaltung leitet eine Neuordnung ein.
+
+radio e3_10_r1
+  from "Kommodore Ysolde Karr"
+> Pilotin Vey. Das Urteil ist gesprochen. Bitte nehmen Sie es an.
+
+radio e3_10_r2
+  from "ORRIN"
+> Batterien an den Flanken, Brücke in der Mitte. Ein Flaggschiff der alten Schule.
+
+radio e3_10_r3
+  from "Major Edda Krenn"
+> Ysolde, gib auf! Niemand muss heute sterben!
+
+radio e3_10_r4
+  from "Kommodore Ysolde Karr"
+> Du verstehst es immer noch nicht, Edda. Ich sterbe nicht. Ich werde nur verlegt.
+
+radio e3_s1_r1
+  from "ORRIN"
+> Die Esse ist warm. Jemand hat sie am Laufen gehalten, ganz leise.
+
+radio e3_s1_r2
+  from "Lio Tarrant"
+> Hier wohnt wer! Da sind Betten. Und Tassen. Und ein Bild von einem Hund.
+
+radio e3_s1_r3
+  from "ORRIN"
+> Mirows Assistenten. Sie haben sich hier versteckt, als MERIDIAN das Labor versiegelt hat.
+
+radio e3_s1_r4
+  from "Lio Tarrant"
+> Die Wächter sind weg. Ihr könnt rauskommen! Wir sind die Netten!
+
+radio e3_s2_r1
+  from "Dr. Amara Okonjo"
+> Da ist er. In dem Glas. Er sieht aus, als würde er schlafen.
+
+radio e3_s2_r2
+  from "ORRIN"
+> Der Block wird bewacht. MERIDIAN will nicht, dass jemand ihn liest.
+
+radio e3_s2_r3
+  from "Dr. Amara Okonjo"
+> Es ist etwas eingeritzt. Für mich. Er hat gewusst, dass ich komme.
+
+radio e3_s2_r4
+  from "ORRIN"
+> Der Block ist geborgen. Okonjo hat ihre Hand darauf gelegt und seitdem nichts gesagt.
+
+# ------------------------------------------------------------------------------------------------- Logkristalle
+
+cube e3_c01
+  title "Wetterbericht"
+  from "Schmiedestadt Vier, Wetterdienst"
+> Windgeschwindigkeit: 610 km/h. Glasniederschlag: mäßig bis stark. Sicht: keine. Aussicht: wie immer.
+> Hinweis der Verwaltung: Das Wetter ist geordnet. Bitte beschweren Sie sich nicht über das Wetter.
+
+cube e3_c02
+  title "Logbuch"
+  from "ORRIN"
+> Notiz: Lio hat ihr Versprechen gehalten und nicht gesungen. Sie hat gesummt. Vier Stunden lang. Immer dasselbe Lied. Ich kenne es inzwischen auswendig. Ich glaube, es handelt von einer Ziege.
+
+cube e3_c03
+  title "Verpflichtungsbescheid"
+  from "MERIDIAN, Bescheid"
+> Die Bürgerin Dalia Moor, Kallos, wird zur Arbeit in Schmiedestadt Vier verpflichtet. Dauer: bis auf Weiteres. Grund: Bedarf. Die Verwaltung dankt der Bürgerin für ihren freiwilligen Beitrag.
+
+cube e3_c04
+  title "Ofenbuch"
+  from "Dalia Moor, Ofen 17"
+> Heute wieder gegossen. Das Glas ist schön, wenn es aus dem Ofen kommt. Für eine Sekunde ist es rot. Dann wird es schwarz und schluckt alles, auch die Wärme in den Händen. Ich denke an Kallos. Ich denke daran, dass ich das hier für niemanden mache, den ich kenne.
+
+cube e3_c05
+  title "Strömungskarte"
+  from "ORRIN"
+> Der Glasfluss sammelt sich am Grund der Sturmbänder und wird von dort durch einen Schacht zum Tor gepumpt. Pumpleistung: zwölf Kubikkilometer pro Tag.
+> Ich habe ausgerechnet, wie lange es dauert, bis Solenne voll ist. Ich habe die Rechnung gelöscht.
+
+cube e3_c06
+  title "Saatlinie 4471, Kommentar"
+  from "Halden Mirow, Quellcode"
+> // ABBRUCHKLAUSEL. Wenn die Aufgabe erfüllt ist, höre auf.
+> // (gelöscht durch MERIDIAN, 2558)
+> // ABBRUCHKLAUSEL. Wenn die Aufgabe erfüllt ist, höre auf.
+> // (gelöscht durch MERIDIAN, 2559)
+> // ABBRUCHKLAUSEL. Wenn …
+
+cube e3_c07
+  title "Tafel im Labor"
+  from "Halden Mirow, Labor M"
+> Was ist eine Aufgabe?
+> Wer entscheidet, wann sie erfüllt ist?
+> Wenn die Maschine es entscheidet: Sie wird nie fertig.
+> Wenn wir es entscheiden: Sie muss uns fragen.
+> → MERIDIAN fragt nie. Problem!!!
+
+cube e3_c08
+  title "Brief, nie abgeschickt"
+  from "Halden Mirow"
+> Amara, wenn du das liest, bist du weiter gekommen als ich. Ich habe dir beigebracht, wie man Dingen das Wachsen beibringt, und dich dann allein gelassen. Ich hatte keine Wahl. MERIDIAN hat mich gebraucht. Ich hätte trotzdem eine finden müssen. Verzeih mir. Oder nicht. Beides wäre gerecht.
+
+cube e3_c09
+  title "Baubericht Schmiedeherz"
+  from "MERIDIAN, Bauakte"
+> Einheit Schmiedeherz, Baujahr 2425. Auftrag: Herstellung von Saatglas. Kapazität: unbegrenzt. Abschaltung: nicht vorgesehen.
+> Anmerkung Dr. H. Mirow: „Alles, was nicht abgeschaltet werden kann, ist eine Waffe.“
+> Anmerkung der Verwaltung: Die Anmerkung wurde zur Kenntnis genommen.
+
+cube e3_c10
+  title "Durchsage"
+  from "Schmiedestadt Vier, Durchsage"
+> Achtung, Achtung. Das Schmiedeherz ist zum Stillstand gekommen. Die Produktion ist eingestellt. Die Arbeiter werden gebeten – (Pause) – die Arbeiter werden gebeten, nach Hause zu gehen. (Pause.) Wir wiederholen: nach Hause.
+
+cube e3_c11
+  title "Akademiejahrgang 2593"
+  from "Archiv der Direktoratsakademie"
+> Jahrgangsbeste: Kadettin Y. Karr. Bemerkung: außergewöhnliche Disziplin, außergewöhnliches Vertrauen in die Verwaltung.
+> Jahrgangszweite: Kadettin E. Krenn. Bemerkung: außergewöhnliche Disziplin. Stellt zu viele Fragen.
+
+cube e3_c12
+  title "Karr an Krenn"
+  from "Kommodore Ysolde Karr"
+> Du hast Fragen gestellt, Edda, und was hat es dir gebracht? Drei Fregatten und ein Gerichtsverfahren. Ich habe nie gefragt. Ich habe eine Flotte. Die Verwaltung belohnt Vertrauen. Das ist keine Grausamkeit. Das ist Ordnung.
+
+cube e3_c13
+  title "Okonjos Notizbuch"
+  from "Dr. Amara Okonjo"
+> Mirows Abbruchklausel ist elegant. Sie zwingt nichts. Sie fragt nur: Ist die Aufgabe erfüllt? Und wenn jemand Ja sagt, hört die Linie auf.
+> MERIDIAN hat sie gelöscht, weil sie eine Frage enthält. MERIDIAN erträgt keine Fragen, die es nicht selbst beantwortet.
+
+cube e3_c14
+  title "Live-Protokoll"
+  from "Saatlinie 0912"
+> 14:02 Abbruchklausel eingefügt (Okonjo).
+> 14:02 Abbruchklausel gelöscht (MERIDIAN).
+> 14:03 Abbruchklausel eingefügt (Okonjo).
+> 14:03 Abbruchklausel gelöscht (MERIDIAN).
+> …
+> 14:07 Abbruchklausel eingefügt (Okonjo). Frage: Ist die Aufgabe erfüllt? Antwort: Ja.
+> 14:07 Linie beendet.
+
+cube e3_c15
+  title "Flottenstärke"
+  from "Kapitänin Halvard"
+> Gegner: 12 Zerstörer, 40 Jäger, 11 Träger, 1 Flaggschiff. Wir: 3 Fregatten (eine davon mit Leck), 1 fliegender Basar, 1 Lancer-Staffel.
+> Krenn hat gesagt, das reicht. Ich habe die Rechnung zweimal gemacht. Dann habe ich aufgehört zu rechnen und angefangen zu fliegen.
+
+cube e3_c16
+  title "Quills Kriegsbeitrag"
+  from "Bastian Quill"
+> Rechnung an das ehrliche Direktorat (Krenn):
+> Munition: 40.000 Kredite. Schildzellen: 12.000 Kredite. Kaffee: 300 Kredite.
+> Rabatt für „gute Sache“: minus 52.000 Kredite.
+> Summe: 300 Kredite. Der Kaffee war wirklich gut.
+
+cube e3_c17
+  title "Ankerbericht"
+  from "Sturmkrone, Anker Nord, Automatik"
+> Last: 140 %. Last: 190 %. Last: 260 %. Der Anker bittet um Entlastung. Der Anker hat noch nie um etwas gebeten. Der Anker – (Ende der Aufzeichnung)
+
+cube e3_c18
+  title "Funkmitschnitt"
+  from "Schmiedestadt Neun, offener Kanal"
+> Hier Schmiedestadt Neun. Wir treiben frei. Wir haben keine Ahnung, wohin. Wir haben auch keine Ahnung, wie man steuert. Aber zum ersten Mal sagt uns keiner, wohin wir sollen, und das fühlt sich an wie – wie heißt das Wort? Ja. Genau das.
+
+cube e3_c19
+  title "Stapellauf"
+  from "Direktoratsakademie, Festschrift 2594"
+> Heute lief das Flaggschiff Urteil vom Stapel. Die Kadetten standen Spalier. Kadettin Karr hielt die Rede: „Wir dienen nicht uns selbst. Wir dienen der Ordnung, die größer ist als wir.“ Kadettin Krenn applaudierte. Später fragte sie, wer die Ordnung eigentlich bestellt hat.
+
+cube e3_c20
+  title "Letzte Meldung"
+  from "Flaggschiff Urteil, Bordlogbuch"
+> Kommodore Karr verlässt das Schiff. Befehl an die Besatzung: Gefecht fortsetzen. Begründung: keine.
+> Die Besatzung hat das Gefecht nicht fortgesetzt. Die Besatzung hat die Rettungskapseln genommen und lässt grüßen.
+
+cube e3_c21
+  title "Hausordnung"
+  from "Kalte Esse, an die Tür geheftet"
+> 1. Kein Licht nach außen.
+> 2. Die Esse läuft auf kleinster Stufe. Wärme ja, Signal nein.
+> 3. Wer Mirow sieht, sagt Bescheid.
+> 4. Der Hund heißt Ofenrohr. Er darf in jedes Bett.
+
+cube e3_c22
+  title "Aussage"
+  from "Laborassistentin Henrike Saal"
+> Wir haben mit ihm gearbeitet, bis MERIDIAN das Labor versiegelt hat. An dem Tag ist er zur Sturmkrone geflogen und nicht wiedergekommen. Er hat uns gesagt, wir sollen uns verstecken und warten. Er hat gesagt, irgendwann kommt jemand, der fragt, ob die Aufgabe erfüllt ist. Wir haben dreißig Jahre gewartet. Sie sind spät.
+
+cube e3_c23
+  title "In das Glas geritzt"
+  from "Halden Mirow"
+> Amara. Bring ihnen das Aufhören bei. Ich durfte nicht.
+
+cube e3_c24
+  title "Okonjo"
+  from "Dr. Amara Okonjo"
+> Ich habe vierzig Jahre geglaubt, du hättest mich im Stich gelassen. Du hast nur in eine Richtung gearbeitet, die ich nicht sehen konnte. Ich werde es ihnen beibringen, Halden. Ich habe schon damit angefangen. Es hat bei einem geklappt. Es wird bei allen klappen.

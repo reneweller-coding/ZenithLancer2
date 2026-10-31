@@ -1,30 +1,23 @@
 # The music room (the archive's second page): each piece of assets/music in the order shown, its German and its
 # English title. "<piece> <German title> | <English title>". A piece opens in the room once it has been heard.
 
-title Die Lanze des Zenits | The Lance of the Zenith
-story Stille Flamme | Quiet Flare
+title Zenit und Nadir | Zenith and Nadir
+story Kronenstaub | Crown Dust
 plan Lagekarte | Situation Map
 shop Quills Elster | Quill's Magpie
-e1_a Glutgürtel | Ember Belt
-e1_b Gießerei Ascalon | Ascalon Foundry
-e1_boss Gießerei-Wächter | The Foundry Warden
-e2_a Gezeitenfall | Tidefall
-e2_b Sturmflut | Storm Surge
-e2_boss Leviathan | Leviathan
-e3_a Der Splitter | The Shatter
-e3_b Aschenschleier | The Ash Veil
-e3_boss Steinbruchgeist | The Quarry Mind
-e4_a Grünkrone | Greencrown
-e4_b Im Stock | Inside the Hive
-e4_boss Dornenmutter | The Thornmother
-e5_a Mittagsglut | Noonfire
-e5_b Ringschmied | Ringsmith
-e5_boss Wächter der Krone | Warden of the Crown
-e6_a Wolkenbänder | Cloud Bands
-e6_b Im Auge des Sturms | In the Eye of the Storm
-e6_boss Arche und Sturm | Ark and Storm
-e6_final Das Echo | The Echo
-boss Alarm | Alarm
-secret Verborgene Kammer | Hidden Chamber
-final Letzte Order | Last Order
-ending Nach dem Zenit | After the Zenith
+e1_a Saumfrost | Rimfrost
+e1_b Frostbrücke | Frost Bridge
+e1_boss Der Torhüter | The Gatekeeper
+e2_a Dämmerland | Twilight Land
+e2_b Schlackenmeer | Slag Sea
+e2_boss Die Terminatormaschine | The Terminator Engine
+e3_a Unterschmiede | Underforge
+e3_b Schmiedestadt | Forge City
+e3_boss Das Urteil | The Verdict
+e4_a Weiße Terrassen | White Terraces
+e4_b Violettes Licht | Violet Light
+e4_boss Der Archivar | The Archivist
+boss Gefecht | Engagement
+secret Verborgene Orte | Hidden Places
+final MERIDIAN | MERIDIAN
+ending Zwei Sonnen | Two Suns

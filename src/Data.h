@@ -379,6 +379,7 @@ struct StoryDef
     std::string              m_title;
     std::string              m_from;    ///< who speaks or wrote it
     std::string              m_portrait;
+    std::string              m_film;    ///< a film shown before the text (assets/film/<name>.ivf), "" none
     std::vector<std::string> m_text;
 };
 

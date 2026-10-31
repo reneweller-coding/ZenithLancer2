@@ -1,6 +1,7 @@
 # Teil 2, Episode 1 "Saumfrost" (der Rand des Solenne-Systems): Intro, Ende, Briefings, Funksprüche, Logkristalle.
 
 intro e1_intro
+  film intro
   title "Saumfrost"
   from "Rand des Solenne-Systems, 2615"
 > Ein Jahr ist vergangen, seit die Krone die Sonne losgelassen hat. Auf Pyra glühen die Gießereien wieder, Thalassa fischt unter offenem Himmel, und Bastian Quill verkauft Kronenstaub in Einmachgläsern.
