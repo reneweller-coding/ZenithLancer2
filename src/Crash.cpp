@@ -40,7 +40,7 @@ void writeText( const char *path, const char *what )
 {
     FILE *f = fopen( path, "w" );
     if ( !f ) return;
-    fprintf( f, "ZENITH LANCER " ZENITH_VERSION " crashed: %s\n", what );
+    fprintf( f, "ZENITH LANCER II " ZENITH_VERSION " crashed: %s\n", what );
     fprintf( f, "playing: %s\n", g_context );
     fprintf( f, "the game's log: %s\n", g_log );
     fclose( f );

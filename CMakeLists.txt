@@ -1,4 +1,4 @@
-# ZENITH LANCER -- a vertical scrolling shooter with a campaign (a workshop between the missions, front and rear guns
+# ZENITH LANCER II -- a vertical scrolling shooter with a campaign (a workshop between the missions, front and rear guns
 # with eleven power levels, sidekicks, generator and shield, log crystals, secret missions) and an arcade mode.
 # C++20 on raylib (fetched at configure time), like Sunstreak and Dark Concordance.
 cmake_minimum_required( VERSION 3.22 )
@@ -8,7 +8,7 @@ set( CMAKE_POLICY_VERSION_MINIMUM 3.5 )
 set( CMAKE_POLICY_DEFAULT_CMP0091 NEW )
 set( CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>" )
 
-project( ZenithLancer VERSION 1.0.0 LANGUAGES C CXX )
+project( ZenithLancer2 VERSION 1.0.0 LANGUAGES C CXX )
 
 set( CMAKE_CXX_STANDARD 20 )
 set( CMAKE_CXX_STANDARD_REQUIRED ON )
@@ -31,57 +31,57 @@ FetchContent_Declare( raylib
 FetchContent_MakeAvailable( raylib )
 
 file( GLOB ZENITH_SOURCES CONFIGURE_DEPENDS ${CMAKE_SOURCE_DIR}/src/*.cpp ${CMAKE_SOURCE_DIR}/src/*.h )
-add_executable( ZenithLancer WIN32 ${ZENITH_SOURCES} )
-target_link_libraries( ZenithLancer PRIVATE raylib )
+add_executable( ZenithLancer2 WIN32 ${ZENITH_SOURCES} )
+target_link_libraries( ZenithLancer2 PRIVATE raylib )
 # The data (models, enemies, weapons, missions, texts) and the assets are read from beside the program, else from
 # the source tree; --data DIR points elsewhere.
-target_compile_definitions( ZenithLancer PRIVATE ZENITH_ROOT="${CMAKE_SOURCE_DIR}"
+target_compile_definitions( ZenithLancer2 PRIVATE ZENITH_ROOT="${CMAKE_SOURCE_DIR}"
                                                  ZENITH_VERSION="${PROJECT_VERSION}" )
 if( MSVC )
     if( EXISTS ${CMAKE_SOURCE_DIR}/res/zenithlancer.rc )
-        target_sources( ZenithLancer PRIVATE ${CMAKE_SOURCE_DIR}/res/zenithlancer.rc )
+        target_sources( ZenithLancer2 PRIVATE ${CMAKE_SOURCE_DIR}/res/zenithlancer.rc )
     endif()
-    target_compile_options( ZenithLancer PRIVATE /W4 /permissive- /utf-8 /wd4244 /wd4267 /wd4305 /wd4100 )
-    target_compile_definitions( ZenithLancer PRIVATE _CRT_SECURE_NO_WARNINGS )
+    target_compile_options( ZenithLancer2 PRIVATE /W4 /permissive- /utf-8 /wd4244 /wd4267 /wd4305 /wd4100 )
+    target_compile_definitions( ZenithLancer2 PRIVATE _CRT_SECURE_NO_WARNINGS )
     # A window program without a console that still starts in main().
-    target_link_options( ZenithLancer PRIVATE /ENTRY:mainCRTStartup )
+    target_link_options( ZenithLancer2 PRIVATE /ENTRY:mainCRTStartup )
 else()
     # -fwrapv: an int that overflows wraps round as with MSVC, so a seed plays the same everywhere.
-    target_compile_options( ZenithLancer PRIVATE -Wall -Wextra -Wno-missing-field-initializers -Wno-unused-parameter
+    target_compile_options( ZenithLancer2 PRIVATE -Wall -Wextra -Wno-missing-field-initializers -Wno-unused-parameter
                                                  -fwrapv )
     if( ZENITH_SANITIZE )
         # AddressSanitizer and UndefinedBehaviorSanitizer for the headless tests (CI's sanitize job).
-        target_compile_options( ZenithLancer PRIVATE -fsanitize=address,undefined -fno-omit-frame-pointer
+        target_compile_options( ZenithLancer2 PRIVATE -fsanitize=address,undefined -fno-omit-frame-pointer
                                                      -fno-sanitize-recover=undefined )
-        target_link_options( ZenithLancer PRIVATE -fsanitize=address,undefined )
+        target_link_options( ZenithLancer2 PRIVATE -fsanitize=address,undefined )
     else()
-        target_link_options( ZenithLancer PRIVATE -static-libstdc++ -static-libgcc )
+        target_link_options( ZenithLancer2 PRIVATE -static-libstdc++ -static-libgcc )
     endif()
 endif()
 
 if( ZENITH_BIN_DIR )
-    add_custom_command( TARGET ZenithLancer POST_BUILD
+    add_custom_command( TARGET ZenithLancer2 POST_BUILD
         COMMAND ${CMAKE_COMMAND} -E make_directory "${ZENITH_BIN_DIR}"
-        COMMAND ${CMAKE_COMMAND} -E copy_if_different $<TARGET_FILE:ZenithLancer> "${ZENITH_BIN_DIR}" )
+        COMMAND ${CMAKE_COMMAND} -E copy_if_different $<TARGET_FILE:ZenithLancer2> "${ZENITH_BIN_DIR}" )
 endif()
 
 enable_testing()
 # Every data file parses without an error and every mission can be flown to its end by the autopilot.
-add_test( NAME data COMMAND ZenithLancer --validate )
+add_test( NAME data COMMAND ZenithLancer2 --validate )
 # The achievements and the statistics page (data/lang/achievements.txt).
-add_test( NAME achievements COMMAND ZenithLancer --achievements )
-add_test( NAME missions COMMAND ZenithLancer --simall --difficulty 2 )
+add_test( NAME achievements COMMAND ZenithLancer2 --achievements )
+add_test( NAME missions COMMAND ZenithLancer2 --simall --difficulty 2 )
 # A mission recorded and played back from its file ends the same to the bit (episode 1 and the boss rush).
-add_test( NAME replays COMMAND ZenithLancer --replaytest )
+add_test( NAME replays COMMAND ZenithLancer2 --replaytest )
 # The golden replays (tests/golden): flights recorded once must end the same to the bit, so any change to the
-# simulation shows (a wanted one: ZenithLancer --goldenmake tests/golden records them anew).
-add_test( NAME golden COMMAND ZenithLancer --goldentest ${CMAKE_SOURCE_DIR}/tests/golden )
+# simulation shows (a wanted one: ZenithLancer2 --goldenmake tests/golden records them anew).
+add_test( NAME golden COMMAND ZenithLancer2 --goldentest ${CMAKE_SOURCE_DIR}/tests/golden )
 # The screens played through by scripts (a hidden window; the saves go to a test folder in the build).
 foreach( flow campaign arcade boss modes )
-    add_test( NAME app_${flow} COMMAND ZenithLancer --apptest ${CMAKE_SOURCE_DIR}/tools/apptest_${flow}.txt )
+    add_test( NAME app_${flow} COMMAND ZenithLancer2 --apptest ${CMAKE_SOURCE_DIR}/tools/apptest_${flow}.txt )
     set_tests_properties( app_${flow} PROPERTIES ENVIRONMENT "ZENITH_HOME=${CMAKE_BINARY_DIR}/testhome_${flow}" )
 endforeach()
 # The campaign's end and the epilogue: episode 5's last mission flown with strong gear, then the slot continued.
-add_test( NAME app_epilogue COMMAND ZenithLancer --apptest ${CMAKE_SOURCE_DIR}/tools/apptest_epilogue.txt --level e5_10
+add_test( NAME app_epilogue COMMAND ZenithLancer2 --apptest ${CMAKE_SOURCE_DIR}/tools/apptest_epilogue.txt --level e5_10
           --difficulty 1 --loadout "front=tempest:11,rear=hailstorm:9,gen=singularity,shield=halo_s" )
 set_tests_properties( app_epilogue PROPERTIES ENVIRONMENT "ZENITH_HOME=${CMAKE_BINARY_DIR}/testhome_epilogue" )

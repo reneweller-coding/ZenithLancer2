@@ -1,4 +1,4 @@
-# Zenith Lancer: every push and pull request built for Windows and Linux with the presets of CMakePresets.json, and
+# Zenith Lancer II: every push and pull request built for Windows and Linux with the presets of CMakePresets.json, and
 # the headless tests run (every data file, every mission flown to its end by the autopilot, the replays, the golden
 # replays), once more under the sanitizers. The app tests play the screens in a window and stay with the local builds (build.ps1 -Test). Nothing is
 # packed; tags are release.yml's.

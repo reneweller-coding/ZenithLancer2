@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-    Builds, tests and starts ZenithLancer.
+    Builds, tests and starts ZenithLancer2.
 
 .DESCRIPTION
     .\build.ps1 [msvc] [-Config Debug] [-Test] [-Run] [-Fresh] [-Jobs n]
@@ -47,7 +47,7 @@ try {
     Pop-Location
 }
 
-$exe = if ($Config -eq "Debug") { Join-Path $root "build\msvc\Debug\ZenithLancer.exe" } else { Join-Path $root "bin\$Preset\ZenithLancer.exe" }
+$exe = if ($Config -eq "Debug") { Join-Path $root "build\msvc\Debug\ZenithLancer2.exe" } else { Join-Path $root "bin\$Preset\ZenithLancer2.exe" }
 Write-Host "game: $exe"
 if ($Run) {
     if (-not (Test-Path $exe)) { throw "not found: $exe" }

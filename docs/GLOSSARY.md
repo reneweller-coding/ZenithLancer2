@@ -1,4 +1,4 @@
-# Zenith Lancer – German/English glossary
+# Zenith Lancer II – German/English glossary
 
 Use these English names everywhere (stories, titles, the interface). Characters keep their names.
 

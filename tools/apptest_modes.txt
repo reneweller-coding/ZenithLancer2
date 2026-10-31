@@ -2,7 +2,7 @@
 # the day's survival flight to its end, a practice flight, a replay of a mission, the achievements, the mods,
 # the archive's three pages, the flight school given up, the week's flight to its end, a challenge with the photo mode,
 # the wave editor with a test flight.
-# (ZenithLancer --apptest tools/apptest_modes.txt with ZENITH_HOME set)
+# (ZenithLancer2 --apptest tools/apptest_modes.txt with ZENITH_HOME set)
 expect:title
 accept
 expect:main

@@ -1,4 +1,4 @@
-# The campaign's flow, played through the screens (ZenithLancer --apptest tools/apptest_campaign.txt with
+# The campaign's flow, played through the screens (ZenithLancer2 --apptest tools/apptest_campaign.txt with
 # ZENITH_HOME set to an empty test folder).
 expect:title
 accept                  # title -> main menu

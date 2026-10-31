@@ -98,7 +98,7 @@ def main():
         x, fs = sf.read(path, dtype="float32", always_2d=True)
         src = os.path.join(work, name + ".flac")
         sf.write(src, x, fs)
-        req = SongRequest(task="cover", title="Zenith Lancer - %s (low)" % name,
+        req = SongRequest(task="cover", title="Zenith Lancer II - %s (low)" % name,
                           style=", ".join(s for s in (c.get("style", ""), LOW_STYLE) if s),
                           lyrics="[Instrumental]", instrumental=True, bpm=int(c.get("bpm") or spec["bpm"]),
                           key=c.get("key") or spec["key"], timesig="4", seed=int(spec["seed"]) + 101 * (n + 1), count=1,

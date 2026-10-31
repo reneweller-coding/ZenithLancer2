@@ -28,7 +28,7 @@ namespace fs = std::filesystem;
 namespace
 {
 
-const char Magic[] = "ZENITH LANCER REPLAY ";   ///< the first line, the format's version after it
+const char Magic[] = "ZENITH LANCER II REPLAY ";   ///< the first line, the format's version after it
 
 /** @brief The buttons' bits. */
 enum : uint8_t

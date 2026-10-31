@@ -4,7 +4,7 @@ from real play instead of the autopilot.
 
     python tools/playlog_report.py [PLAYLOG] [--mode campaign]
 
-Without PLAYLOG: %APPDATA%\\ZenithLancer\\playlog.txt (Windows) or ~/.local/share/ZenithLancer/playlog.txt.
+Without PLAYLOG: %APPDATA%\\ZenithLancer2\\playlog.txt (Windows) or ~/.local/share/ZenithLancer2/playlog.txt.
 """
 import argparse
 import collections
@@ -14,8 +14,8 @@ import sys
 
 def default_path():
     if os.name == "nt":
-        return os.path.join(os.environ.get("APPDATA", ""), "ZenithLancer", "playlog.txt")
-    return os.path.expanduser("~/.local/share/ZenithLancer/playlog.txt")
+        return os.path.join(os.environ.get("APPDATA", ""), "ZenithLancer2", "playlog.txt")
+    return os.path.expanduser("~/.local/share/ZenithLancer2/playlog.txt")
 
 
 def parse(line):

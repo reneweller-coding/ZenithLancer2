@@ -54,7 +54,7 @@ def main():
                 continue
             break
         time.sleep(5)
-    mine = "Zenith Lancer: %s, started %s, pid %d\n" % (" ".join(os.path.basename(c) for c in cmd[:3]),
+    mine = "Zenith Lancer II: %s, started %s, pid %d\n" % (" ".join(os.path.basename(c) for c in cmd[:3]),
                                                        time.strftime("%H:%M"), os.getpid())
     with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as f:
         f.write(mine)

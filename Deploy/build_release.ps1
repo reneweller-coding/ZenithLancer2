@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-    Packs ZENITH LANCER for handing out: dist\ZenithLancer-<version>-windows-x64.zip and, through WSL, the Linux
+    Packs ZENITH LANCER II for handing out: dist\ZenithLancer2-<version>-windows-x64.zip and, through WSL, the Linux
     archive (for the Steam Deck as well).
 
 .DESCRIPTION
@@ -26,8 +26,8 @@ param(
 )
 $ErrorActionPreference = "Stop"
 $root = Split-Path $PSScriptRoot -Parent
-$version = (Select-String -Path (Join-Path $root "CMakeLists.txt") -Pattern 'project\( ZenithLancer VERSION ([0-9.]+)').Matches[0].Groups[1].Value
-Write-Host "ZENITH LANCER $version"
+$version = (Select-String -Path (Join-Path $root "CMakeLists.txt") -Pattern 'project\( ZenithLancer2 VERSION ([0-9.]+)').Matches[0].Groups[1].Value
+Write-Host "ZENITH LANCER II $version"
 
 if (-not $NoBuild) {
     & (Join-Path $root "build.ps1")
@@ -41,11 +41,11 @@ if (-not $NoBuild) {
         Pop-Location
     }
 }
-$exe = Join-Path $root "bin\msvc\ZenithLancer.exe"
+$exe = Join-Path $root "bin\msvc\ZenithLancer2.exe"
 & $exe --validate --data (Join-Path $root "data") | Select-Object -Last 1
 if ($LASTEXITCODE -ne 0) { throw "the data has errors" }
 
-$name = "ZenithLancer-$version-windows-x64"
+$name = "ZenithLancer2-$version-windows-x64"
 $stage = Join-Path $root "work\release\$name"
 if (Test-Path $stage) { Remove-Item -Recurse -Force $stage }
 New-Item -ItemType Directory -Force $stage | Out-Null
@@ -65,7 +65,7 @@ Copy-Item (Join-Path $root "docs\README-player.txt") (Join-Path $stage "README.t
 Copy-Item (Join-Path $root "docs\CREDITS.txt") $stage
 Copy-Item (Join-Path $root "LICENSE") $stage
 # The packed program checks the data beside it (no --data): what the archive holds is what the player gets.
-& (Join-Path $stage "ZenithLancer.exe") --validate | Select-Object -Last 1
+& (Join-Path $stage "ZenithLancer2.exe") --validate | Select-Object -Last 1
 if ($LASTEXITCODE -ne 0) { throw "the staged game does not find its data" }
 
 $dist = Join-Path $root "dist"
@@ -85,7 +85,7 @@ if (-not $NoLinux) {
         $wslRoot = "/mnt/$drive" + ($root.Substring(2) -replace '\\', '/')
         & wsl.exe -d Ubuntu-22.04 -- bash "$wslRoot/Deploy/build_linux.sh"
         if ($LASTEXITCODE -ne 0) { throw "Linux build failed" }
-        $tgz = Join-Path $dist "ZenithLancer-$version-linux-x86_64.tar.gz"
+        $tgz = Join-Path $dist "ZenithLancer2-$version-linux-x86_64.tar.gz"
         Write-Host ("{0}  {1:N0} MB" -f $tgz, ((Get-Item $tgz).Length / 1MB))
     }
 }

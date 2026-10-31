@@ -1,6 +1,6 @@
 # Changelog
 
-What changed in Zenith Lancer, newest first. `Deploy/publish_release.ps1` takes a version's section as the text of
+What changed in Zenith Lancer II, newest first. `Deploy/publish_release.ps1` takes a version's section as the text of
 its GitHub release.
 
 ## [1.0.0] - 2026-10-30

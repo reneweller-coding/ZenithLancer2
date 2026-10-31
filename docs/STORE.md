@@ -1,4 +1,4 @@
-# Zenith Lancer – store texts
+# Zenith Lancer II – store texts
 
 Texts for an itch.io page and a Steam page, English first, then German. Before posting, check the values marked
 **(check)** against the finished release: the storage is the unpacked size of the release archive, the hardware
@@ -11,7 +11,7 @@ compatibility itself; the Deck notes below describe what the game does, in the o
 
 ### Name and tagline
 
-**Zenith Lancer** – a vertical shooter with a workshop between the missions.
+**Zenith Lancer II** – a vertical shooter with a workshop between the missions.
 
 ### Short description (Steam: at most 300 characters)
 
@@ -26,7 +26,7 @@ its lattice: ships, cities, mountains. Now it is building a crown around the sun
 fall of Zenith Station in the prototype Lancer, with its dry-witted on-board mind ORRIN and a smuggler whose
 ship-bazaar follows her from world to world.
 
-Zenith Lancer is a vertical scrolling shooter in the tradition of the great 1990s PC shooters. Between the missions
+Zenith Lancer II is a vertical scrolling shooter in the tradition of the great 1990s PC shooters. Between the missions
 you buy, sell and upgrade: hulls, front and rear guns with eleven power levels, two sidekicks, generators, shields and
 specials. The generator feeds them all, so a strong gun needs a strong generator. In the missions you find log
 crystals that tell the world in small human pieces, blueprints for rare gear and hidden beacons that open secret
@@ -62,7 +62,7 @@ Free and open source under the AGPL-3.0, in English and German, for Windows, Lin
 - Graphics quality settings and a benchmark mode; frame-rate limits from 30 to 144.
 - Mods: a `mods` folder beside the game.
 - English and German.
-- Free and open source (AGPL-3.0): https://github.com/reneweller-coding/ZenithLancer
+- Free and open source (AGPL-3.0): https://github.com/reneweller-coding/ZenithLancer2
 
 ### System requirements
 
@@ -84,7 +84,7 @@ C++ runtime statically and loads OpenGL and X11 (or XWayland) at run time.
   once the pad is in use; every action can be rebound; the name for the best scores is entered with the pad, no
   on-screen keyboard is needed.
 - **Seamlessness:** the native Linux build, no launcher, no account, no network; saves in
-  `~/.local/share/ZenithLancer`.
+  `~/.local/share/ZenithLancer2`.
 - **Display:** recognises the Deck and starts in full screen at 1280 x 800 (16:10), with the text a size larger; the
   text size can be changed in the options.
 - **System support:** runs natively on SteamOS through XWayland; a graphics quality setting, a benchmark mode and
@@ -111,14 +111,14 @@ middle one fires the special. Every key and button can be changed in the options
 - Kind: downloadable; release status: released; classification: games.
 - Genre: Shooter. Tags: shoot-em-up, vertical-scroller, bullet-hell, sci-fi, space, arcade, local-co-op, upgrades,
   boss-rush, open-source.
-- Platforms: Windows, Linux. Uploads: `ZenithLancer-<version>-windows-x64.zip` (Windows),
-  `ZenithLancer-<version>-linux-x86_64.tar.gz` (Linux).
+- Platforms: Windows, Linux. Uploads: `ZenithLancer2-<version>-windows-x64.zip` (Windows),
+  `ZenithLancer2-<version>-linux-x86_64.tar.gz` (Linux).
 - Languages: English, German. Inputs: keyboard, mouse, Xbox controller, gamepad (any), Steam Deck.
 - Accessibility: colour-blind friendly, configurable controls, high contrast, adjustable difficulty, subtitles (the
   radio calls are written as well as spoken).
 - Multiplayer: local co-op, local multiplayer; players: 1-2. Average session: a few minutes (a mission takes two to
   four).
-- Source code: https://github.com/reneweller-coding/ZenithLancer (AGPL-3.0).
+- Source code: https://github.com/reneweller-coding/ZenithLancer2 (AGPL-3.0).
 
 ---
 
@@ -126,7 +126,7 @@ middle one fires the special. Every key and button can be changed in the options
 
 ### Name und Untertitel
 
-**Zenith Lancer** – ein senkrechter Shooter mit Werkstatt zwischen den Einsätzen.
+**Zenith Lancer II** – ein senkrechter Shooter mit Werkstatt zwischen den Einsätzen.
 
 ### Kurzbeschreibung (Steam: höchstens 300 Zeichen)
 
@@ -141,7 +141,7 @@ Das Solenne-System im 27. Jahrhundert. Ein Terraforming-Schwarm, das Tessellat, 
 Fall der Zenit-Station im Prototyp Lancer, mit dessen trockenem Bordverstand ORRIN und einem Schmuggler, dessen
 Schiffsbasar ihr von Welt zu Welt folgt.
 
-Zenith Lancer ist ein senkrecht scrollender Shooter in der Tradition der großen PC-Shooter der Neunziger. Zwischen den
+Zenith Lancer II ist ein senkrecht scrollender Shooter in der Tradition der großen PC-Shooter der Neunziger. Zwischen den
 Einsätzen wird gekauft, verkauft und aufgerüstet: Rümpfe, Front- und Heckkanonen mit elf Leistungsstufen, zwei
 Begleiter, Generatoren, Schilde und Spezialwaffen. Der Generator speist alles, eine starke Kanone braucht also einen
 starken Generator. In den Einsätzen liegen Logkristalle, die die Welt in kleinen menschlichen Stücken erzählen,
@@ -177,7 +177,7 @@ Frei und quelloffen unter der AGPL-3.0, auf Deutsch und Englisch, für Windows, 
 - Grafikqualität in Stufen und ein Benchmark; Bildraten von 30 bis 144.
 - Mods: ein Ordner `mods` neben dem Spiel.
 - Deutsch und Englisch.
-- Frei und quelloffen (AGPL-3.0): https://github.com/reneweller-coding/ZenithLancer
+- Frei und quelloffen (AGPL-3.0): https://github.com/reneweller-coding/ZenithLancer2
 
 ### Systemanforderungen
 
@@ -199,7 +199,7 @@ ausführen"). Unter Linux bringt es seine C++-Laufzeit mit und lädt OpenGL und 
   Pads, sobald es benutzt wird; jede Aktion lässt sich neu belegen; der Name für die Bestenliste wird mit dem Pad
   eingegeben, eine Bildschirmtastatur braucht es nicht.
 - **Nahtlos:** der eigene Linux-Build, kein Launcher, kein Konto, kein Netz; Speicherstände in
-  `~/.local/share/ZenithLancer`.
+  `~/.local/share/ZenithLancer2`.
 - **Anzeige:** erkennt das Deck und startet im Vollbild mit 1280 x 800 (16:10), die Schrift eine Stufe größer; die
   Textgröße lässt sich in den Optionen ändern.
 - **Systemunterstützung:** läuft nativ unter SteamOS über XWayland; Grafikqualität in Stufen, ein Benchmark und

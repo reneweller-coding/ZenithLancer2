@@ -1,4 +1,4 @@
-# Zenith Lancer – design
+# Zenith Lancer II – design
 
 A vertical scrolling shooter in the tradition of the great 1990s PC shooters with a workshop between missions:
 a full campaign of five episodes with branching missions, secret missions, log crystals that tell the story, a

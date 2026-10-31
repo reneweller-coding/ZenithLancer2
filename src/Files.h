@@ -1,6 +1,6 @@
 /**
  * @file Files.h
- * @brief The player's files: their folder (%APPDATA%/ZenithLancer on Windows, $XDG_DATA_HOME or ~/.local/share/ZenithLancer
+ * @brief The player's files: their folder (%APPDATA%/ZenithLancer2 on Windows, $XDG_DATA_HOME or ~/.local/share/ZenithLancer2
  *        elsewhere, so Steam can keep it and a reinstall leaves it alone), and writing a file whole or not at all
  *        (into a .tmp beside it, then over it; the one before kept as .bak).
  * @author Rene Weller

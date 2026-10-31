@@ -1,4 +1,4 @@
-# Mods for Zenith Lancer
+# Mods for Zenith Lancer II
 
 Everything the game knows – guns, ships, sidekicks, enemies, their fire patterns, missions, episodes, stories,
 difficulties, arcade pilots, ground themes – is plain text under `data/`. A mod is a folder with more of that text.
@@ -7,8 +7,8 @@ replaces the game's, a new name adds to it.
 
 ## Where mods live
 
-- `<user folder>/mods/<name>/` – Windows `%APPDATA%\ZenithLancer\mods`, Linux and the Steam Deck
-  `~/.local/share/ZenithLancer/mods`
+- `<user folder>/mods/<name>/` – Windows `%APPDATA%\ZenithLancer2\mods`, Linux and the Steam Deck
+  `~/.local/share/ZenithLancer2/mods`
 - `mods/<name>/` beside the game (the release brings `mods/example`)
 
 A mod folder holds a `mod.txt` and a `data/` folder:
@@ -46,7 +46,7 @@ The syntax of every file is in [DATA.md](DATA.md); the game's own `data/` is the
 ## Checking a mod
 
 ```
-ZenithLancer --validate --mod mods/sparkler
+ZenithLancer2 --validate --mod mods/sparkler
 ```
 
 reads the game's data and the mod's over it and lists every error with its file and line. A mod with errors still

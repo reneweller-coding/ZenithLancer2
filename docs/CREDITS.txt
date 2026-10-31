@@ -1,4 +1,4 @@
-ZENITH LANCER – Mitwirkende und Lizenzen
+ZENITH LANCER II – Mitwirkende und Lizenzen
 ========================================
 
 Idee und Leitung: Rene Weller
@@ -11,7 +11,7 @@ Musik, Stimmen und Porträts sind für dieses Spiel lokal auf dem eigenen Rechne
 - Stimmen der Funksprüche (assets/voice): Qwen3-TTS (Qwen-Team, Alibaba Cloud), Apache License 2.0
 - Porträts der Sprecher (assets/portraits): FLUX.2 [klein] 4B (Black Forest Labs), Apache License 2.0
 
-Die Lizenzen oben gelten für die Modelle. Was mit ihnen für Zenith Lancer entstanden ist, gehört
+Die Lizenzen oben gelten für die Modelle. Was mit ihnen für Zenith Lancer II entstanden ist, gehört
 zum Spiel und steht wie das Spiel unter der GNU Affero General Public License 3.0 (LICENSE).
 Alle Figuren sind erfunden.
 
@@ -21,11 +21,11 @@ Bibliotheken und Schrift:
 - Schrift Barlow (SIL Open Font License 1.1), Copyright 2017 The Barlow Project Authors
   (assets/fonts/Barlow-OFL.txt). Die Schrift bleibt unter der OFL, nicht unter der AGPL.
 
-Lizenz und Quelltext: Zenith Lancer ist freie Software unter der GNU Affero General Public
-License 3.0 (LICENSE neben dieser Datei). Der Quelltext: https://github.com/reneweller-coding/ZenithLancer
+Lizenz und Quelltext: Zenith Lancer II ist freie Software unter der GNU Affero General Public
+License 3.0 (LICENSE neben dieser Datei). Der Quelltext: https://github.com/reneweller-coding/ZenithLancer2
 
 
-ZENITH LANCER – credits and licences
+ZENITH LANCER II – credits and licences
 ====================================
 
 Idea and direction: Rene Weller
@@ -38,7 +38,7 @@ and the portraits were made for this game, locally on our own machine:
 - Voices of the radio calls (assets/voice): Qwen3-TTS (the Qwen team, Alibaba Cloud), Apache License 2.0
 - Portraits of the speakers (assets/portraits): FLUX.2 [klein] 4B (Black Forest Labs), Apache License 2.0
 
-The licences above are the models' licences. What they made for Zenith Lancer is part of the game
+The licences above are the models' licences. What they made for Zenith Lancer II is part of the game
 and, like the game, under the GNU Affero General Public License 3.0 (LICENSE). All characters are
 fictional.
 
@@ -82,6 +82,6 @@ Font
 
 Licence and source
 ------------------
-Zenith Lancer is free software under the GNU Affero General Public License 3.0 (LICENSE beside
+Zenith Lancer II is free software under the GNU Affero General Public License 3.0 (LICENSE beside
 this file): use it, change it, pass it on, with the source of what you change. The source:
-https://github.com/reneweller-coding/ZenithLancer
+https://github.com/reneweller-coding/ZenithLancer2

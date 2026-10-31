@@ -1,25 +1,25 @@
 /**
  * @file main.cpp
- * @brief ZENITH LANCER: the command line, the headless tools (data check, autopilot runs), then the game.
+ * @brief ZENITH LANCER II: the command line, the headless tools (data check, autopilot runs), then the game.
  *
- *   ZenithLancer [--mute] [--windowed | --fullscreen] [--size WxH] [--data DIR] [--assets DIR]
+ *   ZenithLancer2 [--mute] [--windowed | --fullscreen] [--size WxH] [--data DIR] [--assets DIR]
  *                [--level NAME [--difficulty N] [--arcade] [--auto]]
- *   ZenithLancer --validate                       every data file, every reference (no window)
- *   ZenithLancer --sim NAME [--difficulty N] [--seed S] [--mortal]   one mission by the autopilot (no window)
- *   ZenithLancer --simall [--difficulty N] [--episode E]            every mission by the autopilot (no window)
+ *   ZenithLancer2 --validate                       every data file, every reference (no window)
+ *   ZenithLancer2 --sim NAME [--difficulty N] [--seed S] [--mortal]   one mission by the autopilot (no window)
+ *   ZenithLancer2 --simall [--difficulty N] [--episode E]            every mission by the autopilot (no window)
  *                (both take --loadout "ship=lancer,front=pulse:5,rear=tailgun:3,left=pip,right=-,gen=dynamo,...")
- *   ZenithLancer --weapons                         every gun's damage and energy a second at levels 1, 6, 11
- *   ZenithLancer --langcheck PREFIX|all            the texts that lack their English (stories, titles, descriptions)
- *   ZenithLancer --replaytest [MISSION]            each mission of episode 1 and the boss rush recorded and played
+ *   ZenithLancer2 --weapons                         every gun's damage and energy a second at levels 1, 6, 11
+ *   ZenithLancer2 --langcheck PREFIX|all            the texts that lack their English (stories, titles, descriptions)
+ *   ZenithLancer2 --replaytest [MISSION]            each mission of episode 1 and the boss rush recorded and played
  *                back from the file; the ends must be the same to the bit (no window; --difficulty, --seed, --mortal)
- *   ZenithLancer --achievements                    checks data/lang/achievements.txt and lists what it holds
- *   ZenithLancer --shot FILE --level NAME [--at SECONDS] [--theme T] [--loadout ...]   a picture of a mission
- *   ZenithLancer --screen NAME --shot FILE         a picture of a screen (title main options controls scores credits
+ *   ZenithLancer2 --achievements                    checks data/lang/achievements.txt and lists what it holds
+ *   ZenithLancer2 --shot FILE --level NAME [--at SECONDS] [--theme T] [--loadout ...]   a picture of a mission
+ *   ZenithLancer2 --screen NAME --shot FILE         a picture of a screen (title main options controls scores credits
  *                logbook slots difficulty episode story plan shop pilots results failed continue name pause)
- *   ZenithLancer --apptest SCRIPT                  plays a script through the screens (tools/apptest_*.txt; set
+ *   ZenithLancer2 --apptest SCRIPT                  plays a script through the screens (tools/apptest_*.txt; set
  *                ZENITH_HOME to a test folder so the real saves stay untouched)
- *   ZenithLancer --gallery FILE                    a picture of every model
- *   ZenithLancer --dumpsfx DIR                     every sound effect as a WAV
+ *   ZenithLancer2 --gallery FILE                    a picture of every model
+ *   ZenithLancer2 --dumpsfx DIR                     every sound effect as a WAV
  * @author Rene Weller
  */
 #include "Achieve.h"
@@ -545,7 +545,7 @@ int main( int argc, char **argv )
         std::string a = argv[i];
         if ( a == "--help" || a == "-h" || a == "/?" )
         {
-            printf( "ZenithLancer [--mute] [--windowed|--fullscreen] [--size WxH] [--data DIR] [--assets DIR]\n"
+            printf( "ZenithLancer2 [--mute] [--windowed|--fullscreen] [--size WxH] [--data DIR] [--assets DIR]\n"
                     "             [--level NAME [--difficulty N] [--arcade] [--auto] [--loadout ...] [--theme T]]\n"
                     "  --validate [--mod FOLDER]  check every data file (and a mod's data over them)\n"
                     "  --sim NAME | --simall [--episode E] [--difficulty N] [--seed S] [--mortal] [--loadout ...]\n"

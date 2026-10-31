@@ -1,6 +1,6 @@
 """Scales an episode's money: every enemy's `score` (the credits a kill brings), the credits enemies drop and the
 credit pickups, wave bonuses and credit drops of its missions, by one factor (rounded to 5). Used to bring each
-episode's credits a mission (ZenithLancer --simall --episode E, immortal, with the episode's sim gear) to the targets
+episode's credits a mission (ZenithLancer2 --simall --episode E, immortal, with the episode's sim gear) to the targets
 in docs/DESIGN.md: e1 4-8k, e2 8-15k, e3 15-25k, e4 25-40k, e5 40-60k.
 
     python tools/scale_credits.py <episode> <factor>

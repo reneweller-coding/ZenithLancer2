@@ -105,7 +105,7 @@ bool App::init( const Options &o )
         flags = FLAG_WINDOW_HIDDEN | FLAG_WINDOW_UNFOCUSED;
     SetConfigFlags( flags );
     SetTraceLogLevel( LOG_WARNING );
-    InitWindow( w, h, "Zenith Lancer" );
+    InitWindow( w, h, "Zenith Lancer II" );
     if ( !IsWindowReady() ) return false;
     SetExitKey( 0 );
     Image icon = LoadImageFromMemory( ".png", IconPng, (int)sizeof( IconPng ) );
@@ -628,8 +628,8 @@ void App::title( float dt )
     DrawRectangle( 0, (int)( H * 0.48f ), (int)W, (int)( H * 0.12f ), { 0, 0, 0, 170 } );
     DrawRectangleGradientV( 0, (int)( H * 0.6f ), (int)W, (int)( H * 0.1f ), { 0, 0, 0, 170 }, { 0, 0, 0, 0 } );
     float pulse = 0.5f + 0.5f * std::sin( m_t * 2.0f );
-    ui::text( "ZENITH LANCER", W * 0.5f + 3 * k, H * 0.36f + 3 * k, 150, { 0, 40, 80, 200 }, ui::AlignE::CENTER );
-    ui::text( "ZENITH LANCER", W * 0.5f, H * 0.36f, 150, { 235, 245, 255, 255 }, ui::AlignE::CENTER );
+    ui::text( "ZENITH LANCER II", W * 0.5f + 3 * k, H * 0.36f + 3 * k, 150, { 0, 40, 80, 200 }, ui::AlignE::CENTER );
+    ui::text( "ZENITH LANCER II", W * 0.5f, H * 0.36f, 150, { 235, 245, 255, 255 }, ui::AlignE::CENTER );
     ui::text( "Die Lanze des Zenits", W * 0.5f, H * 0.36f + 150 * k, 34, ui::Accent, ui::AlignE::CENTER );
     Color c = { 255, 220, 140, (unsigned char)( 120 + 135 * pulse ) };
     ui::text( m_in.padUsed() ? "Drücke A oder Start" : "Drücke Eingabe", W * 0.5f, H * 0.52f, 40, c, ui::AlignE::CENTER );
@@ -645,7 +645,7 @@ void App::mainMenu( float dt )
 {
     drawBackdrop( dt, true );
     float k = ui::k(), W = (float)GetScreenWidth(), H = (float)GetScreenHeight();
-    ui::text( "ZENITH LANCER", W * 0.5f, H * 0.06f, 84, WHITE, ui::AlignE::CENTER );
+    ui::text( "ZENITH LANCER II", W * 0.5f, H * 0.06f, 84, WHITE, ui::AlignE::CENTER );
     std::vector<std::string> items = { "Kampagne", "Kampagne für zwei", "Arcade", "Arcade für zwei", "Überleben",
                                        "Bossjagd", "Bossjagd für zwei", "Übung", "Flugschule", "Wiederholungen", "Logbuch",
                                        "Archiv", "Erfolge und Statistik", "Bestenliste", "Optionen", "Mods", "Mitwirkende",
@@ -1624,7 +1624,7 @@ void App::credits( float dt )
 {
     drawBackdrop( dt, true );
     float k = ui::k(), W = (float)GetScreenWidth(), H = (float)GetScreenHeight();
-    heading( "Zenith Lancer", "Mitwirkende" );
+    heading( "Zenith Lancer II", "Mitwirkende" );
     const char *lines[] = { "Idee und Leitung: Rene Weller",
                             "Programm, Welt, Gegner, Waffen und Texte: Claude (Anthropic) mit Rene Weller",
                             "",

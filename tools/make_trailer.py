@@ -1,5 +1,5 @@
 """Makes the trailer (English, about a minute, 1080p) and the README's three GIFs from the game itself: clips of
-missions flown by the autopilot (ZenithLancer --video: a hidden window, no sound, no console), title cards in the
+missions flown by the autopilot (ZenithLancer2 --video: a hidden window, no sound, no console), title cards in the
 game's font, a picture of the workshop, and the title music under all of it. The game draws with the GPU: run it
 through the queue like every GPU job.
 
@@ -15,7 +15,7 @@ import subprocess
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-EXE = next((p for p in (os.path.join(ROOT, "bin", "msvc", "ZenithLancer.exe"), os.path.join(ROOT, "bin", "linux", "ZenithLancer"))
+EXE = next((p for p in (os.path.join(ROOT, "bin", "msvc", "ZenithLancer2.exe"), os.path.join(ROOT, "bin", "linux", "ZenithLancer2"))
             if os.path.exists(p)), None)
 WORK = os.path.join(ROOT, "work", "trailer")
 OUT = os.path.join(ROOT, "dist", "trailer", "zenith_lancer_trailer.mp4")
@@ -27,7 +27,7 @@ FPS = 60
 # What the trailer shows, in order: ("card", title, subtitle, seconds) / ("clip", name, game arguments, seconds) /
 # ("still", name, game arguments, seconds).
 SHOTS = [
-    ("card", "ZENITH LANCER", "A vertical shooter with a workshop", 3.0),
+    ("card", "ZENITH LANCER II", "A vertical shooter with a workshop", 3.0),
     ("clip", "pyra", ["--level", "e1_01", "--from", "18"], 5.0),
     ("clip", "thalassa", ["--level", "e2_05", "--from", "40"], 4.0),
     ("card", "Six episodes across the Solenne system", "", 2.2),
@@ -41,7 +41,7 @@ SHOTS = [
     ("clip", "coop", ["--level", "e2_03", "--arcade", "--pilots", "2", "--from", "30"], 5.0),
     ("clip", "vael", ["--level", "e6_04", "--from", "30"], 4.0),
     ("clip", "echo", ["--level", "e6_10", "--boss"], 6.0),
-    ("card", "ZENITH LANCER", "Free and open source  ·  Windows  ·  Linux  ·  Steam Deck", 4.0),
+    ("card", "ZENITH LANCER II", "Free and open source  ·  Windows  ·  Linux  ·  Steam Deck", 4.0),
 ]
 GIFS = [("motion_curator", "curator", 3.5), ("motion_vael", "vael", 3.5), ("motion_coop", "coop", 3.5)]
 

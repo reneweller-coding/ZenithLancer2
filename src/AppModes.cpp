@@ -927,7 +927,7 @@ void App::bench()
     const char      *qname[] = { "performance", "balanced", "quality" };
     std::string      report;
     char             line[256];
-    snprintf( line, sizeof( line ), "Zenith Lancer %s bench, %dx%d%s\n", ZENITH_VERSION, GetScreenWidth(), GetScreenHeight(),
+    snprintf( line, sizeof( line ), "Zenith Lancer II %s bench, %dx%d%s\n", ZENITH_VERSION, GetScreenWidth(), GetScreenHeight(),
               getenv( "SteamDeck" ) ? " (Steam Deck)" : "" );
     report += line;
     SetTargetFPS( 0 );

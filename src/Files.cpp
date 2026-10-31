@@ -61,7 +61,7 @@ std::string userDir()
     std::string root = xdg && *xdg ? xdg : ( home && *home ? std::string( home ) + "/.local/share" : beside );
 #endif
     std::error_code e;
-    dir = root + "/ZenithLancer/";
+    dir = root + "/ZenithLancer2/";
     fs::create_directories( fs::path( dir ), e );
     if ( e ) return dir = beside;
     return dir;

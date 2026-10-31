@@ -1,4 +1,4 @@
-"""Draws ZENITH LANCER's icon: the Lancer from above, climbing towards a white-gold sun at the zenith, its exhaust a
+"""Draws ZENITH LANCER II's icon: the Lancer from above, climbing towards a white-gold sun at the zenith, its exhaust a
 blue streak, on a deep night-blue rounded square.
 
 Writes res/zenithlancer.ico (16 to 256 px, the Windows program icon), res/zenithlancer.png (512 px) and src/IconPng.h

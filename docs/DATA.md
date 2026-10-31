@@ -1,7 +1,7 @@
-# Zenith Lancer – data files
+# Zenith Lancer II – data files
 
 Everything the game is made of lives in `data/` as plain text. The program reads every `.txt` below `data/`
-(except `data/story/<other language>/`). Run `ZenithLancer --validate` after every change: it lists errors
+(except `data/story/<other language>/`). Run `ZenithLancer2 --validate` after every change: it lists errors
 (the game would misbehave) and warnings (unknown values, missing models or texts).
 
 ## Syntax

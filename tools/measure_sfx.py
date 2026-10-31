@@ -1,4 +1,4 @@
-"""Measures the synthesised effects (ZenithLancer --dumpsfx work/sfx): peak and short-term loudness of each, so the
+"""Measures the synthesised effects (ZenithLancer2 --dumpsfx work/sfx): peak and short-term loudness of each, so the
 music's loudness (tools/make_music.py) can be set against them.
 
     python tools/measure_sfx.py work/sfx

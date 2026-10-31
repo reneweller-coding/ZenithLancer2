@@ -1,4 +1,4 @@
-ZENITH LANCER
+ZENITH LANCER II
 =============
 
 Ein Shoot 'em up mit Werkstatt: fünf Episoden Kampagne und ein Nachspiel mit verzweigten Einsätzen,
@@ -7,10 +7,10 @@ eine Bossjagd und sieben Schwierigkeitsgrade. Deutsch und Englisch (Optionen > S
 
 Starten
 -------
-Windows:     ZenithLancer.exe
-Linux:       ./ZenithLancer
+Windows:     ZenithLancer2.exe
+Linux:       ./ZenithLancer2
 Steam Deck:  Im Desktop-Modus entpacken, in Steam "Ein Nicht-Steam-Spiel hinzufügen"
-             und ZenithLancer auswählen. Das Spiel erkennt das Deck, startet im
+             und ZenithLancer2 auswählen. Das Spiel erkennt das Deck, startet im
              Vollbild (1280 x 800) und spielt sich mit den Deck-Knöpfen
              (Steuerungsvorlage "Gamepad").
 
@@ -97,24 +97,24 @@ Gegnergeschosse kräftig umrandet oder in Farben für Rot-Grün- und Blau-Gelb-S
 Spieltempo 70 bis 100 %, Auto-Bombe, gedämpfte Blitze, Stimmen an oder aus.
 "Akku sparen" (Steam Deck unterwegs): 30 Bilder in der Sekunde, höchstens ausgewogene Grafik.
 Grafik "Flüssig", "Ausgewogen" (Steam Deck) oder "Qualität". Wer messen will:
-    ZenithLancer --bench all
+    ZenithLancer2 --bench all
 fliegt schwere Abschnitte und schreibt die Bildraten nach bench.txt im Spielerordner.
 Jeder Einsatz schreibt eine Zeile in playlog.txt (was geflogen wurde, wo und wodurch
 abgeschossen).
 
 Speicherstände und Einstellungen
 --------------------------------
-Windows: %APPDATA%\ZenithLancer
-Linux:   ~/.local/share/ZenithLancer
+Windows: %APPDATA%\ZenithLancer2
+Linux:   ~/.local/share/ZenithLancer2
 
 Lizenz
 ------
-Zenith Lancer ist freie Software unter der GNU Affero General Public License 3.0
+Zenith Lancer II ist freie Software unter der GNU Affero General Public License 3.0
 (LICENSE); Mitwirkende und die Lizenzen der Bibliotheken stehen in CREDITS.txt.
-Quelltext: https://github.com/reneweller-coding/ZenithLancer
+Quelltext: https://github.com/reneweller-coding/ZenithLancer2
 
 
-ZENITH LANCER (English)
+ZENITH LANCER II (English)
 =======================
 
 A shoot 'em up with a workshop: a five-episode campaign and an epilogue with branching missions,
@@ -124,10 +124,10 @@ Language; it starts in your system's language).
 
 Starting
 --------
-Windows:     ZenithLancer.exe
-Linux:       ./ZenithLancer
+Windows:     ZenithLancer2.exe
+Linux:       ./ZenithLancer2
 Steam Deck:  unpack in desktop mode, add it to Steam with "Add a Non-Steam Game"
-             and choose ZenithLancer. The game recognises the Deck, starts in
+             and choose ZenithLancer2. The game recognises the Deck, starts in
              full screen (1280 x 800) and plays with the Deck's controls
              (controller template "Gamepad").
 
@@ -211,18 +211,18 @@ Enemy bullets with a strong rim or in colours for red-green and blue-yellow colo
 blindness, game speed 70 to 100 %, auto-bomb, dimmed flashes, voices on or off.
 "Save battery" (Steam Deck on the go): 30 frames a second, balanced graphics at most.
 Graphics "Smooth", "Balanced" (Steam Deck) or "Quality". To measure:
-    ZenithLancer --bench all
+    ZenithLancer2 --bench all
 flies heavy stretches and writes the frame rates to bench.txt in the player folder.
 Every mission writes a line to playlog.txt (what was flown, where and by what the
 pilots were shot down).
 
 Saves and settings
 ------------------
-Windows: %APPDATA%\ZenithLancer
-Linux:   ~/.local/share/ZenithLancer
+Windows: %APPDATA%\ZenithLancer2
+Linux:   ~/.local/share/ZenithLancer2
 
 Licence
 -------
-Zenith Lancer is free software under the GNU Affero General Public License 3.0
+Zenith Lancer II is free software under the GNU Affero General Public License 3.0
 (LICENSE); the credits and the libraries' licences are in CREDITS.txt.
-Source: https://github.com/reneweller-coding/ZenithLancer
+Source: https://github.com/reneweller-coding/ZenithLancer2

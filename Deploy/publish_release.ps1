@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-    Publishes a ZENITH LANCER release on GitHub as a DRAFT: the repository (made if missing), master, the tag
+    Publishes a ZENITH LANCER II release on GitHub as a DRAFT: the repository (made if missing), master, the tag
     v<version> and a draft release with the two archives from dist, their checksums and the changelog's section.
 
 .DESCRIPTION
@@ -11,7 +11,7 @@
     work\publish\<tag> and prints what it would do. With -Publish, and only when every check passes, it does it (it
     needs the GitHub CLI gh, logged in as reneweller-coding):
 
-      1. gh repo create reneweller-coding/ZenithLancer --public, where the repository is missing (and the remote
+      1. gh repo create reneweller-coding/ZenithLancer2 --public, where the repository is missing (and the remote
          origin, where that is missing)
       2. git push -u origin master
       3. git tag -a v<version> (unless it is there), git push origin v<version>
@@ -39,15 +39,15 @@ param(
     [switch]$Publish
 )
 $ErrorActionPreference = "Stop"
-$Repo = "reneweller-coding/ZenithLancer"
+$Repo = "reneweller-coding/ZenithLancer2"
 $About = "A vertical scrolling shooter with a workshop between the missions: five episodes, 60 missions, arcade for two, boss rush. Windows, Linux, Steam Deck."
 $root = Split-Path $PSScriptRoot -Parent
 
-$version = (Select-String -Path (Join-Path $root "CMakeLists.txt") -Pattern 'project\( ZenithLancer VERSION ([0-9.]+)').Matches[0].Groups[1].Value
+$version = (Select-String -Path (Join-Path $root "CMakeLists.txt") -Pattern 'project\( ZenithLancer2 VERSION ([0-9.]+)').Matches[0].Groups[1].Value
 if (-not $version) { throw "no version in CMakeLists.txt" }
 if ($Tag -eq "") { $Tag = "v$version" }
 $mode = if ($Publish) { "publish" } else { "dry run: nothing leaves the machine" }
-Write-Host "ZENITH LANCER $version, tag $Tag ($mode)"
+Write-Host "ZENITH LANCER II $version, tag $Tag ($mode)"
 Write-Host ""
 
 $problems = New-Object System.Collections.Generic.List[string]
@@ -111,10 +111,10 @@ $missingShots = @($shots | Where-Object { -not (Test-Path (Join-Path $root $_)) 
 Check ($missingShots.Count -eq 0) "the $($shots.Count) pictures README.md shows are there" "$($missingShots.Count) of the $($shots.Count) pictures README.md shows are missing in docs\shots: $(($missingShots | ForEach-Object { Split-Path -Leaf $_ }) -join ', ')"
 
 $archives = @(
-    @{ File = "ZenithLancer-$version-windows-x64.zip";
-       Says = "Windows 10 and 11 (x64): unpack it anywhere and start ZenithLancer.exe, nothing to install" },
-    @{ File = "ZenithLancer-$version-linux-x86_64.tar.gz";
-       Says = "Linux (x86-64, glibc 2.35 or newer) and the Steam Deck: unpack it and start ./ZenithLancer; on the Deck add it to Steam as a non-Steam game" }
+    @{ File = "ZenithLancer2-$version-windows-x64.zip";
+       Says = "Windows 10 and 11 (x64): unpack it anywhere and start ZenithLancer2.exe, nothing to install" },
+    @{ File = "ZenithLancer2-$version-linux-x86_64.tar.gz";
+       Says = "Linux (x86-64, glibc 2.35 or newer) and the Steam Deck: unpack it and start ./ZenithLancer2; on the Deck add it to Steam as a non-Steam game" }
 )
 $files = @()
 foreach ($a in $archives) {
@@ -139,8 +139,8 @@ $lines = @($archives | ForEach-Object { "- **{0}** -- {1}." -f $_.File, $_.Says 
 $lines += "- **SHA256SUMS.txt** -- the checksums of both."
 $footer = @'
 Requirements: a graphics card with OpenGL 3.3; a gamepad, the keyboard or the mouse. The program is not code-signed:
-Windows' SmartScreen may warn once ("More info", "Run anyway"). Saves and settings live in %APPDATA%\ZenithLancer
-(Windows) and ~/.local/share/ZenithLancer (Linux, Steam Deck). Licence: AGPL-3.0; the source is this repository at
+Windows' SmartScreen may warn once ("More info", "Run anyway"). Saves and settings live in %APPDATA%\ZenithLancer2
+(Windows) and ~/.local/share/ZenithLancer2 (Linux, Steam Deck). Licence: AGPL-3.0; the source is this repository at
 the tag, and CREDITS.txt in the archives names the libraries, the font and their licences.
 '@
 $text = $section + "`n`n## Downloads`n`n" + ($lines -join "`n") + "`n`n" + $footer.Trim() + "`n"
@@ -151,7 +151,7 @@ Write-Host "Release text and checksums: $pub"
 
 # What it does (or would do).
 $gh = Get-Command gh -ErrorAction SilentlyContinue
-$title = "Zenith Lancer $version"
+$title = "Zenith Lancer II $version"
 $upload = @($files) + @($sums)
 $uploadNames = (@($archives | ForEach-Object { $_.File }) + @("SHA256SUMS.txt")) -join " "
 Write-Host ""

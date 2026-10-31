@@ -1,6 +1,6 @@
-<img src="res/zenithlancer.png" width="96" align="left" alt="Zenith Lancer" />
+<img src="res/zenithlancer.png" width="96" align="left" alt="Zenith Lancer II" />
 
-# Zenith Lancer
+# Zenith Lancer II
 
 A vertical scrolling shooter in the tradition of the great 1990s PC shooters, with a workshop between the missions:
 a campaign of five episodes and an epilogue, 72 missions across the worlds of the Solenne system, front and rear guns with eleven
@@ -17,9 +17,9 @@ effects are made by the program itself, from plain-text data anybody can change.
 
 ## Download
 
-**[ZenithLancer-1.0.0-windows-x64.zip](https://github.com/reneweller-coding/ZenithLancer/releases/download/v1.0.0/ZenithLancer-1.0.0-windows-x64.zip)**
-for Windows 10 and 11: unpack it anywhere and start `ZenithLancer.exe`, nothing to install. The
-**[Linux archive](https://github.com/reneweller-coding/ZenithLancer/releases/download/v1.0.0/ZenithLancer-1.0.0-linux-x86_64.tar.gz)**
+**[ZenithLancer2-1.0.0-windows-x64.zip](https://github.com/reneweller-coding/ZenithLancer2/releases/download/v1.0.0/ZenithLancer2-1.0.0-windows-x64.zip)**
+for Windows 10 and 11: unpack it anywhere and start `ZenithLancer2.exe`, nothing to install. The
+**[Linux archive](https://github.com/reneweller-coding/ZenithLancer2/releases/download/v1.0.0/ZenithLancer2-1.0.0-linux-x86_64.tar.gz)**
 runs on any x86-64 distribution with glibc 2.35 or newer, SteamOS included. Both carry the player's readme
 (`README.txt`), the credits and the licence.
 
@@ -111,17 +111,17 @@ gun, the middle one fires the special. Every key and button can be changed under
 "Autofire" makes the fire button switch firing on and off. Gamepads rumble on hits, explosions and bosses (it can be
 switched off).
 
-**Windows:** unpack the zip anywhere and start `ZenithLancer.exe`.
+**Windows:** unpack the zip anywhere and start `ZenithLancer2.exe`.
 
-**Linux:** unpack the archive and start `./ZenithLancer`. The program links its C++ runtime statically and needs only
+**Linux:** unpack the archive and start `./ZenithLancer2`. The program links its C++ runtime statically and needs only
 the C library (glibc 2.35 or newer); OpenGL and X11 (or XWayland) are loaded at run time.
 
-**Steam Deck:** in desktop mode, unpack the Linux archive (for instance into `~/Games/ZenithLancer`), add
-`ZenithLancer` to Steam with "Add a Non-Steam Game" and start it from Gaming Mode. The game recognises the Deck,
+**Steam Deck:** in desktop mode, unpack the Linux archive (for instance into `~/Games/ZenithLancer2`), add
+`ZenithLancer2` to Steam with "Add a Non-Steam Game" and start it from Gaming Mode. The game recognises the Deck,
 starts in full screen at 1280 x 800 and plays with the Deck's controls (controller template "Gamepad").
 
-Saves, settings, screenshots (`shots`) and crash reports (`crashes`) live in `%APPDATA%\ZenithLancer` on Windows and
-in `~/.local/share/ZenithLancer` on Linux and the Deck. [docs/README-player.txt](docs/README-player.txt) is the
+Saves, settings, screenshots (`shots`) and crash reports (`crashes`) live in `%APPDATA%\ZenithLancer2` on Windows and
+in `~/.local/share/ZenithLancer2` on Linux and the Deck. [docs/README-player.txt](docs/README-player.txt) is the
 player's readme in both languages (`README.txt` in the archives).
 
 ## Building
@@ -130,7 +130,7 @@ raylib 5.5 is fetched by CMake at configure time; nothing else is needed.
 
 Windows (Visual Studio 2026, CMake 3.22 or newer):
 
-    .\build.ps1                 # Release: bin\msvc\ZenithLancer.exe
+    .\build.ps1                 # Release: bin\msvc\ZenithLancer2.exe
     .\build.ps1 -Test -Run      # all tests (the app tests play the screens in a hidden window), then start it
 
 or with the presets: `cmake --preset msvc`, `cmake --build --preset msvc`, `ctest --preset msvc`.
@@ -139,14 +139,14 @@ Linux (CMake 3.22 or newer, GCC 12; on Debian and Ubuntu `build-essential g++-12
 libxinerama-dev libxcursor-dev libxi-dev libgl1-mesa-dev`):
 
     CC=gcc-12 CXX=g++-12 cmake --preset linux
-    cmake --build --preset linux -j 8         # bin/linux/ZenithLancer
+    cmake --build --preset linux -j 8         # bin/linux/ZenithLancer2
     ctest --preset linux -R "data|missions"   # the headless tests
 
 For the Steam Deck, build on Ubuntu 22.04 (or anything else with glibc 2.35 or older) and copy the result over;
 SteamOS is newer and runs it.
 
-Release archives: `.\Deploy\build_release.ps1` builds, tests and packs `dist\ZenithLancer-<version>-windows-x64.zip`
-and, through WSL (Ubuntu 22.04), `dist/ZenithLancer-<version>-linux-x86_64.tar.gz`; on Linux,
+Release archives: `.\Deploy\build_release.ps1` builds, tests and packs `dist\ZenithLancer2-<version>-windows-x64.zip`
+and, through WSL (Ubuntu 22.04), `dist/ZenithLancer2-<version>-linux-x86_64.tar.gz`; on Linux,
 `bash Deploy/build_linux.sh` makes the second alone. Each holds the program, `data/`, `assets/`, `mods/example`, the
 player's `README.txt`, `CREDITS.txt` and `LICENSE`. On GitHub, `.github/workflows/build.yml` builds and tests every
 push and pull request, and `.github/workflows/release.yml` builds both archives for a tag `v*` and attaches them to a
@@ -156,15 +156,15 @@ draft release. [docs/RELEASE.md](docs/RELEASE.md) is the release checklist.
 
 The program carries its own tools; the first four open no window.
 
-    ZenithLancer --validate                     # every data file and reference
-    ZenithLancer --simall [--difficulty N] [--episode E] [--mortal] [--loadout "..."]   # autopilot balance runs
-    ZenithLancer --weapons                      # every gun's damage and energy a second
-    ZenithLancer --langcheck all                # the texts that lack their English
-    ZenithLancer --shot work/x.png --level e1_01 --at 60 [--theme lava] [--loadout "..."]
-    ZenithLancer --screen shop --shot work/shop.png
-    ZenithLancer --gallery work/models.png
-    ZenithLancer --apptest tools/apptest_campaign.txt   # with ZENITH_HOME set to a test folder
-    ZenithLancer --help
+    ZenithLancer2 --validate                     # every data file and reference
+    ZenithLancer2 --simall [--difficulty N] [--episode E] [--mortal] [--loadout "..."]   # autopilot balance runs
+    ZenithLancer2 --weapons                      # every gun's damage and energy a second
+    ZenithLancer2 --langcheck all                # the texts that lack their English
+    ZenithLancer2 --shot work/x.png --level e1_01 --at 60 [--theme lava] [--loadout "..."]
+    ZenithLancer2 --screen shop --shot work/shop.png
+    ZenithLancer2 --gallery work/models.png
+    ZenithLancer2 --apptest tools/apptest_campaign.txt   # with ZENITH_HOME set to a test folder
+    ZenithLancer2 --help
 
 ## Folder layout
 
@@ -185,7 +185,7 @@ The program carries its own tools; the first four open no window.
     build/ bin/ dist/ work/   made by the builds and the tools, not in git
 
 Missions, enemies and their fire, models, guns and stories are text files; [docs/DATA.md](docs/DATA.md) describes
-them, and `ZenithLancer --validate` checks every change. The world, the story and the workshop's goods are in
+them, and `ZenithLancer2 --validate` checks every change. The world, the story and the workshop's goods are in
 [docs/DESIGN.md](docs/DESIGN.md).
 
 ## Credits and licences
@@ -196,7 +196,7 @@ Weller. The music was made locally with ACE-Step 1.5, the voices with Qwen3-TTS,
 libraries it carries; the font is Barlow (SIL Open Font License 1.1, `assets/fonts/Barlow-OFL.txt`).
 [docs/CREDITS.txt](docs/CREDITS.txt) lists everything with its licence; the archives carry it beside the game.
 
-Zenith Lancer is free software under the GNU Affero General Public License 3.0 ([LICENSE](LICENSE)): use it, change
+Zenith Lancer II is free software under the GNU Affero General Public License 3.0 ([LICENSE](LICENSE)): use it, change
 it, pass it on, with the source of what you change. That covers the code, the data and the music, voices and
 portraits made for the game; the Barlow font keeps its own licence. All characters are fictional.
 
@@ -236,19 +236,19 @@ Geräuscheffekte erzeugt das Programm selbst, aus Textdateien, die jeder ändern
 
 ### Herunterladen und starten
 
-- **Windows 10 und 11:** [ZenithLancer-1.0.0-windows-x64.zip](https://github.com/reneweller-coding/ZenithLancer/releases/download/v1.0.0/ZenithLancer-1.0.0-windows-x64.zip)
-  irgendwohin entpacken und `ZenithLancer.exe` starten, ohne Installation. Das Programm ist nicht signiert:
+- **Windows 10 und 11:** [ZenithLancer2-1.0.0-windows-x64.zip](https://github.com/reneweller-coding/ZenithLancer2/releases/download/v1.0.0/ZenithLancer2-1.0.0-windows-x64.zip)
+  irgendwohin entpacken und `ZenithLancer2.exe` starten, ohne Installation. Das Programm ist nicht signiert:
   SmartScreen warnt unter Umständen einmal ("Weitere Informationen", "Trotzdem ausführen").
-- **Linux** (x86-64, glibc 2.35 oder neuer): [ZenithLancer-1.0.0-linux-x86_64.tar.gz](https://github.com/reneweller-coding/ZenithLancer/releases/download/v1.0.0/ZenithLancer-1.0.0-linux-x86_64.tar.gz)
-  entpacken und `./ZenithLancer` starten.
+- **Linux** (x86-64, glibc 2.35 oder neuer): [ZenithLancer2-1.0.0-linux-x86_64.tar.gz](https://github.com/reneweller-coding/ZenithLancer2/releases/download/v1.0.0/ZenithLancer2-1.0.0-linux-x86_64.tar.gz)
+  entpacken und `./ZenithLancer2` starten.
 - **Steam Deck:** das Linux-Archiv im Desktop-Modus entpacken, in Steam "Ein Nicht-Steam-Spiel hinzufügen" und
-  `ZenithLancer` auswählen. Das Spiel erkennt das Deck, startet im Vollbild (1280 x 800) und spielt sich mit den
+  `ZenithLancer2` auswählen. Das Spiel erkennt das Deck, startet im Vollbild (1280 x 800) und spielt sich mit den
   Deck-Knöpfen (Steuerungsvorlage "Gamepad").
 
 Voraussetzungen: eine Grafikkarte mit OpenGL 3.3; Gamepad, Tastatur oder Maus. Die Steuerung steht oben in der
 Tabelle und in `README.txt` im Archiv; alle Tasten und Knöpfe lassen sich unter Optionen > Tasten und Knöpfe ändern.
-Speicherstände, Einstellungen, Bildschirmfotos und Absturzberichte liegen unter `%APPDATA%\ZenithLancer` (Windows)
-bzw. `~/.local/share/ZenithLancer` (Linux, Steam Deck).
+Speicherstände, Einstellungen, Bildschirmfotos und Absturzberichte liegen unter `%APPDATA%\ZenithLancer2` (Windows)
+bzw. `~/.local/share/ZenithLancer2` (Linux, Steam Deck).
 
 ### Selbst bauen
 
@@ -265,6 +265,6 @@ Weller. Die Musik entstand lokal mit ACE-Step 1.5, die Stimmen mit Qwen3-TTS, di
 (die Modelle jeweils unter der Apache License 2.0); raylib 5.5 (zlib-Lizenz), die Schrift Barlow (SIL Open Font
 License 1.1). Alles Einzelne steht in [docs/CREDITS.txt](docs/CREDITS.txt).
 
-Zenith Lancer ist freie Software unter der GNU Affero General Public License 3.0 ([LICENSE](LICENSE)): benutzen,
+Zenith Lancer II ist freie Software unter der GNU Affero General Public License 3.0 ([LICENSE](LICENSE)): benutzen,
 ändern, weitergeben, mit dem Quelltext dessen, was man ändert. Das gilt für den Code, die Daten und die für das Spiel
 gemachte Musik, Stimmen und Porträts; die Schrift Barlow behält ihre eigene Lizenz. Alle Figuren sind erfunden.

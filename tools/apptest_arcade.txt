@@ -1,4 +1,4 @@
-# The arcade, two pilots, the pause and the options (ZenithLancer --apptest tools/apptest_arcade.txt with
+# The arcade, two pilots, the pause and the options (ZenithLancer2 --apptest tools/apptest_arcade.txt with
 # ZENITH_HOME set to an empty test folder).
 expect:title
 accept

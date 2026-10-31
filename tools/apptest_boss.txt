@@ -1,5 +1,5 @@
 # A lost boss fight: the failed screen offers the boss again, which starts with the boss on the field and the pilot
-# whole; the whole mission can still be restarted (ZenithLancer --apptest tools/apptest_boss.txt with ZENITH_HOME set).
+# whole; the whole mission can still be restarted (ZenithLancer2 --apptest tools/apptest_boss.txt with ZENITH_HOME set).
 expect:title
 accept
 expect:main

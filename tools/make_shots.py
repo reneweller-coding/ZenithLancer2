@@ -11,7 +11,7 @@ import subprocess
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-EXE = os.path.join(ROOT, "build", "msvc", "Release", "ZenithLancer.exe")
+EXE = os.path.join(ROOT, "build", "msvc", "Release", "ZenithLancer2.exe")
 OUT = os.path.join(ROOT, "docs", "shots")
 HOME = os.path.join(ROOT, "work", "shots_home")
 
