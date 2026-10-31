@@ -11,7 +11,10 @@ the missions, for Windows, Linux and the Steam Deck, free software under the AGP
 - **The campaign:** a year after the Crown, the Fold Gate at the rim of the Solenne system opens onto Nadir, a brown
   dwarf five light years away, and onto MERIDIAN, the mind that built the swarm. Four episodes – the Rim, the
   twilight planet Hesperos, the Underforge, the archive moon Kalliope – 48 missions with forks in the path and secret
-  missions behind hidden beacons, 96 log crystals.
+  missions behind hidden beacons, 96 log crystals. Every mission has a timeline of its own, composed from set pieces
+  (swoops, pincers, grids, orbits, strafing runs, gunships, convoys, turret rows, minefields, rock rain) that suit
+  its world; each keeps the length, weight and boss of the part-one mission it stands in for, so the workshop's
+  prices still fit.
 - **New worlds:** 13 grounds, each with 26–30 kinds of things to wreck, guns that shoot back and launch pads from
   which fliers rise; swarms between the waves.
 - **New enemies:** 120 enemies and parts in four factions (the Prime, the Black Fleet, the colonists' machines, the

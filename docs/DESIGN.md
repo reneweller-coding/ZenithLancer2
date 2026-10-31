@@ -131,7 +131,7 @@ autopilot's share of the scripted enemies drops by 7–12 points (more targets t
 
 This is the first part's world. The second part (Zenith Lancer II: Nadir) goes on from its ending: its worlds,
 figures and episodes are in [STORY.md](STORY.md); the generators that made its content are tools/gen_enemies2.py,
-tools/gen_missions2.py, tools/gen_structures.py, tools/gen_fliers.py and tools/make_films.py.
+tools/gen_missions2.py, tools/compose_missions2.py, tools/gen_structures.py, tools/gen_fliers.py and tools/make_films.py.
 
 The **Solenne system**, in the 27th century. Five worlds and one star:
 

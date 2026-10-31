@@ -1,4 +1,4 @@
-# Part two, episode 3: Mirows Labor (Mirow's Lab). From part one's e3_04 (tools/gen_missions2.py).
+# Part two, episode 3: Mirows Labor (Mirow's Lab). Composed by tools/compose_missions2.py (style: turrets gunship nests).
 
 level e3_04
   title "Mirows Labor"
@@ -12,63 +12,84 @@ level e3_04
   map 0.32 0.5
   briefing e3_04_brief
 
-  at 1    text e3_04_r1
-  at 3    wave e3_forgemite n=6 form=line x=360 spacing=90 path=dive turn=60
-  at 6    ground e3_forgeturret x=580
-  at 6    ground e3_forgeturret x=140
-  at 9    wave e3_forgemite n=8 form=column x=120 gap=0.3 path=swoop side=1 cx=360 cy=300 dur=4
-  at 13   wave e3_bellows n=6 form=line x=360 spacing=100 path=sine amp=50 freq=0.4 speed=140
-  at 17   ground e3_cutter x=360
-  at 19   wave e3_ram x=520 path=straight speed=100
-  at 21   wave e3_ram x=200 path=straight speed=100
-  at 24   pickup credits x=360 value=350
-  at 26   wave e3_forgemite n=8 form=sides x=660 gap=0.3 path=arc side=-1 turn=70
-  at 29   wave e3_cinder n=8 form=column x=600 gap=0.3 path=swoop side=-1 cx=360 cy=280 dur=4 diff=3
-  at 33   ground e3_forgeturret x=360 n=3 form=line spacing=200
-  at 35   wave e3_bellows n=8 form=grid cols=4 x=360 spacing=90 dy=60 path=straight speed=110 drop=credits value=435
-  at 40   wave e3_furnaceship x=360 path=straight speed=50
-  at 44   wave e3_forgemite n=6 form=random range=600 gap=0.35 path=dive turn=100
-  at 48   pickup cube x=120 item=e3_c07
-  at 52   text e3_04_r2
-  at 54   ground e3_cutter x=600
-  at 54   ground e3_cutter x=120
-  at 57   wave e3_cinder n=10 form=column x=360 gap=0.22 path=orbit cx=360 cy=240 r=150 dur=5 side=-1
-  at 62   ground e3_forgeturret x=360
-  at 63   wave e3_ram n=3 form=line x=360 spacing=200 path=straight speed=110
-  at 68   wave e3_glasswing n=4 form=column x=100 gap=0.45 path=swoop side=1 cx=380 cy=280 dur=4.5
-  at 72   pickup credits x=520 value=350
-  at 74   wave e3_forgemite n=10 form=random range=600 gap=0.25 path=dive turn=110
-  at 78   ground e3_cutter x=360 diff=3
-  at 80   wave e3_bellows n=6 form=v x=360 spacing=60 path=straight speed=160
-  at 86   wave e3_cauldron x=360 path=hover stop=170 wait=6
-  at 90   pickup cube x=600 item=e3_c08
-  at 98   scroll 85
-  at 99   obstacle e3_ashrock n=10 form=random range=640 gap=0.4 path=drift speed=110
-  at 100  wave e3_furnaceship x=540 path=straight speed=55
-  at 104  wave e3_furnaceship x=180 path=straight speed=55
-  at 106  wave e3_forgemite n=8 form=sides x=670 gap=0.3 path=arc side=-1 turn=80
-  at 110  obstacle e3_glassrock n=3 form=random range=520 gap=1.2 path=drift speed=80
-  at 112  ground e3_forgeturret x=360 n=2 form=line spacing=360
-  at 114  wave e3_ram n=4 form=line x=360 spacing=150 path=straight speed=120 drop=credits value=520
-  at 118  wave e3_furnaceship x=360 path=straight speed=60 diff=3
-  at 120  scroll 55
-  at 122  pickup credits x=360 value=435
-  at 126  text e3_04_r3
-  at 130  ground e3_cutter x=520
-  at 130  ground e3_cutter x=200
-  at 132  wave e3_cinder n=8 form=line x=360 spacing=80 path=sine amp=40 freq=0.6 speed=170
-  at 136  wave e3_glasswing n=5 form=v x=360 spacing=60 path=dive turn=60
-  at 140  wave e3_bellows n=6 form=column x=600 gap=0.35 path=swoop side=-1 cx=340 cy=300 dur=4 mirror=1
-  at 146  wave e3_cauldron n=2 form=line x=360 spacing=300 path=hover stop=160 wait=6
-  at 152  wave e3_forgemite n=8 form=random range=600 gap=0.3 path=dive turn=100
-  at 156  ground e3_forgeturret x=360 n=3 form=line spacing=150
-  at 160  pickup credits x=180 value=435
-  at 166  wave e3_forgecarrier x=360 path=hover stop=140 wait=16 amp=140
-  at 170  wave e3_ram x=600 path=straight speed=90
-  at 172  wave e3_ram x=120 path=straight speed=90
-  at 178  wave e3_forgemite n=6 form=random range=560 gap=0.4 path=dive turn=90
-  at 184  wave e3_cinder n=6 form=line x=360 spacing=100 path=sine amp=50 freq=0.5 speed=150
-  at 190  wave e3_furnaceship x=360 path=straight speed=55 diff=3
-  at 196  pickup credits x=360 value=520
-  at 200  text e3_04_r4
-  at 203  end 
+  at 1     text e3_04_r1
+  at 3     wave e3_cinder n=8 form=sides x=60 gap=0.35 path=arc side=1 turn=90
+  at 6     ground e3_forgeturret form=column x=537 gap=1.5 path=ground dir=180 speed=21
+  at 8     obstacle e3_glassrock n=2 form=random range=600 gap=0.8 path=drift speed=67
+  at 10    wave e3_glasswing n=2 form=sides x=60 gap=0.4 path=arc side=1 turn=82 diff=3
+  at 12.5  wave e3_forgemite n=7 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=227 dur=4.5
+  at 14    ground e3_forgeturret form=line x=301 spacing=220 diff=3
+  at 16    wave e3_bellows n=7 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=227 dur=4.5
+  at 20    pickup credits x=453 value=350
+  at 22.1  wave e3_forgemite n=8 form=column x=600 gap=0.3 path=orbit cx=392 cy=268 r=108 dur=4 side=-1
+  at 27.9  ground e3_forgeturret form=line x=556 spacing=220
+  at 29.1  wave e3_cinder n=3 form=column gap=0.3 path=spline pts="171,-40;524,215;180,412;554,647;360,900" dur=8 diff=3
+  at 31.3  wave e3_bellows n=11 form=random range=620 gap=0.25 path=dive turn=59 speed=201
+  at 37.5  wave e3_forgemite n=5 form=column gap=0.6 path=strafe side=-1 y=130 amp=60 freq=0.4 speed=150 drop=credits value=435
+  at 38.6  ground e3_cutter form=random range=520 gap=0.8
+  at 40.6  obstacle e3_glassrock n=1 form=random range=600 gap=1.2 path=drift speed=84
+  at 47.1  wave e3_ram n=2 form=line x=360 spacing=201 path=straight speed=118
+  at 51.4  ground e3_forgeturret form=line x=519 spacing=220
+  at 55.7  wave e3_cinder n=5 form=v x=257 spacing=64 path=dive turn=57
+  at 55.7  wave e3_forgemite n=3 form=v x=236 spacing=68 path=dive turn=89 diff=3
+  at 57    pickup cube x=533 item=e3_c07
+  at 62.5  wave e3_cinder n=6 form=column x=600 gap=0.3 path=orbit cx=336 cy=232 r=102 dur=4 side=-1
+  at 62.6  ground e3_forgeturret form=random range=520 gap=0.8
+  at 63    pickup credits x=537 value=350
+  at 68.3  obstacle e3_ashrock n=2 form=random range=600 gap=0.8 path=drift speed=88
+  at 71.4  wave e3_forgemite n=5 form=v x=297 spacing=56 path=dive turn=84
+  at 71.5  wave e3_forgemite n=2 form=column x=90 gap=0.3 path=arc side=1 turn=66 mirror=1 diff=3
+  at 72    text e3_04_r2
+  at 75.9  ground e3_forgeturret form=line x=381 spacing=220
+  at 77.2  wave e3_bellows n=7 form=column gap=0.3 path=spline pts="545,-40;189,202;569,392;151,623;360,900" dur=6
+  at 87.9  wave e3_cauldron x=360 path=hover stop=151 wait=7
+  at 88.1  ground e3_cutter form=random range=520 gap=0.8
+  at 89.9  wave e3_bellows n=5 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=242 dur=4 mirror=1
+  at 90.6  wave e3_ram form=line x=360 spacing=229 path=straight speed=97 diff=3
+  at 91.6  obstacle e3_ashrock n=1 form=random range=600 gap=0.8 path=drift speed=81
+  at 97    pickup credits x=222 value=435
+  at 98    wave e3_glasswing n=7 form=column x=122 gap=0.3 path=arc side=1 turn=65 mirror=1
+  at 100.9 ground e3_cutter form=line x=438 spacing=220
+  at 104.5 wave e3_forgemite n=6 form=column x=600 gap=0.3 path=orbit cx=393 cy=266 r=118 dur=4 side=-1
+  at 111   scroll 85
+  at 112.2 wave e3_bellows n=8 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=220 dur=4.5 drop=credits value=520
+  at 112.3 ground e3_forgeturret form=random range=520 gap=0.8
+  at 112.5 wave e3_forgemite n=2 form=sides x=60 gap=0.35 path=arc side=1 turn=76 diff=3
+  at 113.7 obstacle e3_glassrock n=1 form=random range=600 gap=1.2 path=drift speed=61
+  at 114.7 wave e3_forgemite n=8 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=220 dur=4.5
+  at 119.2 wave e3_cauldron x=360 path=hover stop=172 wait=10
+  at 121.2 wave e3_cinder n=7 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=288 dur=4 mirror=1
+  at 124.8 ground e3_cutter form=line x=515 spacing=220
+  at 127.5 wave e3_forgemite n=5 form=grid cols=5 x=360 spacing=69 dy=50 path=straight speed=158 diff=3
+  at 130   scroll 55
+  at 130.6 wave e3_glasswing n=7 form=column x=600 gap=0.3 path=orbit cx=343 cy=270 r=126 dur=4 side=-1
+  at 133.7 ground e3_forgeturret form=column x=342 gap=1.5 path=ground dir=180 speed=22
+  at 134   text e3_04_r3
+  at 134.3 obstacle e3_ashrock n=1 form=random range=600 gap=1 path=drift speed=65
+  at 136   pickup cube x=141 item=e3_c08
+  at 138.7 wave e3_cauldron x=360 path=hover stop=149 wait=10
+  at 140   pickup credits x=323 value=435
+  at 140.7 wave e3_forgemite n=5 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=295 dur=4 mirror=1
+  at 140.8 wave e3_bellows n=3 form=column x=120 gap=0.3 path=orbit cx=359 cy=282 r=106 dur=4 side=1 diff=3
+  at 147.2 wave e3_cinder n=6 form=sides x=60 gap=0.4 path=arc side=1 turn=85
+  at 147.9 ground e3_forgeturret form=line x=397 spacing=220
+  at 152   obstacle e3_ashrock n=1 form=random range=600 gap=1 path=drift speed=68
+  at 153.6 wave e3_furnaceship n=2 form=line x=360 spacing=193 path=straight speed=112
+  at 155.4 ground e3_forgeturret form=random range=520 gap=0.8
+  at 158   wave e3_cinder n=2 form=line x=360 spacing=112 path=uturn stop=243 r=80 diff=3
+  at 159.5 wave e3_cauldron x=201 path=hover stop=162 wait=8
+  at 164.8 ground e3_forgeturret form=column x=284 gap=1.5 path=ground dir=180 speed=19
+  at 167.3 wave e3_forgecarrier x=360 path=hover stop=162 wait=8
+  at 169.3 wave e3_forgemite n=6 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=253 dur=4 mirror=1
+  at 169.7 wave e3_bellows n=2 form=column x=103 gap=0.3 path=arc side=1 turn=76 mirror=1 diff=3
+  at 170.1 obstacle e3_ashrock n=1 form=random range=600 gap=0.8 path=drift speed=83
+  at 173   pickup credits x=191 value=520
+  at 176.3 ground e3_cutter form=random range=520 gap=0.8
+  at 176.4 wave e3_bellows n=7 form=sides x=60 gap=0.3 path=arc side=1 turn=90
+  at 181.2 wave e3_cinder n=5 form=v x=266 spacing=64 path=dive turn=79
+  at 181.4 wave e3_forgemite n=2 form=sides x=60 gap=0.35 path=arc side=1 turn=81 diff=3
+  at 183.7 ground e3_cutter form=column x=198 gap=1.5 path=ground dir=180 speed=23
+  at 185.6 wave e3_cinder n=5 form=line x=360 spacing=116 path=uturn stop=232 r=80
+  at 190.4 wave e3_cinder n=10 form=random range=620 gap=0.25 path=dive turn=44 speed=211
+  at 193   text e3_04_r4
+  at 203   end

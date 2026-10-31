@@ -1,4 +1,4 @@
-# Part two, episode 4: MERIDIAN (MERIDIAN). From part one's e4_10 (tools/gen_missions2.py).
+# Part two, episode 4: MERIDIAN (MERIDIAN). Composed by tools/compose_missions2.py (style: orbit gunship swarm).
 
 level e4_10
   title "MERIDIAN"
@@ -12,52 +12,60 @@ level e4_10
   map 0.94 0.26
   briefing e4_10_brief
 
-  at 1    text e4_10_r1
-  at 3    wave e4_blackdart n=6 form=v x=360 spacing=55 path=straight speed=300
-  at 7    wave e4_blackdart n=5 form=column x=610 gap=0.3 path=swoop side=-1 cx=340 cy=300 dur=3.4 mirror=1
-  at 12   wave e4_shard n=8 form=random range=620 gap=0.3 path=sine amp=50 freq=0.6
-  at 16   wave e4_warden x=480 path=hover stop=170 wait=6
-  at 18   wave e4_gunboat x=240 path=hover stop=210 wait=6
-  at 22   pickup credits x=360 value=380
-  at 24   wave e4_jet n=6 form=sides x=660 gap=0.3 path=arc side=-1 turn=80
-  at 27   wave e4_blackdart n=6 form=random range=600 gap=0.3 path=dive turn=80 diff=3
-  at 32   wave e4_inkmine n=8 form=random range=640 gap=0.45 path=drift speed=80
-  at 35   wave e4_vault x=360 path=hover stop=170 wait=7
-  at 39   wave e4_blackdart n=5 form=column x=620 gap=0.3 path=loop stop=230 r=90 mirror=1
-  at 45   pickup cube x=300 item=e4_c19
-  at 47   wave e4_frigate x=360 path=hover stop=140 wait=11
-  at 50   wave e4_prism n=4 form=column x=600 gap=0.4 path=arc side=-1 turn=60 mirror=1
-  at 56   wave e4_warden x=500 path=hover stop=170 wait=7
-  at 56   wave e4_warden x=220 path=hover stop=200 wait=7 diff=3
-  at 62   pickup credits x=540 value=420
-  at 64   text e4_10_r2
-  at 66   wave e4_quill n=10 form=random range=640 gap=0.25 path=dive turn=40 speed=230
-  at 70   wave e4_blackdart n=6 form=v x=360 spacing=50 path=straight speed=320 repeat=2 every=4
-  at 78   wave e4_gunboat n=2 form=line x=360 spacing=320 path=hover stop=160 wait=7
-  at 82   wave e4_shard n=12 form=random range=640 gap=0.2 path=dive turn=40 speed=210
-  at 87   pickup cube x=540 item=e4_c20
-  at 91   scroll 120
-  at 92   wave e4_blackdart n=8 form=random range=640 gap=0.25 path=straight speed=340
-  at 96   wave e4_prism n=5 form=v x=360 spacing=55 path=straight speed=340
-  at 100  wave e4_inkmine n=6 form=random range=640 gap=0.4 path=drift speed=120
-  at 104  scroll 80
-  at 106  wave e4_warden x=360 path=hover stop=170 wait=8
-  at 108  wave e4_jet n=5 form=column x=100 gap=0.3 path=swoop side=1 cx=380 cy=320 dur=3.4
-  at 112  wave e4_blackdart n=4 form=line x=360 spacing=140 path=dive turn=90 diff=3
-  at 116  pickup credits x=180 value=455
-  at 118  wave e4_vault n=2 form=line x=360 spacing=320 path=hover stop=170 wait=8
-  at 122  wave e4_shard n=10 form=grid cols=5 x=360 spacing=75 dy=55 path=straight speed=140 drop=shield
-  at 128  wave e4_frigate x=360 path=hover stop=140 wait=10 diff=3
-  at 130  wave e4_blackdart n=6 form=sides x=660 gap=0.3 path=arc side=-1 turn=90
-  at 136  text e4_10_r3
-  at 138  wave e4_warden x=480 path=hover stop=170 wait=7
-  at 140  wave e4_warden x=240 path=hover stop=210 wait=7
-  at 146  wave e4_blackdart n=8 form=random range=640 gap=0.3 path=dive turn=60 speed=260
-  at 154  pickup credits x=360 value=455
-  at 158  clear 
-  at 158  warn 
-  at 159  music e4_boss
-  at 162  boss e4_meridian
-  at 164  text e4_10_r4
-  at 166  pickup credits x=360 value=610
-  at 175  end 
+  at 3     wave e4_frigate x=360 path=hover stop=163 wait=9
+  at 5     wave e4_shard n=10 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=245 dur=4 mirror=1
+  at 10    wave e4_shard n=2 form=column x=102 gap=0.3 path=arc side=1 turn=70 mirror=1 diff=3
+  at 17.4  wave e4_jet n=11 form=column x=113 gap=0.3 path=arc side=1 turn=79 mirror=1
+  at 22    pickup credits x=486 value=380
+  at 24.1  wave e4_blackdart n=7 form=line x=360 spacing=178 path=sine amp=65 freq=0.3 speed=134
+  at 26.3  wave e4_jet n=4 form=random range=620 gap=0.25 path=dive turn=54 speed=220 diff=3
+  at 33.3  wave e4_shard n=11 form=column x=600 gap=0.3 path=orbit cx=333 cy=244 r=140 dur=4 side=-1
+  at 40.4  wave e4_shard n=2 form=column x=125 gap=0.3 path=arc side=1 turn=76 mirror=1 diff=3
+  at 42    pickup cube x=413 item=e4_c19
+  at 42.6  wave e4_warden x=431 path=hover stop=153 wait=7
+  at 51.2  wave e4_jet n=11 form=column x=90 gap=0.3 path=arc side=1 turn=78 mirror=1
+  at 54    pickup credits x=371 value=420
+  at 56.3  wave e4_shard n=4 form=random range=620 gap=0.25 path=dive turn=47 speed=208 diff=3
+  at 57.5  wave e4_warden x=303 path=hover stop=180 wait=7
+  at 67.6  wave e4_blackdart n=3 form=line x=360 spacing=200 path=chase turn=55 dur=3
+  at 69.2  wave e4_jet n=3 form=column x=120 gap=0.3 path=orbit cx=396 cy=271 r=118 dur=4 side=1 diff=3
+  at 75.2  wave e4_shard n=8 form=column x=600 gap=0.3 path=orbit cx=383 cy=258 r=139 dur=4 side=-1
+  at 79    pickup credits x=175 value=455
+  at 83    scroll 120
+  at 83    wave e4_gunboat x=360 path=hover stop=146 wait=10
+  at 84.8  wave e4_blackdart form=line x=360 spacing=200 path=chase turn=50 dur=3 diff=3
+  at 85    wave e4_shard n=8 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=272 dur=4 mirror=1
+  at 91.8  wave e4_frigate x=357 path=hover stop=155 wait=7
+  at 98.6  wave e4_jet n=3 form=column x=600 gap=0.3 path=orbit cx=345 cy=244 r=106 dur=4 side=-1 diff=3
+  at 100.2 wave e4_blackdart n=11 form=sides x=60 gap=0.35 path=arc side=1 turn=81
+  at 104   scroll 80
+  at 106.2 wave e4_jet n=11 form=column x=600 gap=0.3 path=orbit cx=344 cy=241 r=103 dur=4 side=-1
+  at 107   pickup cube x=497 item=e4_c20
+  at 109   pickup credits x=275 value=455
+  at 112.7 wave e4_shard n=11 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=320 dur=3.5
+  at 113.9 wave e4_warden x=435 path=hover stop=197 wait=7 diff=3
+  at 115.7 wave e4_shard n=11 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=320 dur=3.5
+  at 118.8 wave e4_warden x=360 path=hover stop=161 wait=7
+  at 120.8 wave e4_jet n=10 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=296 dur=4 mirror=1 drop=shield
+  at 126.6 wave e4_blackdart n=10 form=sides x=60 gap=0.4 path=arc side=1 turn=73
+  at 128.2 wave e4_jet n=3 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=231 dur=3.5 diff=3
+  at 131.2 wave e4_shard n=3 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=231 dur=3.5 diff=3
+  at 132.2 wave e4_jet n=8 form=grid cols=4 x=360 spacing=65 dy=50 path=straight speed=141
+  at 136.5 wave e4_blackdart n=8 form=line x=360 spacing=124 path=uturn stop=279 r=80
+  at 139.4 wave e4_shard n=4 form=random range=620 gap=0.2 path=dive turn=47 speed=220 diff=3
+  at 140.5 wave e4_jet n=14 form=random range=620 gap=0.25 path=dive turn=55 speed=210
+  at 144.4 wave e4_warden x=360 path=hover stop=168 wait=9
+  at 146.4 wave e4_shard n=7 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=268 dur=4 mirror=1
+  at 146.9 wave e4_shard n=3 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=245 dur=4.5 diff=3
+  at 150.4 wave e4_shard n=3 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=245 dur=4.5 diff=3
+  at 152.3 wave e4_blackdart n=7 form=column gap=0.6 path=strafe side=1 y=140 amp=60 freq=0.4 speed=150
+  at 158   warn
+  at 158   clear
+  at 159   music e4_boss
+  at 160   text e4_10_r1
+  at 162   boss e4_meridian
+  at 163   text e4_10_r4
+  at 166   pickup credits x=360 value=610
+  at 167   text e4_10_r2 hold=0
+  at 175   end
+  at 178   text e4_10_r3 hold=0

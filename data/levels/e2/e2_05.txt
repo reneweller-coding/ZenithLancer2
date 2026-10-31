@@ -1,4 +1,4 @@
-# Part two, episode 2: Der Inquisitor (The Inquisitor). From part one's e2_05 (tools/gen_missions2.py).
+# Part two, episode 2: Der Inquisitor (The Inquisitor). Composed by tools/compose_missions2.py (style: hunters strafe pincer).
 
 level e2_05
   title "Der Inquisitor"
@@ -13,52 +13,64 @@ level e2_05
   map 0.40 0.55
   briefing e2_05_brief
 
-  at 1    text e2_05_r1
-  at 3    wave e2_ember n=6 form=line x=360 spacing=90 path=sine amp=40 freq=0.4 speed=150
-  at 6    wave e2_swift n=6 form=column x=600 gap=0.3 path=swoop side=-1 cx=340 cy=320 dur=3.4 mirror=1
-  at 12   ground e2_pylon x=560
-  at 12   ground e2_pylon x=160
-  at 14   wave e2_dustray n=3 form=column x=120 gap=0.6 path=swoop side=1 cx=400 cy=260 dur=5
-  at 18   wave e2_lantern n=2 form=line x=360 spacing=300 path=hover stop=180 wait=6
-  at 22   wave e2_lancer_b n=3 form=line x=360 spacing=150 path=dive turn=80
-  at 24   pickup credits x=420 value=145
-  at 28   ground e2_buggy n=3 form=column x=680 gap=1.0 path=ground dir=-60 speed=60
-  at 30   wave e2_ember n=10 form=grid cols=5 x=360 spacing=70 dy=60 path=straight speed=120 drop=shield
-  at 34   wave e2_reaper x=360 path=hover stop=160 wait=8
-  at 36   wave e2_swift n=6 form=sides x=660 gap=0.3 path=arc side=-1 turn=90 speed=240 diff=3
-  at 38   pickup cube x=540 item=e2_c09
-  at 44   wave e2_dustray n=4 form=column x=620 gap=0.5 path=swoop side=-1 cx=300 cy=280 dur=4.8
-  at 48   ground e2_bastion x=180
-  at 50   wave e2_ember n=8 form=column x=120 gap=0.3 path=orbit cx=360 cy=250 r=140 dur=5 side=1
-  at 54   wave e2_lancer_b n=4 form=column x=520 gap=0.4 path=dive turn=90 mirror=1
-  at 58   wave e2_lantern x=520 path=hover stop=200 wait=7
-  at 60   wave e2_lantern x=200 path=hover stop=170 wait=7
-  at 62   text e2_05_r2
-  at 64   wave e2_swift n=6 form=v x=360 spacing=50 path=straight speed=300 repeat=2 every=4
-  at 70   pickup credits x=220 value=255
-  at 72   wave e2_slagmine n=6 form=random range=600 gap=0.6 path=drift speed=60
-  at 80   pickup cube x=200 item=e2_c10
-  at 82   ground e2_bastion x=520
-  at 84   wave e2_reaper x=200 path=hover stop=170 wait=9
-  at 88   wave e2_dustray n=3 form=v x=360 spacing=90 path=dive turn=40 speed=150
-  at 92   wave e2_ember n=12 form=random range=640 gap=0.2 path=dive turn=40 speed=210
-  at 96   ground e2_buggy n=3 form=column x=40 gap=1.0 path=ground dir=60 speed=60
-  at 100  wave e2_lancer_b n=5 form=column x=120 gap=0.3 path=dive turn=110 speed=320
-  at 104  wave e2_reaper n=2 form=line x=360 spacing=320 path=hover stop=170 wait=8 diff=3
-  at 106  scroll 95
-  at 107  wave e2_swift n=6 form=column x=620 gap=0.25 path=swoop side=-1 cx=340 cy=360 dur=3 mirror=1
-  at 112  ground e2_pylon x=570 n=4 form=line spacing=140
-  at 114  wave e2_lantern n=3 form=line x=360 spacing=240 path=hover stop=150 wait=6
-  at 116  pickup plan x=30 item=aegisfire
-  at 118  wave e2_ember n=8 form=column x=40 gap=0.25 path=straight speed=200
-  at 120  wave e2_lancer_b n=2 form=line x=120 spacing=80 path=dive turn=60 diff=3
-  at 122  scroll 65
-  at 124  pickup credits x=360 value=220
-  at 128  text e2_05_r3
-  at 130  wave e2_dustray n=4 form=column x=100 gap=0.5 path=swoop side=1 cx=420 cy=280 dur=4.6
-  at 134  wave e2_ember n=8 form=v x=360 spacing=50 path=sine amp=30 freq=0.4 speed=150
-  at 146  music boss
-  at 147  warn 
-  at 150  boss e2_inquisitor
-  at 151  text e2_05_r4
-  at 155  end 
+  at 3     wave e2_swift n=6 form=column x=600 gap=0.3 path=orbit cx=378 cy=269 r=118 dur=4 side=-1
+  at 6     ground e2_buggy form=random range=520 gap=0.8
+  at 10    wave e2_ember n=3 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=317 dur=4 diff=3
+  at 13    wave e2_swift n=3 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=317 dur=4 diff=3
+  at 13.9  wave e2_dustray n=6 form=line x=360 spacing=118 path=uturn stop=251 r=80
+  at 17    ground e2_bastion form=column x=246 gap=1.5 path=ground dir=180 speed=26
+  at 21.8  wave e2_dustray n=2 form=line x=360 spacing=200 path=chase turn=59 dur=3
+  at 29    pickup credits x=494 value=145
+  at 30.3  ground e2_pylon form=random range=520 gap=0.8
+  at 31.4  wave e2_dustray n=5 form=column gap=0.6 path=strafe side=-1 y=155 amp=60 freq=0.4 speed=150 drop=shield
+  at 37.9  wave e2_dustray n=2 form=line x=360 spacing=103 path=uturn stop=270 r=80 diff=3
+  at 40    pickup cube x=142 item=e2_c09
+  at 40.3  ground e2_buggy form=line x=418 spacing=220
+  at 41.6  wave e2_lancer_b n=9 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=301 dur=4
+  at 45.1  wave e2_ember n=9 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=301 dur=4
+  at 48.1  ground e2_pylon form=random range=520 gap=0.8
+  at 51.3  wave e2_dustray n=3 form=line x=360 spacing=200 path=chase turn=67 dur=3
+  at 57.7  ground e2_pylon form=line x=299 spacing=220
+  at 59.8  wave e2_dustray n=4 form=column x=240 gap=0.35 path=loop stop=264 r=70 mirror=1
+  at 61.1  wave e2_dustray n=3 form=v x=322 spacing=67 path=dive turn=82 diff=3
+  at 63.9  ground e2_buggy form=column x=543 gap=1.5 path=ground dir=180 speed=23
+  at 67.9  wave e2_slagmine n=4 form=random range=560 gap=0.8 path=drift speed=63
+  at 74    pickup credits x=240 value=255
+  at 74.1  wave e2_swift n=8 form=column x=132 gap=0.3 path=arc side=1 turn=72 mirror=1
+  at 76    ground e2_buggy form=random range=520 gap=0.8
+  at 77    wave e2_dustray n=2 form=line x=360 spacing=125 path=uturn stop=260 r=80 diff=3
+  at 81.7  wave e2_swift n=9 form=column gap=0.3 path=spline pts="542,-40;127,181;587,428;197,654;360,900" dur=7
+  at 85    ground e2_buggy form=line x=511 spacing=220
+  at 88    scroll 95
+  at 90.7  ground e2_buggy form=random range=520 gap=0.8
+  at 93.3  wave e2_lantern x=360 path=hover stop=141 wait=10 diff=3
+  at 93.4  wave e2_dustray n=3 form=line x=360 spacing=200 path=chase turn=69 dur=3
+  at 95.3  wave e2_swift n=2 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=291 dur=4 mirror=1 diff=3
+  at 97    ground e2_pylon form=line x=379 spacing=220
+  at 98    pickup cube x=467 item=e2_c10
+  at 100   wave e2_ember n=9 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=295 dur=4.5
+  at 102.3 ground e2_pylon form=column x=381 gap=1.5 path=ground dir=180 speed=21
+  at 102.5 wave e2_swift n=9 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=295 dur=4.5
+  at 107.9 wave e2_dustray n=4 form=line x=360 spacing=105 path=uturn stop=244 r=80
+  at 108   scroll 65
+  at 111   pickup plan x=690 item=aegisfire
+  at 111.9 ground e2_pylon form=line x=230 spacing=220
+  at 113.6 wave e2_reaper x=228 path=hover stop=153 wait=7
+  at 117.8 ground e2_pylon form=column x=168 gap=1.5 path=ground dir=180 speed=18
+  at 121.9 wave e2_dustray n=6 form=sides x=60 gap=0.4 path=arc side=1 turn=70
+  at 124.3 wave e2_dustray n=2 form=line x=360 spacing=100 path=uturn stop=243 r=80 diff=3
+  at 125.8 ground e2_buggy form=random range=520 gap=0.8
+  at 126   pickup credits x=327 value=220
+  at 127.5 wave e2_dustray n=5 form=line x=360 spacing=126 path=uturn stop=258 r=80
+  at 131.6 ground e2_pylon form=line x=471 spacing=220
+  at 133   wave e2_dustray n=6 form=sides x=60 gap=0.3 path=arc side=1 turn=73
+  at 136.1 ground e2_buggy form=column x=518 gap=1.5 path=ground dir=180 speed=18
+  at 138.7 wave e2_reaper x=299 path=hover stop=180 wait=7
+  at 146   music boss
+  at 147   warn
+  at 148   text e2_05_r1
+  at 150   boss e2_inquisitor
+  at 151   text e2_05_r4
+  at 155   end
+  at 155   text e2_05_r2 hold=0
+  at 166   text e2_05_r3 hold=0

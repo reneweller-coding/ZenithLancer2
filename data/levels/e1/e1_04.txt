@@ -1,4 +1,4 @@
-# Part two, episode 1: Schwarzes Glas (Black Glass). From part one's e1_04 (tools/gen_missions2.py).
+# Part two, episode 1: Schwarzes Glas (Black Glass). Composed by tools/compose_missions2.py (style: nests rocks turrets).
 
 level e1_04
   title "Schwarzes Glas"
@@ -13,54 +13,68 @@ level e1_04
   map 0.24 0.76
   briefing e1_04_brief
 
-  at 1    text e1_04_r1
-  at 3    wave e1_skater n=5 form=v x=360 spacing=50 path=straight speed=260
-  at 6    wave e1_skater n=6 form=column x=640 gap=0.3 path=swoop side=-1 cx=320 cy=300 dur=3.5
-  at 9    wave e1_skater n=6 form=column x=80 gap=0.3 path=swoop side=1 cx=400 cy=300 dur=3.5
-  at 12   ground e1_icecrawler n=2 form=line x=360 spacing=300 path=ground dir=180 speed=25
-  at 15   wave e1_glint n=10 form=column x=360 gap=0.2 path=sine amp=120 freq=0.4 speed=170
-  at 19   ground tank x=580 path=ground dir=-90 speed=30
-  at 21   wave e1_needle n=4 form=line x=360 spacing=160 path=dive turn=90
-  at 24   pickup credits x=220 value=150
-  at 26   wave e1_frostwing n=3 form=column x=120 gap=0.7 path=swoop side=1 cx=420 cy=280 dur=5
-  at 28   wave e1_skater n=8 form=random range=600 gap=0.3 path=dive turn=60 diff=3
-  at 33   wave e1_relayhulk x=360 path=hover stop=190 wait=7
-  at 36   ground e1_frostturret n=2 form=line x=360 spacing=440
-  at 40   wave e1_skater n=10 form=sides x=680 gap=0.3 path=strafe y=180 amp=40 freq=0.5 speed=280
-  at 46   pickup cube x=120 item=e1_c07
-  at 48   wave e1_glint n=12 form=grid cols=6 x=360 spacing=60 dy=50 path=straight speed=140
-  at 52   ground e1_icecrawler n=3 form=line x=360 spacing=200 path=ground dir=0 speed=15
-  at 55   wave e1_spinner x=520 path=hover stop=160 wait=6
-  at 58   wave e1_needle n=6 form=column x=160 gap=0.3 path=dive turn=100
-  at 62   text e1_04_r2
-  at 64   ground e1_icecrawler n=5 form=column x=40 gap=1.4 path=ground dir=90 speed=60
-  at 66   wave e1_relayhulk x=520 path=hover stop=170 wait=8
-  at 70   wave e1_skater n=6 form=column x=600 gap=0.3 path=arc side=-1 turn=70
-  at 74   wave e1_frostwing n=4 form=line x=360 spacing=150 path=straight speed=120
-  at 76   wave e1_relayhulk x=200 path=hover stop=210 wait=7 diff=3
-  at 81   pickup credits x=360 value=200
-  at 86   ground e1_frostturret n=3 form=line x=360 spacing=230
-  at 88   wave e1_glint n=8 form=v x=520 spacing=40 path=straight speed=170 mirror=1
-  at 94   wave e1_spinner n=2 form=line x=360 spacing=320 path=hover stop=170 wait=6
-  at 98   wave e1_skater n=8 form=column x=360 gap=0.25 path=zigzag amp=140 freq=0.5 speed=230
-  at 104  pickup cube x=620 item=e1_c08
-  at 106  ground e1_cryokiln x=200
-  at 108  wave e1_needle n=5 form=v x=520 spacing=55 path=dive turn=70
-  at 112  wave e1_frostwing n=5 form=column gap=0.6 path=strafe side=1 y=140 amp=60 freq=0.4 speed=150
-  at 118  ground tank n=3 form=line x=360 spacing=180 path=ground dir=180 speed=20
-  at 120  wave e1_broodshell x=520 path=hover stop=150 wait=9
-  at 124  wave e1_skater n=6 form=sides x=660 gap=0.35 path=arc side=-1 turn=80
-  at 128  pickup credits x=120 value=200
-  at 132  text e1_04_r3
-  at 134  wave e1_glint n=14 form=random range=640 gap=0.2 path=dive turn=50 speed=220
-  at 138  ground e1_icecrawler n=4 form=column x=680 gap=1.2 path=ground dir=-90 speed=60
-  at 142  wave e1_relayhulk x=360 path=hover stop=180 wait=7
-  at 146  wave e1_needle n=8 form=sides x=660 gap=0.3 path=dive turn=70
-  at 152  wave e1_frostwing n=4 form=arc x=360 spacing=60 path=straight speed=140
-  at 156  wave e1_skater n=10 form=random range=600 gap=0.25 path=dive turn=40 speed=260 diff=3
-  at 160  wave e1_spinner x=220 path=hover stop=160 wait=6
-  at 166  music boss
-  at 168  warn 
-  at 171  boss e1_snowreaper
-  at 173  text e1_04_r4
-  at 177  end 
+  at 1     text e1_04_r1
+  at 3     wave e1_needle n=12 form=random range=620 gap=0.2 path=dive turn=45 speed=214
+  at 6     ground e1_icecrawler form=line x=310 spacing=220
+  at 10    wave e1_frostwing n=2 form=sides x=60 gap=0.3 path=arc side=1 turn=76 diff=3
+  at 10.3  wave e1_frostwing n=8 form=sides x=60 gap=0.4 path=arc side=1 turn=84
+  at 14    ground tank form=random range=520 gap=0.8
+  at 19.8  wave e1_spinner x=360 path=hover stop=158 wait=9
+  at 21.8  wave e1_skater n=6 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=254 dur=4 mirror=1
+  at 21.9  ground e1_icecrawler form=line x=511 spacing=220
+  at 29.6  ground e1_cryokiln x=194
+  at 33    pickup credits x=459 value=150
+  at 33.4  wave e1_glint n=14 form=random range=620 gap=0.2 path=dive turn=53 speed=220
+  at 37.9  ground e1_icecrawler form=line x=161 spacing=220
+  at 40    wave e1_frostwing n=8 form=sides x=60 gap=0.3 path=arc side=1 turn=72
+  at 44.7  wave e1_skater n=4 form=random range=620 gap=0.25 path=dive turn=60 speed=200 diff=3
+  at 45    pickup cube x=226 item=e1_c07
+  at 45.4  ground e1_icecrawler form=random range=520 gap=0.8
+  at 49.2  wave e1_relayhulk x=360 path=hover stop=154 wait=9
+  at 51.2  wave e1_skater n=5 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=267 dur=4 mirror=1
+  at 54.4  ground e1_icecrawler form=line x=332 spacing=220
+  at 60.5  ground e1_frostturret form=random range=520 gap=0.8
+  at 61    text e1_04_r2
+  at 62.4  wave e1_skater n=9 form=column gap=0.3 path=spline pts="85,-40;552,184;185,416;569,620;360,900" dur=6
+  at 68.2  wave e1_frostwing n=2 form=line x=360 spacing=146 path=sine amp=71 freq=0.3 speed=136 diff=3
+  at 68.8  ground e1_frostturret form=line x=165 spacing=220
+  at 74.9  wave e1_frostwing n=6 form=v x=412 spacing=53 path=dive turn=59
+  at 75.9  ground e1_frostturret form=column x=395 gap=1.5 path=ground dir=180 speed=22
+  at 78    pickup credits x=379 value=200
+  at 82.2  wave e1_frostwing n=6 form=line x=360 spacing=109 path=uturn stop=278 r=80
+  at 86.2  ground e1_icecrawler form=line x=305 spacing=220
+  at 90.7  wave e1_skater n=6 form=column x=99 gap=0.3 path=arc side=1 turn=63 mirror=1
+  at 91.8  ground e1_icecrawler form=random range=520 gap=0.8
+  at 98.8  wave e1_frostwing n=3 form=line x=360 spacing=200 path=chase turn=53 dur=3
+  at 98.8  ground e1_icecrawler form=line x=247 spacing=220
+  at 100.8 wave e1_relayhulk x=378 path=hover stop=160 wait=9 diff=3
+  at 105.1 ground e1_icecrawler form=random range=520 gap=0.8
+  at 108.1 wave e1_skater n=8 form=grid cols=4 x=360 spacing=71 dy=50 path=straight speed=151
+  at 110   pickup cube x=435 item=e1_c08
+  at 111.3 ground e1_icecrawler form=line x=558 spacing=220
+  at 115.1 wave e1_skater n=9 form=column gap=0.3 path=spline pts="561,-40;143,202;625,409;142,649;360,900" dur=7
+  at 116   text e1_04_r3
+  at 117.1 ground tank form=random range=520 gap=0.8
+  at 123.3 ground e1_frostturret form=line x=377 spacing=220
+  at 125.5 wave e1_frostwing n=5 form=v x=355 spacing=50 path=dive turn=74
+  at 127.9 wave e1_frostwing n=2 form=sides x=60 gap=0.35 path=arc side=1 turn=72 diff=3
+  at 128.2 ground e1_icecrawler form=random range=520 gap=0.8
+  at 130.2 wave e1_glint n=12 form=random range=620 gap=0.2 path=dive turn=50 speed=214
+  at 133.8 ground e1_icecrawler form=column x=505 gap=1.5 path=ground dir=180 speed=19
+  at 136.1 wave e1_broodshell x=360 path=hover stop=174 wait=10
+  at 138.1 wave e1_skater n=5 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=258 dur=4 mirror=1
+  at 141   pickup credits x=526 value=200
+  at 141.6 ground e1_icecrawler form=random range=520 gap=0.8
+  at 145.3 wave e1_frostwing n=2 form=column gap=0.6 path=strafe side=-1 y=153 amp=60 freq=0.4 speed=150 diff=3
+  at 146.3 wave e1_skater n=8 form=column x=120 gap=0.3 path=orbit cx=348 cy=282 r=130 dur=4 side=1
+  at 146.3 ground e1_icecrawler form=column x=389 gap=1.5 path=ground dir=180 speed=23
+  at 153.6 wave e1_spinner x=360 path=hover stop=173 wait=9
+  at 153.6 ground e1_icecrawler form=random range=520 gap=0.8
+  at 155.6 wave e1_glint n=7 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=292 dur=4 mirror=1
+  at 159.4 ground e1_icecrawler form=column x=545 gap=1.5 path=ground dir=180 speed=26
+  at 163.4 wave e1_frostwing n=3 form=line x=360 spacing=144 path=sine amp=73 freq=0.3 speed=130
+  at 166   music boss
+  at 168   warn
+  at 171   boss e1_snowreaper
+  at 172   text e1_04_r4
+  at 177   end

@@ -1,4 +1,4 @@
-# Part two, episode 1: Der Kometenegel (The Comet Leech). From part one's e1_05 (tools/gen_missions2.py).
+# Part two, episode 1: Der Kometenegel (The Comet Leech). Composed by tools/compose_missions2.py (style: rocks swarm dive).
 
 level e1_05
   title "Der Kometenegel"
@@ -13,57 +13,71 @@ level e1_05
   map 0.36 0.5
   briefing e1_05_brief
 
-  at 1    text e1_05_r1
-  at 3    ground e1_frostturret n=2 form=line x=360 spacing=360
-  at 4    wave e1_glint n=8 form=column x=520 gap=0.25 path=swoop side=-1 cx=300 cy=280 dur=4
-  at 8    wave e1_glint n=8 form=column x=200 gap=0.25 path=swoop side=1 cx=420 cy=280 dur=4
-  at 12   wave e1_frostwing n=3 form=v x=360 spacing=90 path=straight speed=130
-  at 15   ground e1_icecrawler n=2 form=line x=360 spacing=200 path=ground dir=180 speed=20
-  at 18   wave e1_needle n=6 form=column x=600 gap=0.3 path=dive turn=90 mirror=1
-  at 22   pickup credits x=360 value=150
-  at 24   wave e1_relayhulk x=360 path=hover stop=180 wait=7
-  at 27   ground e1_frostturret n=3 form=line x=360 spacing=200 diff=3
-  at 32   wave e1_spinner x=520 path=hover stop=160 wait=6
-  at 34   wave e1_glint n=10 form=grid cols=5 x=360 spacing=70 dy=50 path=straight speed=140
-  at 38   ground e1_cryokiln x=180
-  at 42   wave e1_frostwing n=4 form=column x=80 gap=0.6 path=swoop side=1 cx=420 cy=260 dur=5
-  at 46   pickup cube x=540 item=e1_c09
-  at 48   wave e1_needle n=5 form=v x=360 spacing=55 path=dive turn=60
-  at 52   ground e1_icecrawler n=3 form=column x=40 gap=1.4 path=ground dir=90 speed=50
-  at 55   wave e1_spinner x=200 path=hover stop=170 wait=6
-  at 58   wave e1_glint n=12 form=random range=600 gap=0.25 path=dive turn=40 speed=200
-  at 62   text e1_05_r2
-  at 64   scroll 45
-  at 66   ground e1_beacontower x=560
-  at 66   ground e1_beacontower x=160
-  at 70   wave e1_frostwing n=3 form=line x=360 spacing=200 path=sine amp=60 freq=0.3 speed=120
-  at 74   ground e1_cryokiln x=360
-  at 76   wave e1_needle n=6 form=sides x=660 gap=0.35 path=arc side=-1 turn=80
-  at 80   ground e1_beacontower n=2 form=line x=360 spacing=300 diff=3
-  at 82   wave e1_glint n=8 form=v x=360 spacing=45 path=straight speed=160
-  at 86   pickup credits x=360 value=150
-  at 88   wave e1_relayhulk x=520 path=hover stop=200 wait=7
-  at 92   scroll 60
-  at 96   wave e1_glint n=14 form=column x=360 gap=0.15 path=sine amp=200 freq=0.25 speed=160
-  at 100  ground e1_frostturret n=4 form=line x=360 spacing=170
-  at 104  wave e1_spinner n=2 form=line x=360 spacing=300 path=hover stop=170 wait=6
-  at 108  pickup cube x=100 item=e1_c10
-  at 110  wave e1_needle n=8 form=sides x=660 gap=0.3 path=dive turn=70
-  at 114  wave e1_relayhulk x=200 path=hover stop=190 wait=7
-  at 118  wave e1_frostwing n=5 form=arc x=360 spacing=60 path=straight speed=140
-  at 122  ground e1_cryokiln x=520
-  at 122  ground e1_cryokiln x=200 diff=3
-  at 126  wave e1_glint n=10 form=random range=600 gap=0.3 path=dive turn=50 speed=210
-  at 130  text e1_05_r3
-  at 132  pickup credits x=420 value=150
-  at 134  wave e1_broodshell x=360 path=hover stop=150 wait=9
-  at 138  wave e1_skater n=8 form=sides x=680 gap=0.3 path=strafe y=260 amp=40 freq=0.5 speed=260
-  at 142  ground e1_icecrawler n=4 form=line x=360 spacing=150 path=ground
-  at 146  wave e1_needle n=5 form=v x=360 spacing=50 path=straight speed=300 repeat=2 every=4
-  at 154  wave e1_frostwing n=4 form=line x=360 spacing=150 path=sine amp=70 freq=0.35 speed=130
-  at 158  wave e1_spinner x=360 path=hover stop=160 wait=6 diff=3
-  at 162  music e1_boss
-  at 164  warn 
-  at 167  boss e1_leech
-  at 169  text e1_05_r4
-  at 173  end 
+  at 3     wave e1_frostwing n=4 form=column gap=0.6 path=strafe side=-1 y=154 amp=60 freq=0.4 speed=150
+  at 6     ground e1_frostturret form=random range=520 gap=0.8
+  at 10    wave e1_frostwing n=2 form=sides x=60 gap=0.4 path=arc side=1 turn=88 diff=3
+  at 12.9  wave e1_needle n=8 form=column x=120 gap=0.3 path=orbit cx=398 cy=239 r=136 dur=4 side=1
+  at 14    ground e1_icecrawler form=line x=529 spacing=220 diff=3
+  at 16.9  ground e1_beacontower form=line x=217 spacing=220
+  at 21.3  wave e1_frostwing n=5 form=v x=489 spacing=64 path=dive turn=74
+  at 24.8  ground e1_icecrawler form=random range=520 gap=0.8
+  at 27.1  wave e1_frostwing n=2 form=line x=360 spacing=200 path=chase turn=50 dur=3
+  at 30    pickup credits x=414 value=150
+  at 35.2  wave e1_glint n=7 form=column gap=0.3 path=spline pts="621,-40;91,201;521,419;147,670;360,900" dur=7
+  at 36.2  ground e1_icecrawler form=line x=361 spacing=220
+  at 43.8  ground e1_icecrawler form=random range=520 gap=0.8
+  at 44.4  wave e1_glint n=8 form=column x=120 gap=0.3 path=orbit cx=332 cy=282 r=110 dur=4 side=1
+  at 44.4  ground e1_icecrawler form=random range=520 gap=0.8 diff=3
+  at 50    pickup cube x=346 item=e1_c09
+  at 51.2  wave e1_frostwing n=6 form=sides x=60 gap=0.4 path=arc side=1 turn=77
+  at 54.5  ground e1_cryokiln form=column x=345 gap=1.5 path=ground dir=180 speed=20
+  at 57    wave e1_glint n=11 form=random range=620 gap=0.2 path=dive turn=44 speed=196
+  at 62.6  wave e1_frostwing n=5 form=column gap=0.6 path=strafe side=1 y=160 amp=60 freq=0.4 speed=150
+  at 65.4  ground e1_icecrawler form=random range=520 gap=0.8
+  at 66    text e1_05_r1
+  at 70    wave e1_skater n=12 form=random range=620 gap=0.2 path=dive turn=56 speed=202
+  at 72.3  ground e1_icecrawler form=line x=464 spacing=220 diff=3
+  at 74.2  ground e1_beacontower form=line x=521 spacing=220
+  at 75.4  wave e1_needle n=6 form=column x=127 gap=0.3 path=arc side=1 turn=68 mirror=1
+  at 79.1  wave e1_frostwing n=2 form=column x=175 gap=0.35 path=loop stop=278 r=70 mirror=1 diff=3
+  at 80.8  wave e1_frostwing n=5 form=line x=360 spacing=147 path=sine amp=88 freq=0.3 speed=138
+  at 81    pickup credits x=487 value=150
+  at 82.2  ground e1_cryokiln form=column x=540 gap=1.5 path=ground dir=180 speed=26
+  at 87.9  wave e1_frostwing n=6 form=v x=398 spacing=51 path=dive turn=89
+  at 92.5  ground e1_beacontower form=line x=265 spacing=220
+  at 92.9  wave e1_frostwing n=4 form=line x=360 spacing=125 path=uturn stop=267 r=80
+  at 96    ground e1_beacontower form=random range=520 gap=0.8 diff=3
+  at 98.4  wave e1_needle n=6 form=column x=106 gap=0.3 path=arc side=1 turn=80 mirror=1
+  at 98.8  ground e1_icecrawler form=column x=568 gap=1.5 path=ground dir=180 speed=24
+  at 104.7 wave e1_spinner x=392 path=hover stop=145 wait=7
+  at 107.1 ground e1_icecrawler form=random range=520 gap=0.8
+  at 111   pickup cube x=298 item=e1_c10
+  at 112.2 wave e1_spinner x=360 path=hover stop=140 wait=10
+  at 113.8 ground e1_beacontower form=column x=450 gap=1.5 path=ground dir=180 speed=24
+  at 114.2 wave e1_glint n=5 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=243 dur=4 mirror=1
+  at 117.9 ground e1_cryokiln form=column x=186 gap=1.5 path=ground dir=180 speed=18 diff=3
+  at 120.3 wave e1_glint n=12 form=random range=620 gap=0.2 path=dive turn=49 speed=225
+  at 123.5 ground e1_icecrawler form=random range=520 gap=0.8
+  at 124.4 wave e1_frostwing n=4 form=v x=304 spacing=68 path=dive turn=83
+  at 128.6 wave e1_glint n=10 form=random range=620 gap=0.2 path=dive turn=55 speed=217
+  at 130.4 ground e1_beacontower form=column x=340 gap=1.5 path=ground dir=180 speed=22
+  at 132.5 wave e1_glint n=12 form=grid cols=6 x=360 spacing=65 dy=50 path=straight speed=130
+  at 135   pickup credits x=350 value=150
+  at 137.9 wave e1_frostwing n=4 form=column gap=0.6 path=strafe side=1 y=168 amp=60 freq=0.4 speed=150
+  at 139.2 ground e1_icecrawler form=line x=533 spacing=220
+  at 141   wave e1_glint n=4 form=random range=620 gap=0.25 path=dive turn=47 speed=211 diff=3
+  at 142.4 wave e1_needle n=13 form=random range=620 gap=0.25 path=dive turn=58 speed=195
+  at 144.9 ground e1_icecrawler form=column x=164 gap=1.5 path=ground dir=180 speed=24
+  at 146.2 wave e1_needle n=7 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=226 dur=4
+  at 146.7 ground e1_icecrawler form=line x=323 spacing=220 diff=3
+  at 149.2 wave e1_needle n=7 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=226 dur=4
+  at 150.6 wave e1_glint n=7 form=column x=93 gap=0.3 path=arc side=1 turn=60 mirror=1
+  at 152   ground e1_frostturret form=random range=520 gap=0.8
+  at 155.2 wave e1_glint n=13 form=random range=620 gap=0.2 path=dive turn=45 speed=205
+  at 162   music e1_boss
+  at 164   warn
+  at 167   boss e1_leech
+  at 168   text e1_05_r4
+  at 172   text e1_05_r2 hold=0
+  at 173   end
+  at 183   text e1_05_r3 hold=0

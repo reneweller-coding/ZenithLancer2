@@ -1,4 +1,4 @@
-# Part two, episode 2: Verlorene Linie (Lost Line). From part one's e2_s2 (tools/gen_missions2.py).
+# Part two, episode 2: Verlorene Linie (Lost Line). Composed by tools/compose_missions2.py (style: mines orbit hunters).
 
 level e2_s2
   title "Verlorene Linie"
@@ -13,40 +13,41 @@ level e2_s2
   map 0.72 0.04
   briefing e2_s2_brief
 
-  at 1    text e2_s2_r1
-  at 3    wave e2_ember n=10 form=random range=640 gap=0.25 path=drift speed=110 dir=50
-  at 6    wave e2_swift n=6 form=column x=70 gap=0.3 path=swoop side=1 cx=420 cy=320 dur=3.2 mirror=1
-  at 12   wave e2_lantern n=3 form=line x=360 spacing=220 path=hover stop=180 wait=6
-  at 16   wave e2_dustray n=3 form=column x=620 gap=0.6 path=swoop side=-1 cx=300 cy=280 dur=5
-  at 20   wave e2_slagmine n=5 form=random range=600 gap=0.6 path=drift speed=90 dir=40
-  at 24   pickup credits x=420 value=220
-  at 28   wave e2_reaper x=520 path=hover stop=160 wait=8
-  at 30   wave e2_reaper x=200 path=hover stop=190 wait=8 diff=3
-  at 32   wave e2_lancer_b n=4 form=column x=570 gap=0.4 path=dive turn=90 mirror=1
-  at 38   pickup cube x=220 item=e2_c23
-  at 40   scroll 40
-  at 42   text e2_s2_r2
-  at 44   wave e2_lantern n=4 form=line x=360 spacing=160 path=hover stop=200 wait=8 speed=50
-  at 50   wave e2_ember n=8 form=column x=360 gap=0.3 path=loop stop=260 r=100 speed=200
-  at 56   wave e2_dustray n=4 form=column x=100 gap=0.5 path=swoop side=1 cx=420 cy=280 dur=4.6
-  at 60   wave e2_ember n=10 form=grid cols=5 x=360 spacing=70 dy=60 path=straight speed=110 drop=shield
-  at 66   pickup credits x=300 value=255
-  at 68   scroll 85
-  at 70   wave e2_swift n=6 form=v x=360 spacing=50 path=straight speed=320 repeat=3 every=3.5
-  at 74   wave e2_slagmine n=6 form=random range=620 gap=0.5 path=drift speed=80 dir=-40
-  at 80   wave e2_reaper n=2 form=line x=360 spacing=340 path=hover stop=170 wait=8
-  at 84   wave e2_lancer_b n=4 form=line x=360 spacing=120 path=dive turn=90
-  at 86   wave e2_dustray n=3 form=v x=360 spacing=90 path=dive turn=40 speed=150 diff=3
-  at 90   text e2_s2_r3
-  at 92   wave e2_ember n=12 form=random range=640 gap=0.2 path=dive turn=40 speed=230
-  at 96   wave e2_lantern x=520 path=hover stop=200 wait=7
-  at 98   wave e2_lantern x=200 path=hover stop=170 wait=7
-  at 102  wave e2_swift n=6 form=sides x=660 gap=0.3 path=arc side=1 turn=100 speed=240
-  at 106  pickup credits x=420 value=220
-  at 110  wave e2_ember n=10 form=column x=600 gap=0.3 path=orbit cx=360 cy=240 r=160 dur=6 side=-1 mirror=1
-  at 116  pickup cube x=360 item=e2_c24
-  at 122  music boss
-  at 123  warn 
-  at 126  boss e2_linekeeper
-  at 127  text e2_s2_r4
-  at 131  end 
+  at 1     text e2_s2_r1
+  at 3     wave e2_dustray n=4 form=line x=360 spacing=103 path=uturn stop=252 r=80
+  at 10    wave e2_slagmine n=2 form=random range=560 gap=0.8 path=drift speed=51 diff=3
+  at 11.1  wave e2_slagmine n=6 form=random range=560 gap=0.8 path=drift speed=51
+  at 18.2  wave e2_dustray n=8 form=sides x=60 gap=0.3 path=arc side=1 turn=87
+  at 25    pickup credits x=245 value=220
+  at 25.5  wave e2_swift n=7 form=column x=600 gap=0.3 path=orbit cx=354 cy=250 r=111 dur=4 side=-1
+  at 33.5  wave e2_dustray n=2 form=line x=360 spacing=200 path=chase turn=60 dur=3
+  at 34.4  wave e2_dustray n=2 form=column x=233 gap=0.35 path=loop stop=235 r=70 mirror=1 diff=3
+  at 39.9  wave e2_lancer_b n=6 form=column x=120 gap=0.3 path=orbit cx=380 cy=242 r=112 dur=4 side=1
+  at 41    pickup cube x=200 item=e2_c23
+  at 45    text e2_s2_r2
+  at 47.6  wave e2_dustray n=3 form=line x=360 spacing=200 path=chase turn=65 dur=3
+  at 54.3  wave e2_reaper x=246 path=hover stop=186 wait=9
+  at 56    pickup credits x=342 value=255
+  at 62.2  wave e2_dustray n=2 form=line x=360 spacing=200 path=chase turn=65 dur=3
+  at 62.3  wave e2_slagmine n=2 form=random range=560 gap=0.8 path=drift speed=59 diff=3
+  at 69.3  wave e2_dustray n=8 form=sides x=60 gap=0.35 path=arc side=1 turn=80 drop=shield
+  at 75.4  wave e2_dustray n=4 form=line x=360 spacing=114 path=uturn stop=273 r=80
+  at 79    pickup cube x=490 item=e2_c24
+  at 81.4  wave e2_dustray n=8 form=sides x=60 gap=0.35 path=arc side=1 turn=73
+  at 85    text e2_s2_r3
+  at 85.1  wave e2_lancer_b n=3 form=column x=120 gap=0.3 path=orbit cx=385 cy=275 r=127 dur=4 side=1 diff=3
+  at 86.7  wave e2_dustray n=5 form=line x=360 spacing=129 path=uturn stop=271 r=80
+  at 91.6  wave e2_slagmine n=4 form=random range=560 gap=0.8 path=drift speed=64
+  at 96    pickup credits x=539 value=220
+  at 96.9  wave e2_lantern x=360 path=hover stop=177 wait=9
+  at 98.9  wave e2_ember n=7 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=253 dur=4 mirror=1
+  at 102.3 wave e2_dustray n=2 form=column x=193 gap=0.35 path=loop stop=237 r=70 mirror=1 diff=3
+  at 105.1 wave e2_dustray n=4 form=column x=174 gap=0.35 path=loop stop=262 r=70 mirror=1
+  at 109.6 wave e2_dustray n=2 form=line x=360 spacing=200 path=chase turn=66 dur=3
+  at 114.3 wave e2_dustray n=5 form=column gap=0.6 path=strafe side=-1 y=138 amp=60 freq=0.4 speed=150
+  at 118.9 wave e2_dustray n=4 form=line x=360 spacing=109 path=uturn stop=277 r=80
+  at 122   music boss
+  at 123   warn
+  at 126   boss e2_linekeeper
+  at 127   text e2_s2_r4
+  at 131   end

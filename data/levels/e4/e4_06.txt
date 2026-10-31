@@ -1,4 +1,4 @@
-# Part two, episode 4: Schweigen (Silence). From part one's e4_06 (tools/gen_missions2.py).
+# Part two, episode 4: Schweigen (Silence). Composed by tools/compose_missions2.py (style: ambush pincer snake).
 
 level e4_06
   title "Schweigen"
@@ -13,60 +13,59 @@ level e4_06
   map 0.60 0.30
   briefing e4_06_brief
 
-  at 1    text e4_06_r1
-  at 3    wave e4_jet n=4 form=v x=360 spacing=70 path=straight speed=290
-  at 7    wave e4_jet n=3 form=column x=610 gap=0.45 path=swoop side=-1 cx=340 cy=300 dur=3.4
-  at 11   wave e4_jet n=3 form=column x=110 gap=0.45 path=swoop side=1 cx=380 cy=300 dur=3.4
-  at 15   wave e4_shard n=8 form=random range=620 gap=0.3 path=sine amp=50 freq=0.6
-  at 19   wave e4_gunboat x=480 path=hover stop=170 wait=6
-  at 21   wave e4_gunboat x=240 path=hover stop=210 wait=6
-  at 24   pickup credits x=360 value=340
-  at 26   wave e4_prism n=4 form=column x=600 gap=0.4 path=arc side=-1 turn=60 mirror=1
-  at 29   wave e4_jet n=6 form=random range=600 gap=0.3 path=dive turn=60 diff=3
-  at 33   wave e4_frigate x=360 path=hover stop=140 wait=9
-  at 36   wave e4_shard n=8 form=column x=120 gap=0.3 path=orbit cx=360 cy=270 r=150 dur=5 side=-1
-  at 41   wave e4_jet n=5 form=column x=620 gap=0.3 path=loop stop=230 r=90 mirror=1
-  at 47   pickup cube x=540 item=e4_c11
-  at 49   wave e4_vault x=360 path=hover stop=170 wait=7
-  at 52   wave e4_inkmine n=6 form=random range=640 gap=0.5 path=drift speed=80
-  at 56   wave e4_gunboat x=520 path=hover stop=160 wait=7
-  at 56   wave e4_gunboat x=200 path=hover stop=200 wait=7 diff=3
-  at 60   wave e4_prism n=6 form=sides x=660 gap=0.35 path=arc side=-1 turn=80
-  at 66   pickup credits x=180 value=380
-  at 68   text e4_06_r2
-  at 70   clear 
-  at 70   scroll 40
-  at 71   music e4_b
-  at 77   wave e4_blackdart n=6 form=v x=360 spacing=55 path=straight speed=300
-  at 80   wave e4_blackdart n=5 form=column x=610 gap=0.3 path=swoop side=-1 cx=340 cy=320 dur=3.4 mirror=1
-  at 84   scroll 80
-  at 85   wave e4_warden x=360 path=hover stop=170 wait=7
-  at 88   wave e4_jet n=6 form=sides x=650 gap=0.35 path=arc side=-1 turn=80
-  at 92   pickup cube x=300 item=e4_c12
-  at 94   wave e4_shard n=12 form=random range=640 gap=0.2 path=dive turn=40 speed=210
-  at 98   wave e4_frigate x=520 path=hover stop=150 wait=10
-  at 100  wave e4_blackdart n=6 form=random range=600 gap=0.3 path=dive turn=80
-  at 104  text e4_06_r3
-  at 106  wave e4_warden x=200 path=hover stop=200 wait=7
-  at 110  wave e4_blackdart n=4 form=line x=360 spacing=140 path=dive turn=90 diff=3
-  at 113  pickup credits x=520 value=455
-  at 115  wave e4_prism n=5 form=v x=360 spacing=55 path=straight speed=320
-  at 119  wave e4_gunboat x=360 path=hover stop=160 wait=7
-  at 122  wave e4_blackdart n=8 form=column x=120 gap=0.3 path=orbit cx=360 cy=270 r=150 dur=5 side=-1
-  at 128  wave e4_vault n=2 form=line x=360 spacing=320 path=hover stop=170 wait=8
-  at 132  wave e4_inkmine n=8 form=random range=640 gap=0.4 path=drift speed=90
-  at 142  wave e4_blackdart n=6 form=sides x=660 gap=0.3 path=arc side=-1 turn=90
-  at 146  wave e4_warden x=480 path=hover stop=170 wait=8
-  at 148  wave e4_warden x=240 path=hover stop=210 wait=8 diff=3
-  at 152  wave e4_jet n=8 form=random range=640 gap=0.3 path=dive turn=60 speed=260
-  at 158  pickup credits x=360 value=455
-  at 160  wave e4_shard n=10 form=grid cols=5 x=360 spacing=75 dy=55 path=straight speed=140 drop=shield
-  at 166  wave e4_frigate x=360 path=hover stop=140 wait=11
-  at 168  wave e4_blackdart n=5 form=column x=620 gap=0.3 path=loop stop=240 r=90 mirror=1
-  at 176  wave e4_prism n=4 form=column x=600 gap=0.4 path=arc side=-1 turn=60 mirror=1
-  at 182  wave e4_blackdart n=6 form=v x=360 spacing=50 path=straight speed=330 repeat=3 every=4
-  at 196  wave e4_warden x=360 path=hover stop=170 wait=7
-  at 198  wave e4_shard n=8 form=random range=640 gap=0.25 path=dive turn=40 speed=210
-  at 206  text e4_06_r4
-  at 208  pickup credits x=360 value=610
-  at 214  end 
+  at 1     text e4_06_r1
+  at 3     wave e4_shard n=7 form=column x=120 gap=0.3 path=orbit cx=374 cy=273 r=139 dur=4 side=1
+  at 10    wave e4_prism n=2 form=sides x=60 gap=0.3 path=arc side=1 turn=78 diff=3
+  at 12.2  wave e4_prism n=4 form=line x=360 spacing=108 path=uturn stop=266 r=80
+  at 19.6  wave e4_jet n=8 form=column gap=0.3 path=spline pts="620,-40;98,180;609,421;101,628;360,900" dur=8
+  at 22    pickup credits x=467 value=340
+  at 31.3  wave e4_prism n=5 form=column x=157 gap=0.35 path=loop stop=275 r=70 mirror=1
+  at 34.7  wave e4_prism n=2 form=line x=360 spacing=185 path=sine amp=88 freq=0.3 speed=142 diff=3
+  at 39.9  wave e4_gunboat x=360 path=hover stop=152 wait=9
+  at 41.9  wave e4_jet n=7 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=274 dur=4 mirror=1
+  at 51.9  wave e4_blackdart n=12 form=random range=620 gap=0.25 path=dive turn=40 speed=217
+  at 58.1  wave e4_prism n=6 form=line x=360 spacing=125 path=uturn stop=256 r=80
+  at 59.5  wave e4_prism form=line x=360 spacing=200 path=chase turn=61 dur=3 diff=3
+  at 63    pickup credits x=204 value=380
+  at 63    pickup cube x=471 item=e4_c11
+  at 64.9  wave e4_jet n=9 form=column gap=0.3 path=spline pts="528,-40;142,215;537,446;114,649;360,900" dur=8
+  at 75.3  wave e4_prism n=5 form=column x=187 gap=0.35 path=loop stop=251 r=70 mirror=1
+  at 76    text e4_06_r2
+  at 83.2  wave e4_blackdart n=14 form=random range=620 gap=0.25 path=dive turn=43 speed=201
+  at 88.7  wave e4_prism n=5 form=line x=360 spacing=117 path=uturn stop=272 r=80
+  at 88.9  wave e4_jet n=4 form=grid cols=4 x=360 spacing=71 dy=50 path=straight speed=160 diff=3
+  at 94.7  wave e4_blackdart n=12 form=random range=620 gap=0.25 path=dive turn=52 speed=205
+  at 99.8  wave e4_prism n=8 form=sides x=60 gap=0.3 path=arc side=1 turn=71
+  at 106.6 wave e4_gunboat x=477 path=hover stop=186 wait=9
+  at 108   pickup credits x=248 value=455
+  at 112.3 wave e4_prism n=2 form=line x=360 spacing=115 path=uturn stop=250 r=80 diff=3
+  at 114.9 wave e4_blackdart n=8 form=grid cols=4 x=360 spacing=62 dy=50 path=straight speed=151
+  at 121.3 wave e4_jet n=6 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=292 dur=4.5
+  at 124.3 wave e4_jet n=6 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=292 dur=4.5
+  at 128.2 wave e4_blackdart n=7 form=column gap=0.3 path=spline pts="109,-40;526,231;111,415;615,619;360,900" dur=8
+  at 132.1 wave e4_inkmine n=2 form=random range=560 gap=0.8 path=drift speed=69 diff=3
+  at 136.1 wave e4_blackdart n=8 form=column x=120 gap=0.3 path=orbit cx=371 cy=247 r=111 dur=4 side=1
+  at 138   pickup cube x=365 item=e4_c12
+  at 141   text e4_06_r3
+  at 143.3 wave e4_prism n=4 form=line x=360 spacing=157 path=sine amp=62 freq=0.3 speed=145
+  at 144   pickup credits x=465 value=455
+  at 148.6 wave e4_prism n=4 form=column x=254 gap=0.35 path=loop stop=245 r=70 mirror=1
+  at 148.6 wave e4_shard n=4 form=random range=620 gap=0.2 path=dive turn=41 speed=211 diff=3
+  at 155.2 wave e4_prism n=3 form=line x=360 spacing=176 path=sine amp=85 freq=0.3 speed=146
+  at 161.5 wave e4_prism n=6 form=sides x=60 gap=0.4 path=arc side=1 turn=88 drop=shield
+  at 163.9 wave e4_prism n=2 form=line x=360 spacing=125 path=uturn stop=245 r=80 diff=3
+  at 166.5 wave e4_blackdart n=7 form=column gap=0.3 path=spline pts="574,-40;140,195;537,430;117,665;360,900" dur=6
+  at 174.5 wave e4_warden x=168 path=hover stop=173 wait=9
+  at 180.5 wave e4_prism n=6 form=sides x=60 gap=0.4 path=arc side=1 turn=78
+  at 181.9 wave e4_prism n=2 form=column x=231 gap=0.35 path=loop stop=277 r=70 mirror=1 diff=3
+  at 185   wave e4_prism n=6 form=line x=360 spacing=120 path=uturn stop=246 r=80
+  at 188.9 wave e4_prism n=4 form=v x=477 spacing=50 path=dive turn=81
+  at 191   pickup credits x=536 value=610
+  at 192.5 wave e4_inkmine n=4 form=random range=560 gap=0.8 path=drift speed=64
+  at 196.4 wave e4_prism n=4 form=v x=478 spacing=54 path=dive turn=87
+  at 198.2 wave e4_prism n=2 form=line x=360 spacing=101 path=uturn stop=232 r=80 diff=3
+  at 199.9 wave e4_prism n=6 form=sides x=60 gap=0.3 path=arc side=1 turn=77
+  at 204   wave e4_jet n=9 form=column gap=0.3 path=spline pts="540,-40;139,163;585,410;188,606;360,900" dur=8
+  at 204   text e4_06_r4
+  at 206   wave e4_blackdart n=14 form=random range=620 gap=0.2 path=dive turn=56 speed=205
+  at 214   end

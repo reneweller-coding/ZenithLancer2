@@ -1,20 +1,16 @@
-"""Writes part two's missions and episodes (data/levels/eN/*.txt, data/episodes/eN.txt) from docs/STORY.md's plan and
-part one's mission timelines (tools/part1/levels): each mission keeps the rhythm of the one it stands in for – its
-waves, ground units, obstacles, boss and pickups at their times – mirrored (x, sides), with part two's enemies
-(tools/gen_enemies2.py's table), its world, its title and its own story: a briefing, four radio calls, two log
-crystals. The structures, swarms and launch pads come with the worlds and episodes.
+"""Writes part two's episodes (data/episodes/eN.txt) from docs/STORY.md's plan, then has tools/compose_missions2.py
+compose the missions (data/levels/eN/*.txt): each its own timeline in its world, with its title and its own story (a
+briefing, four radio calls, two log crystals). PLAN and EPISODES here are the plan both read. The structures, swarms
+and launch pads come with the worlds and episodes (tools/gen_fliers.py writes the swarm line back into the episodes).
 
     python tools/gen_missions2.py
 """
 import os
-import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from gen_enemies2 import T  # noqa: E402
 
-PART1 = os.path.join(ROOT, "tools", "part1", "levels")
 PART1_EPISODES = os.path.join(os.path.dirname(ROOT), "ZenithLancer", "data", "episodes")
 
 # mission: (title, title_en, theme) - docs/STORY.md
@@ -58,92 +54,11 @@ EPISODES = {
         "Kalliope, der Archivmond. Weißer Stein, stille Gärten – und ein Geist, dem noch nie jemand Nein gesagt hat.",
         "Kalliope, the archive moon. White stone, quiet gardens – and a mind that has never once been told no."),
 }
-MIRROR_KEYS = ("x", "cx")
-
-
-def mirror(words):
-    out = []
-    for w in words:
-        if "=" in w:
-            k, v = w.split("=", 1)
-            if k in MIRROR_KEYS:
-                try:
-                    w = "%s=%g" % (k, 720 - float(v))
-                except ValueError:
-                    pass
-            elif k == "side" and v in ("1", "-1"):
-                w = "side=%s" % ("-1" if v == "1" else "1")
-            elif k == "mirror":
-                pass
-        out.append(w)
-    return out
-
-
-def convert(ep, key, cube_no):
-    src = os.path.join(PART1, "e%d" % ep, "e%d_%s.txt" % (ep, key))
-    lines = open(src, encoding="utf-8").read().split("\n")
-    names = {"e%d_%s" % (ep, k): "e%d_%s" % (ep, v[0]) for k, v in T[ep].items()}
-    title, title_en, theme = PLAN[ep][key]
-    name = "e%d_%s" % (ep, key)
-    head, events = [], []
-    for l in lines:
-        s = l.strip()
-        if not s or s.startswith("#"):
-            continue
-        w = s.split()
-        if w[0] == "level":
-            continue
-        if w[0] == "at":
-            events.append(w)
-            continue
-        if w[0] in ("title", "title_en", "theme", "briefing", "debrief"):
-            continue
-        head.append("  " + s)
-    out = ["# Part two, episode %d: %s (%s). From part one's %s (tools/gen_missions2.py)." % (ep, title, title_en, name), "",
-           "level " + name, '  title "%s"' % title, '  title_en "%s"' % title_en, "  theme " + theme] + head + \
-          ["  briefing %s_brief" % name, ""]
-    texts = [e for e in events if e[2] == "text"]
-    keep = set()
-    if texts:
-        n = len(texts)
-        for i in range(min(4, n)):
-            keep.add(id(texts[round(i * (n - 1) / 3) if n > 1 else 0]))
-    r_no, cubes = 0, 0
-    for e in events:
-        t, what = e[1], e[2]
-        rest = e[3:]
-        if what == "theme":
-            continue
-        if what == "text":
-            if id(e) not in keep:
-                continue
-            r_no += 1
-            rest = ["%s_r%d" % (name, r_no)] + [x for x in rest[1:] if "=" in x]
-        elif what in ("wave", "ground", "obstacle", "boss"):
-            rest = [names.get(rest[0], rest[0])] + mirror(rest[1:])
-            rest = [re.sub(r"^spawn=(\S+)", lambda m: "spawn=" + names.get(m.group(1), m.group(1)), x) for x in rest]
-        elif what == "pickup":
-            rest = mirror(rest)
-            if rest[0] == "cube":
-                cubes += 1
-                if cubes > 2:
-                    continue
-                cube_no += 1
-                rest = [x if not x.startswith("item=") else "item=e%d_c%02d" % (ep, cube_no) for x in rest]
-        out.append("  at %-4s %s %s" % (t, what, " ".join(rest)))
-    return "\n".join(out) + "\n", cube_no, r_no
 
 
 def main():
     for ep in PLAN:
         os.makedirs(os.path.join(ROOT, "data", "levels", "e%d" % ep), exist_ok=True)
-        cube_no = 0
-        radio = {}
-        for key in PLAN[ep]:
-            text, cube_no, r = convert(ep, key, cube_no)
-            radio[key] = r
-            with open(os.path.join(ROOT, "data", "levels", "e%d" % ep, "e%d_%s.txt" % (ep, key)), "w", encoding="utf-8", newline="\n") as f:
-                f.write(text)
         # The episode: part one's start money and gear for the same episode, part two's names.
         src = open(os.path.join(PART1_EPISODES, "e%d.txt" % ep), encoding="utf-8").read().split("\n")
         de, en, sub, sub_en = EPISODES[ep]
@@ -156,7 +71,9 @@ def main():
                 out.append(l)
         with open(os.path.join(ROOT, "data", "episodes", "e%d.txt" % ep), "w", encoding="utf-8", newline="\n") as f:
             f.write("\n".join(out) + "\n")
-        print("e%d: %d missions, %d log crystals, radio %s" % (ep, len(PLAN[ep]), cube_no, " ".join("%s:%d" % kv for kv in radio.items())))
+        print("e%d: %d missions" % (ep, len(PLAN[ep])))
+    import compose_missions2
+    compose_missions2.main()
 
 
 if __name__ == "__main__":

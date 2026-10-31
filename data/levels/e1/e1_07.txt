@@ -1,4 +1,4 @@
-# Part two, episode 1: Frostbrücke (Frost Bridge). From part one's e1_07 (tools/gen_missions2.py).
+# Part two, episode 1: Frostbrücke (Frost Bridge). Composed by tools/compose_missions2.py (style: turrets convoy grid).
 
 level e1_07
   title "Frostbrücke"
@@ -12,52 +12,72 @@ level e1_07
   map 0.6 0.3
   briefing e1_07_brief
 
-  at 1    text e1_07_r1
-  at 3    wave drone n=6 form=line x=360 spacing=90 path=sine amp=40 freq=0.4 speed=150
-  at 6    ground turret x=560 path=ground
-  at 6    ground turret x=160 path=ground
-  at 8    wave e1_picket n=3 form=column x=620 gap=0.8 path=swoop side=-1 cx=340 cy=260 dur=4.5
-  at 13   wave e1_picket n=3 form=column x=100 gap=0.8 path=swoop side=1 cx=380 cy=260 dur=4.5
-  at 17   wave e1_glint n=10 form=v x=360 spacing=40 path=straight speed=150
-  at 20   pickup credits x=360 value=150
-  at 22   wave e1_needle n=6 form=column x=520 gap=0.3 path=dive turn=90 mirror=1
-  at 26   ground tank n=2 form=line x=360 spacing=300 path=ground dir=180 speed=20
-  at 28   wave e1_picket n=4 form=line x=360 spacing=150 path=dive turn=60 diff=3
-  at 32   wave gunship x=480 path=hover stop=170 wait=6
-  at 35   wave e1_glint n=8 form=column x=120 gap=0.3 path=orbit cx=360 cy=260 r=140 dur=5 side=-1
-  at 39   wave e1_frostwing n=3 form=line x=360 spacing=220 path=sine amp=70 freq=0.3 speed=130
-  at 42   ground turret n=3 form=line x=360 spacing=200 path=ground
-  at 46   pickup cube x=580 item=e1_c13
-  at 48   wave e1_picket n=4 form=column x=360 gap=0.5 path=loop stop=250 r=80
-  at 52   wave e1_spinner x=220 path=hover stop=160 wait=6
-  at 56   wave drone n=12 form=grid cols=6 x=360 spacing=60 dy=50 path=straight speed=130 drop=shield
-  at 60   text e1_07_r2
-  at 62   ground turret n=3 form=line x=360 spacing=220 path=ground
-  at 64   wave e1_picket n=6 form=sides x=660 gap=0.5 path=arc side=-1 turn=70
-  at 68   wave gunship x=520 path=hover stop=170 wait=7
-  at 69   wave gunship x=200 path=hover stop=190 wait=7 diff=3
-  at 72   wave e1_needle n=5 form=v x=360 spacing=55 path=dive turn=60
-  at 76   ground tank n=3 form=column x=40 gap=1.5 path=ground dir=90 speed=50
-  at 78   wave e1_spinner x=520 path=hover stop=190 wait=6 diff=3
-  at 82   pickup credits x=360 value=150
-  at 88   wave mine n=6 form=random range=600 gap=0.6 path=drift speed=70
-  at 92   wave e1_frostwing n=4 form=column x=640 gap=0.6 path=swoop side=-1 cx=360 cy=280 dur=5 mirror=1
-  at 98   pickup cube x=120 item=e1_c14
-  at 100  wave e1_glint n=14 form=random range=640 gap=0.2 path=dive turn=50 speed=210
-  at 104  wave e1_picket n=4 form=line x=360 spacing=150 path=dive turn=60
-  at 108  wave e1_broodshell x=360 path=hover stop=150 wait=9
-  at 112  ground turret n=3 form=line x=360 spacing=220 path=ground
-  at 116  wave e1_needle n=8 form=sides x=660 gap=0.3 path=dive turn=70
-  at 120  text e1_07_r3
-  at 122  pickup credits x=520 value=150
-  at 124  wave e1_spinner x=240 path=hover stop=160 wait=7
-  at 128  wave e1_picket n=6 form=column x=600 gap=0.4 path=swoop side=-1 cx=360 cy=300 dur=4 mirror=1
-  at 134  wave e1_frostwing n=5 form=arc x=360 spacing=60 path=straight speed=140
-  at 140  wave e1_spinner n=2 form=line x=360 spacing=300 path=hover stop=170 wait=6
-  at 146  wave drone n=12 form=random range=640 gap=0.2 path=dive turn=40 speed=220 drop=armor
-  at 150  wave e1_picket n=4 form=v x=360 spacing=60 path=straight speed=260 diff=3
-  at 155  music e1_boss
-  at 157  warn 
-  at 160  boss e1_listener
-  at 162  text e1_07_r4
-  at 166  end 
+  at 1     text e1_07_r1
+  at 3     wave mine n=6 form=random range=560 gap=0.8 path=drift speed=57
+  at 6     ground turret form=line x=281 spacing=220
+  at 10    wave e1_picket n=2 form=column x=205 gap=0.35 path=loop stop=283 r=70 mirror=1 diff=3
+  at 10.1  wave e1_picket n=6 form=column gap=0.6 path=strafe side=1 y=167 amp=60 freq=0.4 speed=150
+  at 14.6  ground turret form=column x=484 gap=1.5 path=ground dir=180 speed=26
+  at 17.8  wave drone n=11 form=column gap=0.3 path=spline pts="117,-40;535,180;119,442;553,619;360,900" dur=6
+  at 28.8  wave mine n=6 form=random range=560 gap=0.8 path=drift speed=70
+  at 30.1  ground turret form=line x=253 spacing=220
+  at 31    pickup credits x=378 value=150
+  at 34.7  wave e1_frostwing n=6 form=v x=337 spacing=62 path=dive turn=79
+  at 38.9  ground tank form=random range=520 gap=0.8
+  at 40.3  wave drone n=10 form=grid cols=5 x=360 spacing=68 dy=50 path=straight speed=159
+  at 41.3  wave mine n=2 form=random range=560 gap=0.8 path=drift speed=51 diff=3
+  at 42    pickup cube x=485 item=e1_c13
+  at 46.5  wave drone n=9 form=column x=132 gap=0.3 path=arc side=1 turn=75 mirror=1
+  at 49.2  ground turret form=column x=561 gap=1.5 path=ground dir=180 speed=20
+  at 53.2  wave drone n=10 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=245 dur=3.5
+  at 55.7  wave e1_glint n=10 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=245 dur=3.5 drop=shield
+  at 57    text e1_07_r2
+  at 60.1  wave mine n=5 form=random range=560 gap=0.8 path=drift speed=67
+  at 61.5  ground turret form=line x=264 spacing=220
+  at 63.7  wave e1_needle n=4 form=random range=620 gap=0.25 path=dive turn=49 speed=224 diff=3
+  at 65.4  wave drone n=10 form=grid cols=5 x=360 spacing=68 dy=50 path=straight speed=139
+  at 69.2  ground turret form=column x=382 gap=1.5 path=ground dir=180 speed=24
+  at 71.1  wave drone n=7 form=column x=131 gap=0.3 path=arc side=1 turn=75 mirror=1
+  at 77    wave e1_frostwing n=7 form=line x=360 spacing=109 path=uturn stop=234 r=80
+  at 78    pickup credits x=222 value=150
+  at 80.2  wave mine n=2 form=random range=560 gap=0.8 path=drift speed=60 diff=3
+  at 80.5  ground turret form=line x=318 spacing=220
+  at 82    wave e1_glint n=10 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=306 dur=4
+  at 85.5  wave e1_glint n=10 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=306 dur=4
+  at 87.7  wave drone n=10 form=grid cols=5 x=360 spacing=72 dy=50 path=straight speed=141
+  at 88.1  ground turret form=column x=464 gap=1.5 path=ground dir=180 speed=26
+  at 92.4  wave e1_picket n=7 form=line x=360 spacing=119 path=uturn stop=251 r=80
+  at 96.8  wave e1_glint n=9 form=column gap=0.3 path=spline pts="192,-40;600,199;143,424;633,622;360,900" dur=7
+  at 98.6  ground turret form=random range=520 gap=0.8
+  at 99.8  wave e1_needle n=5 form=grid cols=5 x=360 spacing=66 dy=50 path=straight speed=144 diff=3
+  at 101   pickup cube x=537 item=e1_c14
+  at 103.8 wave e1_picket n=4 form=line x=360 spacing=200 path=chase turn=56 dur=3
+  at 107.2 ground tank form=line x=537 spacing=220
+  at 109   text e1_07_r3
+  at 109.5 wave e1_frostwing n=5 form=column x=146 gap=0.35 path=loop stop=240 r=70 mirror=1
+  at 114.4 ground turret form=column x=188 gap=1.5 path=ground dir=180 speed=19
+  at 115.7 wave e1_needle n=12 form=grid cols=6 x=360 spacing=60 dy=50 path=straight speed=149
+  at 117.8 wave e1_frostwing n=3 form=v x=497 spacing=65 path=dive turn=88 diff=3
+  at 120.8 wave drone n=12 form=random range=620 gap=0.2 path=dive turn=48 speed=222
+  at 123.8 ground tank form=line x=252 spacing=220
+  at 124.5 wave e1_glint n=12 form=grid cols=6 x=360 spacing=71 dy=50 path=straight speed=149
+  at 129   wave e1_needle n=10 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=258 dur=3.5
+  at 129.4 ground turret form=column x=516 gap=1.5 path=ground dir=180 speed=22
+  at 130   pickup credits x=273 value=150
+  at 130.7 wave e1_needle n=6 form=grid cols=6 x=360 spacing=68 dy=50 path=straight speed=136 diff=3
+  at 132   wave e1_needle n=10 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=258 dur=3.5
+  at 133.9 wave e1_picket n=5 form=v x=314 spacing=51 path=dive turn=59
+  at 137.1 wave drone n=10 form=grid cols=5 x=360 spacing=64 dy=50 path=straight speed=154
+  at 138.3 ground tank form=line x=339 spacing=220
+  at 141.3 wave e1_spinner x=360 path=hover stop=147 wait=9
+  at 143.3 wave e1_needle n=6 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=263 dur=4 mirror=1
+  at 144.5 ground turret form=column x=222 gap=1.5 path=ground dir=180 speed=26
+  at 145.7 wave e1_picket n=2 form=line x=360 spacing=168 path=sine amp=84 freq=0.3 speed=143 diff=3
+  at 147.6 wave e1_needle n=12 form=grid cols=6 x=360 spacing=65 dy=50 path=straight speed=153 drop=armor
+  at 151.2 wave gunship x=360 path=hover stop=178 wait=8
+  at 153.2 wave drone n=9 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=283 dur=4 mirror=1
+  at 155   music e1_boss
+  at 157   warn
+  at 160   boss e1_listener
+  at 161   text e1_07_r4
+  at 166   end

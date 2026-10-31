@@ -1,4 +1,4 @@
-# Part two, episode 3: Mirows Grab (Mirow's Grave). From part one's e3_s2 (tools/gen_missions2.py).
+# Part two, episode 3: Mirows Grab (Mirow's Grave). Composed by tools/compose_missions2.py (style: mines orbit hunters).
 
 level e3_s2
   title "Mirows Grab"
@@ -13,52 +13,55 @@ level e3_s2
   map 0.5 0.88
   briefing e3_s2_brief
 
-  at 1    text e3_s2_r1
-  at 3    obstacle e3_forgehulk x=540 path=drift speed=30
-  at 6    obstacle e3_forgehulk x=180 path=drift speed=32
-  at 8    wave e3_cinder n=6 form=line x=360 spacing=90 path=sine amp=40 freq=0.4 speed=120
-  at 12   wave e3_hunter n=4 form=column x=120 gap=0.4 path=arc side=1 turn=60
-  at 16   obstacle e3_forgehulk x=360 path=drift speed=30
-  at 18   wave e3_hunter n=4 form=column x=600 gap=0.4 path=arc side=-1 turn=60
-  at 22   pickup credits x=360 value=520
-  at 24   wave e3_destroyer x=520 path=hover stop=150 wait=6
-  at 28   wave e3_slagbomb n=6 form=random range=600 gap=0.5 path=drift speed=50
-  at 32   obstacle e3_forgehulk n=2 form=line x=360 spacing=420 path=drift speed=32
-  at 34   wave e3_cinder n=8 form=column x=600 gap=0.3 path=swoop side=-1 cx=360 cy=300 dur=4 mirror=1
-  at 40   wave e3_hunter n=5 form=v x=360 spacing=60 path=dive turn=60
-  at 44   pickup cube x=160 item=e3_c23
-  at 48   text e3_s2_r2
-  at 50   wave e3_cauldron n=3 form=column x=720 gap=3 path=strafe side=-1 y=160 amp=30 freq=0.2 speed=60
-  at 54   wave e3_hunter n=4 form=column x=140 gap=0.35 path=dive turn=60
-  at 58   obstacle e3_forgehulk x=480 path=drift speed=35
-  at 60   wave e3_destroyer x=240 path=hover stop=160 wait=6
-  at 64   wave e3_forgemite n=8 form=random range=600 gap=0.3 path=dive turn=90
-  at 68   pickup credits x=520 value=520
-  at 70   wave e3_hunter n=6 form=column x=360 gap=0.3 path=loop stop=230 r=90 speed=220 drop=credits value=695
-  at 76   wave e3_slagbomb n=6 form=line x=360 spacing=110 path=drift speed=50
-  at 78   wave e3_destroyer x=480 path=hover stop=180 wait=6 diff=3
-  at 82   pickup credits x=180 value=520
-  at 86   pickup cube x=560 item=e3_c24
-  at 92   obstacle e3_forgehulk x=580 path=drift speed=40
-  at 94   obstacle e3_forgehulk x=140 path=drift speed=40
-  at 96   obstacle e3_seedrock x=360 path=drift speed=45
-  at 98   wave e3_glasswing n=4 form=column x=100 gap=0.45 path=swoop side=1 cx=360 cy=280 dur=4 mirror=1
-  at 104  obstacle e3_forgehulk x=360 path=drift speed=40
-  at 106  wave e3_ram n=2 form=line x=360 spacing=300 path=straight speed=90
-  at 110  wave e3_cinder n=10 form=random range=600 gap=0.25 path=sine amp=50 freq=0.6 speed=160
-  at 114  obstacle e3_forgehulk n=2 form=line x=360 spacing=440 path=drift speed=40 diff=3
-  at 116  pickup credits x=360 value=695
-  at 120  wave e3_forgecarrier x=360 path=hover stop=130 wait=12 amp=120
-  at 126  wave e3_forgemite n=8 form=sides x=660 gap=0.3 path=arc side=-1 turn=80
-  at 136  text e3_s2_r3
-  at 138  wave e3_hunter n=2 form=line x=520 spacing=60 path=arc side=-1 turn=70 repeat=3 every=3
-  at 139  wave e3_hunter n=2 form=line x=200 spacing=60 path=arc side=1 turn=70 repeat=3 every=3
-  at 148  wave e3_destroyer n=2 form=line x=360 spacing=320 path=hover stop=160 wait=6
-  at 154  obstacle e3_forgehulk x=520 path=drift speed=35
-  at 156  pickup credits x=180 value=520
-  at 162  warn 
-  at 162  music boss
-  at 165  boss e3_stormhound
-  at 167  text e3_s2_r4
-  at 168  pickup credits x=360 value=870
-  at 172  end 
+  at 1     text e3_s2_r1
+  at 3     wave e3_glasswing n=5 form=v x=286 spacing=58 path=dive turn=56
+  at 8     obstacle e3_forgehulk n=2 form=random range=600 gap=0.8 path=drift speed=63
+  at 10    wave e3_cinder n=3 form=column x=120 gap=0.3 path=orbit cx=338 cy=286 r=123 dur=4 side=1 diff=3
+  at 10.3  wave e3_hunter n=7 form=column x=120 gap=0.3 path=orbit cx=372 cy=254 r=125 dur=4 side=1
+  at 12    pickup credits x=301 value=520
+  at 14    obstacle e3_forgehulk n=2 form=random range=600 gap=1 path=drift speed=64 diff=3
+  at 19.9  wave e3_glasswing n=2 form=line x=360 spacing=200 path=chase turn=52 dur=3
+  at 28.9  wave e3_glasswing n=3 form=line x=360 spacing=173 path=sine amp=70 freq=0.3 speed=131
+  at 36.2  obstacle e3_forgehulk n=2 form=random range=600 gap=1 path=drift speed=82
+  at 38.2  wave e3_hunter n=13 form=random range=620 gap=0.2 path=dive turn=45 speed=200
+  at 43.7  wave e3_glasswing n=3 form=line x=360 spacing=200 path=chase turn=56 dur=3
+  at 44    pickup cube x=228 item=e3_c23
+  at 46    pickup credits x=392 value=520
+  at 51.4  wave e3_hunter n=6 form=column x=120 gap=0.3 path=orbit cx=389 cy=256 r=126 dur=4 side=1
+  at 59    text e3_s2_r2
+  at 60.4  wave e3_glasswing n=2 form=line x=360 spacing=200 path=chase turn=55 dur=3
+  at 64.6  obstacle e3_forgehulk n=2 form=random range=600 gap=0.8 path=drift speed=81
+  at 67.2  wave e3_glasswing n=8 form=sides x=60 gap=0.3 path=arc side=1 turn=80 drop=credits value=695
+  at 69    pickup credits x=285 value=520
+  at 73.2  wave e3_glasswing n=3 form=line x=360 spacing=200 path=chase turn=67 dur=3
+  at 78.1  wave e3_glasswing n=2 form=line x=360 spacing=108 path=uturn stop=261 r=80 diff=3
+  at 81.7  wave e3_destroyer x=360 path=hover stop=162 wait=10
+  at 83.7  wave e3_hunter n=6 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=247 dur=4 mirror=1
+  at 88    pickup credits x=351 value=695
+  at 88.1  obstacle e3_forgehulk n=1 form=random range=600 gap=0.8 path=drift speed=70
+  at 91.3  wave e3_hunter n=7 form=column x=120 gap=0.3 path=orbit cx=330 cy=277 r=124 dur=4 side=1
+  at 99.2  wave e3_cauldron x=360 path=hover stop=142 wait=8
+  at 101.2 wave e3_hunter n=6 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=266 dur=4 mirror=1
+  at 108.5 wave e3_glasswing n=2 form=line x=360 spacing=200 path=chase turn=58 dur=3
+  at 109   pickup cube x=186 item=e3_c24
+  at 110.8 obstacle e3_seedrock n=1 form=random range=600 gap=1 path=drift speed=65
+  at 112   text e3_s2_r3
+  at 115.5 wave e3_cinder n=8 form=grid cols=4 x=360 spacing=70 dy=50 path=straight speed=148
+  at 118   pickup credits x=257 value=520
+  at 119.2 wave e3_glasswing n=2 form=column gap=0.6 path=strafe side=1 y=163 amp=60 freq=0.4 speed=150 diff=3
+  at 121.1 wave e3_slagbomb n=5 form=random range=560 gap=0.8 path=drift speed=67
+  at 126.6 wave e3_glasswing n=5 form=v x=309 spacing=61 path=dive turn=69
+  at 127.4 obstacle e3_forgehulk n=2 form=random range=600 gap=1 path=drift speed=67
+  at 131.4 wave e3_slagbomb n=5 form=random range=560 gap=0.8 path=drift speed=68
+  at 136.8 wave e3_glasswing n=2 form=line x=360 spacing=200 path=chase turn=67 dur=3
+  at 143.2 wave e3_ram n=3 form=line x=360 spacing=243 path=straight speed=118
+  at 145.4 obstacle e3_forgehulk n=2 form=random range=600 gap=1 path=drift speed=87
+  at 148.4 wave e3_glasswing n=6 form=line x=360 spacing=108 path=uturn stop=274 r=80
+  at 153.5 wave e3_slagbomb n=5 form=random range=560 gap=0.8 path=drift speed=53
+  at 158.4 wave e3_glasswing n=2 form=line x=360 spacing=200 path=chase turn=59 dur=3
+  at 162   warn
+  at 162   music boss
+  at 165   boss e3_stormhound
+  at 166   text e3_s2_r4
+  at 169   pickup credits x=360 value=870
+  at 172   end

@@ -1,4 +1,4 @@
-# Part two, episode 2: Die Terminatormaschine (The Terminator Engine). From part one's e2_10 (tools/gen_missions2.py).
+# Part two, episode 2: Die Terminatormaschine (The Terminator Engine). Composed by tools/compose_missions2.py (style: convoy gunship turrets).
 
 level e2_10
   title "Die Terminatormaschine"
@@ -13,50 +13,61 @@ level e2_10
   map 0.96 0.55
   briefing e2_10_brief
 
-  at 1    text e2_10_r1
-  at 3    wave e2_ember n=8 form=line x=360 spacing=80 path=sine amp=40 freq=0.4 speed=150
-  at 5    wave e2_interceptor n=4 form=column x=600 gap=0.4 path=swoop side=-1 cx=340 cy=280 dur=3.4 mirror=1
-  at 10   wave e2_dustray n=3 form=column x=120 gap=0.6 path=swoop side=1 cx=400 cy=260 dur=5
-  at 14   ground e2_tank x=520
-  at 14   ground e2_buggy x=40 path=ground dir=50 speed=45
-  at 18   wave e2_sentry n=8 form=v x=360 spacing=55 path=sine amp=30 freq=0.4 speed=140
-  at 22   wave e2_lancer_b n=3 form=line x=360 spacing=150 path=dive turn=80
-  at 24   wave e2_lantern x=360 path=hover stop=200 wait=6 diff=3
-  at 28   wave e2_corvette x=520 path=hover stop=150 wait=8
-  at 30   wave e2_reaper x=200 path=hover stop=170 wait=8
-  at 34   wave e2_swift n=6 form=sides x=660 gap=0.3 path=arc side=-1 turn=90 speed=240
-  at 38   pickup cube x=160 item=e2_c19
-  at 44   wave e2_ember n=10 form=grid cols=5 x=360 spacing=70 dy=60 path=straight speed=120 drop=shield
-  at 48   wave e2_interceptor n=6 form=column x=600 gap=0.25 path=swoop side=-1 cx=320 cy=320 dur=3.2 mirror=1
-  at 54   ground e2_bastion x=360
-  at 56   wave e2_bomber n=2 form=line x=360 spacing=300 path=straight speed=100
-  at 60   text e2_10_r2
-  at 62   wave e2_dustray n=4 form=column x=100 gap=0.5 path=swoop side=1 cx=420 cy=280 dur=4.6
-  at 66   wave e2_sentry n=10 form=random range=600 gap=0.25 path=dive turn=40 speed=220
-  at 68   wave e2_lancer_b n=4 form=column x=520 gap=0.4 path=dive turn=90 mirror=1 diff=3
-  at 72   pickup credits x=300 value=220
-  at 74   wave e2_slagmine n=6 form=random range=600 gap=0.6 path=drift speed=60 dir=30
-  at 82   pickup cube x=540 item=e2_c20
-  at 84   scroll 105
-  at 86   wave e2_interceptor n=6 form=v x=360 spacing=50 path=straight speed=320 repeat=3 every=3.5
-  at 90   ground e2_tank n=3 form=column x=570 gap=1.6
-  at 90   ground e2_buggy n=3 form=column x=120 gap=1.2 path=ground dir=40 speed=50
-  at 96   wave e2_ember n=12 form=random range=640 gap=0.2 path=dive turn=40 speed=230
-  at 100  wave e2_corvette n=2 form=line x=360 spacing=360 path=hover stop=150 wait=8
-  at 104  wave e2_swift n=6 form=column x=120 gap=0.25 path=swoop side=1 cx=420 cy=340 dur=3.2 mirror=1
-  at 108  scroll 75
-  at 114  wave e2_ore_barge n=3 form=column x=760 y=150 gap=2.2 path=straight dir=-90 speed=80
-  at 118  wave e2_reaper x=360 path=hover stop=160 wait=8
-  at 120  wave e2_interceptor n=4 form=column x=120 gap=0.4 path=swoop side=1 cx=380 cy=300 dur=3.4
-  at 124  wave e2_lantern n=3 form=line x=360 spacing=220 path=hover stop=190 wait=6
-  at 128  wave e2_bomber n=3 form=line x=360 spacing=220 path=straight speed=100 diff=3
-  at 140  text e2_10_r3
-  at 142  wave e2_sentry n=8 form=column x=600 gap=0.3 path=orbit cx=360 cy=240 r=150 dur=5 side=-1 mirror=1
-  at 146  wave e2_dustray n=3 form=v x=360 spacing=90 path=dive turn=40 speed=150
-  at 150  wave e2_interceptor n=4 form=v x=360 spacing=70 path=dive turn=60 speed=260 diff=3
-  at 152  pickup shield x=360
-  at 156  music e2_boss
-  at 157  warn 
-  at 160  boss e2_terminator
-  at 161  text e2_10_r4
-  at 165  end 
+  at 3     wave e2_corvette x=380 path=hover stop=172 wait=6
+  at 6     ground e2_bastion form=column x=257 gap=1.5 path=ground dir=180 speed=26
+  at 10    wave e2_dustray n=2 form=sides x=60 gap=0.3 path=arc side=1 turn=84 diff=3
+  at 12    wave e2_dustray n=5 form=column gap=0.6 path=strafe side=1 y=127 amp=60 freq=0.4 speed=150
+  at 20    wave e2_corvette x=360 path=hover stop=155 wait=8
+  at 22    wave e2_interceptor n=5 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=284 dur=4 mirror=1
+  at 27.7  ground e2_buggy form=line x=410 spacing=220
+  at 28.7  wave e2_swift n=3 form=column gap=0.3 path=spline pts="625,-40;197,236;622,414;105,612;360,900" dur=6 diff=3
+  at 30.3  wave e2_dustray n=4 form=v x=255 spacing=57 path=dive turn=50
+  at 35.4  wave e2_dustray n=5 form=column gap=0.6 path=strafe side=-1 y=104 amp=60 freq=0.4 speed=150
+  at 43.1  wave e2_interceptor n=9 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=259 dur=4.5 drop=shield
+  at 44.7  ground e2_buggy form=random range=520 gap=0.8
+  at 46.6  wave e2_interceptor n=9 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=259 dur=4.5
+  at 50    pickup cube x=364 item=e2_c19
+  at 51.6  wave e2_lantern x=257 path=hover stop=152 wait=9
+  at 53.8  wave e2_interceptor n=2 form=column x=134 gap=0.3 path=arc side=1 turn=60 mirror=1 diff=3
+  at 59.7  ground e2_buggy form=column x=551 gap=1.5 path=ground dir=180 speed=18
+  at 61.1  wave e2_lantern x=360 path=hover stop=179 wait=10
+  at 63.1  wave e2_interceptor n=7 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=293 dur=4 mirror=1
+  at 71.8  wave e2_ember n=8 form=column x=131 gap=0.3 path=arc side=1 turn=74 mirror=1
+  at 72.6  wave e2_corvette x=396 path=hover stop=153 wait=7 diff=3
+  at 73    pickup credits x=519 value=220
+  at 77.4  wave e2_dustray n=4 form=column x=224 gap=0.35 path=loop stop=275 r=70 mirror=1
+  at 78    ground e2_tank form=random range=520 gap=0.8
+  at 80    scroll 105
+  at 84.9  wave e2_interceptor n=9 form=column gap=0.3 path=spline pts="126,-40;579,219;163,447;522,638;360,900" dur=8
+  at 90.8  wave e2_ember n=3 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=254 dur=3.5 diff=3
+  at 90.9  ground e2_tank form=line x=467 spacing=220
+  at 93.8  wave e2_ember n=3 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=254 dur=3.5 diff=3
+  at 94    wave e2_reaper x=169 path=hover stop=144 wait=6
+  at 101   scroll 75
+  at 101.8 wave e2_corvette x=360 path=hover stop=180 wait=10
+  at 102.1 ground e2_tank form=column x=422 gap=1.5 path=ground dir=180 speed=24
+  at 103.8 wave e2_interceptor n=6 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=242 dur=4 mirror=1
+  at 107   pickup cube x=267 item=e2_c20
+  at 108.3 wave e2_dustray n=2 form=column gap=0.6 path=strafe side=1 y=111 amp=60 freq=0.4 speed=150 diff=3
+  at 111   wave e2_lantern x=536 path=hover stop=174 wait=9
+  at 117   wave e2_sentry n=7 form=column gap=0.3 path=spline pts="621,-40;135,205;558,386;199,634;360,900" dur=8
+  at 119.6 ground e2_buggy form=random range=520 gap=0.8
+  at 123.6 wave e2_dustray n=4 form=column gap=0.6 path=strafe side=-1 y=132 amp=60 freq=0.4 speed=150
+  at 123.8 wave e2_dustray n=2 form=line x=360 spacing=128 path=uturn stop=282 r=80 diff=3
+  at 128.3 wave e2_reaper x=437 path=hover stop=154 wait=8
+  at 130   ground e2_tank form=column x=505 gap=1.5 path=ground dir=180 speed=25
+  at 134.2 wave e2_ore_barge n=3 form=line x=360 spacing=185 path=straight speed=110
+  at 137.3 wave e2_ore_barge form=line x=360 spacing=220 path=straight speed=104 diff=3
+  at 138.6 wave e2_sentry n=7 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=278 dur=3.5
+  at 141.1 wave e2_ember n=7 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=278 dur=3.5
+  at 144   wave e2_corvette x=305 path=hover stop=184 wait=9
+  at 149.1 wave e2_interceptor n=8 form=column x=120 gap=0.3 path=orbit cx=350 cy=246 r=127 dur=4 side=1
+  at 152   pickup shield x=360
+  at 156   music e2_boss
+  at 157   warn
+  at 158   text e2_10_r1
+  at 160   boss e2_terminator
+  at 161   text e2_10_r4
+  at 165   end
+  at 165   text e2_10_r2 hold=0
+  at 176   text e2_10_r3 hold=0

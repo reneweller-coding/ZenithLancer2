@@ -63,6 +63,13 @@ New:
 
 Every episode: ten missions and two secret ones (a hidden beacon opens them), a boss halfway and one at the end.
 
+The missions are composed by tools/compose_missions2.py: each gets a timeline of its own from set pieces chosen by the
+style of the mission (the tags in its STYLE table: strafing runs, turret rows, convoys, gunships, pincers, orbits,
+minefields, rock rain ...), with the enemies its part-one counterpart used (the episode brings them in the same
+order). From that counterpart it keeps only the frame: length, scroll, music, forks and secrets, the boss and how
+much there is to shoot on Normal and on the harder difficulties, so the economy and the workshop stay in step. The
+pressure rises towards the boss; radio calls of the boss missions belong to the fight.
+
 ### 1. Saumfrost (Rimfrost) – the Rim
 
 The ice relays go silent one by one. Nadia and Lio follow the silence outward and find black glass on the comets.

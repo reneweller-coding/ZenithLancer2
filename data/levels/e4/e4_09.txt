@@ -1,4 +1,4 @@
-# Part two, episode 4: Einspruch (Objection). From part one's e4_09 (tools/gen_missions2.py).
+# Part two, episode 4: Einspruch (Objection). Composed by tools/compose_missions2.py (style: gunship strafe pincer).
 
 level e4_09
   title "Einspruch"
@@ -13,56 +13,50 @@ level e4_09
   map 0.84 0.44
   briefing e4_09_brief
 
-  at 1    text e4_09_r1
-  at 3    wave e4_quill n=6 form=column x=610 gap=0.3 path=swoop side=-1 cx=360 cy=300 dur=3.6 mirror=1
-  at 8    wave e4_mote n=8 form=v x=360 spacing=55 path=sine amp=40 freq=0.4 speed=140
-  at 12   ground e4_hedge x=570
-  at 12   ground e4_hedge x=150
-  at 15   wave e4_blackdart n=5 form=column x=120 gap=0.3 path=swoop side=1 cx=380 cy=300 dur=3.4
-  at 19   wave e4_stylus n=4 form=line x=360 spacing=130 path=dive turn=90
-  at 22   pickup credits x=360 value=340
-  at 24   wave e4_seal n=2 form=line x=360 spacing=300 path=hover stop=200 wait=6
-  at 27   wave e4_mote n=10 form=random range=640 gap=0.25 path=dive turn=40 speed=190 diff=3
-  at 32   ground e4_gardener x=610 path=ground dir=-90 speed=22
-  at 34   wave e4_ledger x=360 path=hover stop=170 wait=7
-  at 38   wave e4_quill n=8 form=sides x=660 gap=0.3 path=arc side=-1 turn=80
-  at 43   pickup cube x=200 item=e4_c17
-  at 45   wave e4_inkmine n=8 form=random range=640 gap=0.45 path=drift speed=80
-  at 49   ground e4_gardenpod x=520
-  at 49   ground e4_gardenpod x=200
-  at 53   wave e4_blackdart n=6 form=v x=360 spacing=55 path=straight speed=310
-  at 57   wave e4_scriptorium x=360 path=hover stop=140 wait=10
-  at 60   wave e4_stylus n=3 form=column x=580 gap=0.4 path=dive turn=110 mirror=1
-  at 66   text e4_09_r2
-  at 67   pickup credits x=540 value=380
-  at 70   wave e4_warden x=480 path=hover stop=170 wait=7
-  at 72   wave e4_seal x=220 path=hover stop=210 wait=7
-  at 76   ground e4_hedge x=360 n=3 form=line spacing=200
-  at 80   wave e4_quill n=10 form=grid cols=5 x=360 spacing=75 dy=55 path=straight speed=130 drop=shield
-  at 86   wave e4_blackdart n=6 form=random range=600 gap=0.3 path=dive turn=80
-  at 90   ground e4_gardener x=100 path=ground dir=90 speed=22
-  at 93   pickup cube x=480 item=e4_c18
-  at 97   scroll 95
-  at 98   wave e4_stylus n=6 form=v x=360 spacing=50 path=straight speed=330 repeat=2 every=4
-  at 100  wave e4_mote n=10 form=random range=640 gap=0.2 path=straight speed=240
-  at 108  scroll 60
-  at 109  wave e4_ledger n=2 form=line x=360 spacing=300 path=hover stop=170 wait=8
-  at 112  wave e4_blackdart n=4 form=line x=360 spacing=140 path=dive turn=90 diff=3
-  at 116  pickup credits x=180 value=455
-  at 118  wave e4_quill n=6 form=column x=610 gap=0.3 path=loop stop=230 r=90 mirror=1
-  at 124  ground e4_gardenpod x=360
-  at 124  ground e4_hedge x=570
-  at 124  ground e4_hedge x=150
-  at 128  wave e4_warden x=360 path=hover stop=170 wait=8
-  at 132  wave e4_inkmine n=8 form=random range=640 gap=0.4 path=drift speed=85
-  at 138  text e4_09_r3
-  at 140  wave e4_seal n=3 form=line x=360 spacing=230 path=hover stop=190 wait=6
-  at 145  wave e4_mote n=8 form=column x=360 gap=0.25 path=sine amp=170 freq=0.3
-  at 150  pickup credits x=360 value=380
-  at 154  warn 
-  at 155  music e4_boss
-  at 158  boss e4_lastword
-  at 160  music e4_a
-  at 160  text e4_09_r4
-  at 162  pickup credits x=360 value=910
-  at 171  end 
+  at 1     text e4_09_r1
+  at 3     wave e4_stylus n=3 form=line x=360 spacing=200 path=chase turn=59 dur=3
+  at 10    wave e4_stylus n=2 form=column gap=0.6 path=strafe side=1 y=106 amp=60 freq=0.4 speed=150 diff=3
+  at 11.1  wave e4_stylus n=5 form=column gap=0.6 path=strafe side=-1 y=162 amp=60 freq=0.4 speed=150
+  at 17    pickup credits x=516 value=340
+  at 19    wave e4_quill n=14 form=random range=620 gap=0.25 path=dive turn=54 speed=213
+  at 25.9  wave e4_blackdart n=9 form=column gap=0.3 path=spline pts="526,-40;133,161;601,397;165,635;360,900" dur=7
+  at 35.9  wave e4_stylus n=6 form=sides x=60 gap=0.4 path=arc side=1 turn=76
+  at 41.9  wave e4_seal x=468 path=hover stop=188 wait=9
+  at 46    pickup cube x=307 item=e4_c17
+  at 49    pickup credits x=206 value=380
+  at 51.3  wave e4_ledger x=360 path=hover stop=166 wait=10
+  at 53.3  wave e4_quill n=5 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=252 dur=4 mirror=1
+  at 57    text e4_09_r2
+  at 62    wave e4_seal x=207 path=hover stop=165 wait=8 diff=3
+  at 62.1  wave e4_stylus n=4 form=column gap=0.6 path=strafe side=1 y=117 amp=60 freq=0.4 speed=150
+  at 69.1  wave e4_inkmine n=5 form=random range=560 gap=0.8 path=drift speed=50
+  at 76.2  wave e4_stylus n=6 form=sides x=60 gap=0.35 path=arc side=1 turn=77
+  at 77    pickup credits x=359 value=455
+  at 82.9  wave e4_stylus n=5 form=column x=196 gap=0.35 path=loop stop=238 r=70 mirror=1 drop=shield
+  at 89.8  wave e4_stylus n=7 form=sides x=60 gap=0.4 path=arc side=1 turn=79
+  at 94    scroll 95
+  at 95.7  wave e4_seal x=360 path=hover stop=155 wait=10
+  at 97.7  wave e4_blackdart n=7 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=257 dur=4 mirror=1
+  at 106.3 wave e4_stylus n=4 form=v x=386 spacing=64 path=dive turn=61
+  at 107   text e4_09_r3
+  at 108   pickup credits x=422 value=380
+  at 109   scroll 60
+  at 109   pickup cube x=154 item=e4_c18
+  at 110.2 wave e4_seal x=389 path=hover stop=151 wait=8
+  at 110.8 wave e4_quill n=5 form=grid cols=5 x=360 spacing=63 dy=50 path=straight speed=132 diff=3
+  at 116.5 wave e4_stylus n=7 form=sides x=60 gap=0.4 path=arc side=1 turn=84
+  at 121.2 wave e4_stylus n=5 form=column x=257 gap=0.35 path=loop stop=289 r=70 mirror=1
+  at 126.3 wave e4_stylus n=5 form=column gap=0.6 path=strafe side=1 y=122 amp=60 freq=0.4 speed=150
+  at 132.1 wave e4_seal x=360 path=hover stop=180 wait=8
+  at 134.1 wave e4_mote n=6 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=247 dur=4 mirror=1
+  at 138.4 wave e4_stylus n=2 form=sides x=60 gap=0.35 path=arc side=1 turn=77 diff=3
+  at 139.4 wave e4_stylus n=8 form=sides x=60 gap=0.35 path=arc side=1 turn=84
+  at 144   wave e4_ledger x=360 path=hover stop=166 wait=7
+  at 146   wave e4_quill n=7 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=254 dur=4 mirror=1
+  at 154   warn
+  at 155   music e4_boss
+  at 158   boss e4_lastword
+  at 159   text e4_09_r4
+  at 160   music e4_a
+  at 162   pickup credits x=360 value=910
+  at 171   end

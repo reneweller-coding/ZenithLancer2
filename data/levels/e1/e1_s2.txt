@@ -1,4 +1,4 @@
-# Part two, episode 1: Erstes Signal (First Signal). From part one's e1_s2 (tools/gen_missions2.py).
+# Part two, episode 1: Erstes Signal (First Signal). Composed by tools/compose_missions2.py (style: mines hunters orbit).
 
 level e1_s2
   title "Erstes Signal"
@@ -13,40 +13,51 @@ level e1_s2
   map 0.72 0.96
   briefing e1_s2_brief
 
-  at 1    text e1_s2_r1
-  at 3    wave e1_glint n=16 form=column x=360 gap=0.12 path=orbit cx=360 cy=260 r=160 dur=6 side=-1
-  at 9    wave e1_glint n=16 form=column x=360 gap=0.12 path=orbit cx=360 cy=260 r=100 dur=6 side=1
-  at 14   wave e1_frostwing n=4 form=line x=360 spacing=150 path=sine amp=80 freq=0.25 speed=110
-  at 18   ground e1_icecrawler n=3 form=line x=360 spacing=220
-  at 22   pickup credits x=360 value=200
-  at 24   wave e1_needle n=6 form=v x=360 spacing=55 path=dive turn=60
-  at 26   wave e1_needle n=6 form=sides x=660 gap=0.3 path=arc side=-1 turn=80 diff=3
-  at 28   wave e1_spinner x=360 path=hover stop=170 wait=7
-  at 34   wave e1_glint n=12 form=v x=360 spacing=35 path=straight speed=140
-  at 38   wave e1_frostwing n=3 form=column x=640 gap=0.6 path=swoop side=-1 cx=360 cy=300 dur=5 mirror=1
-  at 44   pickup cube x=600 item=e1_c23
-  at 46   wave e1_broodshell x=520 path=hover stop=150 wait=9
-  at 48   wave e1_broodshell x=200 path=hover stop=170 wait=9 diff=3
-  at 56   text e1_s2_r2
-  at 58   wave e1_glint n=12 form=random range=640 gap=0.25 path=dive turn=40 speed=180
-  at 62   wave e1_needle n=8 form=sides x=660 gap=0.3 path=arc side=-1 turn=80
-  at 66   pickup credits x=120 value=200
-  at 68   ground e1_beacontower n=3 form=line x=360 spacing=260
-  at 72   wave e1_spinner n=2 form=line x=360 spacing=300 path=hover stop=160 wait=6
-  at 80   wave e1_glint n=16 form=column x=360 gap=0.12 path=orbit cx=360 cy=300 r=200 dur=6 side=1
-  at 86   wave e1_frostwing n=5 form=arc x=360 spacing=60 path=straight speed=130
-  at 90   pickup cube x=120 item=e1_c24
-  at 92   wave e1_skater n=8 form=column x=360 gap=0.25 path=zigzag amp=150 freq=0.5 speed=220
-  at 98   wave e1_broodshell x=360 path=hover stop=140 wait=9
-  at 104  wave e1_needle n=6 form=v x=360 spacing=50 path=straight speed=300 repeat=2 every=4
-  at 112  pickup credits x=360 value=300
-  at 114  wave e1_glint n=16 form=grid cols=8 x=360 spacing=50 dy=40 path=straight speed=130
-  at 120  wave e1_frostwing n=6 form=column gap=0.5 path=strafe side=-1 y=150 amp=60 freq=0.4 speed=150
-  at 124  wave e1_spinner x=520 path=hover stop=170 wait=6 diff=3
-  at 126  wave e1_spinner x=360 path=hover stop=160 wait=6
-  at 130  text e1_s2_r3
-  at 132  music boss
-  at 134  warn 
-  at 137  boss e1_signalghost
-  at 139  text e1_s2_r4
-  at 143  end 
+  at 1     text e1_s2_r1
+  at 3     wave e1_glint n=8 form=column gap=0.3 path=spline pts="566,-40;140,203;580,391;135,668;360,900" dur=8
+  at 6     ground e1_beacontower form=line x=384 spacing=220
+  at 10    wave e1_frostwing n=2 form=line x=360 spacing=107 path=uturn stop=272 r=80 diff=3
+  at 14.6  wave e1_frostwing n=5 form=column gap=0.6 path=strafe side=1 y=119 amp=60 freq=0.4 speed=150
+  at 20    pickup credits x=180 value=200
+  at 22.7  wave e1_glint n=3 form=column x=600 gap=0.3 path=orbit cx=357 cy=259 r=137 dur=4 side=-1 diff=3
+  at 24.2  wave e1_needle n=9 form=column gap=0.3 path=spline pts="185,-40;611,170;179,431;582,673;360,900" dur=8
+  at 28.8  ground e1_beacontower form=random range=520 gap=0.8
+  at 35.8  wave e1_frostwing n=2 form=column gap=0.6 path=strafe side=-1 y=127 amp=60 freq=0.4 speed=150 diff=3
+  at 36.7  wave e1_frostwing n=4 form=column x=223 gap=0.35 path=loop stop=244 r=70 mirror=1
+  at 41    pickup cube x=475 item=e1_c23
+  at 44.3  wave e1_frostwing n=6 form=line x=360 spacing=109 path=uturn stop=250 r=80
+  at 47.1  wave e1_skater n=3 form=column x=120 gap=0.3 path=orbit cx=360 cy=282 r=112 dur=4 side=1 diff=3
+  at 49    text e1_s2_r2
+  at 50.4  wave e1_broodshell x=418 path=hover stop=177 wait=6
+  at 53    ground e1_beacontower form=column x=187 gap=1.5 path=ground dir=180 speed=26
+  at 59.7  wave e1_glint n=3 form=column gap=0.3 path=spline pts="147,-40;538,230;102,421;551,607;360,900" dur=8 diff=3
+  at 60.3  wave e1_frostwing n=2 form=line x=360 spacing=200 path=chase turn=59 dur=3
+  at 63    pickup credits x=342 value=200
+  at 67.3  wave e1_broodshell x=346 path=hover stop=175 wait=7
+  at 74.7  wave e1_glint n=3 form=column x=600 gap=0.3 path=orbit cx=386 cy=267 r=120 dur=4 side=-1 diff=3
+  at 76.1  wave e1_frostwing n=4 form=line x=360 spacing=156 path=sine amp=75 freq=0.3 speed=136
+  at 79    ground e1_beacontower form=line x=344 spacing=220
+  at 82.8  wave e1_frostwing n=7 form=sides x=60 gap=0.4 path=arc side=1 turn=85
+  at 85    pickup cube x=217 item=e1_c24
+  at 87.3  wave e1_frostwing form=line x=360 spacing=200 path=chase turn=68 dur=3 diff=3
+  at 89.1  wave e1_frostwing n=4 form=line x=360 spacing=102 path=uturn stop=267 r=80
+  at 93    text e1_s2_r3
+  at 93.9  ground e1_icecrawler form=column x=210 gap=1.5 path=ground dir=180 speed=24
+  at 94.5  wave e1_frostwing n=7 form=sides x=60 gap=0.3 path=arc side=1 turn=85
+  at 98.1  wave e1_frostwing n=2 form=line x=360 spacing=116 path=uturn stop=277 r=80 diff=3
+  at 100.3 wave e1_frostwing n=5 form=column x=141 gap=0.35 path=loop stop=282 r=70 mirror=1
+  at 106.3 wave e1_spinner x=490 path=hover stop=159 wait=6 diff=3
+  at 107.2 wave e1_frostwing n=3 form=line x=360 spacing=200 path=chase turn=57 dur=3
+  at 108   pickup credits x=431 value=300
+  at 113   wave e1_spinner x=360 path=hover stop=154 wait=9
+  at 113.8 ground e1_icecrawler form=line x=286 spacing=220
+  at 115   wave e1_needle n=5 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=284 dur=4 mirror=1
+  at 116.8 wave e1_frostwing n=2 form=column x=258 gap=0.35 path=loop stop=241 r=70 mirror=1 diff=3
+  at 122   wave e1_frostwing n=4 form=column gap=0.6 path=strafe side=1 y=141 amp=60 freq=0.4 speed=150
+  at 125.5 wave e1_glint n=5 form=grid cols=5 x=360 spacing=68 dy=50 path=straight speed=149 diff=3
+  at 127.9 wave e1_frostwing n=6 form=sides x=60 gap=0.35 path=arc side=1 turn=90
+  at 132   music boss
+  at 134   warn
+  at 137   boss e1_signalghost
+  at 138   text e1_s2_r4
+  at 143   end

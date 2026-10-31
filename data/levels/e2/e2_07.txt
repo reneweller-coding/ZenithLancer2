@@ -1,4 +1,4 @@
-# Part two, episode 2: Schlackenmeer (Slag Sea). From part one's e2_07 (tools/gen_missions2.py).
+# Part two, episode 2: Schlackenmeer (Slag Sea). Composed by tools/compose_missions2.py (style: rocks convoy turrets).
 
 level e2_07
   title "Schlackenmeer"
@@ -12,57 +12,82 @@ level e2_07
   map 0.65 0.25
   briefing e2_07_brief
 
-  at 1    text e2_07_r1
-  at 3    wave e2_sentry n=6 form=line x=360 spacing=90 path=sine amp=40 freq=0.4 speed=150
-  at 6    wave e2_interceptor n=4 form=column x=600 gap=0.4 path=swoop side=-1 cx=340 cy=280 dur=3.4 mirror=1
-  at 12   obstacle e2_slagfloe n=3 form=random range=560 gap=1.5 path=drift speed=60
-  at 14   ground e2_tank x=520 path=ground dir=-20 speed=25
-  at 18   wave e2_sentry n=8 form=v x=360 spacing=55 path=sine amp=30 freq=0.4 speed=130 drop=credits value=220
-  at 22   wave e2_interceptor n=3 form=v x=360 spacing=70 path=dive turn=50 speed=250 diff=3
-  at 24   pickup credits x=420 value=145
-  at 28   wave e2_corvette x=360 path=hover stop=150 wait=8
-  at 30   wave e2_ember n=6 form=random range=600 gap=0.5 path=drift speed=70
-  at 34   wave e2_interceptor n=6 form=sides x=660 gap=0.3 path=arc side=-1 turn=90 speed=280
-  at 38   pickup cube x=200 item=e2_c13
-  at 42   obstacle e2_slagfloe n=4 form=random range=600 gap=1.2 path=drift speed=70
-  at 44   ground e2_tank n=2 form=line x=360 spacing=300
-  at 48   wave e2_sentry n=8 form=column x=600 gap=0.3 path=orbit cx=360 cy=240 r=150 dur=5 side=-1 mirror=1
-  at 54   wave e2_bomber n=2 form=line x=360 spacing=300 path=straight speed=100
-  at 58   wave e2_interceptor n=4 form=column x=120 gap=0.4 path=swoop side=1 cx=380 cy=300 dur=3.4
-  at 60   text e2_07_r2
-  at 62   wave e2_corvette x=520 path=hover stop=160 wait=8
-  at 63   wave e2_corvette x=200 path=hover stop=140 wait=8 diff=3
-  at 66   wave e2_sentry n=10 form=grid cols=5 x=360 spacing=70 dy=60 path=straight speed=120 drop=shield
-  at 72   pickup credits x=300 value=255
-  at 74   obstacle e2_slagfloe n=5 form=random range=620 gap=1.0 path=drift speed=80
-  at 76   wave e2_slagmine n=4 form=random range=560 gap=0.8 path=drift speed=60
-  at 82   pickup cube x=520 item=e2_c14
-  at 84   scroll 100
-  at 86   ground e2_tank n=3 form=column x=520 gap=2
-  at 86   ground e2_tank n=3 form=column x=200 gap=2
-  at 88   wave e2_interceptor n=4 form=v x=360 spacing=70 path=dive turn=60 speed=260
-  at 94   wave e2_sentry n=12 form=random range=640 gap=0.2 path=dive turn=40 speed=230
-  at 100  obstacle e2_slagfloe n=4 form=random range=600 gap=1 path=drift speed=100
-  at 104  wave e2_corvette x=360 path=hover stop=140 wait=8
-  at 106  scroll 70
-  at 108  text e2_07_r3
-  at 110  wave e2_interceptor n=6 form=column x=600 gap=0.25 path=swoop side=-1 cx=320 cy=320 dur=3.2 mirror=1
-  at 116  pickup credits x=360 value=220
-  at 118  wave e2_bomber n=3 form=line x=360 spacing=220 path=straight speed=100 diff=3
-  at 126  wave e2_ember n=8 form=column x=360 gap=0.3 path=loop stop=260 r=100 speed=200
-  at 130  wave e2_lantern n=2 form=line x=360 spacing=300 path=hover stop=180 wait=6
-  at 134  wave e2_interceptor n=4 form=column x=620 gap=0.4 path=swoop side=-1 cx=360 cy=260 dur=3.6
-  at 138  ground e2_tank x=570 path=ground dir=-30 speed=30
-  at 138  ground e2_tank x=150 path=ground dir=30 speed=30
-  at 142  wave e2_corvette x=520 path=hover stop=150 wait=9
-  at 144  wave e2_corvette x=200 path=hover stop=170 wait=9
-  at 148  wave e2_sentry n=8 form=v x=360 spacing=50 path=sine amp=30 freq=0.4 speed=150
-  at 152  obstacle e2_slagfloe n=4 form=random range=600 gap=1.2 path=drift speed=70
-  at 156  wave e2_interceptor n=6 form=sides x=660 gap=0.3 path=arc side=1 turn=90 speed=280 diff=3
-  at 160  pickup credits x=520 value=220
-  at 162  wave e2_lancer_b n=3 form=line x=360 spacing=150 path=dive turn=80
-  at 166  wave e2_sentry n=8 form=column x=120 gap=0.3 path=orbit cx=360 cy=240 r=140 dur=5 side=1 mirror=1 drop=credits value=290
-  at 172  text e2_07_r4
-  at 176  pickup credits x=220 value=220
-  at 182  wave e2_interceptor n=4 form=column x=600 gap=0.4 path=swoop side=-1 cx=340 cy=280 dur=3.4
-  at 190  end 
+  at 1     text e2_07_r1
+  at 3     wave e2_sentry n=7 form=column x=84 gap=0.3 path=arc side=1 turn=69 mirror=1
+  at 6     ground e2_tank form=line x=548 spacing=220
+  at 8     obstacle e2_slagfloe n=1 form=random range=600 gap=0.8 path=drift speed=73
+  at 10    wave e2_bomber form=line x=360 spacing=187 path=straight speed=114 diff=3
+  at 12    wave e2_interceptor n=4 form=column x=214 gap=0.35 path=loop stop=265 r=70 mirror=1
+  at 17    pickup credits x=458 value=145
+  at 21.7  wave e2_sentry n=8 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=234 dur=4 drop=credits value=220
+  at 24.7  ground e2_tank form=column x=564 gap=1.5 path=ground dir=180 speed=26
+  at 25.2  wave e2_ember n=8 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=234 dur=4
+  at 27    obstacle e2_slagfloe n=1 form=random range=600 gap=1.2 path=drift speed=67
+  at 29.9  wave e2_interceptor n=2 form=column x=153 gap=0.35 path=loop stop=283 r=70 mirror=1 diff=3
+  at 30.6  wave e2_bomber n=3 form=line x=360 spacing=260 path=straight speed=117
+  at 40.5  wave e2_sentry n=6 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=245 dur=3.5
+  at 44    wave e2_sentry n=6 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=245 dur=3.5
+  at 44.3  obstacle e2_slagfloe n=2 form=random range=600 gap=1.2 path=drift speed=77
+  at 47    wave e2_ember n=4 form=random range=620 gap=0.25 path=dive turn=50 speed=199 diff=3
+  at 48.5  wave e2_sentry n=8 form=column x=113 gap=0.3 path=arc side=1 turn=70 mirror=1
+  at 50.4  ground e2_tank form=line x=439 spacing=220
+  at 55    pickup cube x=479 item=e2_c13
+  at 55.8  wave e2_interceptor n=5 form=column gap=0.6 path=strafe side=-1 y=131 amp=60 freq=0.4 speed=150 drop=shield
+  at 60.1  obstacle e2_slagfloe n=2 form=random range=600 gap=0.8 path=drift speed=70
+  at 61    wave e2_interceptor n=2 form=column x=243 gap=0.35 path=loop stop=254 r=70 mirror=1 diff=3
+  at 62    pickup credits x=257 value=255
+  at 65.5  wave e2_corvette x=385 path=hover stop=159 wait=8
+  at 67    text e2_07_r2
+  at 67.8  ground e2_tank form=column x=180 gap=1.5 path=ground dir=180 speed=20
+  at 72.9  obstacle e2_slagfloe n=2 form=random range=600 gap=0.8 path=drift speed=73
+  at 74.8  wave e2_sentry n=6 form=column x=105 gap=0.3 path=arc side=1 turn=73 mirror=1
+  at 77.6  wave e2_sentry n=2 form=column x=112 gap=0.3 path=arc side=1 turn=76 mirror=1 diff=3
+  at 81.1  wave e2_lancer_b n=14 form=random range=620 gap=0.2 path=dive turn=54 speed=225
+  at 86.8  wave e2_sentry n=7 form=column gap=0.3 path=spline pts="568,-40;109,192;527,428;82,647;360,900" dur=7
+  at 87    obstacle e2_slagfloe n=2 form=random range=600 gap=1.2 path=drift speed=63
+  at 87.9  ground e2_tank form=line x=303 spacing=220
+  at 90.9  wave e2_sentry n=4 form=random range=620 gap=0.2 path=dive turn=46 speed=209 diff=3
+  at 96    scroll 100
+  at 97.5  wave e2_lantern x=339 path=hover stop=144 wait=7
+  at 98    pickup credits x=296 value=220
+  at 101.3 obstacle e2_slagfloe n=2 form=random range=600 gap=0.8 path=drift speed=64
+  at 102.5 wave e2_sentry n=3 form=column gap=0.3 path=spline pts="130,-40;589,204;175,401;528,660;360,900" dur=6 diff=3
+  at 102.8 ground e2_tank form=random range=520 gap=0.8
+  at 107   wave e2_slagmine n=5 form=random range=560 gap=0.8 path=drift speed=70
+  at 113   scroll 70
+  at 113.6 wave e2_sentry n=7 form=column gap=0.3 path=spline pts="606,-40;93,185;567,420;119,617;360,900" dur=7
+  at 113.8 obstacle e2_slagfloe n=2 form=random range=600 gap=0.8 path=drift speed=75
+  at 119.9 ground e2_tank form=line x=559 spacing=220
+  at 122.9 wave e2_bomber form=line x=360 spacing=229 path=straight speed=97 diff=3
+  at 123.2 wave e2_interceptor n=5 form=column gap=0.6 path=strafe side=1 y=100 amp=60 freq=0.4 speed=150
+  at 124.6 obstacle e2_slagfloe n=1 form=random range=600 gap=1 path=drift speed=65
+  at 125   text e2_07_r3
+  at 128   pickup cube x=463 item=e2_c14
+  at 129.5 wave e2_sentry n=8 form=column x=120 gap=0.3 path=orbit cx=393 cy=241 r=116 dur=4 side=1
+  at 130.9 ground e2_tank form=column x=523 gap=1.5 path=ground dir=180 speed=21
+  at 131   pickup credits x=390 value=220
+  at 135.5 obstacle e2_slagfloe n=2 form=random range=600 gap=1 path=drift speed=78
+  at 136.2 wave e2_sentry n=2 form=column x=87 gap=0.3 path=arc side=1 turn=69 mirror=1 diff=3
+  at 136.7 wave e2_sentry n=7 form=column x=128 gap=0.3 path=arc side=1 turn=66 mirror=1
+  at 141.7 wave e2_lancer_b n=8 form=column x=120 gap=0.3 path=orbit cx=368 cy=289 r=136 dur=4 side=1
+  at 144.9 obstacle e2_slagfloe n=1 form=random range=600 gap=1 path=drift speed=62
+  at 147.4 wave e2_corvette x=360 path=hover stop=165 wait=8
+  at 148.5 wave e2_sentry n=4 form=random range=620 gap=0.2 path=dive turn=47 speed=216 diff=3
+  at 148.8 ground e2_tank form=line x=193 spacing=220
+  at 149.4 wave e2_lancer_b n=6 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=245 dur=4 mirror=1
+  at 155.1 obstacle e2_slagfloe n=1 form=random range=600 gap=0.8 path=drift speed=67
+  at 155.6 wave e2_interceptor n=3 form=line x=360 spacing=143 path=sine amp=87 freq=0.3 speed=129
+  at 158.2 wave e2_interceptor n=2 form=column gap=0.6 path=strafe side=1 y=154 amp=60 freq=0.4 speed=150 diff=3
+  at 159.3 ground e2_tank form=column x=243 gap=1.5 path=ground dir=180 speed=24
+  at 161.5 wave e2_interceptor n=5 form=line x=360 spacing=124 path=uturn stop=232 r=80
+  at 165.5 obstacle e2_slagfloe n=2 form=random range=600 gap=0.8 path=drift speed=64
+  at 166   pickup credits x=433 value=220
+  at 166.8 wave e2_lancer_b n=10 form=grid cols=5 x=360 spacing=62 dy=50 path=straight speed=155 drop=credits value=290
+  at 169.5 wave e2_sentry n=3 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=318 dur=3.5 diff=3
+  at 171   wave e2_sentry n=7 form=column gap=0.3 path=spline pts="633,-40;181,168;604,435;162,614;360,900" dur=6
+  at 172   wave e2_sentry n=3 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=318 dur=3.5 diff=3
+  at 174.9 ground e2_tank form=random range=520 gap=0.8
+  at 177.4 wave e2_interceptor n=7 form=sides x=60 gap=0.3 path=arc side=1 turn=73
+  at 180   text e2_07_r4
+  at 181.4 wave e2_interceptor n=2 form=sides x=60 gap=0.4 path=arc side=1 turn=77 diff=3
+  at 190   end
