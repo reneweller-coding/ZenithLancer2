@@ -3,12 +3,26 @@
 What changed in Zenith Lancer II, newest first. `Deploy/publish_release.ps1` takes a version's section as the text of
 its GitHub release.
 
-## [Unreleased]
+## [1.1.0] - 2026-11-03
+
+The afterword: two more episodes after the credits, Quill's own workshop and twice the radio.
 
 - **Pickups look like things, not like shots:** money is a spinning gold coin, log crystals are data chips, blueprints
   sheets, keys keys, and equipment a hexagonal token with its sign (bolt, ring, plus, arrows, star). Every pickup is
   solid with a dark edge and a shadow, all but money sit in four corner brackets, and a glint passes over them now and
   then; the enemies' shots stay pure light.
+- **An afterword after the credits:** two more episodes, Revision (the Audit) and Klarglas (Clear Glass): ten days
+  after the vote a failsafe of MERIDIAN's, the Auditor, declares it void and wakes Vice-Commodore Aurel Strand's
+  mothballed Reserve. 24 missions on six new worlds (the Ash Ring, Pole Light, the Cinder Moons, Kalliope's night
+  side, the Gate Harbour, the Audit Hall), 58 new enemies and parts and 15 variants, 8 bosses, 48 log crystals; the
+  save slot goes on into it after the credits.
+- **Quill's own workshop:** 94 goods of Nadir's own with models of their own in place of part one's, balanced level
+  by level against them; two new ways to fire – wells of black glass that swallow the enemies' bullets and pass
+  through, seeds that ripen into a ring of splinters – and six arcade pilots of their own.
+- **More radio:** eight calls in every mission instead of four, 804 story texts in each language; the Auditor and
+  Strand speak with voices and portraits of their own.
+- **Music:** seven new pieces for the afterword and their quiet layers.
+- **Achievements:** two more for the afterword, 59 in all.
 
 ## [1.0.0] - 2026-11-01
 

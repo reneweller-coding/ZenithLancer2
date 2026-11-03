@@ -292,7 +292,11 @@ Each `shot` line fires at levels `lv=a-b`; numbers may be ranges over that span.
 `dx` apart), `fan` (n over `spread` degrees), `side` (n pairs at ±`angle`), `back`, `homing` (`home` turn rate),
 `wave` (`amp freq`), `burst` (random within `spread`), `flame`, `bomb` (`radius` blast), `bounce` (`bounce`
 walls), `orbit` (circles the ship: `range spin life`), `beam` (a column: `width`, all in it take `dmg` each volley;
-`pierce=1` goes through everything), `chain` (lightning: `range chain`). Common: `angle` (0 = straight ahead),
+`pierce=1` goes through everything), `chain` (lightning: `range chain`), `well` (a slow ball that erases the enemies' bullets within `absorb` units and
+passes through everything; 40 if left out), `tether` (shots in pairs joined by a burning line, `span` its half
+length, 26 if left out), `seed` (ripens after `ripen` s, 60 % of its life if left out, and bursts into `split`
+splinters, 8 if left out), `boomerang` (flies out and turns back to its pilot, gone when it gets there;
+`return=1` turns any kind of shot back the same way). Common: `angle` (0 = straight ahead),
 `speed dmg size life pierce accel drag x y every split length color sprite`, `jitter` (degrees of random scatter),
 `slow` (slows to a stop: flames), `phase` (degrees: where a weaving shot starts its swing; a negative `amp` swings the
 other way), `split` (bursts into n weaker splinters on impact or at the end of its life), `angle` (also for homing
@@ -331,6 +335,8 @@ episode 1
   arcade e1_01 e1_03 e1_05 e1_07 e1_09 e1_10
   swarm every=3.6 group=6 e1_sdart e1_sring e1_sneedle e1_smoth   # squads of 3..group swarm fliers about every 3.6 s
                             # (0.6-1.4 of it) while no boss holds the field, in the campaign and arcade (tools/gen_fliers.py)
+  epilogue 1                # an afterword: the campaign's end (scores, credits) comes before it, and the
+                            # save slot goes on into it after the credits
 ```
 
 ## Stories (`data/story/de/*.txt`)

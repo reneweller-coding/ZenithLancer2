@@ -199,50 +199,54 @@ About 12 per episode (10 on the main path with forks, 2 secret): ~60 in all, 2.5
 boss at the end).
 
 **Music** (assets/music, OGG): per episode `eN_a`, `eN_b` (missions), `eN_boss`; shared `title`, `shop`,
-`plan`, `story`, `final`, `boss`, `secret`, `ending`.
+`plan`, `story`, `final`, `boss`, `secret`, `ending`. The afterword (episodes 5 and 6, `epilogue 1` in their
+episode files) has its own `e5_*` and `e6_*` pieces and ends on `e6_final`.
 
 ## Workshop goods (internal name – German title – first episode)
 
-Front guns (24): `pulse` Pulslanze 1 · `scatter` Streukanone 1 · `vulcan` Drehkanone 1 · `needle` Nadelwerfer 1 ·
-`ember` Glutwerfer 2 · `lancebeam` Lichtlanze 2 · `hornet` Hornissenschwarm 2 · `ripple` Wellenbrecher 2 ·
-`frost` Frostnadel 2 · `arc` Bogenblitz 3 · `rail` Schienenkanone 3 · `prism` Prismenfächer 3 · `bloom`
-Sternblüte 3 · `comet` Kometenwerfer 4 · `helix` Doppelhelix 4 · `swarm` Schwarmwerfer 4 · `nova` Novasplitter 4 ·
-`thorn` Dornenwerfer 4 · `sunspear` Sonnenspeer 5 · `tempest` Sturmgitter 5 · `starfall` Sternenregen 5 ·
-hidden (plans): `quill` Federkiel (e1), `fang` Reißzahn (e3), `zenith` Zenitlanze (e5).
+Front guns (24): `dusk` Dämmerbolzen 1 · `shard` Glassplitter 1 · `cinderburst` Glutschrot 1 · `rivet` Nietkanone 1 ·
+`forgebreath` Essenatem 2 · `nightwell` Nachtbrunnen 2 · `terminator` Terminatorwelle 2 · `moth` Motten 2 · `glassray`
+Glasstrahl 2 · `frostseed` Frostsaat 3 · `kaleido` Kaleidoskop 3 · `ashfall` Aschenregen 3 · `gavel` Richterhammer 3 ·
+`orrery` Orrery 4 · `braid` Zopf 4 · `seedswarm` Schwarmsaat 4 · `graviton` Schwerkern 4 · `dwarfflare` Zwergenfackel
+4 · `tribunal` Tribunal 5 · `glassstorm` Glassturm 5 · `nadirray` Nadirstrahl 5 · hidden (plans): `mirowstylus` Mirows
+Griffel (e1), `penance` Buße (e3), `meridianray` Meridianstrahl (e5).
 
-Rear guns (14): `tailgun` Heckschütze 1 · `wingflare` Flügelfeuer 1 · `mortar` Mörser 2 · `seeker` Suchkopf 2 ·
-`sweep` Fächerheck 2 · `orbiter` Kreisläufer 3 · `mines` Minenleger 3 · `thunder` Donnerheck 3 · `halo` Halo 4 ·
-`spines` Stachelkranz 4 · `backbeam` Rückstrahl 4 · `hailstorm` Hagelschauer 5 · `wyrm` Wurmfeuer 5 · hidden:
-`aegisfire` Ägisfeuer (e2).
+Rear guns (14): `keelbolt` Kielbolzen 1 · `sparkwing` Funkenflügel 1 · `driftmine` Treibminen 2 · `pendulum` Pendel 2
+· `glowworm` Glühwürmer 2 · `satellites` Trabanten 3 · `seedmine` Saatminen 3 · `relayarc` Relaisbogen 3 · `wellring`
+Brunnenkranz 4 · `glassthorns` Glasdornen 4 · `nightray` Nachtstrahl 4 · `cinderstorm` Aschensturm 5 · `aurora`
+Polarlicht 5 · hidden (plans): `lanternguard` Vargas Laterne (e2).
 
-Sidekicks (22): `pip` Pip-Drohne 1 · `spark` Funke 1 · `sparrow` Sperling 1 · `rocketpod` Raketenkapsel 1 ·
-`bulwark` Bollwerk 1 · `glimmer` Glimmer 2 · `lancet` Lanzette 2 · `charger` Ladekanone 2 · `flak` Flakturm 2 ·
-`warden` Wächter 3 · `stinger` Stachel 3 · `cometpod` Kometenkapsel 3 · `arcpod` Bogenkapsel 3 · `phoenix` Phönix 4 ·
-`hydra` Hydra 4 · `lantern` Laterne 4 · `sentinel` Wachposten 4 · `mirror` Spiegel 5 · `seraph` Seraph 5 ·
-`eclipse` Finsternis 5 · hidden: `talon` Kralle (e2), `starling` Star (e4).
+Sidekicks (22): `ashdrone` Aschendrohne 1 · `firefly` Leuchtkäfer 1 · `swiftlet` Seglerchen 1 · `minepod` Minenkapsel
+1 · `shardguard` Splitterwache 1 · `lampion` Lampion 2 · `stylus` Griffel 2 · `kiln` Brennofen 2 · `hailpod`
+Hagelkapsel 2 · `watcher` Wächterauge 3 · `gnat` Glasmücke 3 · `slagpod` Schlackenkapsel 3 · `relaynode` Relaisknoten
+3 · `salamander` Salamander 4 · `brood` Brut 4 · `wellspring` Quelle 4 · `marshal` Marschall 4 · `prismdrone`
+Prismendrohne 5 · `herald` Herold 5 · `nadircore` Nadirkern 5 · hidden (plans): `liocharm` Lios Glücksbringer (e2),
+`mirowbee` Mirows Biene (e4).
 
-Hulls (10): `lancer` Lancer 1 · `kestrel` Turmfalke 1 · `bastion` Bastion 2 · `wisp` Irrlicht 2 · `corsair` Korsar 3 ·
-`halcyon` Eisvogel 3 · `warhawk` Kriegsfalke 4 · `seraphim` Seraphim 4 · `zenithmk2` Zenit Mk II 5 · hidden:
-`relic` Relikt (e4).
+Hulls (10): `lancer2` Lancer (zweiter Rumpf) 1 · `swift` Segler 1 · `anvil` Amboss 2 · `lumen` Lumen 2 · `cutter`
+Schwarzer Kutter 3 · `terminus` Terminus 3 · `vigil` Wache 4 · `sibyl` Sibylle 4 · `nadirmk` Nadir-Lancer 5 · hidden
+(plans): `mirowglider` Mirows Gleiter (e4).
 
-Generators (8): `cell` Zellblock 1 · `dynamo` Dynamo 1 · `fusion` Fusionskern 2 · `plasmaheart` Plasmaherz 3 ·
-`starforge` Sternenschmiede 4 · `singularity` Singularität 5 · hidden: `sunheart` Sonnenherz (e3), `ember_core`
-Glutkern (e1).
+Generators (8): `wick` Dochtzelle 1 · `duskturbine` Dämmerturbine 1 · `forgecore` Essenkern 2 · `glassheart` Glasherz
+3 · `dwarfcore` Zwergenkern 4 · `nadirheart` Nadirherz 5 · hidden (plans): `quillcell` Quills Notzelle (e1),
+`archivecore` Archivkern (e3).
 
-Shields (8): `veil` Schleier 1 · `ward` Schutzwall 1 · `mantle` Mantel 2 · `fortress` Festung 3 · `prismshield`
-Prismenschild 4 · `halo_s` Heiligenschein 5 · `aegis` Ägis 5 · hidden: `mirrorshield` Spiegelschild (e4).
+Shields (8): `haze` Dunst 1 · `screen` Schirm 1 · `duskveil` Dämmerschleier 2 · `rampart` Wall 3 · `glassward`
+Glaswehr 4 · `corona` Korona 5 · `archwall` Archivmauer 5 · hidden (plans): `blackmirror` Schwarzspiegel (e4).
 
-Specials (8): `nova_s` Nova 1 · `barrier` Barriere 1 · `magnet` Magnet 1 · `repair` Notreparatur 2 · `drones`
-Drohnenschwarm 2 · `timeslow` Zeitlupe 3 · `supernova` Supernova 4 · `lance` Sonnenlanze 5.
+Specials (8): `flarebomb` Leuchtbombe 1 · `glassdome` Glaskuppel 1 · `lodestone` Magnetstein 1 · `patchwork` Flickwerk
+2 · `fireflies` Glühwürmchen 2 · `standstill` Stillstand 3 · `dwarfstorm` Zwergensturm 4 · `nadirlance` Nadirlanze 5.
 
-Prices: episode 1 goods 300–3000, episode 5 goods 15000–60000. A careful player earns ~5–10k credits a mission
-in episode 1 and ~40–80k in episode 5.
+Prices: episode 1 goods 350–3500, episode 5 goods 34000–62000 (tools/workshop_kit.py balances every good level by
+level against part one's). A careful player earns ~5–10k credits a mission in episode 1 and ~40–80k in episode 5.
 
 ## Arcade pilots (`data/arcade.txt`)
 
-Six hulls with fixed gear (e.g. Lancer with Pulslanze, Turmfalke with Drehkanone, Bastion with Streukanone and
-Mörser, Irrlicht with Nadelwerfer and two Funken, Korsar with Hornissenschwarm, Eisvogel with Wellenbrecher).
-Power-ups raise the front gun; gun pickups switch it; the rear gun and sidekicks come from pickups too.
+Six pilots of this part's own, each a hull with fixed gear: Lancerflügel (Lancer (zweiter Rumpf) with Dämmerbolzen,
+Kielbolzen); Kurier (Segler with Nietkanone, Leuchtkäfer); Schmied (Amboss with Glutschrot, Treibminen); Gleiter
+(Lumen with Glassplitter, Leuchtkäfer, Leuchtkäfer); Vorposten (Schwarzer Kutter with Motten); Streife (Terminus with
+Terminatorwelle). Power-ups raise the front gun; gun pickups switch it; the rear gun and sidekicks come from pickups
+too.
 
 ## Survival (`src/Survival.cpp`)
 

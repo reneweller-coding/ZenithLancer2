@@ -15,7 +15,7 @@ compatibility itself; the Deck notes below describe what the game does, in the o
 
 ### Short description (Steam: at most 300 characters)
 
-The second part of the vertical shooter with a workshop between the missions: 48 missions in four episodes beyond a
+The second part of the vertical shooter with a workshop between the missions: 72 missions in six episodes beyond a
 gate at the rim of the system, grounds full of things to wreck, launch pads and swarms, two films. Co-op for two,
 arcade, a boss rush. Free and open source.
 
@@ -30,8 +30,9 @@ courier pilot who talks for both of them, the last honest frigates of the Direct
 Zenith Lancer II: Nadir is a vertical scrolling shooter in the tradition of the great 1990s PC shooters. Between the
 missions you buy, sell and upgrade hulls, front and rear guns with eleven power levels, sidekicks, generators, shields
 and specials. Four episodes take you through the comet fields at the rim, the twilight cities of a planet half fire
-and half ice, the forge cities hanging in a brown dwarf's storms, and at last the white terraces of an archive moon.
-Forty-eight missions; grounds with 26–30 kinds of things to wreck on every world, guns that shoot back, launch pads
+and half ice, the forge cities hanging in a brown dwarf's storms, and at last the white terraces of an archive moon;
+after the credits two more lead to a mothballed fleet and a cold court in orbit.
+Seventy-two missions; grounds with 26–30 kinds of things to wreck on every world, guns that shoot back, launch pads
 from which fliers rise, swarms between the waves; bosses that come apart piece by piece; a film at the start and one
 at the end.
 
@@ -43,7 +44,8 @@ Free and open source under the AGPL-3.0, in English and German, for Windows, Lin
 
 ### Features
 
-- A campaign of four episodes, 48 missions, with forks, secret missions, two films and an ending.
+- A campaign of six episodes, 72 missions – the last two an afterword after the credits – with forks, secret
+  missions, two films and an ending.
 - A ground full of things to wreck, 26–30 kinds on every world: buildings, rigs, domes, spires, guns, launch pads.
 - A workshop: 10 hulls, 24 front and 14 rear guns with eleven power levels, 22 sidekicks, generators, shields and
   specials.
@@ -129,7 +131,7 @@ middle one fires the special. Every key and button can be changed in the options
 
 ### Kurzbeschreibung (Steam: höchstens 300 Zeichen)
 
-Der zweite Teil des senkrechten Shooters mit Werkstatt zwischen den Einsätzen: 48 Missionen in vier Episoden hinter
+Der zweite Teil des senkrechten Shooters mit Werkstatt zwischen den Einsätzen: 72 Missionen in sechs Episoden hinter
 einem Tor am Rand des Systems, Böden voller Ziele, Startrampen und Schwärme, zwei Filme. Koop zu zweit, Arcade,
 Bossjagd. Frei und quelloffen.
 
@@ -146,7 +148,8 @@ Zenith Lancer II: Nadir ist ein senkrecht scrollender Shooter in der Tradition d
 Zwischen den Einsätzen wird gekauft, verkauft und aufgerüstet: Rümpfe, Front- und Heckkanonen mit elf Stufen,
 Begleiter, Generatoren, Schilde und Spezialwaffen. Vier Episoden führen durch die Kometenfelder am Rand, die
 Dämmerstädte eines Planeten halb aus Glut, halb aus Eis, die Schmiedestädte in den Stürmen eines Braunen Zwergs und
-zuletzt über die weißen Terrassen eines Archivmonds. Achtundvierzig Missionen; Böden mit 26–30 Arten zerstörbarer
+zuletzt über die weißen Terrassen eines Archivmonds; nach dem Abspann führen zwei weitere zu einer eingemotteten
+Flotte und einem kalten Gericht im Orbit. Zweiundsiebzig Missionen; Böden mit 26–30 Arten zerstörbarer
 Dinge je Welt, Geschütze, die zurückschießen, Startrampen, von denen Flieger aufsteigen, Schwärme zwischen den Wellen;
 Bosse, die Stück für Stück zerfallen; ein Film zu Beginn und einer am Ende.
 
@@ -158,7 +161,8 @@ Frei und quelloffen unter der AGPL-3.0, auf Deutsch und Englisch, für Windows, 
 
 ### Merkmale
 
-- Eine Kampagne aus vier Episoden, 48 Missionen, mit Abzweigungen, Geheimmissionen, zwei Filmen und einem Ende.
+- Eine Kampagne aus sechs Episoden, 72 Missionen – die letzten beiden ein Nachspiel nach dem Abspann – mit
+  Abzweigungen, Geheimmissionen, zwei Filmen und einem Ende.
 - Ein Boden voller Ziele, 26–30 Arten je Welt: Gebäude, Bohrinseln, Kuppeln, Kristallnadeln, Geschütze, Startrampen.
 - Eine Werkstatt: 10 Rümpfe, 24 Front- und 14 Heckkanonen mit elf Leistungsstufen, 22 Begleiter, Generatoren, Schilde
   und Spezialwaffen.

@@ -4,7 +4,7 @@ figure's usual (a slurred or cut-off take, a voice an octave off, a long silence
 (tools/make_voices.py --force --only KEY --lang L). Runs on the CPU with the VoiceLab's Python (librosa).
 
     set PYTHONNOUSERSITE=1
-    <VoiceLab>\\env-qwen\\python.exe tools\\check_voices.py [prefix]      (default: e6_)
+    <VoiceLab>\\env-qwen\\python.exe tools\\check_voices.py [pattern]     (a regex from the key start, default: e6_)
 
 Writes work/voice_check.txt.
 """
@@ -82,10 +82,10 @@ def main():
             if os.path.exists(path) and len(text) > 20:
                 by_voice[who.get(frm, "?")].append((key, text, path))
         for voice, takes in sorted(by_voice.items()):
-            mine = [t for t in takes if t[0].startswith(prefix)]
+            mine = [t for t in takes if re.match(prefix, t[0])]
             if not mine:
                 continue
-            others = [t for t in takes if not t[0].startswith(prefix)][:12]
+            others = [t for t in takes if not re.match(prefix, t[0])][:12]
             base = [measure(p) + (len(t),) for k, t, p in others]
             rate0 = float(np.median([d / n for d, s, pk, pi, n in base])) if base else None
             pitch0 = float(np.median([pi for d, s, pk, pi, n in base if pi > 0])) if base else None

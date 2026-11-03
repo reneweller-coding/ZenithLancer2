@@ -3,13 +3,14 @@ codes), measures tempo and loudness itself, and writes both beside what tools/mu
 work/music_analysis.json and a readable work/music_analysis.txt. A machine's ears, not a person's: it tells whether
 a piece is roughly what was ordered (genre, tempo, mood, voices where there should be none).
 
-    <AudioGenerator>\\venv\\Scripts\\python.exe tools\\analyze_music.py
+    <AudioGenerator>\\venv\\Scripts\\python.exe tools\\analyze_music.py [pattern]   (a regex for whole file names)
 
 Runs the model once for all files (GPU, ~23 GB): no other GPU job and no game instance beside it.
 """
 import glob
 import json
 import os
+import re
 import sys
 import time
 
@@ -42,7 +43,10 @@ def main():
     from core.config import acestep_env, load_config
 
     spec = json.load(open(os.path.join(ROOT, "tools", "music.json"), encoding="utf-8"))
-    asked = {c["id"]: c for c in spec["cues"]}
+    asked = {}
+    for name in ("music.json", "music_calm.json", "music_secret.json", "music_after.json"):
+        asked.update({c["id"]: c for c in json.load(open(os.path.join(ROOT, "tools", name), encoding="utf-8"))["cues"]})
+    pattern = sys.argv[1] if len(sys.argv) > 1 else None
     cfg = load_config()
     os.environ.update(acestep_env(cfg))
     section = dict(cfg.get("acestep") or {})
@@ -56,6 +60,8 @@ def main():
     results = []
     for path in sorted(glob.glob(os.path.join(ROOT, "assets", "music", "*.ogg"))):
         name = os.path.basename(path)[:-4]
+        if pattern and not re.fullmatch(pattern, name):
+            continue
         cue = name[:-2] if name.endswith("_2") else name
         x, fs = sf.read(path, always_2d=True)
         r = {"file": name, "cue": cue, "asked_style": asked.get(cue, {}).get("style", ""),

@@ -22,8 +22,8 @@ import soundfile as sf
 from scipy.signal import lfilter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SPECS = ("music.json", "music_calm.json", "music_secret.json")
-DROP = {"title": 2, "e1_boss": 2, "plan": 1}
+SPECS = ("music.json", "music_calm.json", "music_secret.json", "music_after.json")
+DROP = {"title": 2, "e1_boss": 2, "plan": 1, "e6_boss": 1}
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import paths   # noqa: E402  (tools/paths.py: where the AudioGenerator lives)
 
@@ -154,12 +154,14 @@ def main():
         print("%-10s %s" % (cue["id"], ", ".join(shown)))
     # Takes that fit their piece poorly (tools/clap_music.py, 31.10.2026) are left out; where the first goes, the second
     # takes its place. The secret piece comes from its own calm spec (the action spec's style drove it).
+    # The quiet layers (tools/make_layers.py) follow their takes.
     for cue, take in DROP.items():
-        first, second = os.path.join(out, cue + ".ogg"), os.path.join(out, cue + "_2.ogg")
-        if take == 2 and os.path.isfile(second):
-            os.remove(second)
-        elif take == 1 and os.path.isfile(second):
-            os.replace(second, first)
+        for tail in ("", "_low"):
+            first, second = os.path.join(out, cue + tail + ".ogg"), os.path.join(out, cue + "_2" + tail + ".ogg")
+            if take == 2 and os.path.isfile(second):
+                os.remove(second)
+            elif take == 1 and os.path.isfile(second):
+                os.replace(second, first)
         print("%-10s take %d left out" % (cue, take))
     print("music: %.1f MB in %s" % (total / 1e6, out))
 

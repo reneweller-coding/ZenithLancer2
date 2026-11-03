@@ -17,6 +17,13 @@ e3_boss Das Urteil | The Verdict
 e4_a Weiße Terrassen | White Terraces
 e4_b Violettes Licht | Violet Light
 e4_boss Der Archivar | The Archivist
+e5_a Aschering | Ash Ring
+e5_b Polarlicht | Pole Light
+e5_boss Die Vorladung | The Summons
+e6_a Kalliopes Nachtseite | Kalliope's Night Side
+e6_b Torhafen | Gate Harbour
+e6_boss Letzte Instanz | Last Instance
+e6_final Der Revisor | The Auditor
 boss Gefecht | Engagement
 secret Verborgene Orte | Hidden Places
 final MERIDIAN | MERIDIAN

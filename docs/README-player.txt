@@ -1,7 +1,7 @@
 ZENITH LANCER II: NADIR
 =======================
 
-Der zweite Teil: ein Shoot 'em up mit Werkstatt, vier Episoden Kampagne jenseits des Faltentors mit
+Der zweite Teil: ein Shoot 'em up mit Werkstatt, sechs Episoden Kampagne jenseits des Faltentors (die letzten beiden ein Nachspiel nach dem Abspann) mit
 verzweigten Einsätzen, Geheimmissionen, Logkristallen und zwei Filmen, ein Arcade-Modus für einen oder zwei Spieler,
 eine Bossjagd und sieben Schwierigkeitsgrade. Deutsch und Englisch (Optionen > Sprache).
 
@@ -117,7 +117,7 @@ Quelltext: https://github.com/reneweller-coding/ZenithLancer2
 ZENITH LANCER II: NADIR (English)
 =================================
 
-The second part: a shoot 'em up with a workshop, a four-episode campaign beyond the Fold Gate
+The second part: a shoot 'em up with a workshop, a six-episode campaign beyond the Fold Gate (the last two an afterword after the credits)
 with branching missions, secret missions, log crystals and two films, an arcade mode for one or two players, a boss
 rush and seven difficulties. The game speaks German and English (Options >
 Language; it starts in your system's language).

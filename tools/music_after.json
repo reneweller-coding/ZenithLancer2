@@ -1,0 +1,68 @@
+{
+  "name": "Zenith Lancer II: Nadir",
+  "style": "energetic 1990s PC shoot 'em up soundtrack reimagined with modern production, tracker-style melodic electronic music, catchy synth lead melodies, fast arpeggios, punchy drums, driving bass, darker and wider than before, heroic",
+  "key": "A minor",
+  "bpm": 140,
+  "timesig": "4",
+  "takes": 2,
+  "format": "flac",
+  "seed": 9741,
+  "cues": [
+    {
+      "id": "e5_a",
+      "type": "loop",
+      "bars": 24,
+      "bpm": 136,
+      "key": "D minor",
+      "style": "grim procedural shooter music among rows of mothballed warships in a dark dust ring, slow marching snare, wrapped hull drones, cold brass synth motif, ticking ledger percussion"
+    },
+    {
+      "id": "e5_b",
+      "type": "loop",
+      "bars": 24,
+      "bpm": 148,
+      "key": "A minor",
+      "style": "fast stormy shooter music under green auroras at the poles of a burning and frozen planet, crackling electric arpeggios, driving drums, howling wind pads, urgent heroic lead"
+    },
+    {
+      "id": "e5_boss",
+      "type": "loop",
+      "bars": 16,
+      "bpm": 156,
+      "key": "D minor",
+      "style": "boss battle music against a stubborn old fleet admiral's flagship, military snare rolls, heavy brass synths, grinding bass, defiant march"
+    },
+    {
+      "id": "e6_a",
+      "type": "loop",
+      "bars": 24,
+      "bpm": 134,
+      "key": "E minor",
+      "style": "tense noir shooter music in black vaults under frost and violet lamps, plucked synth bass, ticking clocks, whispering pads, a sly lead"
+    },
+    {
+      "id": "e6_b",
+      "type": "loop",
+      "bars": 24,
+      "bpm": 146,
+      "key": "B minor",
+      "style": "bright busy shooter music in a half-built harbour round a space gate, clanging scaffolds, quick arpeggios, rolling drums, hopeful brass hook"
+    },
+    {
+      "id": "e6_boss",
+      "type": "loop",
+      "bars": 16,
+      "bpm": 154,
+      "key": "E minor",
+      "style": "boss battle music in a white orbital courtroom, stern synth organ, gavel-like hits, fast staccato strings, judging choir"
+    },
+    {
+      "id": "e6_final",
+      "type": "loop",
+      "bars": 24,
+      "bpm": 140,
+      "key": "C minor",
+      "style": "final battle against a cold failsafe machine that numbers everything as a case, flat robotic voices counting over a vast synth organ, relentless drums, a heroic lead breaking through, cold and epic"
+    }
+  ]
+}
