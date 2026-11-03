@@ -1,0 +1,56 @@
+# Part two, episode 5: Eisgrab (Ice Tomb). Composed by tools/compose_missions2.py (style: rocks nests mines).
+
+level e5_s1
+  title "Eisgrab"
+  title_en "Ice Tomb"
+  theme cinder_moons
+  episode 5
+  music secret
+  scroll 60
+  length 165
+  next e5_05
+  issecret 1
+  map 0.37 0.16
+  briefing e5_s1_brief
+
+  at 1     text e5_s1_r1
+  at 3     wave e5_polemoth n=5 form=line x=360 spacing=129 path=uturn stop=248 r=80
+  at 8     obstacle e5_mothhulk n=2 form=random range=600 gap=1.2 path=drift speed=63
+  at 13.5  wave e5_polemoth n=5 form=line x=360 spacing=161 path=sine amp=71 freq=0.3 speed=133
+  at 25.6  wave e5_polarveil n=5 form=column x=157 gap=0.35 path=loop stop=247 r=70 mirror=1 drop=credits value=755
+  at 26    pickup credits x=356 value=670
+  at 26    text e5_s1_r5
+  at 27.4  obstacle e5_mothhulk n=1 form=random range=600 gap=1.2 path=drift speed=67
+  at 35    pickup cube x=330 item=e5_c21
+  at 35.9  wave e5_polemoth n=5 form=line x=360 spacing=172 path=sine amp=88 freq=0.3 speed=132
+  at 46.2  wave e5_polarveil n=9 form=sides x=60 gap=0.35 path=arc side=1 turn=81
+  at 46.5  obstacle e5_mothhulk n=2 form=random range=600 gap=1.2 path=drift speed=76
+  at 48    text e5_s1_r2
+  at 54.4  wave e5_runner n=4 form=line x=360 spacing=202 path=straight speed=99
+  at 63.8  obstacle e5_mothhulk n=1 form=random range=600 gap=0.8 path=drift speed=65
+  at 64.4  wave e5_monitor x=360 path=hover stop=163 wait=10
+  at 66.4  wave e5_icicle n=9 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=267 dur=4 mirror=1
+  at 69    pickup credits x=239 value=755
+  at 69    text e5_s1_r6
+  at 77.9  wave e5_polemoth n=9 form=sides x=60 gap=0.3 path=arc side=1 turn=72
+  at 79.8  obstacle e5_mothhulk n=2 form=random range=600 gap=0.8 path=drift speed=73
+  at 85    wave e5_polemoth n=5 form=column x=246 gap=0.35 path=loop stop=244 r=70 mirror=1
+  at 90    text e5_s1_r3
+  at 92.4  wave e5_polemoth n=2 form=line x=360 spacing=200 path=chase turn=67 dur=3
+  at 93    pickup cube x=486 item=e5_c22
+  at 93.6  obstacle e5_mothhulk n=1 form=random range=600 gap=1 path=drift speed=64
+  at 100.6 wave e5_monitor x=320 path=hover stop=178 wait=7
+  at 105   obstacle e5_mothhulk n=2 form=random range=600 gap=1 path=drift speed=75
+  at 108.9 wave e5_frostspark n=14 form=random range=620 gap=0.2 path=dive turn=41 speed=222 drop=credits value=925
+  at 111   pickup credits x=279 value=840
+  at 114   wave e5_polarveil n=5 form=v x=475 spacing=66 path=dive turn=56
+  at 118.7 wave e5_aurorawisp n=12 form=random range=620 gap=0.25 path=dive turn=53 speed=212
+  at 123.2 wave e5_aurorette n=9 form=column x=109 gap=0.3 path=arc side=1 turn=78 mirror=1
+  at 128   pickup shield x=360
+  at 132   music boss
+  at 133   warn
+  at 134   boss e5_frostgerm
+  at 135   text e5_s1_r4
+  at 140   end
+  at 140   text e5_s1_r7 hold=0
+  at 152   text e5_s1_r8 hold=0

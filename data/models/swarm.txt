@@ -123,3 +123,57 @@ model e4_smoth
   part wing span=14 root=12 tip=8 sweep=-2 z=0 thick=0.8 color=#2a2440 stripe=#ffd060
   part light r=1.2 y=3 color=#c070ff
   part light r=0.7 x=10 z=2 y=1 color=#ffd060
+
+# Reservepfeil (Reserve Dart): a swarm flier of episode 5.
+model e5_sdart
+  part hull len=20 wid=8 hgt=4 shape=wedge color=#5a5e64
+  part box w=7 h=2 d=10 y=2 color=#2c3a52
+  part box w=8 h=0.5 d=1 y=3.2 z=-2 color=#ff8a20 emit=0.5
+  part engine r=1.6 len=4 z=9 glow=#ff8a20 color=#5a5e64
+
+# Frostflocke (Frost Flake): a swarm flier of episode 5.
+model e5_sring
+  part disc r=3 h=1.5 seg=6 color=#a8c8ff emit=0.5 group=spin spin=180
+  part box w=1.2 h=1 d=10 x=0 z=-5 rot=0 color=#a8c8ff emit=0.6 group=spin
+  part box w=1.2 h=1 d=10 x=4.33013 z=-2.49999 rot=60.0001 color=#a8c8ff emit=0.6 group=spin
+  part box w=1.2 h=1 d=10 x=4.33011 z=2.50002 rot=120 color=#a8c8ff emit=0.6 group=spin
+  part box w=1.2 h=1 d=10 x=-3.67321e-05 z=5 rot=180 color=#a8c8ff emit=0.6 group=spin
+  part box w=1.2 h=1 d=10 x=-4.33015 z=2.49996 rot=240.001 color=#a8c8ff emit=0.6 group=spin
+  part box w=1.2 h=1 d=10 x=-4.3301 z=-2.50005 rot=300.001 color=#a8c8ff emit=0.6 group=spin
+
+# Meldenadel (Dispatch Needle): a swarm flier of episode 5.
+model e5_sneedle
+  part hull len=24 wid=5 hgt=3 shape=arrow color=#5a5e64
+  part box w=0.8 h=0.8 d=20 y=1.8 color=#ff8a20 emit=0.6
+  part engine r=1.2 len=3 z=11 glow=#ff8a20 color=#5a5e64
+
+# Polarband (Polar Ribbon): a swarm flier of episode 5.
+model e5_smoth
+  part plate pts="-10,-2;10,-6;9,2;-11,5" thick=0.6 color=#a8c8ff emit=0.7
+  part plate pts="-8,4;9,1;8,7;-9,9" thick=0.6 y=-0.5 color=#2c3a52 emit=0.5
+  part light r=1 color=#ffffff
+
+# Aktenpfeil (File Dart): a swarm flier of episode 6.
+model e6_sdart
+  part box w=10 h=1 d=16 color=#ece8e0
+  part box w=10 h=1.2 d=3 z=-5 y=0.4 color=#b02a2a
+  part light r=0.8 y=1 z=4 color=#ffd060
+
+# Stempelring (Stamp Ring): a swarm flier of episode 6.
+model e6_sring
+  part disc r=7 h=2 seg=14 color=#b02a2a group=spin spin=220
+  part disc r=4 h=2.4 seg=14 color=#ece8e0
+  part box w=4 h=0.6 d=0.8 y=1.4 color=#ffd060 emit=0.7
+  part box w=0.8 h=0.6 d=4 y=1.4 color=#ffd060 emit=0.7
+
+# Federnadel (Pen Needle): a swarm flier of episode 6.
+model e6_sneedle
+  part hull len=24 wid=3.5 hgt=3.5 shape=needle color=#ece8e0
+  part cone r=1.6 len=5 z=-13 color=#ffd060
+  part box w=0.6 h=4 d=6 y=2 z=4 color=#b02a2a
+
+# Lampenfalter (Lamp Moth): a swarm flier of episode 6.
+model e6_smoth
+  part sphere r=3 color=#ffd060 emit=0.9
+  part wing span=12 root=8 tip=6 sweep=-2 thick=0.6 dihedral=6 color=#ece8e0 stripe=#ff4040
+  part cone r=2 len=3 y=3 pitch=-90 color=#b02a2a

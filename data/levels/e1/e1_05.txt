@@ -13,6 +13,7 @@ level e1_05
   map 0.36 0.5
   briefing e1_05_brief
 
+  at 1     text e1_05_r5
   at 3     wave e1_frostwing n=4 form=column gap=0.6 path=strafe side=-1 y=154 amp=60 freq=0.4 speed=150
   at 6     ground e1_frostturret form=random range=520 gap=0.8
   at 10    wave e1_frostwing n=2 form=sides x=60 gap=0.4 path=arc side=1 turn=88 diff=3
@@ -29,6 +30,7 @@ level e1_05
   at 44.4  wave e1_glint n=8 form=column x=120 gap=0.3 path=orbit cx=332 cy=282 r=110 dur=4 side=1
   at 44.4  ground e1_icecrawler form=random range=520 gap=0.8 diff=3
   at 50    pickup cube x=346 item=e1_c09
+  at 50    text e1_05_r6
   at 51.2  wave e1_frostwing n=6 form=sides x=60 gap=0.4 path=arc side=1 turn=77
   at 54.5  ground e1_cryokiln form=column x=345 gap=1.5 path=ground dir=180 speed=20
   at 57    wave e1_glint n=11 form=random range=620 gap=0.2 path=dive turn=44 speed=196
@@ -49,6 +51,7 @@ level e1_05
   at 96    ground e1_beacontower form=random range=520 gap=0.8 diff=3
   at 98.4  wave e1_needle n=6 form=column x=106 gap=0.3 path=arc side=1 turn=80 mirror=1
   at 98.8  ground e1_icecrawler form=column x=568 gap=1.5 path=ground dir=180 speed=24
+  at 104   text e1_05_r7
   at 104.7 wave e1_spinner x=392 path=hover stop=145 wait=7
   at 107.1 ground e1_icecrawler form=random range=520 gap=0.8
   at 111   pickup cube x=298 item=e1_c10
@@ -81,3 +84,4 @@ level e1_05
   at 172   text e1_05_r2 hold=0
   at 173   end
   at 183   text e1_05_r3 hold=0
+  at 195   text e1_05_r8 hold=0

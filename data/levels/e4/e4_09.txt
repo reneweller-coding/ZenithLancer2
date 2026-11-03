@@ -20,6 +20,7 @@ level e4_09
   at 17    pickup credits x=516 value=340
   at 19    wave e4_quill n=14 form=random range=620 gap=0.25 path=dive turn=54 speed=213
   at 25.9  wave e4_blackdart n=9 form=column gap=0.3 path=spline pts="526,-40;133,161;601,397;165,635;360,900" dur=7
+  at 30    text e4_09_r5
   at 35.9  wave e4_stylus n=6 form=sides x=60 gap=0.4 path=arc side=1 turn=76
   at 41.9  wave e4_seal x=468 path=hover stop=188 wait=9
   at 46    pickup cube x=307 item=e4_c17
@@ -32,6 +33,7 @@ level e4_09
   at 69.1  wave e4_inkmine n=5 form=random range=560 gap=0.8 path=drift speed=50
   at 76.2  wave e4_stylus n=6 form=sides x=60 gap=0.35 path=arc side=1 turn=77
   at 77    pickup credits x=359 value=455
+  at 82    text e4_09_r6
   at 82.9  wave e4_stylus n=5 form=column x=196 gap=0.35 path=loop stop=238 r=70 mirror=1 drop=shield
   at 89.8  wave e4_stylus n=7 form=sides x=60 gap=0.4 path=arc side=1 turn=79
   at 94    scroll 95
@@ -59,4 +61,6 @@ level e4_09
   at 159   text e4_09_r4
   at 160   music e4_a
   at 162   pickup credits x=360 value=910
+  at 164   text e4_09_r7 hold=0
   at 171   end
+  at 176   text e4_09_r8 hold=0

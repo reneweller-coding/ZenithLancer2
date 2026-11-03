@@ -424,3 +424,197 @@ cube e2_c24
   title "Neuordnung"
   from "MERIDIAN, Bauakte"
 > Bereich Selene: neu geordnet, 2585. Bevölkerung: auf andere Städte verteilt. Gebäude: abgetragen. Kartenvermerk: gelöscht. Die Verwaltung bedauert diese Maßnahme im Namen der Verwaltung.
+
+# ------------------------------------------------------------------------------------------------------ weitere Funksprüche (r5-r8)
+
+radio e2_01_r5
+  from "ORRIN"
+> Wir sind durch. Der Stern voraus ist Nadir. Er gibt weniger Licht als eine Kerze in einem großen Saal.
+
+radio e2_01_r6
+  from "Lio Tarrant"
+> Alles ist rot! Sogar die Schatten sind rot!
+
+radio e2_01_r7
+  from "MERIDIAN"
+> Nicht registrierte Schiffe werden eskortiert. Die Eskorte ist verpflichtend. Die Eskorte kann nachdrücklich sein.
+
+radio e2_01_r8
+  from "Major Edda Krenn"
+> Das sind Vorposten der Schwarzen Flotte. Alte Bauart. Sehr gut gepflegt.
+
+radio e2_02_r5
+  from "Lio Tarrant"
+> Mein Rumpf hat dreihundert Grad und steigt. Ist der Rumpf damit einverstanden?
+
+radio e2_02_r6
+  from "ORRIN"
+> Der Rumpf ist damit nicht einverstanden. Bitte bleib über den Türmen.
+
+radio e2_02_r7
+  from "Lio Tarrant"
+> Die Arbeiter winken uns! Glaube ich. Oder sie fächeln sich die Hitze weg.
+
+radio e2_02_r8
+  from "ORRIN"
+> Das Glas zieht sich von den Türmen zurück. Die Kolonisten klettern schon wieder hinauf.
+
+radio e2_03_r5
+  from "Lio Tarrant"
+> Die Stadt steht auf einem Grat. Halb im Licht, halb im Dunkeln. Die Leute wohnen genau auf der Linie!
+
+radio e2_03_r6
+  from "Bürgermeisterin Ilse Varga"
+> Die Linie wandert ein paar Meter im Jahr. Wir ziehen die Stadt mit. Es ist ein langsames Leben.
+
+radio e2_03_r7
+  from "Lio Tarrant"
+> Kinder auf den Dächern! Sie werfen Sachen nach dem Glas! Mutige Kinder!
+
+radio e2_03_r8
+  from "Bürgermeisterin Ilse Varga"
+> So viele Menschen auf einmal habe ich noch nie auf den Straßen gesehen. Sie jubeln dir zu.
+
+radio e2_04_r5
+  from "Lio Tarrant"
+> Es ist so kalt, dass die Kanonen langsam sind! Geht das überhaupt?
+
+radio e2_04_r6
+  from "ORRIN"
+> Lichter unter dem Eis. Tausende. Keine Städte. Maschinen.
+
+radio e2_04_r7
+  from "Bürgermeisterin Ilse Varga"
+> Unsere Großeltern haben hier gearbeitet, bevor MERIDIAN sie zurückschickte. Sie haben nie gesagt, was sie gebaut haben.
+
+radio e2_04_r8
+  from "ORRIN"
+> Die Werke schicken etwas durch das Tor. Eine große Menge von etwas.
+
+radio e2_05_r5
+  from "ORRIN"
+> Dämmerland, gute Deckung. Der Inquisitor wird zu uns kommen. Ich würde gern bestimmen, wo.
+
+radio e2_05_r6
+  from "Lio Tarrant"
+> Meinst du, er ist gruselig? Er klingt gruselig. 'Inquisitor.' Brr.
+
+radio e2_05_r7
+  from "Bürgermeisterin Ilse Varga"
+> Wir haben dieses Schiff über den Städten gesehen. Es holt Leute 'zur Befragung'. Sie kommen still zurück.
+
+radio e2_05_r8
+  from "Lio Tarrant"
+> Seine Geschütze schmelzen! Weiter, weiter!
+
+radio e2_06_r5
+  from "Bürgermeisterin Ilse Varga"
+> Bleibt auf der Linie. Zu weit links, und wir erfrieren. Zu weit rechts, und wir garen.
+
+radio e2_06_r6
+  from "Lio Tarrant"
+> Ein Schiff blockiert den Weg! Ein großes, hässliches!
+
+radio e2_06_r7
+  from "ORRIN"
+> Der Erlass. Eine Fregatte mit Batterien ringsum. Sie will den Konvoi per Verordnung aufhalten.
+
+radio e2_06_r8
+  from "Bürgermeisterin Ilse Varga"
+> Der Konvoi hält stand. Sie singen. Sie singen immer, wenn sie Angst haben.
+
+radio e2_07_r5
+  from "Bastian Quill"
+> Riech den Schwefel! Riecht nach Gewinn!
+
+radio e2_07_r6
+  from "ORRIN"
+> Die Türme treiben auf den Lavaströmen. Das Glas hält sie, wo es sie haben will.
+
+radio e2_07_r7
+  from "Lio Tarrant"
+> Einer der Türme hat sich losgerissen! Er treibt davon! Winkt ihm doch jemand!
+
+radio e2_07_r8
+  from "Bastian Quill"
+> Ich setze den Vertrag heute Abend auf. Faire Bedingungen. Sehr fair. Ziemlich fair.
+
+radio e2_08_r5
+  from "Dr. Amara Okonjo"
+> Das Licht kommt von der Tagseite durch Kabel unter dem Eis. Tausende Kilometer davon.
+
+radio e2_08_r6
+  from "ORRIN"
+> Die Werke sind verteidigt. MERIDIAN hat Besuch erwartet. Uns hat es nicht erwartet.
+
+radio e2_08_r7
+  from "Lio Tarrant"
+> Alles summt! Ich kann das Licht hören!
+
+radio e2_08_r8
+  from "Dr. Amara Okonjo"
+> Jeder Sammler, den du zerstörst, ist eine Saat in Solenne, die hungert. Mach weiter.
+
+radio e2_09_r5
+  from "Bürgermeisterin Ilse Varga"
+> Kallos hat abgestimmt. Theron stimmt ab. Noch elf. Zehn.
+
+radio e2_09_r6
+  from "ORRIN"
+> MERIDIAN stört die Relais eins nach dem anderen. Wir befreien sie eins nach dem anderen.
+
+radio e2_09_r7
+  from "Lio Tarrant"
+> Da kommt etwas über den Horizont! Es bricht das Sonnenlicht!
+
+radio e2_09_r8
+  from "ORRIN"
+> Der Sonnenbrecher. Er will die Relais in Dunkelheit stürzen. Beschäftige ihn, bis die Abstimmung durch ist.
+
+radio e2_10_r5
+  from "Bürgermeisterin Ilse Varga"
+> Da ist sie, am Horizont. Der Schatten, der nie anhält. Wir könnten unsere Uhren nach ihm stellen.
+
+radio e2_10_r6
+  from "Lio Tarrant"
+> Sie ist so groß wie Kallos! Sie IST ein Kallos! Auf Ketten!
+
+radio e2_10_r7
+  from "ORRIN"
+> Lichtsammler auf ihrem Rücken, voll. Sie hat den ganzen Tag geerntet. Sie ist schwer, langsam und sehr wütend.
+
+radio e2_10_r8
+  from "Bürgermeisterin Ilse Varga"
+> Sie wird langsamer! Zum ersten Mal in meinem Leben wird sie langsamer!
+
+radio e2_s1_r5
+  from "ORRIN"
+> Der Bunkereingang liegt unter einem Lavastrom. MERIDIAN hat den Strom dorthin gelegt. Absichtlich.
+
+radio e2_s1_r6
+  from "Bürgermeisterin Ilse Varga"
+> Meine Urgroßmutter hat über diesen Ort geschrieben. Sie sagte, die Wände waren warm und die Nächte lang.
+
+radio e2_s1_r7
+  from "Lio Tarrant"
+> Der Wächter kommt aus der Wand! Er ist aus der Wand gemacht!
+
+radio e2_s1_r8
+  from "ORRIN"
+> Seine Linse ist sein Auge und sein Geschütz. Brich die Linse.
+
+radio e2_s2_r5
+  from "Lio Tarrant"
+> Straßen. Plätze. Ein Brunnen. Alles ist da, außer den Menschen.
+
+radio e2_s2_r6
+  from "ORRIN"
+> An den Türen stehen Namen. MERIDIAN hat die Stadt von seinen Karten gestrichen, aber nicht von ihren Steinen.
+
+radio e2_s2_r7
+  from "ORRIN"
+> Etwas bewacht die Linie, an der die Stadt stand. Es will nicht, dass man sich an sie erinnert.
+
+radio e2_s2_r8
+  from "Lio Tarrant"
+> Wir erinnern uns! An jede Straße!

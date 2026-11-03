@@ -18,7 +18,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from gen_enemies2 import T  # noqa: E402
+from gen_enemies2 import ALT, T  # noqa: E402
 from gen_missions2 import PLAN  # noqa: E402
 
 PART1 = os.path.join(ROOT, "tools", "part1", "levels")
@@ -37,6 +37,12 @@ STYLE = {
     4: {"01": "turrets grid swoop", "02": "snake orbit nests", "03": "grid turrets gunship", "04": "nests snake turrets",
         "05": "gunship grid orbit", "06": "ambush pincer snake", "07": "turrets grid gunship", "08": "orbit swarm gunship",
         "09": "gunship strafe pincer", "10": "orbit gunship swarm", "s1": "turrets gunship grid", "s2": "snake swoop nests"},
+    5: {"01": "convoy strafe pincer", "02": "turrets convoy gunship", "03": "storm dive swoop", "04": "nests rocks turrets",
+        "05": "gunship strafe grid", "06": "pincer orbit hunters", "07": "nests mines snake", "08": "turrets gunship convoy",
+        "09": "storm orbit swoop", "10": "gunship pincer grid", "s1": "rocks nests mines", "s2": "turrets ambush convoy"},
+    6: {"01": "turrets snake ambush", "02": "convoy turrets swoop", "03": "grid turrets mines", "04": "convoy gunship sides",
+        "05": "gunship turrets pincer", "06": "grid orbit gunship", "07": "ambush snake grid", "08": "convoy strafe gunship",
+        "09": "gunship orbit pincer", "10": "grid gunship orbit", "s1": "mines snake hunters", "s2": "strafe swoop convoy"},
 }
 TAGS = {  # tag -> set pieces it favours
     "strafe": ["strafe_run"], "turrets": ["turret_row"], "swoop": ["swoop_pair", "arc_sweep"], "rocks": ["rock_rain"],
@@ -142,6 +148,13 @@ def template(ep, key):
         if w[0] in ("level", "title", "title_en", "theme", "briefing", "debrief"):
             continue
         head.append("  " + s)
+    # The afterword's second variants: each takes half of its template's fliers.
+    for k, v in ALT.get(ep, {}).items():
+        base, alt = "e%d_%s" % (ep, T[ep][k][0]), "e%d_%s" % (ep, v[0])
+        if base in used and alt in info:
+            n0, n3 = used[base]
+            used[alt] = [n0 // 2, n3 // 2]
+            used[base] = [n0 - n0 // 2, n3 - n3 // 2]
     length = float(next((l.split()[1] for l in head if l.split()[0] == "length"), 180))
     return head, frame, budget, used, boss, length
 
@@ -462,6 +475,17 @@ def compose(ep, key, seed):
         rt = [(1, ""), (round(3 + span * 0.36), ""), (round(3 + span * 0.7), ""), (boss_t + 1, "")]
     else:
         rt = [(1, ""), (round(3 + span * 0.36), ""), (round(3 + span * 0.68), ""), (round(end_t - 10), "")]
+    # Four more: early, before the middle, after it and late (in a boss fight: one more while it lasts).
+    if centric:
+        before = boss_t if boss_t else end_t
+        rt += [(1 if rt[0][0] > 6 else round(3 + span * 0.12), ""), (round(before * 0.3), ""), (round(before * 0.62), ""),
+               (boss_t + 28, " hold=0")]
+    elif boss:
+        rt += [(round(3 + span * 0.18), ""), (round(min(boss_t - 4, 3 + span * 0.53)), ""), (boss_t + 6, " hold=0"),
+               (boss_t + 18, " hold=0")]
+    else:
+        rt += [(round(3 + span * 0.12), ""), (round(3 + span * 0.22), ""), (round(3 + span * 0.52), ""),
+               (round(3 + span * 0.84), "")]
     for i, (t, extra) in enumerate(rt):
         events.append((t, "text %s_r%d%s" % (name, i + 1, extra)))
 

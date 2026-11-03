@@ -432,3 +432,197 @@ cube e4_c24
   from "Dr. Amara Okonjo"
 > Ich habe gegossen. Die Kartoffeln blühen. Halden hat sechzig Jahre lang heimlich einen Garten gepflegt, der auf keinem Plan stand, und er hat nie jemandem davon erzählt außer einem Zettel unter einem Stein.
 > Ich werde es allen erzählen. Dafür sind Gärten da.
+
+# ------------------------------------------------------------------------------------------------------ weitere Funksprüche (r5-r8)
+
+radio e4_01_r5
+  from "Lio Tarrant"
+> Auf jeder Stufe steht ein Name! Tausende Namen!
+
+radio e4_01_r6
+  from "ORRIN"
+> Jede Terrasse ist ein Jahrzehnt. Wir fliegen mit dreihundert Metern pro Sekunde durch die Geschichte.
+
+radio e4_01_r7
+  from "MERIDIAN"
+> Besucher werden gebeten, auf den markierten Wegen zu bleiben. Es gibt keine markierten Wege. Bitte bleiben Sie trotzdem darauf.
+
+radio e4_01_r8
+  from "Lio Tarrant"
+> Ich hab gerade 2512 durchschossen! Entschuldige, 2512!
+
+radio e4_02_r5
+  from "Lio Tarrant"
+> Bäume! Echte Bäume! Ich hab noch nie einen echten Baum gesehen!
+
+radio e4_02_r6
+  from "Dr. Amara Okonjo"
+> Zweihundert Jahre Gärtner, die nie einen Apfel gegessen haben. MERIDIANs Gärtner essen nicht.
+
+radio e4_02_r7
+  from "ORRIN"
+> Die Wächter des Gartens stutzen alles, was aus der Reihe wächst. Uns eingeschlossen.
+
+radio e4_02_r8
+  from "Lio Tarrant"
+> Darf ich einen Baum behalten? Einen kleinen? Für mein Schiff?
+
+radio e4_03_r5
+  from "ORRIN"
+> MERIDIAN bewahrt seine Akten über uns in einem wandernden Archiv auf. Es folgt uns.
+
+radio e4_03_r6
+  from "Lio Tarrant"
+> Unsere Akte hat Wachen? Wir haben eine Akte mit Wachen?
+
+radio e4_03_r7
+  from "MERIDIAN"
+> Beteiligte eines Falls haben kein Recht, den Fall zu lesen. Bitte hören Sie auf, den Fall zu lesen.
+
+radio e4_03_r8
+  from "ORRIN"
+> Ich habe die Akte. Dreihundertzwölf Seiten. Seite eins ist eine Zeichnung des Lancers. Sie ist recht gut.
+
+radio e4_04_r5
+  from "Dr. Amara Okonjo"
+> Die Maschinen stutzen alles nach Plan. Der Plan ist zweihundert Jahre alt.
+
+radio e4_04_r6
+  from "Lio Tarrant"
+> Die haben gerade einen Baum halbiert! Das war ein völlig guter Baum!
+
+radio e4_04_r7
+  from "ORRIN"
+> Der verwilderte Garten liegt gleich hinter dem Glas. Die Maschinen meiden ihn. Etwas dort macht ihnen Angst.
+
+radio e4_04_r8
+  from "Dr. Amara Okonjo"
+> Er gehört Mirow. Ich kann ihn riechen. Erde und Regen und etwas Süßes.
+
+radio e4_05_r5
+  from "Major Edda Krenn"
+> Der Archivar trägt die Charta in seinem Kern. Er hat sie nie aus den Augen gelassen.
+
+radio e4_05_r6
+  from "Lio Tarrant"
+> Glaubst du, er liest sie? Nachts? Zum Spaß?
+
+radio e4_05_r7
+  from "ORRIN"
+> Die Regale des Archivs bewegen sich. Sie machen Platz für etwas Großes.
+
+radio e4_05_r8
+  from "Major Edda Krenn"
+> Seine Federhalter versagen! Bleib an ihm dran, Vey!
+
+radio e4_06_r5
+  from "Bürgermeisterin Ilse Varga"
+> Wir sind trotzdem gekommen. Wir sind noch nie irgendwo ungeladen erschienen.
+
+radio e4_06_r6
+  from "Lio Tarrant"
+> MERIDIANs Wachen wissen nicht, was sie mit ihnen anfangen sollen! Die schweben einfach nur!
+
+radio e4_06_r7
+  from "ORRIN"
+> Die Wachen ziehen sich zum Kern zurück. Sie greifen nicht an. Sie warten.
+
+radio e4_06_r8
+  from "Bürgermeisterin Ilse Varga"
+> Unsere Leute landen auf den Terrassen. Sie berühren die Wände. Niemand hat sie je berührt.
+
+radio e4_07_r5
+  from "Dr. Amara Okonjo"
+> Siebenundzwanzig Gründer. Sechsundzwanzig Namen in Gold. Einer in Schwarz.
+
+radio e4_07_r6
+  from "Lio Tarrant"
+> Warum schwärzt man einen Namen? Was hat sie getan?
+
+radio e4_07_r7
+  from "MERIDIAN"
+> Der Widerspruch ist nicht von Belang. Die Entscheidung wurde getroffen. Entscheidungen sind dauerhaft.
+
+radio e4_07_r8
+  from "Major Edda Krenn"
+> Entscheidungen sind dauerhaft, bis jemand noch einmal fragt. Also fragen wir noch einmal.
+
+radio e4_08_r5
+  from "Lio Tarrant"
+> Es ist so hell, dass ich meine Knochen sehe! Okay, nicht wirklich. Fast.
+
+radio e4_08_r6
+  from "ORRIN"
+> Die Abwehr des Kerns ist alles, was MERIDIAN geblieben ist. Das ist eine Menge.
+
+radio e4_08_r7
+  from "Major Edda Krenn"
+> Vargas Leute sind hinter uns. Jeder Einzelne. Halt den Weg offen.
+
+radio e4_08_r8
+  from "Lio Tarrant"
+> Ich hab keine Angst. Ich zittere nur. Aus Stilgründen.
+
+radio e4_09_r5
+  from "Major Edda Krenn"
+> Da ist es. Ihr letztes Schiff. Sie hat es selbst getauft.
+
+radio e4_09_r6
+  from "Lio Tarrant"
+> Sollen wir mit ihr reden? Vielleicht hört sie diesmal zu?
+
+radio e4_09_r7
+  from "ORRIN"
+> Die Schwenkbatterien des Letzten Worts decken beide Flanken. Zuerst die Arme.
+
+radio e4_09_r8
+  from "Major Edda Krenn"
+> Ysolde, bitte. Nicht so.
+
+radio e4_10_r5
+  from "Bürgermeisterin Ilse Varga"
+> Die Abstimmung läuft. Jede Stadt ist auf dem Kanal. Beschäftige es, Nadia.
+
+radio e4_10_r6
+  from "Lio Tarrant"
+> Das ist es, oder? Das große Ding?
+
+radio e4_10_r7
+  from "ORRIN"
+> MERIDIAN leitet jeden Kanal durch seinen Kern. Es will die Abstimmung übertönen.
+
+radio e4_10_r8
+  from "Bürgermeisterin Ilse Varga"
+> Elf Städte durch. Eine fehlt. Therons Läufer kommt. Halt durch!
+
+radio e4_s1_r5
+  from "Dr. Amara Okonjo"
+> Siebenundzwanzig Stühle, und auf allen liegt Staub. Seitdem hat hier niemand mehr gesessen.
+
+radio e4_s1_r6
+  from "ORRIN"
+> Die Wachen des Saals erwachen von unseren Schritten. Vielmehr von unseren Triebwerken.
+
+radio e4_s1_r7
+  from "Lio Tarrant"
+> Der Wächter besteht aus den Stühlen! Er besteht aus den Stühlen!
+
+radio e4_s1_r8
+  from "ORRIN"
+> Seine Knoten sind die Siegel der Gründer. Jedes Siegel, das du brichst, ist eine Unterschrift, hinter der er sich nicht mehr verstecken kann.
+
+radio e4_s2_r5
+  from "Lio Tarrant"
+> Überall Blumen! Und Bienen! Sind das Bienen?
+
+radio e4_s2_r6
+  from "Dr. Amara Okonjo"
+> Er hat Bienen mitgebracht. Natürlich hat er Bienen mitgebracht. Er konnte nie etwas in Ruhe lassen.
+
+radio e4_s2_r7
+  from "ORRIN"
+> Die ordentlichen Wachen sind da. Sie stutzen den wilden Garten. Sie verlieren.
+
+radio e4_s2_r8
+  from "Lio Tarrant"
+> Los, Unkraut, los! Wachs schneller, als sie schneiden können!

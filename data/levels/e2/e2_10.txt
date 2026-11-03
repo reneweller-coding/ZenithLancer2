@@ -13,6 +13,7 @@ level e2_10
   map 0.96 0.55
   briefing e2_10_brief
 
+  at 1     text e2_10_r5
   at 3     wave e2_corvette x=380 path=hover stop=172 wait=6
   at 6     ground e2_bastion form=column x=257 gap=1.5 path=ground dir=180 speed=26
   at 10    wave e2_dustray n=2 form=sides x=60 gap=0.3 path=arc side=1 turn=84 diff=3
@@ -26,6 +27,7 @@ level e2_10
   at 43.1  wave e2_interceptor n=9 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=259 dur=4.5 drop=shield
   at 44.7  ground e2_buggy form=random range=520 gap=0.8
   at 46.6  wave e2_interceptor n=9 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=259 dur=4.5
+  at 48    text e2_10_r6
   at 50    pickup cube x=364 item=e2_c19
   at 51.6  wave e2_lantern x=257 path=hover stop=152 wait=9
   at 53.8  wave e2_interceptor n=2 form=column x=134 gap=0.3 path=arc side=1 turn=60 mirror=1 diff=3
@@ -43,6 +45,7 @@ level e2_10
   at 90.9  ground e2_tank form=line x=467 spacing=220
   at 93.8  wave e2_ember n=3 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=254 dur=3.5 diff=3
   at 94    wave e2_reaper x=169 path=hover stop=144 wait=6
+  at 99    text e2_10_r7
   at 101   scroll 75
   at 101.8 wave e2_corvette x=360 path=hover stop=180 wait=10
   at 102.1 ground e2_tank form=column x=422 gap=1.5 path=ground dir=180 speed=24
@@ -71,3 +74,4 @@ level e2_10
   at 165   end
   at 165   text e2_10_r2 hold=0
   at 176   text e2_10_r3 hold=0
+  at 188   text e2_10_r8 hold=0

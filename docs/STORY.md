@@ -152,6 +152,79 @@ whole mandate rests on the claim that they cannot govern themselves; it cannot f
 it. Karr, the last to believe, is the one who reads MERIDIAN the result. The Prime stops growing; the black glass
 turns clear. Nadia flies home through the gate, which stays open now – for trade, says Quill, already.
 
+## The afterword (episodes 5 and 6, after the credits)
+
+Like part one's sixth episode, two episodes come after the credits: the campaign's end (scores, credits) stays after
+episode 4 and the slot goes on into episode 5. Their frames (length, forks, secrets, bosses, how much there is to
+shoot) are part one's episodes 5 and 6, so the workshop's top tiers come into play.
+
+Ten days after the vote. MERIDIAN filed nothing – and so its failsafe filed for it: **the Auditor** (der Revisor), a
+sealed process in the Black Fleet's reserve that wakes when a case stays open too long. It does not take instructions
+from a "compromised primary". It declares the vote "an irregularity pending review", wakes **the Reserve** – two
+hundred mothballed ships in Nadir's dust ring under **Vice-Commodore Aurel Strand**, who never heard the vote and does
+not care to – and orders the last seed stores of the Prime, sealed under ice on Nadir's small moons, to grow again.
+Ysolde Karr, stripped of her rank, flies a borrowed gunship with the Lancer Wing to undo what she built.
+
+New figures:
+
+- **The Auditor** – MERIDIAN's failsafe. One flat voice, no warmth and no malice; numbers everything as a case, ends
+  every sentence with "Noted." It cannot be argued with, only satisfied: a case is closed by the highest authority.
+- **Vice-Commodore Aurel Strand** – commands the Reserve. Sixties, gruff, dry, loyal to procedure the way other people
+  are loyal to friends. "The Reserve was not consulted." Not cruel; very, very stubborn.
+
+The factions (enemy colours): **the Reserve** (grey hulls under mothball wraps, hazard orange, red lamps), **the Audit**
+(white enamel, red seals, gold scales and ledger lines), **the cold Prime** (black glass under frost, ice violet).
+
+The worlds: **Aschering / Ash Ring** (Nadir's dark dust ring: the Reserve's mothball docks, wrapped hulls in rows),
+**Polarlicht / Pole Light** (Hesperos' poles, where the day side's heat meets the night side's ice in storms under
+green auroras), **Schlackenmonde / Cinder Moons** (Nadir's little moons of slag and ice with the seed stores),
+**Kalliopes Nachtseite / Kalliope's Night Side** (black vaults under frost and violet lamps, the sealed ledgers),
+**Torhafen / Gate Harbour** (the new harbour round the Fold Gate: scaffolds, cargo rings, Quill's second shop half
+built), **Prüfsaal / Audit Hall** (the Auditor's seat: a white court in orbit, ledger lattices, scales of light).
+
+### 5. Revision (The Audit)
+
+1. **e5_01 Offener Fall / Open Case** – a Reserve picket fires on a colonists' convoy. *ash_ring*
+2. **e5_02 Eingemottet / Mothballed** – the Reserve's docks wake. *ash_ring*
+3. **e5_03 Polarsturm / Polar Storm** – the aurora over Hesperos' north pole hides the Auditor's relays. *hesper_pole*
+4. **e5_04 Saatlager / Seed Store** – the first seed store on a cinder moon. *cinder_moons*
+5. **e5_05 Der Prüfer / The Examiner** – the Auditor's enforcer. Boss: the Examiner. *ash_ring*
+6. **e5_06 Karrs Rückkehr / Karr's Return** – Karr, unranked, in a borrowed gunship. *hesper_pole*
+7. **e5_07 Kalte Saat / Cold Seed** – the Prime grows again under ice. *cinder_moons*
+8. **e5_08 Strands Reserve / Strand's Reserve** – the Reserve forms up round its dock fortress. Boss: the Dock
+   Fortress. *ash_ring*
+9. **e5_09 Nordlicht / Northern Light** – the polar relay the Auditor talks through. Boss: the Pole Warden. *hesper_pole*
+10. **e5_10 Die Vorladung / The Summons** – Strand's flagship. Boss: the Summons. *cinder_moons*
+- **e5_s1 Eisgrab / Ice Tomb** (from e5_04) – the first colonists' crashed lander, and the seed sealed with it. Boss:
+  the Frost Germ. *cinder_moons*
+- **e5_s2 Vergessenes Dock / Forgotten Dock** (from e5_06) – a dock no file mentions. *ash_ring*
+
+### 6. Klarglas (Clear Glass)
+
+Strand's flagship falls, but the Auditor is not on it. It withdraws to Kalliope's night side, where MERIDIAN's sealed
+ledgers lie, and reaches for the gate: if the gate closes, the case of Solenne is closed for good.
+
+1. **e6_01 Nachtseite / Night Side** – Kalliope's dark half. *kalliope_night*
+2. **e6_02 Torhafen / Gate Harbour** – the harbour under construction comes under attack. *gate_harbour*
+3. **e6_03 Versiegelte Akten / Sealed Files** – the ledger vaults. *kalliope_night*
+4. **e6_04 Gerüstbau / Scaffolding** – Quill's second shop, defended. *gate_harbour*
+5. **e6_05 Der Gerichtsdiener / The Bailiff** – the Auditor's arm seizes the harbour. Boss: the Bailiff. *gate_harbour*
+6. **e6_06 Prüfsaal / Audit Hall** – into the Auditor's court. *audit_hall*
+7. **e6_07 Gegenprobe / Cross-Check** – MERIDIAN, asked for help, files a counter-claim. *kalliope_night*
+8. **e6_08 Torschluss / Gate Closing** – the Auditor starts closing the gate. *gate_harbour*
+9. **e6_09 Letzte Instanz / Last Instance** – the Auditor's last court ship. Boss: the Appeal. *audit_hall*
+10. **e6_10 Der Revisor / The Auditor** – the failsafe itself. Boss: the Auditor (three phases). *audit_hall*
+- **e6_s1 Ungefiltert / Unfiled** (opens on the way to e6_05) – what MERIDIAN never filed. *kalliope_night*
+- **e6_s2 Schmugglerweg / Smugglers' Way** (opens on the way to e6_09) – Quill's private way round the gate.
+  *gate_harbour*
+
+### The afterword's ending
+
+The Auditor cannot be beaten into agreement; it can only be satisfied. With its court breached, MERIDIAN does what it
+never did: it files the vote – and files itself under the council of Hesperos, "on probation". The Auditor checks the
+signatures, finds them in order, and closes the case: "Noted." Strand, who stood down when Karr read him the vote and
+has flown with her since, hands the Reserve to Varga. The gate stays open. Quill opens his second shop, and the clear glass lies quiet on every world – for two years.
+
 ## The music (tools/music.json)
 
 Title: a darker, wider version of the first part's heroism. Rim: cold, glassy, distant (crystalline arpeggios,

@@ -21,6 +21,7 @@ level e2_s1
   at 14    ground e2_pylon form=line x=248 spacing=220 diff=3
   at 20.1  ground e2_buggy form=line x=382 spacing=220
   at 22.4  wave e2_ember n=6 form=column x=102 gap=0.3 path=arc side=1 turn=66 mirror=1
+  at 25    text e2_s1_r5
   at 28    pickup credits x=354 value=220
   at 31.5  wave e2_dustray n=6 form=v x=352 spacing=66 path=dive turn=61
   at 32.2  ground e2_pylon form=random range=520 gap=0.8
@@ -35,6 +36,7 @@ level e2_s1
   at 62.2  wave e2_swift n=6 form=column x=120 gap=0.3 path=orbit cx=398 cy=285 r=113 dur=4 side=1
   at 66    pickup credits x=394 value=255
   at 66.2  ground e2_buggy form=line x=410 spacing=220 diff=3
+  at 67    text e2_s1_r6
   at 69.1  ground e2_pylon form=random range=520 gap=0.8
   at 71.2  wave e2_lantern x=295 path=hover stop=144 wait=7
   at 78.7  wave e2_lantern x=360 path=hover stop=160 wait=7
@@ -61,3 +63,5 @@ level e2_s1
   at 130   boss e2_bunkerguard
   at 131   text e2_s1_r4
   at 135   end
+  at 136   text e2_s1_r7 hold=0
+  at 148   text e2_s1_r8 hold=0

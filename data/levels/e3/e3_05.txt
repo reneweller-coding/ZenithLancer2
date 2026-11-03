@@ -13,6 +13,7 @@ level e3_05
   map 0.48 0.3
   briefing e3_05_brief
 
+  at 1     text e3_05_r5
   at 3     wave e3_forgemite n=6 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=259 dur=3.5
   at 6     wave e3_cinder n=6 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=259 dur=3.5
   at 8     obstacle e3_glassrock n=1 form=random range=600 gap=0.8 path=drift speed=82
@@ -37,6 +38,7 @@ level e3_05
   at 52.6  obstacle e3_anvil x=539 path=drift speed=44
   at 53    pickup cube x=232 item=e3_c09
   at 53.1  obstacle e3_anvil x=201 path=drift speed=62 diff=3
+  at 54    text e3_05_r6
   at 56    pickup credits x=274 value=435
   at 57.4  wave e3_cinder n=7 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=298 dur=3.5
   at 57.5  obstacle e3_ashrock n=1 form=random range=600 gap=1.2 path=drift speed=89
@@ -60,6 +62,7 @@ level e3_05
   at 101.4 obstacle e3_ashrock n=2 form=random range=600 gap=1 path=drift speed=77
   at 106.5 wave e3_forgemite n=5 form=line x=360 spacing=101 path=uturn stop=259 r=80
   at 107.8 obstacle e3_glassrock n=2 form=random range=600 gap=1 path=drift speed=85
+  at 111   text e3_05_r7
   at 111.3 wave e3_forgemite n=8 form=grid cols=4 x=360 spacing=72 dy=50 path=straight speed=130
   at 111.8 wave e3_glasswing n=6 form=grid cols=6 x=360 spacing=68 dy=50 path=straight speed=152 diff=3
   at 112   scroll 50
@@ -100,3 +103,4 @@ level e3_05
   at 184   text e3_05_r2 hold=0
   at 186   end
   at 195   text e3_05_r3 hold=0
+  at 207   text e3_05_r8 hold=0

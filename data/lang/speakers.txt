@@ -20,12 +20,24 @@ machine announcer Mining tower Ember-12, automatic
 machine announcer Probe Far-3, ship's log
 machine announcer Relais Saum-2, Automatik
 machine announcer Relay Rim-2, automatic
+machine announcer Reserve dock Ash-3, automatic
+machine announcer Reservedock Asche-3, Automatik
 machine announcer Schmiedestadt Vier, Durchsage
 machine announcer Schwarze Flotte, Bordarchiv
 machine announcer Sonde Ferne-3, Bordlogbuch
 machine announcer Storm Crown, north anchor, automatic
 machine announcer Sturmkrone, Anker Nord, Automatik
 machine announcer Vael Ring Observatory, automatic
+auditor auditor Der Revisor
+auditor auditor Der Revisor, Aushang
+auditor auditor Der Revisor, Befehl 0001
+auditor auditor Der Revisor, Polwächter
+auditor auditor Der Revisor, unvollendet
+auditor auditor The Auditor
+auditor auditor The Auditor, Pole Warden
+auditor auditor The Auditor, notice
+auditor auditor The Auditor, order 0001
+auditor auditor The Auditor, unfinished
 radio child Mira, 8 Jahre, Relaisstation Saum-5
 radio child Mira, aged 8, Relay Station Rim-5
 radio child Nell, 9 Jahre, Kallos
@@ -34,14 +46,22 @@ halvard halvard Captain Halvard
 halvard halvard Kapitänin Halvard
 karr karr Commodore Ysolde Karr
 karr karr Kommodore Ysolde Karr
+karr karr Ysolde Karr
 krenn krenn Major Edda Krenn
 radio man Arbeiter Toma Reyes, Glutseite
+radio man Black Fleet Reserve, dock tag
+radio man Black Fleet Reserve, page 1
 radio man Bürgermeister von Theron
+radio man Captain Ivo Brennan, private
+radio man Captain Ivo Brennan, scrawl
+radio man Convoy H-11, night side transport
 radio man Council of Kallos
 radio man Council of the twilight cities, open channel
+radio man Dust ring, berth 12
 radio man Erzschürfer Kessel-4
 radio man Forge City Four, weather service
 radio man Forge City Nine, open channel
+radio man Forgotten dock, crate label
 radio man Halden Mirow
 radio man Halden Mirow, Glashaus
 radio man Halden Mirow, Labor M
@@ -49,37 +69,70 @@ radio man Halden Mirow, Laboratory M
 radio man Halden Mirow, Quellcode
 radio man Halden Mirow, glasshouse
 radio man Halden Mirow, source code
+radio man Kapitän Ivo Brennan, Gekritzel
+radio man Kapitän Ivo Brennan, privat
+radio man Konvoi H-11, Transport Nachtseite
 radio man Mayor of Theron
 radio man Ore prospector Kettle-4
 radio man Rat der Dämmerstädte, offener Kanal
 radio man Rat von Kallos
+radio man Reserve der Schwarzen Flotte, Dockplakette
+radio man Reserve der Schwarzen Flotte, Seite 1
 radio man Schmiedestadt Neun, offener Kanal
 radio man Schmiedestadt Vier, Wetterdienst
+radio man Staubring, Liegeplatz 12
+radio man Vergessenes Dock, Kistenetikett
+radio man Wall of the lander Hesper One
+radio man Wand des Landers Hesper Eins
 radio man Worker Toma Reyes, ember side
+radio man2 Audit Hall, rule 1
+radio man2 Black Fleet Reserve, page 1, handwritten
+radio man2 Black Fleet registry
 radio man2 Cold Forge, pinned to the door
 radio man2 Convoy Kallos–Theron
 radio man2 Council of the twilight cities
+radio man2 Court of Thalassa, ruling
+radio man2 Der Gerichtsdiener
+radio man2 Der Prüfer, Protokoll
+radio man2 Die Berufung, Schriftsatz
+radio man2 Gericht von Thalassa, Urteil
 radio man2 Halden Mirow, East-3
 radio man2 Halden Mirow, Ost-3
+radio man2 Hesper Eins, letzter Eintrag
+radio man2 Hesper One, last entry
 radio man2 Kalte Esse, an die Tür geheftet
 radio man2 Konvoi Kallos–Theron
+radio man2 Prüfsaal, Regel 1
 radio man2 Rat der Dämmerstädte
+radio man2 Register der Schwarzen Flotte
+radio man2 Reserve der Schwarzen Flotte, Seite 1, handschriftlich
 radio man2 Technician Brann, Relay Rim-7
 radio man2 Techniker Brann, Relais Saum-7
+radio man2 The Appeal, brief
+radio man2 The Bailiff
+radio man2 The Examiner, record
 radio man2 Unbekannt, Horchposten Elf
+radio man2 Unbekannt, Saatlager 1
 radio man2 Unbekannter Wachsoldat, Eiskeller
 radio man2 Unknown guard, Ice Cellar
 radio man2 Unknown, Listening Post Eleven
+radio man2 Unknown, seed store 1
 meridian meridian MERIDIAN
+meridian meridian MERIDIAN an den Revisor
+meridian meridian MERIDIAN to the Auditor
 meridian meridian MERIDIAN, Akte
 meridian meridian MERIDIAN, Aushang
 meridian meridian MERIDIAN, Bauakte
 meridian meridian MERIDIAN, Bescheid
 meridian meridian MERIDIAN, Durchsage
+meridian meridian MERIDIAN, Hauptbuch 12
 meridian meridian MERIDIAN, announcement
 meridian meridian MERIDIAN, construction file
 meridian meridian MERIDIAN, file
+meridian meridian MERIDIAN, ledger 12
 meridian meridian MERIDIAN, notice
+- narrator A child, twilight city 4, 2531
+- narrator An old woman, night side, 2588
 - narrator Archiv Kalliope
 - narrator Archiv Kalliope, Terrasse 1
 - narrator Archiv Kalliope, Terrasse 12
@@ -88,12 +141,26 @@ meridian meridian MERIDIAN, notice
 - narrator Arden Hale, Gründerin, 2421
 - narrator Arden Hale, founder, 2421
 - narrator Councillor of Selene, 2585
+- narrator Das Faltentor
 - narrator Das Faltentor, Rand des Solenne-Systems
+- narrator Die Schlackenmonde von Nadir
 - narrator Die Sturmbänder von Nadir
 - narrator Die Sturmkrone über Nadir
 - narrator Directorate Academy, commemorative volume 2594
 - narrator Direktoratsakademie, Festschrift 2594
 - narrator Dämmerstadt Kallos, Hesperos
+- narrator Ein Kind, Dämmerstadt 4, 2531
+- narrator Eine alte Frau, Nachtseite, 2588
+- narrator Faltentor, Automatik
+- narrator Fold Gate, automatic
+- narrator Freiwillige im Hafen, Hesperos
+- narrator Halden Mirow, 2512
+- narrator Hesperos Council, old notice
+- narrator Hesperos Council, resolution 1
+- narrator Hesperos harbour volunteers
+- narrator Hesperos militia
+- narrator Hesperos, Nachtseite
+- narrator Hesperos, night side
 - narrator Kalliope archive
 - narrator Kalliope archive, sealed
 - narrator Kalliope archive, terrace 1
@@ -102,18 +169,29 @@ meridian meridian MERIDIAN, notice
 - narrator Kalliope, Archivmond von Nadir
 - narrator Kalliope, Nadir and Solenne
 - narrator Kalliope, Nadir und Solenne
+- narrator Kalliope, Wartungsplakette
 - narrator Kalliope, archive moon of Nadir
+- narrator Kalliope, die Nachtseite
+- narrator Kalliope, maintenance tag
+- narrator Kalliope, the night side
+- narrator Miliz von Hesperos
 - narrator Nadir, five light years beyond the gate
 - narrator Nadir, fünf Lichtjahre hinter dem Tor
+- narrator Nadir, ten days after the vote
+- narrator Nadir, zehn Tage nach der Abstimmung
 - narrator Rand des Solenne-Systems, 2615
+- narrator Rat von Hesperos, Beschluss 1
+- narrator Rat von Hesperos, alter Aushang
 - narrator Ratsherr von Selene, 2585
 - narrator Rim of the Solenne system, 2615
 - narrator Saatlinie 0912
 - narrator Seed line 0912
 - narrator Settler Marisol Ortega, Sun Bunker, 2465
 - narrator Siedlerin Marisol Ortega, Sonnenbunker, 2465
+- narrator The Fold Gate
 - narrator The Fold Gate, rim of the Solenne system
 - narrator The Storm Crown above Nadir
+- narrator The cinder moons of Nadir
 - narrator The storm bands of Nadir
 - narrator Twilight city of Kallos, Hesperos
 - narrator Unbekannt, durch das Faltentor
@@ -125,10 +203,21 @@ directorate officer Fregatte Treue, Wissenschaftsoffizier
 directorate officer Frigate Loyal, science officer
 directorate officer Ice Cellar, Directorate seal Omega
 okonjo okonjo Dr. Amara Okonjo
+okonjo okonjo Dr. Amara Okonjo, Feldnotizen
+okonjo okonjo Dr. Amara Okonjo, field notes
+okonjo okonjo Saatlinie 2615-K (Okonjo)
+okonjo okonjo Seed line 2615-K (Okonjo)
 orrin orrin ORRIN
 quill quill Bastian Quill
+quill quill Bastian Quill, Kassenbuch
 quill quill Bastian Quill, Werbefunk
 quill quill Bastian Quill, advertising broadcast
+quill quill Bastian Quill, ledger
+quill quill Quill & Quill, Torhafen
+quill quill Quill & Quill, gate harbour
+strand strand Aurel Strand
+strand strand Vice-Commodore Aurel Strand
+strand strand Vizekommodore Aurel Strand
 tarrant tarrant Lio Tarrant
 tarrant tarrant Lio Tarrant, Kurierdienst Saum
 tarrant tarrant Lio Tarrant, Rim Courier Service

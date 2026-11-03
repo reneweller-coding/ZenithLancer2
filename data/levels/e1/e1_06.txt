@@ -19,6 +19,7 @@ level e1_06
   at 14    ground e1_icehauler form=column x=363 gap=1.5 path=ground dir=180 speed=23 diff=3
   at 14.6  wave e1_frostwing n=4 form=column gap=0.6 path=strafe side=1 y=113 amp=60 freq=0.4 speed=150
   at 17.7  ground e1_frostturret form=random range=520 gap=0.8
+  at 24    text e1_06_r5
   at 24.3  wave e1_glint n=8 form=column x=90 gap=0.3 path=arc side=1 turn=67 mirror=1
   at 24.8  ground e1_sledge form=column x=532 gap=1.5 path=ground dir=180 speed=21
   at 31    pickup credits x=449 value=150
@@ -27,6 +28,7 @@ level e1_06
   at 39.8  wave e1_frostwing n=5 form=column gap=0.6 path=strafe side=-1 y=135 amp=60 freq=0.4 speed=150
   at 40.4  wave e1_frostwing n=2 form=sides x=60 gap=0.3 path=arc side=1 turn=82 diff=3
   at 41.5  ground e1_frostturret form=random range=520 gap=0.8
+  at 42    text e1_06_r6
   at 49.5  wave e1_frostwing n=6 form=line x=360 spacing=104 path=uturn stop=246 r=80
   at 49.8  ground e1_sledge form=line x=517 spacing=220
   at 50    pickup cube x=206 item=e1_c11
@@ -45,6 +47,7 @@ level e1_06
   at 91    pickup plan x=660 item=mirowstylus
   at 92.5  ground e1_sledge form=column x=524 gap=1.5 path=ground dir=180 speed=20
   at 94    wave e1_frostwing n=5 form=column gap=0.6 path=strafe side=-1 y=107 amp=60 freq=0.4 speed=150
+  at 96    text e1_06_r7
   at 98    pickup credits x=181 value=200
   at 100   ground e1_frostturret form=line x=370 spacing=220
   at 101.6 wave e1_frostwing n=5 form=column x=145 gap=0.35 path=loop stop=260 r=70 mirror=1
@@ -70,6 +73,7 @@ level e1_06
   at 146.4 ground e1_frostturret form=random range=520 gap=0.8
   at 150.8 wave e1_frostwing n=7 form=sides x=60 gap=0.4 path=arc side=1 turn=82
   at 151.8 ground e1_icecrawler form=column x=489 gap=1.5 path=ground dir=180 speed=21
+  at 153   text e1_06_r8
   at 156   pickup credits x=171 value=200
   at 156.2 wave e1_skater n=6 form=column x=120 gap=0.3 path=orbit cx=370 cy=277 r=131 dur=4 side=1
   at 157.9 ground e1_frostturret form=random range=520 gap=0.8

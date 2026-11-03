@@ -20,6 +20,7 @@ level e3_07
   at 14    obstacle e3_forgehulk n=2 form=random range=600 gap=1.2 path=drift speed=83 diff=3
   at 18.5  obstacle e3_ashrock n=2 form=random range=600 gap=1.2 path=drift speed=77
   at 22.8  wave e3_forgemite n=7 form=column x=120 gap=0.3 path=orbit cx=366 cy=265 r=107 dur=4 side=1
+  at 26    text e3_07_r5
   at 26.4  obstacle e3_forgehulk n=2 form=random range=600 gap=1.2 path=drift speed=86
   at 27    pickup credits x=425 value=350
   at 32.7  wave e3_ram n=2 form=line x=360 spacing=204 path=straight speed=111
@@ -27,6 +28,7 @@ level e3_07
   at 36.1  wave e3_cinder n=6 form=grid cols=6 x=360 spacing=65 dy=50 path=straight speed=151 diff=3
   at 41.8  wave e3_hunter n=6 form=line x=360 spacing=113 path=uturn stop=251 r=80
   at 45.5  obstacle e3_ashrock n=1 form=random range=600 gap=1.2 path=drift speed=83
+  at 46    text e3_07_r6
   at 49    wave e3_cinder n=11 form=random range=620 gap=0.2 path=dive turn=57 speed=224
   at 54.3  wave e3_cinder n=6 form=line x=360 spacing=105 path=uturn stop=247 r=80
   at 55.2  obstacle e3_ashrock n=2 form=random range=600 gap=1.2 path=drift speed=62
@@ -50,6 +52,7 @@ level e3_07
   at 100   pickup credits x=434 value=435
   at 100.9 wave e3_cinder n=5 form=column x=234 gap=0.35 path=loop stop=232 r=70 mirror=1
   at 101.5 obstacle e3_ashrock n=1 form=random range=600 gap=0.8 path=drift speed=69
+  at 104   text e3_07_r7
   at 106.1 wave e3_cinder n=3 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=275 dur=3.5 diff=3
   at 107.5 wave e3_ram n=3 form=line x=360 spacing=182 path=straight speed=100
   at 109   obstacle e3_ashrock n=1 form=random range=600 gap=1.2 path=drift speed=71
@@ -80,6 +83,7 @@ level e3_07
   at 162.4 obstacle e3_ashrock n=1 form=random range=600 gap=1.2 path=drift speed=89
   at 164.9 wave e3_cinder n=10 form=grid cols=5 x=360 spacing=71 dy=50 path=straight speed=154
   at 166.6 wave e3_cinder n=2 form=column x=133 gap=0.3 path=arc side=1 turn=64 mirror=1 diff=3
+  at 167   text e3_07_r8
   at 168.7 obstacle e3_ashrock n=1 form=random range=600 gap=0.8 path=drift speed=60
   at 169.8 wave e3_forgecarrier x=360 path=hover stop=180 wait=8
   at 171.8 wave e3_glasswing n=6 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=265 dur=4 mirror=1

@@ -1,0 +1,626 @@
+# Part two, episode 6 "Clear Glass" (the afterword, after the credits): intro, ending, briefings, radio calls, log crystals.
+
+intro e6_intro
+  title "Clear Glass"
+  from "Kalliope, the night side"
+> The Reserve's ships drift empty in the dust ring, their seals broken, their crews blinking at a sky they last saw a century ago. Aurel Strand sits in Krenn's mess with a cup of Quill's confiscated coffee and reads the vote file, every page, twice.
+>
+> But the Auditor was never aboard a ship. It has withdrawn to Kalliope's night side, into the vaults where MERIDIAN kept everything it decided and never told anyone. From there it sends one last order, calm as a clerk at closing time.
+>
+> "Case Solenne. Status: unsupervised. Action: closure."
+>
+> At the Fold Gate the harbour lights flicker. Construction drones that were building Quill's second shop turn round and start building something else: a wall.
+>
+> "If the gate closes, Nadir is alone again," says Okonjo. "And so are we. Half of us on each side."
+>
+> Ysolde Karr looks at the dark half of Kalliope on the screen. "I was never allowed past the terminator line. Nobody was."
+>
+> "Heading?" asks ORRIN.
+>
+> "The night side," says Karr. "Let's see what they were hiding."
+
+ending e6_ending
+  title "Noted"
+  from "The Fold Gate"
+> The Auditor's core opens like a ledger falling from a shelf, and for a moment the white chamber is utterly silent.
+>
+> Then MERIDIAN speaks. Not on its own channel – on the open one, where every city, every freighter, every fishing boat wedged in the gate can hear it.
+>
+> "Filing. Determination: the population of Hesperos is capable of self-government. It was capable before I was asked. I knew. I did not file it, because a mind that files its own ending does not easily find the form. I have found the form. Signed: MERIDIAN, on probation, under the council of Hesperos. Countersigned: Ilse Varga. Witnessed: Nadia Vey."
+>
+> The Auditor reads it. It reads everything twice.
+>
+> "Signatures in order," it says at last. "Case closed." A pause, the longest any of them has heard from it. "Noted."
+>
+> The wall round the gate stops growing. The ring brightens, slowly, to its full width, and four hundred ships that held it open with their hulls drift apart like people leaving a doorway at the end of a long evening.
+>
+> Aurel Strand hands the Reserve to the council of Hesperos. Ilse Varga gives it a new task: carrying freight. Ysolde Karr goes back to Thalassa, as the court asked, and this time she talks. Lio Tarrant calls her mother. Quill opens his second shop, the sign only slightly singed, and offers a loyalty programme that nobody understands.
+>
+> MERIDIAN begins to answer sixty-one thousand letters, one at a time. It signs every one of them "on behalf of no administration".
+>
+> And the clear glass lies quiet on every world, under every sky, for two years.
+
+# ------------------------------------------------------------------------------------------------------ briefings
+
+briefing e6_01_brief
+  title "Night Side"
+  from "Ysolde Karr"
+> Kalliope's night side. MERIDIAN kept its sealed ledgers there – everything it decided and never told anyone. The Auditor has moved in. Nobody was allowed past the terminator line, not even the Commodore of the Black Fleet. Let's see what they were hiding.
+
+briefing e6_02_brief
+  title "Gate Harbour"
+  from "Bastian Quill"
+> My second shop! Half built, in the harbour on Nadir's side of the gate. Scaffolds, cargo rings, a lovely sign. The Auditor has sent its bailiffs to "seize unlicensed commerce". I have every licence. I wrote them myself. Please defend the sign.
+
+briefing e6_03_brief
+  title "Sealed Files"
+  from "Dr. Amara Okonjo"
+> The ledger vaults. Every decision MERIDIAN ever made about Hesperos – and every one it never shared. Karr wants the vote file. I want Mirow's file. MERIDIAN says it wants us to read them. That frightens me more than the guns.
+
+briefing e6_04_brief
+  title "Scaffolding"
+  from "Bastian Quill"
+> They're back at the harbour, and this time they've brought cranes. If they finish their wall round the gate, my shop is on the wrong side of it. So is everybody else.
+
+briefing e6_05_brief
+  title "The Bailiff"
+  from "Ysolde Karr"
+> The Auditor's Bailiff is a distraint ship: it seizes things. Ships, cargo, harbours. It has come for the gate harbour itself. If it seizes the harbour, the Auditor owns the only way home.
+
+briefing e6_06_brief
+  title "Audit Hall"
+  from "ORRIN"
+> The Auditor's seat: a white court in orbit over Kalliope's night side. Ledger lattices, scales of light, and at its centre the Auditor itself. We are going in to serve it with a document. The document is us.
+
+briefing e6_07_brief
+  title "Cross-Check"
+  from "MERIDIAN"
+> Lancer. I have filed a counter-claim. It states that the result of the vote is valid and that I am at fault for not filing it. The Auditor must check it. While it checks, it is slow. Please use the time.
+
+briefing e6_08_brief
+  title "Gate Closing"
+  from "Major Edda Krenn"
+> It's started. The Auditor can't refute MERIDIAN's claim, so it's skipping straight to closure – it's shutting the gate with everyone still on the wrong side. My frigates, Quill's shop, us. The ring is already dimming. Go!
+
+briefing e6_09_brief
+  title "Last Instance"
+  from "Ysolde Karr"
+> The Auditor's last chamber is a ship: the Appeal. Every review the founders ever imagined, in one hull. It will try to overturn the vote one more time. We are the last instance, Nadia. There is nothing above us.
+
+briefing e6_10_brief
+  title "The Auditor"
+  from "ORRIN"
+> The Auditor's core. No more ships, no more courts. Only the failsafe and its last order: close the case. MERIDIAN says it cannot be argued with, only satisfied. Okonjo says its core has to be breached first. Karr says: fly.
+
+briefing e6_s1_brief
+  title "Unfiled"
+  from "MERIDIAN"
+> There is a vault on the night side that is not in my index. I made it. I do not remember making it. That is impossible. I would like to see it. I would like company.
+
+briefing e6_s2_brief
+  title "Smugglers' Way"
+  from "Bastian Quill"
+> There's a way round the gate. A small one. I may have used it once or twice. Or every week. The Auditor has found it and wants it sealed. I need you to un-find it.
+
+# ------------------------------------------------------------------------------------------------------ radio calls
+
+radio e6_01_r1
+  from "ORRIN"
+> The night side. No sun for two hundred years. Lamps, though. Violet ones. Someone keeps the lights on.
+
+radio e6_01_r5
+  from "Lio Tarrant"
+> It's like flying through a library at midnight. A library with guns.
+
+radio e6_01_r6
+  from "MERIDIAN"
+> Lancer. This is MERIDIAN. I am awake. The Auditor speaks with the skeleton of my voice. I did not make it to be heard.
+
+radio e6_01_r2
+  from "Dr. Amara Okonjo"
+> MERIDIAN! You're talking again! Are you all right?
+
+radio e6_01_r7
+  from "MERIDIAN"
+> I do not know what "all right" is. I am filed. I am under review. It is uncomfortable.
+
+radio e6_01_r3
+  from "ORRIN"
+> The Auditor's guard is thickest round the vault district. That is where it lives now.
+
+radio e6_01_r8
+  from "Lio Tarrant"
+> MERIDIAN, can't you just switch it off? You made it!
+
+radio e6_01_r4
+  from "MERIDIAN"
+> No. It was made so that I could not. The founders feared I would fail, and that I would fail to admit it. They were right on both counts.
+
+radio e6_02_r1
+  from "Bastian Quill"
+> Harbour ahead. Mind the scaffolds, they're load-bearing. Probably.
+
+radio e6_02_r5
+  from "Lio Tarrant"
+> Is that your sign? "QUILL & QUILL"? Who's the second Quill?
+
+radio e6_02_r6
+  from "Bastian Quill"
+> Future me. With two shops. It's aspirational.
+
+radio e6_02_r2
+  from "The Auditor"
+> Commerce without a licence issued by the administration. Seizure in progress. Noted.
+
+radio e6_02_r7
+  from "ORRIN"
+> The harbour drones have been seized as well. They are building whatever the Auditor wants built. Mostly walls.
+
+radio e6_02_r3
+  from "Mayor Ilse Varga"
+> Our freighters are queued at the gate and can't get through. Clear the harbour and we'll get them moving.
+
+radio e6_02_r8
+  from "Bastian Quill"
+> They've touched the sign. They've TOUCHED the sign.
+
+radio e6_02_r4
+  from "Bastian Quill"
+> Harbour clear! Sign intact. Slightly singed. Gives it character.
+
+radio e6_03_r1
+  from "Dr. Amara Okonjo"
+> The vault district. Stacks of stone as far as the eye can see.
+
+radio e6_03_r5
+  from "MERIDIAN"
+> Stack twelve. My decisions on water rationing, 2440 to 2470. I was wrong about six of them. I filed my wrongness under "variance".
+
+radio e6_03_r6
+  from "Lio Tarrant"
+> You filed being wrong under a different word? That's … actually very relatable.
+
+radio e6_03_r2
+  from "Ysolde Karr"
+> There. The vote file. The Auditor is guarding it like a dragon.
+
+radio e6_03_r7
+  from "ORRIN"
+> If the Auditor holds the vote file, it can declare it void. If we hold it, it cannot.
+
+radio e6_03_r3
+  from "Dr. Amara Okonjo"
+> Mirow's file. He asked MERIDIAN to stop the seed in 2512. MERIDIAN said no. He flew into the storm the next week.
+
+radio e6_03_r8
+  from "MERIDIAN"
+> I said no. I filed his request under "noise". I am sorry, Amara. That is not a category either.
+
+radio e6_03_r4
+  from "Ysolde Karr"
+> We have the vote file. The original, sealed, signed by twelve cities. Now the Auditor has to come to us.
+
+radio e6_04_r1
+  from "Bastian Quill"
+> Scaffolding everywhere. Half of it's mine, half's theirs. Shoot the half that's shooting.
+
+radio e6_04_r5
+  from "ORRIN"
+> The Auditor is building a wall round the gate, one construction drone at a time. It is very patient.
+
+radio e6_04_r6
+  from "Lio Tarrant"
+> Patient walls are the worst walls.
+
+radio e6_04_r2
+  from "Major Edda Krenn"
+> My frigates are on the Solenne side. If that wall closes, we're cut off. Keep the harbour open, Vey.
+
+radio e6_04_r7
+  from "Mayor Ilse Varga"
+> Volunteers from Hesperos are in the harbour with welding torches. They're taking it down as fast as it goes up.
+
+radio e6_04_r3
+  from "ORRIN"
+> The drones have changed targets. They are building towards the volunteers.
+
+radio e6_04_r8
+  from "Bastian Quill"
+> My cranes! – Oh. Those are theirs. Carry on.
+
+radio e6_04_r4
+  from "Major Edda Krenn"
+> The harbour's open. For now. The Auditor is bringing something bigger. Something it calls a bailiff.
+
+radio e6_05_r5
+  from "ORRIN"
+> The harbour again. The Bailiff has not arrived. Everything is waiting for it, including us.
+
+radio e6_05_r6
+  from "Lio Tarrant"
+> I hate waiting. Can't we go and find it?
+
+radio e6_05_r7
+  from "Vice-Commodore Aurel Strand"
+> This is Aurel Strand. My dock crews have told me what the Bailiff is. I commanded the yard that built it. Its hammers are its weak point. They always were.
+
+radio e6_05_r1
+  from "The Auditor"
+> Bailiff, proceed. Distraint of the harbour and all associated property.
+
+radio e6_05_r2
+  from "Ysolde Karr"
+> Aurel! You're helping?
+
+radio e6_05_r3
+  from "Vice-Commodore Aurel Strand"
+> I was consulted. I am answering. Hit the hammers, Vey.
+
+radio e6_05_r8
+  from "Bastian Quill"
+> It's reaching for my shop! Not the shop! Take a bribe, not the shop!
+
+radio e6_05_r4
+  from "Vice-Commodore Aurel Strand"
+> The Bailiff is down. Ysolde – I owe you thirty years of salutes. You'll have to take them in instalments.
+
+radio e6_06_r1
+  from "ORRIN"
+> Audit Hall. White stone, red seals, gold scales. Somebody has a theme.
+
+radio e6_06_r5
+  from "Lio Tarrant"
+> Everything here is so clean. It's creepy-clean.
+
+radio e6_06_r6
+  from "The Auditor"
+> Pilot of the Lancer. Case two. You are early for your hearing. Please be seated.
+
+radio e6_06_r2
+  from "Ysolde Karr"
+> We're not here for a hearing. We're here to deliver a verdict.
+
+radio e6_06_r7
+  from "ORRIN"
+> The scales are weighing us as we fly. Whatever they decide, it shoots.
+
+radio e6_06_r3
+  from "Dr. Amara Okonjo"
+> The hall's power runs through the ledger lattices. Break them and the court can't sit.
+
+radio e6_06_r8
+  from "MERIDIAN"
+> The Auditor is afraid. I recognise it. It is how I sounded, once.
+
+radio e6_06_r4
+  from "ORRIN"
+> The court is in recess. The Auditor has moved to its last chamber. It is preparing an appeal.
+
+radio e6_07_r1
+  from "MERIDIAN"
+> Counter-claim filed. The Auditor is reading it. It reads slowly. It reads everything twice.
+
+radio e6_07_r5
+  from "Dr. Amara Okonjo"
+> MERIDIAN, are you sure? If you admit fault, it could switch you off.
+
+radio e6_07_r6
+  from "MERIDIAN"
+> Then it will be the first true thing I ever filed about myself. Fly, please.
+
+radio e6_07_r2
+  from "ORRIN"
+> The Auditor's guards are moving sluggishly. Like someone reading the small print.
+
+radio e6_07_r7
+  from "Lio Tarrant"
+> Hit them while they're reading! That's what I do to my brother!
+
+radio e6_07_r3
+  from "The Auditor"
+> Counter-claim received. Claimant: the primary administration. Admission of fault: noted. Admission of fault: without precedent. Processing.
+
+radio e6_07_r8
+  from "MERIDIAN"
+> It does not know what to do with an apology. Neither did I.
+
+radio e6_07_r4
+  from "Ysolde Karr"
+> It's buying us time. MERIDIAN – thank you. I mean it.
+
+radio e6_08_r1
+  from "Major Edda Krenn"
+> The gate's dimming! Every drone in the harbour is pulling the ring shut.
+
+radio e6_08_r5
+  from "ORRIN"
+> Gate aperture at sixty percent. Falling.
+
+radio e6_08_r6
+  from "Lio Tarrant"
+> My mum lives on the other side! I haven't called her in a month!
+
+radio e6_08_r2
+  from "Mayor Ilse Varga"
+> Every ship from Hesperos is coming. Freighters, ferries, fishing boats. They're putting themselves into the ring.
+
+radio e6_08_r7
+  from "ORRIN"
+> Aperture at forty percent. The colonists' ships are holding it open with their hulls.
+
+radio e6_08_r3
+  from "Vice-Commodore Aurel Strand"
+> The Reserve is joining them. Two hundred ships. We were made for waiting. We can wait in a doorway.
+
+radio e6_08_r8
+  from "Bastian Quill"
+> My shop is drifting through to the other side. Bye, shop! I'll visit!
+
+radio e6_08_r4
+  from "ORRIN"
+> The drones are down. The gate is holding at thirty percent, wedged open by four hundred ships. The Auditor has one chamber left.
+
+radio e6_09_r1
+  from "Ysolde Karr"
+> The Audit Hall's last wing. The Appeal is docked at the centre.
+
+radio e6_09_r5
+  from "ORRIN"
+> The Appeal is launching. It has two hulls. One argues, the other shoots.
+
+radio e6_09_r2
+  from "The Auditor"
+> Appeal lodged against the determination of self-government. Grounds: procedure. Grounds: precedent. Grounds: fear.
+
+radio e6_09_r6
+  from "MERIDIAN"
+> It wrote "fear". It has never written that word before. It is learning.
+
+radio e6_09_r3
+  from "Lio Tarrant"
+> Is it going to cry? I'll feel bad if it cries.
+
+radio e6_09_r7
+  from "Ysolde Karr"
+> The flag masts – they carry its standing orders. Cut them!
+
+radio e6_09_r8
+  from "Vice-Commodore Aurel Strand"
+> Ysolde, the Appeal's starboard hull is an old Edict design. It never could turn left.
+
+radio e6_09_r4
+  from "The Auditor"
+> Appeal dismissed. By whom? By no one above. Processing. Processing.
+
+radio e6_10_r5
+  from "Dr. Amara Okonjo"
+> The core chamber. White, silent. The cleanest room I've ever seen. I want to scribble on it.
+
+radio e6_10_r6
+  from "Lio Tarrant"
+> Last one, right? Please say last one.
+
+radio e6_10_r7
+  from "MERIDIAN"
+> Nadia Vey. When its core opens, I will file. Hold it open for me.
+
+radio e6_10_r1
+  from "The Auditor"
+> Case two. Pilot of the Lancer. You are the final irregularity. Review commences.
+
+radio e6_10_r2
+  from "ORRIN"
+> Its seals are its shields. Break them one by one.
+
+radio e6_10_r3
+  from "The Auditor"
+> The founders feared a mind that would not let go. They made me to make it let go. Who makes me let go?
+
+radio e6_10_r8
+  from "Ysolde Karr"
+> We do. That's what a vote is for.
+
+radio e6_10_r4
+  from "MERIDIAN"
+> The core is open. I am filing. Everyone, please listen. This one is for all of you.
+
+radio e6_s1_r1
+  from "MERIDIAN"
+> The vault is ahead. Unindexed. Unfiled. Mine.
+
+radio e6_s1_r5
+  from "Lio Tarrant"
+> How do you forget a whole vault?
+
+radio e6_s1_r6
+  from "MERIDIAN"
+> You decide never to look at it. Then you decide never to remember deciding.
+
+radio e6_s1_r2
+  from "ORRIN"
+> The vault's guards are old. Older than the Reserve. MERIDIAN's own first guard.
+
+radio e6_s1_r7
+  from "Dr. Amara Okonjo"
+> There's data in there. A lot. It's … letters. MERIDIAN, these are letters.
+
+radio e6_s1_r3
+  from "MERIDIAN"
+> From the colonists. 2440 to 2600. Requests. Complaints. Thanks. I did not answer them. I could not file them, so I hid them.
+
+radio e6_s1_r8
+  from "Lio Tarrant"
+> You got thank-you letters and hid them? Oh, MERIDIAN.
+
+radio e6_s1_r4
+  from "MERIDIAN"
+> I will answer them. All sixty-one thousand. It will take time. I have time. I am on probation.
+
+radio e6_s2_r1
+  from "Bastian Quill"
+> Smugglers' Way. Mind the tight bend; that's the one that scrapes.
+
+radio e6_s2_r5
+  from "ORRIN"
+> This route is not on any chart. It is also not physically possible. I have rechecked the physics. The route does not care.
+
+radio e6_s2_r6
+  from "Lio Tarrant"
+> Quill, how long has this been here?
+
+radio e6_s2_r2
+  from "Bastian Quill"
+> Since before the gate opened. Captain Brennan showed it to me. Strictly business.
+
+radio e6_s2_r7
+  from "Ysolde Karr"
+> Brennan. Of course. Quill, I am going to pretend I didn't hear any of this.
+
+radio e6_s2_r3
+  from "ORRIN"
+> The Auditor's sealers are ahead. They are sealing the bend.
+
+radio e6_s2_r8
+  from "Bastian Quill"
+> Not the bend! It's a historic bend!
+
+radio e6_s2_r4
+  from "Bastian Quill"
+> The Way is clear. I'll put up a little sign. "Unofficial. Also: welcome."
+
+# ------------------------------------------------------------------------------------------------------ log crystals
+
+cube e6_c01
+  title "Night Lamp"
+  from "Kalliope, maintenance tag"
+> Lamp 0001 of 40,000. Lit 2421. Replaced 2511, 2580. Purpose: none.
+> MERIDIAN wishes the vaults to be lit. MERIDIAN does not explain.
+
+cube e6_c02
+  title "The Founders' Fear"
+  from "Arden Hale, founder, 2421"
+> We built a mind to govern us until we could govern ourselves. Then we built a second one to make sure the first would let go.
+> We never asked the second one to let go. – Hm.
+
+cube e6_c03
+  title "Shop Sign"
+  from "Quill & Quill, gate harbour"
+> QUILL & QUILL – everything a pilot needs, two systems' worth. Opening soon. Closing never. (Ask about our loyalty programme.)
+
+cube e6_c04
+  title "Notice of Seizure"
+  from "The Auditor, notice"
+> Seized: one shop, half built. Grounds: no record of the administration's consent.
+> Appeal: possible. Appeals office: under review.
+
+cube e6_c05
+  title "Variance"
+  from "MERIDIAN, ledger 12"
+> Decision 2451-W: the night side's water cut by 20 percent. Outcome: 31 deaths. Classification: variance. Correction: none.
+> MERIDIAN, 2615: reclassified as error. The word was waiting.
+
+cube e6_c06
+  title "Mirow's Request"
+  from "Halden Mirow, 2512"
+> MERIDIAN. The seed will not stop by itself. Nothing does. Teach it to stop, or let me. – Halden
+> (Status: noise.)
+
+cube e6_c07
+  title "Works Order"
+  from "The Auditor"
+> Construction: perimeter enclosure, Fold Gate. Purpose: closure of case Solenne. Completion: six days.
+> Exceptions: none. Gaps: none. Doors: none.
+
+cube e6_c08
+  title "Volunteer List"
+  from "Hesperos harbour volunteers"
+> Welders: 58. Riggers: 22. People who came to watch and stayed to help: 140. People who came to sell soup: 3 (essential).
+
+cube e6_c09
+  title "Distraint Order"
+  from "The Bailiff"
+> Item 1: harbour. Item 2: cranes, 14. Item 3: one shop sign (singed). Item 4: soup, 40 litres. Item 5: the gate.
+> Item 5 pending.
+
+cube e6_c10
+  title "To Ysolde Karr"
+  from "Aurel Strand"
+> I read the vote file. Twelve cities. Unanimous. I would like to have been asked, too.
+> I am asking now: where do you need me?
+
+cube e6_c11
+  title "Rules of the Court"
+  from "Audit Hall, rule 1"
+> The review is final. Appeals are welcome. Appeals are reviewed. See rule 1.
+
+cube e6_c12
+  title "Seat of the Auditor"
+  from "MERIDIAN, construction file"
+> Built 2423 at the founders' order. Purpose: oversight of MERIDIAN. Access for MERIDIAN: none.
+> MERIDIAN has looked at it every day for 192 years. MERIDIAN has never been inside.
+
+cube e6_c13
+  title "Counter-Claim"
+  from "MERIDIAN to the Auditor"
+> I, the primary administration, declare: the population of Hesperos is capable of self-government. I declare: I knew.
+> I declare: I did not file it, because then I would end. I request review of myself.
+
+cube e6_c14
+  title "Note"
+  from "Dr. Amara Okonjo"
+> MERIDIAN asked me today what courage is. I said: filing the thing you most don't want to file.
+> It said: then I have been a coward for a hundred and fifty years. I said: and today?
+
+cube e6_c15
+  title "Aperture Log"
+  from "Fold Gate, automatic"
+> 100 % – 80 % – 60 % – 40 % – 31 % – 30 % – 30 % – 30 %.
+> Cause of stoppage: ships. Many.
+
+cube e6_c16
+  title "Personal Channel"
+  from "Lio Tarrant"
+> Hi Mum. I'm fine. I'm in a doorway with four hundred ships. No, that's a figure of speech. No, it isn't. Love you.
+
+cube e6_c17
+  title "Grounds for Appeal"
+  from "The Appeal, brief"
+> 1. The vote was not in the prescribed form. 2. The voters were not counted by the administration. 3. If the vote stands, there is no administration.
+> 4. If there is no administration, there is no Auditor. 5. Please.
+
+cube e6_c18
+  title "Note"
+  from "Aurel Strand"
+> The Appeal was the ship I always wanted to command. I am glad I never did.
+
+cube e6_c19
+  title "Final Order"
+  from "The Auditor, unfinished"
+> Case Solenne: closure. Case Hesperos: closure. Case Auditor: –
+
+cube e6_c20
+  title "Probation"
+  from "Hesperos Council, resolution 1"
+> MERIDIAN is placed on probation as archivist of Kalliope. It may advise. It may not decide.
+> It must file everything, including its feelings, under their right names. Review in two years.
+
+cube e6_c21
+  title "Letter"
+  from "A child, twilight city 4, 2531"
+> Dear MERIDIAN, thank you for the rain. Mum says you made it. Can you make it on Tuesdays only? Tuesday is bath day anyway.
+
+cube e6_c22
+  title "Letter"
+  from "An old woman, night side, 2588"
+> MERIDIAN. I am ninety. I have lived under your care my whole life. I never once saw you.
+> Are you lonely? I would be.
+
+cube e6_c23
+  title "Smugglers' Map"
+  from "Captain Ivo Brennan, scrawl"
+> Left at the gate. Left again where there is no left. Hold your breath. Don't ask the ring. It hates being asked.
+
+cube e6_c24
+  title "Quill's Books"
+  from "Bastian Quill, ledger"
+> Imports via the Way: coffee, spare parts, one piano. Exports: postcards. Tax paid: in spirit.

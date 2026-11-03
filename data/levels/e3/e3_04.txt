@@ -22,12 +22,14 @@ level e3_04
   at 16    wave e3_bellows n=7 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=227 dur=4.5
   at 20    pickup credits x=453 value=350
   at 22.1  wave e3_forgemite n=8 form=column x=600 gap=0.3 path=orbit cx=392 cy=268 r=108 dur=4 side=-1
+  at 26    text e3_04_r5
   at 27.9  ground e3_forgeturret form=line x=556 spacing=220
   at 29.1  wave e3_cinder n=3 form=column gap=0.3 path=spline pts="171,-40;524,215;180,412;554,647;360,900" dur=8 diff=3
   at 31.3  wave e3_bellows n=11 form=random range=620 gap=0.25 path=dive turn=59 speed=201
   at 37.5  wave e3_forgemite n=5 form=column gap=0.6 path=strafe side=-1 y=130 amp=60 freq=0.4 speed=150 drop=credits value=435
   at 38.6  ground e3_cutter form=random range=520 gap=0.8
   at 40.6  obstacle e3_glassrock n=1 form=random range=600 gap=1.2 path=drift speed=84
+  at 45    text e3_04_r6
   at 47.1  wave e3_ram n=2 form=line x=360 spacing=201 path=straight speed=118
   at 51.4  ground e3_forgeturret form=line x=519 spacing=220
   at 55.7  wave e3_cinder n=5 form=v x=257 spacing=64 path=dive turn=57
@@ -50,6 +52,7 @@ level e3_04
   at 97    pickup credits x=222 value=435
   at 98    wave e3_glasswing n=7 form=column x=122 gap=0.3 path=arc side=1 turn=65 mirror=1
   at 100.9 ground e3_cutter form=line x=438 spacing=220
+  at 103   text e3_04_r7
   at 104.5 wave e3_forgemite n=6 form=column x=600 gap=0.3 path=orbit cx=393 cy=266 r=118 dur=4 side=-1
   at 111   scroll 85
   at 112.2 wave e3_bellows n=8 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=220 dur=4.5 drop=credits value=520
@@ -78,6 +81,7 @@ level e3_04
   at 155.4 ground e3_forgeturret form=random range=520 gap=0.8
   at 158   wave e3_cinder n=2 form=line x=360 spacing=112 path=uturn stop=243 r=80 diff=3
   at 159.5 wave e3_cauldron x=201 path=hover stop=162 wait=8
+  at 164   text e3_04_r8
   at 164.8 ground e3_forgeturret form=column x=284 gap=1.5 path=ground dir=180 speed=19
   at 167.3 wave e3_forgecarrier x=360 path=hover stop=162 wait=8
   at 169.3 wave e3_forgemite n=6 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=253 dur=4 mirror=1

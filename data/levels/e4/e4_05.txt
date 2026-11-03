@@ -13,6 +13,7 @@ level e4_05
   map 0.48 0.46
   briefing e4_05_brief
 
+  at 1     text e4_05_r5
   at 3     wave e4_gunboat x=309 path=hover stop=165 wait=6
   at 10    wave e4_jet n=3 form=column x=600 gap=0.3 path=orbit cx=332 cy=266 r=114 dur=4 side=-1 diff=3
   at 13.9  wave e4_shard n=10 form=grid cols=5 x=360 spacing=71 dy=50 path=straight speed=131
@@ -23,6 +24,7 @@ level e4_05
   at 42.7  wave e4_jet n=10 form=grid cols=5 x=360 spacing=65 dy=50 path=straight speed=140
   at 42.8  wave e4_mote n=2 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=243 dur=4 mirror=1 diff=3
   at 43    pickup cube x=310 item=e4_c09
+  at 49    text e4_05_r6
   at 51.2  wave e4_gunboat x=432 path=hover stop=159 wait=8
   at 55    pickup credits x=369 value=380
   at 60    wave e4_stylus n=3 form=line x=360 spacing=200 path=chase turn=59 dur=3
@@ -35,6 +37,7 @@ level e4_05
   at 91    scroll 90
   at 93.9  wave e4_shard n=5 form=grid cols=5 x=360 spacing=70 dy=50 path=straight speed=145 diff=3
   at 95.6  wave e4_jet n=8 form=column x=600 gap=0.3 path=orbit cx=354 cy=258 r=106 dur=4 side=-1
+  at 102   text e4_05_r7
   at 103.8 wave e4_jet n=9 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=308 dur=3.5
   at 105   pickup cube x=563 item=e4_c10
   at 106.3 wave e4_jet n=9 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=308 dur=3.5
@@ -61,3 +64,4 @@ level e4_05
   at 169   text e4_05_r2 hold=0
   at 177   end
   at 180   text e4_05_r3 hold=0
+  at 192   text e4_05_r8 hold=0

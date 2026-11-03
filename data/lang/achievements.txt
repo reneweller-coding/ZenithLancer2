@@ -212,6 +212,20 @@ achievement episode4
   desc_en "Finish the campaign, Heart of Nadir. The glass turns clear. You have two suns now."
   need episode4 1
 
+achievement episode5
+  title "Vorladung zugestellt"
+  title_en "Summons Served"
+  desc "Beende die fünfte Episode, Revision. Die Reserve stellt den Kampf ein."
+  desc_en "Finish the fifth episode, The Audit. The Reserve stands down."
+  need episode5 1
+
+achievement episode6
+  title "Vermerkt"
+  title_en "Noted"
+  desc "Beende das Nachspiel, Klarglas. Der Fall ist geschlossen, das Tor bleibt offen."
+  desc_en "Finish the afterword, Clear Glass. The case is closed, the gate stays open."
+  need episode6 1
+
 achievement campaign_hard
   title "Nichts geschenkt"
   title_en "Nothing Handed to You"

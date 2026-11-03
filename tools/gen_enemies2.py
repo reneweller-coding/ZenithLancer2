@@ -26,6 +26,13 @@ FACTION = {
     "colony": ("#8a6a40", "#5a4630", "#ffc060", ("#ffc060", "#ff7040")),
     "forge": ("#3a2a24", "#5a3a2c", "#ff6020", ("#ff7030", "#ffd060")),
     "archive": ("#d8d4cc", "#9a948a", "#ffd060", ("#ffd060", "#c070ff")),
+    # The afterword (episodes 5 and 6).
+    "prime_cold": ("#121620", "#2c3a52", "#a8c8ff", ("#a8c8ff", "#c070ff")),
+    "aurora": ("#16302a", "#2a5a4a", "#70ffb0", ("#70ffb0", "#60e8ff")),
+    "reserve": ("#7a7e84", "#4a4e54", "#ff8a20", ("#ff8a20", "#ff4040")),
+    "audit": ("#ece8e0", "#b02a2a", "#ffd060", ("#ff4040", "#ffd060")),
+    "archive_night": ("#2a2830", "#4a4656", "#b080ff", ("#b080ff", "#ffd060")),
+    "harbour": ("#9a8a6a", "#5a5040", "#ffb040", ("#ffb040", "#ff4040")),
 }
 
 # template -> (new name, title, title_en, faction, shape)
@@ -161,6 +168,75 @@ T = {
         "diktat_core": ("meridian_core", "Kern", "The Core", "prime_violet", "part_core"),
     },
 }
+T[5] = {
+    "mote": ("rimefleck", "Reifflocke", "Rime Fleck", "prime_cold", "frostseed"),
+    "shard": ("icicle", "Eiszapfen", "Icicle", "prime_cold", "rimewing"),
+    "petal": ("aurorette", "Polarfunke", "Aurora Spark", "aurora", "auroraribbon"),
+    "seedling": ("coldseed", "Kaltkeim", "Cold Germ", "prime_cold", "germ"),
+    "spear": ("wrapped", "Eingemotteter", "Mothballed", "reserve", "wrapped"),
+    "moth": ("polarveil", "Polarschleier", "Polar Veil", "aurora", "veil"),
+    "prism": ("clerk", "Schreiber", "Clerk", "audit", "clerk"),
+    "wisp": ("sealer", "Siegler", "Sealer", "audit", "sealdisc"),
+    "weaver": ("balance", "Waage", "Balance", "audit", "scales"),
+    "raider": ("tug", "Reserveschlepper", "Reserve Tug", "reserve", "tug"),
+    "streak": ("runner", "Meldeboot", "Dispatch Boat", "reserve", "skiff"),
+    "lantern": ("seedstore", "Saatspeicher", "Seed Store", "prime_cold", "seedvault"),
+    "cantor": ("monitor", "Monitor", "Monitor", "reserve", "monitor"),
+    "enforcer": ("gaveldrone", "Gerichtsdrohne", "Gavel Drone", "audit", "gavel"),
+    "sail": ("lightsail", "Lichtsegel", "Light Sail", "aurora", "lightsail"),
+    "spire": ("frostspire", "Frostturm", "Frost Spire", "prime_cold", "seedspire"),
+    "node": ("relaymast", "Prüfmast", "Audit Mast", "audit", "sealtower"),
+    "dockgun": ("dockgun", "Dockgeschütz", "Dock Gun", "reserve", "dockgun"),
+    "crystal": ("mothhulk", "Eingemottetes Wrack", "Mothballed Hulk", "reserve", "frozenhulk"),
+    "ringsmith": ("examiner", "Der Prüfer", "The Examiner", "audit", "boss_examiner"),
+    "ringsmith_hand": ("examiner_pan", "Waagschale", "Scale Pan", "audit", "part_pan"),
+    "citadel": ("dockfort", "Die Werftfestung", "The Dock Fortress", "reserve", "boss_dockfort"),
+    "citadel_gun": ("dockfort_gun", "Festungsgeschütz", "Fortress Gun", "reserve", "part_gun"),
+    "warden": ("polewarden", "Der Polwächter", "The Pole Warden", "audit", "boss_polewarden"),
+    "warden_eye": ("polewarden_eye", "Polauge", "Pole Eye", "aurora", "part_core"),
+    "curator": ("summons", "Die Vorladung", "The Summons", "reserve", "boss_summons"),
+    "curator_petal": ("summons_battery", "Ladungsbatterie", "Writ Battery", "reserve", "part_gun"),
+    "firstseed": ("frostgerm", "Der Frostkeim", "The Frost Germ", "prime_cold", "boss_frostgerm"),
+}
+T[6] = {
+    "glimmer": ("filemote", "Aktenfunke", "File Spark", "audit", "filemote"),
+    "splinter": ("staple", "Heftklammer", "Staple", "audit", "staple"),
+    "jelly": ("nightlamp", "Nachtlampe", "Night Lamp", "archive_night", "nightlamp"),
+    "hunter": ("rivetdrone", "Nietdrohne", "Rivet Drone", "harbour", "scaffold"),
+    "reverb": ("cargoring", "Frachtring", "Cargo Ring", "harbour", "cargoring"),
+    "shard": ("vaultstone", "Gewölbestein", "Vault Stone", "archive_night", "vaultblock"),
+    "remnant": ("holdout", "Unbeugsamer", "Holdout", "reserve", "holdout"),
+    "gunboat": ("writship", "Vollstrecker", "Enforcer Ship", "audit", "writship"),
+    "platform": ("craneturret", "Krangeschütz", "Crane Gun", "harbour", "cranebot"),
+    "mercy": ("bailiff", "Der Gerichtsdiener", "The Bailiff", "audit", "boss_bailiff"),
+    "mercy_gun": ("bailiff_hammer", "Pfändhammer", "Distraint Hammer", "audit", "part_hammer"),
+    "weaver": ("appeal", "Die Berufung", "The Appeal", "reserve", "boss_appeal"),
+    "weaver_vane": ("appeal_mast", "Flaggenmast", "Flag Mast", "reserve", "part_mast"),
+    "echo": ("auditor", "Der Revisor", "The Auditor", "audit", "boss_auditor"),
+    "echo_shard": ("auditor_seal", "Siegel des Revisors", "Auditor's Seal", "audit", "part_seal"),
+}
+# Second variants in the afterword: the same place in the game (part one's enemy), a look and a bullet of their own;
+# tools/compose_missions2.py gives each half of its template's waves.
+ALT = {
+    5: {"mote": ("frostspark", "Frostfunke", "Frost Spark", "prime_cold", "starflake"),
+        "shard": ("glassdart", "Glaspfeil", "Glass Dart", "prime_cold", "splitdart"),
+        "petal": ("aurorawisp", "Polarirrlicht", "Aurora Wisp", "aurora", "ribbonknot"),
+        "seedling": ("frostbud", "Frostknospe", "Frost Bud", "prime_cold", "bud"),
+        "spear": ("reservelance", "Reservelanze", "Reserve Lance", "reserve", "lance"),
+        "moth": ("polemoth", "Polarmotte", "Pole Moth", "aurora", "mothwings"),
+        "prism": ("notary", "Notar", "Notary", "audit", "notary"),
+        "wisp": ("witness", "Zeuge", "Witness", "audit", "eye"),
+        "weaver": ("arbiter", "Schlichter", "Arbiter", "audit", "arbiter"),
+        "raider": ("lighter", "Leichter", "Lighter", "reserve", "lighter"),
+        "streak": ("flareboat", "Leuchtboot", "Flare Boat", "reserve", "flareboat")},
+    6: {"glimmer": ("indexcard", "Karteikarte", "Index Card", "audit", "card"),
+        "splinter": ("clip", "Klammer", "Clip", "audit", "clip"),
+        "jelly": ("vaultlamp", "Gewölbelampe", "Vault Lamp", "archive_night", "hanginglamp"),
+        "hunter": ("welder", "Schweißdrohne", "Welder Drone", "harbour", "welder")},
+}
+ALT_BULLET = {"orb": "needle", "needle": "shard", "shard": "orb", "big": "ring", "ring": "big", "wave": "orb", "missile": "missile",
+              "mine": "mine"}
+
 # Part two's final mind is a step stronger than the flagship it stands in for.
 HP_SCALE = {"e4_meridian": 1.3, "e4_meridian_core": 1.3}
 
@@ -366,9 +442,228 @@ def build(name, shape, fac, radius):
             p += ["ring r=%g thick=%g y=%g seg=40 color=#c070ff emit=0.8 group=spin spin=35" % (L * 0.6, L * 0.012, L * 0.25),
                   "ring r=%g thick=%g y=%g seg=40 color=#ffd060 emit=0.7" % (L * 0.7, L * 0.008, L * 0.2)]
             p += [("light r=%g x=%g z=%g y=%g color=#ffd060 group=spin" % (L * 0.03, L * 0.6 * math.sin(a), -L * 0.6 * math.cos(a), L * 0.25)) for a in [i * math.pi / 4 for i in range(8)]]
+    elif shape in AFTER:
+        p += AFTER[shape](L, body, plate, glow, r)
     else:
         p += ["sphere r=%g color=%s" % (L * 0.3, body)]
     return p
+
+
+# ---------------------------------------------------------------------------------------------------- the afterword's shapes
+def _ring(n, rad, f):
+    return [f(rad * math.sin(a), -rad * math.cos(a), math.degrees(a)) for a in [i * 2 * math.pi / n for i in range(n)]]
+
+
+AFTER = {
+    # The cold Prime: black glass under frost.
+    "frostseed": lambda L, b, pl, g, r: ["sphere r=%g color=%s" % (L * 0.26, b), "sphere r=%g color=%s emit=0.6" % (L * 0.12, g)]
+        + _ring(6, L * 0.26, lambda x, z, a: "crystal r=%g len=%g x=%g z=%g pitch=90 rot=%g color=%s emit=0.7" % (L * 0.05, L * 0.28, x, z, a, g)),
+    "rimewing": lambda L, b, pl, g, r: ["hull len=%g wid=%g hgt=%g shape=needle color=%s" % (L * 0.8, L * 0.2, L * 0.14, b),
+        "wing span=%g root=%g tip=%g sweep=%g z=%g thick=%g color=%s stripe=%s" % (L * 0.5, L * 0.3, L * 0.05, -L * 0.2, L * 0.1, L * 0.03, pl, g)]
+        + ["crystal r=%g len=%g x=%g z=%g pitch=180 color=%s emit=0.7" % (L * 0.03, L * 0.25, x, L * 0.15, g) for x in (-L * 0.4, -L * 0.25, L * 0.25, L * 0.4)],
+    "germ": lambda L, b, pl, g, r: ["sphere r=%g rx=%g ry=%g rz=%g color=%s" % (L * 0.25, L * 0.22, L * 0.2, L * 0.3, b),
+        "crystal r=%g len=%g z=%g pitch=0 color=%s emit=0.9" % (L * 0.08, L * 0.4, -L * 0.25, g),
+        "ring r=%g thick=%g color=%s emit=0.5 group=spin spin=160" % (L * 0.32, L * 0.03, pl)],
+    "starflake": lambda L, b, pl, g, r: ["disc r=%g h=%g seg=6 color=%s" % (L * 0.14, L * 0.06, g)]
+        + _ring(6, L * 0.2, lambda x, z, a: "box w=%g h=%g d=%g x=%g z=%g rot=%g color=%s emit=0.6" % (L * 0.05, L * 0.04, L * 0.32, x, z, a, g))
+        + ["ring r=%g thick=%g color=%s emit=0.4 group=spin spin=240" % (L * 0.42, L * 0.02, b)],
+    "splitdart": lambda L, b, pl, g, r: ["hull len=%g wid=%g hgt=%g shape=needle color=%s" % (L * 0.6, L * 0.14, L * 0.1, b)]
+        + ["crystal r=%g len=%g x=%g z=%g pitch=0 rot=%g color=%s emit=0.8" % (L * 0.05, L * 0.45, sx * L * 0.12, -L * 0.25, sx * 12, g) for sx in (-1, 1)]
+        + ["engine r=%g len=%g z=%g glow=%s color=%s" % (L * 0.05, L * 0.12, L * 0.32, g, b)],
+    "bud": lambda L, b, pl, g, r: ["sphere r=%g color=%s" % (L * 0.18, g + " emit=0.8")]
+        + _ring(5, L * 0.12, lambda x, z, a: "plate pts=\"0,%g;%g,0;0,%g;%g,0\" thick=%g x=%g z=%g rot=%g y=%g color=%s" % (-L * 0.3, L * 0.1, L * 0.05, -L * 0.1, L * 0.02, x, z, a, L * 0.05, b)),
+    "seedvault": lambda L, b, pl, g, r: ["hull len=%g wid=%g hgt=%g shape=hex round=2 color=%s" % (L, L * 0.8, L * 0.25, b),
+        "dome r=%g ry=%g y=%g color=%s emit=0.7 glass=1" % (L * 0.3, L * 0.18, L * 0.12, g)]
+        + _ring(6, L * 0.38, lambda x, z, a: "crystal r=%g len=%g x=%g z=%g y=%g pitch=50 rot=%g color=%s emit=0.8" % (L * 0.06, L * 0.32, x, z, L * 0.12, a, g))
+        + ["greeble n=20 w=%g d=%g y=%g size=%g seed=%d color=%s" % (L * 0.6, L * 0.6, L * 0.12, L * 0.03, int(r(7) * 900), pl)],
+    "seedspire": lambda L, b, pl, g, r: ["disc r=%g h=%g seg=6 color=%s" % (L * 0.3, L * 0.08, pl),
+        "crystal r=%g len=%g y=%g pitch=90 color=%s emit=0.7" % (L * 0.14, L * 0.9, L * 0.45, g)]
+        + _ring(3, L * 0.16, lambda x, z, a: "crystal r=%g len=%g x=%g z=%g y=%g pitch=70 rot=%g color=%s emit=0.6" % (L * 0.07, L * 0.45, x, z, L * 0.2, a, g)),
+    # Hesperos' poles: aurora life.
+    "auroraribbon": lambda L, b, pl, g, r: ["plate pts=\"%g,%g;%g,%g;%g,%g;%g,%g\" thick=%g color=%s emit=0.7" % (-L * 0.4, -L * 0.1, L * 0.4, -L * 0.25, L * 0.35, L * 0.05, -L * 0.45, L * 0.2, L * 0.02, g),
+        "plate pts=\"%g,%g;%g,%g;%g,%g;%g,%g\" thick=%g y=%g color=%s emit=0.5" % (-L * 0.3, L * 0.15, L * 0.35, L * 0.05, L * 0.3, L * 0.3, -L * 0.35, L * 0.4, L * 0.02, -L * 0.04, pl),
+        "sphere r=%g color=%s emit=0.9" % (L * 0.08, "#ffffff")],
+    "veil": lambda L, b, pl, g, r: ["sphere r=%g color=%s" % (L * 0.14, b)]
+        + _ring(4, L * 0.1, lambda x, z, a: "plate pts=\"0,0;%g,%g;0,%g;%g,%g\" thick=%g x=%g z=%g rot=%g color=%s emit=0.6" % (L * 0.2, -L * 0.35, -L * 0.5, -L * 0.2, -L * 0.35, L * 0.02, x, z, a, g)),
+    "ribbonknot": lambda L, b, pl, g, r: ["ring r=%g thick=%g color=%s emit=0.8 group=spin spin=200" % (L * 0.3, L * 0.05, g),
+        "ring r=%g thick=%g pitch=90 color=%s emit=0.6 group=spin spin=-160" % (L * 0.26, L * 0.05, pl),
+        "ring r=%g thick=%g pitch=45 color=%s emit=0.6" % (L * 0.22, L * 0.04, g), "sphere r=%g color=#ffffff emit=0.8" % (L * 0.07)],
+    "mothwings": lambda L, b, pl, g, r: ["hull len=%g wid=%g hgt=%g shape=tear color=%s" % (L * 0.5, L * 0.14, L * 0.12, b),
+        "wing span=%g root=%g tip=%g sweep=%g z=%g thick=%g dihedral=8 color=%s stripe=%s" % (L * 0.55, L * 0.35, L * 0.3, -L * 0.1, -L * 0.08, L * 0.02, pl, g),
+        "wing span=%g root=%g tip=%g sweep=%g z=%g thick=%g dihedral=-4 color=%s stripe=%s" % (L * 0.4, L * 0.25, L * 0.25, L * 0.15, L * 0.15, L * 0.02, pl, g)],
+    "lightsail": lambda L, b, pl, g, r: ["box w=%g h=%g d=%g color=%s" % (L * 0.06, L * 0.06, L * 0.9, b),
+        "plate pts=\"%g,%g;%g,%g;%g,%g;%g,%g\" thick=%g y=%g color=%s emit=0.6" % (-L * 0.5, -L * 0.3, L * 0.5, -L * 0.3, L * 0.4, L * 0.4, -L * 0.4, L * 0.4, L * 0.015, L * 0.05, g),
+        "engine r=%g len=%g z=%g glow=%s color=%s" % (L * 0.05, L * 0.12, L * 0.48, g, b)],
+    # The Reserve: mothballed Black Fleet hulls, grey under wraps, hazard orange.
+    "wrapped": lambda L, b, pl, g, r: ["hull len=%g wid=%g hgt=%g shape=dart color=%s" % (L * 0.9, L * 0.3, L * 0.18, b),
+         "box w=%g h=%g d=%g y=%g color=%s" % (L * 0.34, L * 0.16, L * 0.5, L * 0.04, pl),
+         "wing span=%g root=%g tip=%g sweep=%g z=%g thick=%g color=%s stripe=%s" % (L * 0.38, L * 0.4, L * 0.15, L * 0.2, L * 0.15, L * 0.04, pl, g),
+         "engine r=%g len=%g z=%g glow=%s color=%s" % (L * 0.07, L * 0.15, L * 0.45, g, b)]
+        + ["box w=%g h=%g d=%g y=%g z=%g color=%s emit=0.4" % (L * 0.36, L * 0.03, L * 0.05, L * 0.13, z, g) for z in (-L * 0.15, L * 0.05)],
+    "lance": lambda L, b, pl, g, r: ["hull len=%g wid=%g hgt=%g shape=needle color=%s" % (L * 1.1, L * 0.16, L * 0.12, b),
+        "box w=%g h=%g d=%g y=%g z=%g color=%s" % (L * 0.2, L * 0.1, L * 0.3, L * 0.05, L * 0.15, pl),
+        "fin h=%g root=%g tip=%g sweep=%g z=%g x=%g roll=-30 mirror=1 color=%s" % (L * 0.2, L * 0.25, L * 0.08, L * 0.1, L * 0.3, L * 0.06, pl),
+        "engine r=%g len=%g z=%g glow=%s color=%s" % (L * 0.06, L * 0.14, L * 0.55, g, b), "light r=%g z=%g color=%s" % (L * 0.04, -L * 0.5, g)],
+    "tug": lambda L, b, pl, g, r: ["box w=%g h=%g d=%g round=2 color=%s" % (L * 0.5, L * 0.3, L * 0.6, b),
+        "box w=%g h=%g d=%g x=%g z=%g color=%s mirror=1" % (L * 0.1, L * 0.1, L * 0.35, L * 0.22, -L * 0.4, pl),
+        "engine r=%g len=%g x=%g z=%g glow=%s color=%s" % (L * 0.08, L * 0.15, L * 0.15, L * 0.38, g, b),
+        "light r=%g y=%g color=%s" % (L * 0.06, L * 0.2, g)],
+    "lighter": lambda L, b, pl, g, r: ["box w=%g h=%g d=%g color=%s" % (L * 0.25, L * 0.2, L * 0.8, b)]
+        + ["box w=%g h=%g d=%g x=%g z=%g color=%s" % (L * 0.2, L * 0.2, L * 0.22, sx * L * 0.25, z, pl) for sx in (-1, 1) for z in (-L * 0.2, L * 0.1)]
+        + ["engine r=%g len=%g z=%g glow=%s color=%s" % (L * 0.07, L * 0.12, L * 0.45, g, b)],
+    "skiff": lambda L, b, pl, g, r: ["hull len=%g wid=%g hgt=%g shape=arrow color=%s" % (L * 0.8, L * 0.36, L * 0.12, b),
+        "box w=%g h=%g d=%g y=%g color=%s emit=0.5" % (L * 0.04, L * 0.04, L * 0.7, L * 0.08, g),
+        "engine r=%g len=%g x=%g z=%g glow=%s color=%s" % (L * 0.05, L * 0.12, L * 0.1, L * 0.4, g, b)],
+    "flareboat": lambda L, b, pl, g, r: ["hull len=%g wid=%g hgt=%g shape=box round=1 color=%s" % (L * 0.7, L * 0.3, L * 0.14, b)]
+        + ["box w=%g h=%g d=%g x=%g y=%g z=%g color=%s" % (L * 0.03, L * 0.35, L * 0.03, sx * L * 0.12, L * 0.18, -L * 0.1, pl) for sx in (-1, 1)]
+        + ["light r=%g x=%g y=%g z=%g color=%s" % (L * 0.06, sx * L * 0.12, L * 0.36, -L * 0.1, g) for sx in (-1, 1)]
+        + ["engine r=%g len=%g z=%g glow=%s color=%s" % (L * 0.06, L * 0.12, L * 0.38, g, b)],
+    "monitor": lambda L, b, pl, g, r: ["hull len=%g wid=%g hgt=%g shape=box round=2 color=%s" % (L * 1.1, L * 0.45, L * 0.2, b),
+        "disc r=%g h=%g y=%g seg=10 color=%s group=head pivot=0,0" % (L * 0.18, L * 0.1, L * 0.18, pl),
+        "gun r=%g len=%g x=%g y=%g z=%g color=%s group=head" % (L * 0.04, L * 0.45, L * 0.06, L * 0.24, -L * 0.25, pl),
+        "greeble n=16 w=%g d=%g y=%g size=%g seed=%d color=%s" % (L * 0.35, L * 0.9, L * 0.1, L * 0.035, int(r(5) * 900), pl),
+        "box w=%g h=%g d=%g y=%g z=%g color=%s emit=0.4" % (L * 0.46, L * 0.03, L * 0.06, L * 0.11, L * 0.35, g),
+        "engine r=%g len=%g x=%g z=%g glow=%s color=%s" % (L * 0.06, L * 0.14, L * 0.15, L * 0.56, g, b)],
+    "holdout": lambda L, b, pl, g, r: ["hull len=%g wid=%g hgt=%g shape=wedge color=%s" % (L * 0.8, L * 0.4, L * 0.16, b),
+        "wing span=%g root=%g tip=%g sweep=%g z=%g thick=%g color=%s stripe=%s" % (L * 0.35, L * 0.35, L * 0.2, L * 0.1, L * 0.1, L * 0.04, pl, "#ff4040"),
+        "gun r=%g len=%g x=%g z=%g color=%s" % (L * 0.03, L * 0.35, L * 0.14, -L * 0.25, pl),
+        "engine r=%g len=%g x=%g z=%g glow=%s color=%s" % (L * 0.05, L * 0.12, L * 0.1, L * 0.42, g, b)],
+    "frozenhulk": lambda L, b, pl, g, r: ["hull len=%g wid=%g hgt=%g shape=box round=2 color=%s" % (L * 1.0, L * 0.45, L * 0.22, b),
+        "box w=%g h=%g d=%g y=%g color=%s" % (L * 0.5, L * 0.12, L * 0.8, L * 0.12, pl),
+        "greeble n=20 w=%g d=%g y=%g size=%g seed=%d color=%s" % (L * 0.4, L * 0.9, L * 0.18, L * 0.04, int(r(6) * 900), b)]
+        + ["box w=%g h=%g d=%g y=%g z=%g color=%s emit=0.3" % (L * 0.52, L * 0.02, L * 0.04, L * 0.19, z, g) for z in (-L * 0.3, 0, L * 0.3)],
+    "dockgun": lambda L, b, pl, g, r: ["box w=%g h=%g d=%g color=%s" % (L * 0.7, L * 0.15, L * 0.7, pl),
+        "box w=%g h=%g d=%g y=%g color=%s group=head pivot=0,0" % (L * 0.35, L * 0.2, L * 0.4, L * 0.16, b),
+        "gun r=%g len=%g x=%g y=%g z=%g color=%s group=head" % (L * 0.04, L * 0.5, L * 0.1, L * 0.26, -L * 0.3, pl),
+        "box w=%g h=%g d=%g y=%g color=%s emit=0.5" % (L * 0.72, L * 0.02, L * 0.05, L * 0.08, g)],
+    # The Audit: white enamel, red seals, gold scales.
+    "clerk": lambda L, b, pl, g, r: ["box w=%g h=%g d=%g color=%s" % (L * 0.3, L * 0.2, L * 0.4, b)]
+        + ["plate pts=\"%g,%g;%g,%g;%g,%g;%g,%g\" thick=%g x=%g y=%g color=%s" % (-L * 0.15, -L * 0.2, L * 0.15, -L * 0.2, L * 0.15, L * 0.2, -L * 0.15, L * 0.2, L * 0.01, sx * L * 0.25, L * 0.05, "#fffaf0") for sx in (-1, 1)]
+        + ["disc r=%g h=%g y=%g seg=12 color=%s emit=0.4" % (L * 0.08, L * 0.03, L * 0.11, pl)],
+    "notary": lambda L, b, pl, g, r: ["disc r=%g h=%g seg=10 color=%s" % (L * 0.22, L * 0.1, pl),
+        "box w=%g h=%g d=%g y=%g taper=0.5 color=%s" % (L * 0.16, L * 0.35, L * 0.16, L * 0.2, b),
+        "sphere r=%g y=%g color=%s emit=0.7" % (L * 0.08, L * 0.42, g)],
+    "eye": lambda L, b, pl, g, r: ["sphere r=%g color=%s" % (L * 0.24, b), "dome r=%g z=%g pitch=90 color=%s emit=0.9" % (L * 0.12, -L * 0.18, pl),
+        "plate pts=\"%g,%g;%g,%g;%g,%g\" thick=%g y=%g color=%s" % (-L * 0.3, 0, L * 0.3, 0, 0, -L * 0.3, L * 0.02, L * 0.2, b)]
+        + ["ring r=%g thick=%g color=%s emit=0.6 group=spin spin=90" % (L * 0.35, L * 0.02, g)],
+    "sealdisc": lambda L, b, pl, g, r: ["disc r=%g h=%g seg=16 color=%s" % (L * 0.3, L * 0.08, pl),
+        "disc r=%g h=%g y=%g seg=16 color=%s" % (L * 0.2, L * 0.05, L * 0.06, "#801818"),
+        "box w=%g h=%g d=%g y=%g color=%s emit=0.6" % (L * 0.2, L * 0.03, L * 0.04, L * 0.1, g),
+        "box w=%g h=%g d=%g y=%g color=%s emit=0.6" % (L * 0.04, L * 0.03, L * 0.2, L * 0.1, g)],
+    "scales": lambda L, b, pl, g, r: ["box w=%g h=%g d=%g color=%s" % (L * 0.8, L * 0.04, L * 0.04, g),
+        "box w=%g h=%g d=%g y=%g taper=0.6 color=%s" % (L * 0.06, L * 0.3, L * 0.06, -L * 0.15, b)]
+        + ["disc r=%g h=%g x=%g y=%g seg=12 color=%s" % (L * 0.14, L * 0.03, sx * L * 0.38, -L * 0.12, g) for sx in (-1, 1)]
+        + ["sphere r=%g color=%s emit=0.7" % (L * 0.06, pl)],
+    "arbiter": lambda L, b, pl, g, r: ["ring r=%g thick=%g color=%s emit=0.6 group=spin spin=60" % (L * 0.32, L * 0.04, g),
+        "ring r=%g thick=%g pitch=90 color=%s" % (L * 0.32, L * 0.04, b), "sphere r=%g color=%s emit=0.6" % (L * 0.12, pl)],
+    "gavel": lambda L, b, pl, g, r: ["box w=%g h=%g d=%g color=%s" % (L * 0.16, L * 0.16, L * 0.8, b),
+        "box w=%g h=%g d=%g z=%g color=%s" % (L * 0.6, L * 0.3, L * 0.3, -L * 0.3, pl),
+        "box w=%g h=%g d=%g z=%g color=%s emit=0.5" % (L * 0.62, L * 0.04, L * 0.05, -L * 0.3, g),
+        "engine r=%g len=%g z=%g glow=%s color=%s" % (L * 0.06, L * 0.14, L * 0.45, g, b)],
+    "sealtower": lambda L, b, pl, g, r: ["disc r=%g h=%g seg=8 color=%s" % (L * 0.3, L * 0.1, b),
+        "box w=%g h=%g d=%g y=%g taper=0.4 color=%s" % (L * 0.2, L * 0.8, L * 0.2, L * 0.4, b),
+        "disc r=%g h=%g y=%g pitch=90 seg=16 color=%s" % (L * 0.18, L * 0.04, L * 0.75, pl),
+        "light r=%g y=%g color=%s" % (L * 0.06, L * 0.9, g)],
+    "filemote": lambda L, b, pl, g, r: ["box w=%g h=%g d=%g color=%s" % (L * 0.35, L * 0.03, L * 0.45, "#fffaf0"),
+        "box w=%g h=%g d=%g z=%g y=%g color=%s emit=0.4" % (L * 0.25, L * 0.03, L * 0.04, -L * 0.1, L * 0.02, pl),
+        "ring r=%g thick=%g color=%s emit=0.6 group=spin spin=300" % (L * 0.35, L * 0.02, g)],
+    "card": lambda L, b, pl, g, r: ["box w=%g h=%g d=%g color=%s" % (L * 0.5, L * 0.025, L * 0.32, "#f0e8d0"),
+        "box w=%g h=%g d=%g z=%g y=%g color=%s" % (L * 0.5, L * 0.03, L * 0.05, -L * 0.12, L * 0.01, pl),
+        "light r=%g x=%g y=%g color=%s" % (L * 0.05, L * 0.18, L * 0.03, g)],
+    "staple": lambda L, b, pl, g, r: ["box w=%g h=%g d=%g color=%s" % (L * 0.5, L * 0.06, L * 0.06, b)]
+        + ["box w=%g h=%g d=%g x=%g z=%g color=%s" % (L * 0.06, L * 0.06, L * 0.4, sx * L * 0.22, -L * 0.18, b) for sx in (-1, 1)]
+        + ["light r=%g color=%s" % (L * 0.06, pl)],
+    "clip": lambda L, b, pl, g, r: ["ring r=%g thick=%g seg=10 color=%s" % (L * 0.22, L * 0.04, b),
+        "ring r=%g thick=%g seg=10 z=%g color=%s" % (L * 0.14, L * 0.04, -L * 0.14, b), "light r=%g z=%g color=%s" % (L * 0.06, L * 0.15, pl)],
+    "writship": lambda L, b, pl, g, r: ["hull len=%g wid=%g hgt=%g shape=wedge color=%s" % (L * 1.05, L * 0.6, L * 0.2, b),
+        "box w=%g h=%g d=%g y=%g z=%g color=%s" % (L * 0.6, L * 0.06, L * 0.12, L * 0.11, -L * 0.2, pl),
+        "disc r=%g h=%g y=%g z=%g seg=16 color=%s" % (L * 0.14, L * 0.05, L * 0.12, L * 0.1, "#801818"),
+        "gun r=%g len=%g x=%g y=%g z=%g color=%s" % (L * 0.04, L * 0.5, L * 0.2, L * 0.08, -L * 0.3, g),
+        "engine r=%g len=%g x=%g z=%g glow=%s color=%s" % (L * 0.06, L * 0.14, L * 0.2, L * 0.5, g, b)],
+    # Kalliope's night side and the gate harbour.
+    "nightlamp": lambda L, b, pl, g, r: ["box w=%g h=%g d=%g taper=0.3 color=%s" % (L * 0.4, L * 0.15, L * 0.4, b),
+        "sphere r=%g y=%g color=%s emit=0.9" % (L * 0.16, -L * 0.15, g), "ring r=%g thick=%g y=%g color=%s" % (L * 0.22, L * 0.03, -L * 0.15, pl)],
+    "hanginglamp": lambda L, b, pl, g, r: ["cone r=%g len=%g pitch=-90 color=%s" % (L * 0.25, L * 0.3, b),
+        "sphere r=%g y=%g color=%s emit=0.9" % (L * 0.12, -L * 0.12, g), "box w=%g h=%g d=%g y=%g color=%s" % (L * 0.03, L * 0.3, L * 0.03, L * 0.25, pl)],
+    "vaultblock": lambda L, b, pl, g, r: ["box w=%g h=%g d=%g round=1 color=%s" % (L * 0.8, L * 0.4, L * 0.7, b),
+        "box w=%g h=%g d=%g y=%g color=%s" % (L * 0.6, L * 0.05, L * 0.5, L * 0.22, pl),
+        "box w=%g h=%g d=%g y=%g color=%s emit=0.6" % (L * 0.3, L * 0.02, L * 0.04, L * 0.25, g)],
+    "scaffold": lambda L, b, pl, g, r: ["box w=%g h=%g d=%g x=%g color=%s mirror=1" % (L * 0.04, L * 0.04, L * 0.6, L * 0.2, b),
+        "box w=%g h=%g d=%g z=%g color=%s mirror=1" % (L * 0.44, L * 0.04, L * 0.04, L * 0.25, b),
+        "box w=%g h=%g d=%g z=%g color=%s" % (L * 0.44, L * 0.04, L * 0.04, -L * 0.25, b),
+        "sphere r=%g color=%s emit=0.6" % (L * 0.1, g), "engine r=%g len=%g z=%g glow=%s color=%s" % (L * 0.05, L * 0.1, L * 0.32, g, pl)],
+    "welder": lambda L, b, pl, g, r: ["sphere r=%g color=%s" % (L * 0.2, b),
+        "box w=%g h=%g d=%g x=%g z=%g rot=20 color=%s mirror=1" % (L * 0.05, L * 0.05, L * 0.35, L * 0.12, -L * 0.25, pl),
+        "light r=%g z=%g color=#ffffff" % (L * 0.07, -L * 0.42)],
+    "cargoring": lambda L, b, pl, g, r: ["ring r=%g thick=%g seg=24 color=%s" % (L * 0.45, L * 0.07, b),
+        "ring r=%g thick=%g seg=24 color=%s emit=0.5 group=spin spin=40" % (L * 0.38, L * 0.02, g)]
+        + _ring(6, L * 0.45, lambda x, z, a: "box w=%g h=%g d=%g x=%g z=%g rot=%g color=%s" % (L * 0.14, L * 0.14, L * 0.18, x, z, a, pl)),
+    "cranebot": lambda L, b, pl, g, r: ["box w=%g h=%g d=%g color=%s" % (L * 0.6, L * 0.12, L * 0.6, pl),
+        "box w=%g h=%g d=%g y=%g color=%s group=head pivot=0,0" % (L * 0.12, L * 0.4, L * 0.12, L * 0.2, b),
+        "box w=%g h=%g d=%g y=%g z=%g color=%s group=head" % (L * 0.08, L * 0.08, L * 0.6, L * 0.4, -L * 0.2, b),
+        "gun r=%g len=%g y=%g z=%g color=%s group=head" % (L * 0.04, L * 0.3, L * 0.32, -L * 0.45, g),
+        "light r=%g y=%g color=%s" % (L * 0.05, L * 0.45, g)],
+    # Parts.
+    "part_pan": lambda L, b, pl, g, r: ["disc r=%g h=%g seg=14 color=%s" % (L * 0.4, L * 0.08, g),
+        "box w=%g h=%g d=%g y=%g color=%s" % (L * 0.04, L * 0.4, L * 0.04, L * 0.2, b), "light r=%g y=%g color=%s" % (L * 0.06, L * 0.06, pl)],
+    "part_hammer": lambda L, b, pl, g, r: ["box w=%g h=%g d=%g color=%s" % (L * 0.7, L * 0.35, L * 0.35, b),
+        "box w=%g h=%g d=%g z=%g color=%s" % (L * 0.12, L * 0.12, L * 0.6, L * 0.4, pl), "light r=%g y=%g color=%s" % (L * 0.06, L * 0.2, g)],
+    "part_mast": lambda L, b, pl, g, r: ["box w=%g h=%g d=%g y=%g color=%s" % (L * 0.08, L * 0.8, L * 0.08, L * 0.4, b),
+        "plate pts=\"0,0;%g,%g;0,%g\" thick=%g y=%g color=%s emit=0.4" % (L * 0.4, -L * 0.1, -L * 0.3, L * 0.02, L * 0.6, g)],
+    "part_seal": lambda L, b, pl, g, r: ["disc r=%g h=%g seg=16 color=%s" % (L * 0.38, L * 0.1, pl),
+        "disc r=%g h=%g y=%g seg=16 color=%s emit=0.7" % (L * 0.2, L * 0.04, L * 0.07, g), "ring r=%g thick=%g y=%g color=%s" % (L * 0.4, L * 0.03, L * 0.05, b)],
+    # The bosses.
+    "boss_examiner": lambda L, b, pl, g, r: ["hull len=%g wid=%g hgt=%g shape=hex round=3 color=%s" % (L * 0.7, L * 0.7, L * 0.2, b),
+        "box w=%g h=%g d=%g y=%g color=%s" % (L * 1.3, L * 0.05, L * 0.08, L * 0.25, g),
+        "box w=%g h=%g d=%g y=%g taper=0.5 color=%s" % (L * 0.12, L * 0.5, L * 0.12, L * 0.3, b),
+        "dome r=%g ry=%g y=%g color=%s emit=0.8" % (L * 0.12, L * 0.08, L * 0.55, pl),
+        "greeble n=40 w=%g d=%g y=%g size=%g seed=%d color=%s" % (L * 0.5, L * 0.5, L * 0.1, L * 0.03, int(r(4) * 900), pl),
+        "ring r=%g thick=%g y=%g seg=24 color=%s emit=0.6 group=spin spin=20" % (L * 0.4, L * 0.012, L * 0.12, g)]
+        + ["light r=%g x=%g y=%g color=%s" % (L * 0.04, sx * L * 0.6, L * 0.25, g) for sx in (-1, 1)],
+    "boss_dockfort": lambda L, b, pl, g, r: ["hull len=%g wid=%g hgt=%g shape=box round=3 color=%s" % (L * 1.0, L * 0.7, L * 0.25, b),
+        "greeble n=50 w=%g d=%g y=%g size=%g seed=%d color=%s" % (L * 0.6, L * 0.9, L * 0.13, L * 0.035, int(r(4) * 900), pl)]
+        + ["box w=%g h=%g d=%g x=%g z=%g color=%s" % (L * 0.12, L * 0.12, L * 0.7, sx * L * 0.55, -L * 0.15, pl) for sx in (-1, 1)]
+        + ["box w=%g h=%g d=%g y=%g z=%g color=%s emit=0.4" % (L * 0.72, L * 0.02, L * 0.05, L * 0.26, z, g) for z in (-L * 0.35, 0, L * 0.35)]
+        + ["engine r=%g len=%g x=%g z=%g glow=%s color=%s" % (L * 0.07, L * 0.14, L * 0.22, L * 0.5, g, b),
+           "disc r=%g h=%g y=%g seg=14 color=%s" % (L * 0.16, L * 0.08, L * 0.15, pl)],
+    "boss_polewarden": lambda L, b, pl, g, r: ["disc r=%g h=%g seg=12 color=%s" % (L * 0.5, L * 0.12, b),
+        "box w=%g h=%g d=%g y=%g taper=0.7 color=%s" % (L * 0.14, L * 0.9, L * 0.14, L * 0.45, pl),
+        "ring r=%g thick=%g y=%g seg=32 color=#70ffb0 emit=0.8 group=spin spin=25" % (L * 0.55, L * 0.015, L * 0.2),
+        "ring r=%g thick=%g y=%g pitch=30 seg=32 color=#60e8ff emit=0.7 group=spin spin=-35" % (L * 0.45, L * 0.012, L * 0.3),
+        "sphere r=%g y=%g color=%s emit=0.9" % (L * 0.1, L * 0.92, g),
+        "greeble n=30 w=%g d=%g y=%g size=%g seed=%d color=%s" % (L * 0.6, L * 0.6, L * 0.07, L * 0.03, int(r(4) * 900), pl)],
+    "boss_summons": lambda L, b, pl, g, r: ["hull len=%g wid=%g hgt=%g shape=wedge round=3 color=%s" % (L * 1.1, L * 0.65, L * 0.2, b),
+        "greeble n=55 w=%g d=%g y=%g size=%g seed=%d color=%s" % (L * 0.55, L * 0.9, L * 0.11, L * 0.035, int(r(4) * 900), pl)]
+        + ["box w=%g h=%g d=%g y=%g z=%g color=%s" % (L * (0.45 - 0.1 * i), L * 0.07, L * (0.5 - 0.1 * i), L * (0.12 + 0.07 * i), L * 0.15, pl if i % 2 else b) for i in range(3)]
+        + ["plate pts=\"0,0;%g,%g;%g,%g;0,%g\" thick=%g x=%g y=%g z=%g color=#ff4040 emit=0.3 mirror=1" % (L * 0.2, L * 0.1, L * 0.2, L * 0.4, L * 0.3, L * 0.01, L * 0.3, L * 0.15, -L * 0.1)]
+        + ["engine r=%g len=%g x=%g z=%g glow=%s color=%s" % (L * 0.07, L * 0.15, L * 0.2, L * 0.55, g, b),
+           "light r=%g y=%g z=%g color=#ffffff" % (L * 0.025, L * 0.36, L * 0.15)],
+    "boss_frostgerm": lambda L, b, pl, g, r: ["sphere r=%g rx=%g ry=%g rz=%g color=%s" % (L * 0.4, L * 0.4, L * 0.3, L * 0.45, b),
+        "sphere r=%g y=%g color=%s emit=0.9" % (L * 0.15, L * 0.2, g)]
+        + _ring(8, L * 0.42, lambda x, z, a: "crystal r=%g len=%g x=%g z=%g y=%g pitch=40 rot=%g color=%s emit=0.7" % (L * 0.07, L * 0.4, x, z, L * 0.05, a, g))
+        + _ring(5, L * 0.2, lambda x, z, a: "plate pts=\"0,%g;%g,0;0,%g;%g,0\" thick=%g x=%g z=%g y=%g rot=%g color=%s" % (-L * 0.25, L * 0.08, L * 0.05, -L * 0.08, L * 0.02, x, z, L * 0.25, a, pl)),
+    "boss_bailiff": lambda L, b, pl, g, r: ["hull len=%g wid=%g hgt=%g shape=box round=3 color=%s" % (L * 1.0, L * 0.6, L * 0.25, b),
+        "box w=%g h=%g d=%g z=%g color=%s" % (L * 0.9, L * 0.3, L * 0.25, -L * 0.45, pl),
+        "box w=%g h=%g d=%g z=%g y=%g color=%s emit=0.5" % (L * 0.92, L * 0.03, L * 0.04, -L * 0.45, L * 0.16, g),
+        "greeble n=45 w=%g d=%g y=%g size=%g seed=%d color=%s" % (L * 0.5, L * 0.7, L * 0.13, L * 0.035, int(r(4) * 900), pl),
+        "disc r=%g h=%g y=%g z=%g seg=16 color=#801818" % (L * 0.16, L * 0.04, L * 0.14, L * 0.15),
+        "engine r=%g len=%g x=%g z=%g glow=%s color=%s" % (L * 0.07, L * 0.14, L * 0.2, L * 0.5, g, b)],
+    "boss_appeal": lambda L, b, pl, g, r: ["hull len=%g wid=%g hgt=%g shape=cigar color=%s" % (L * 1.1, L * 0.3, L * 0.2, b),
+        "hull len=%g wid=%g hgt=%g shape=cigar x=%g color=%s mirror=1" % (L * 0.9, L * 0.22, L * 0.16, L * 0.32, b),
+        "box w=%g h=%g d=%g y=%g color=%s" % (L * 0.7, L * 0.04, L * 0.2, L * 0.08, pl),
+        "greeble n=40 w=%g d=%g y=%g size=%g seed=%d color=%s" % (L * 0.6, L * 0.8, L * 0.1, L * 0.035, int(r(4) * 900), pl),
+        "engine r=%g len=%g x=%g z=%g glow=%s color=%s" % (L * 0.07, L * 0.15, L * 0.32, L * 0.5, g, b),
+        "light r=%g y=%g color=#ff4040" % (L * 0.03, L * 0.15)],
+    "boss_auditor": lambda L, b, pl, g, r: ["box w=%g h=%g d=%g round=3 color=%s" % (L * 0.8, L * 0.3, L * 0.8, b),
+        "box w=%g h=%g d=%g y=%g color=%s" % (L * 0.55, L * 0.2, L * 0.55, L * 0.25, b),
+        "box w=%g h=%g d=%g y=%g color=%s emit=0.5" % (L * 1.4, L * 0.04, L * 0.05, L * 0.4, g),
+        "box w=%g h=%g d=%g y=%g taper=0.6 color=%s" % (L * 0.1, L * 0.35, L * 0.1, L * 0.45, g)]
+        + ["disc r=%g h=%g x=%g y=%g seg=14 color=%s emit=0.4" % (L * 0.2, L * 0.03, sx * L * 0.65, L * 0.3, g) for sx in (-1, 1)]
+        + ["disc r=%g h=%g y=%g seg=16 color=#801818" % (L * 0.18, L * 0.05, L * 0.37),
+           "ring r=%g thick=%g y=%g seg=40 color=#ff4040 emit=0.7 group=spin spin=-18" % (L * 0.62, L * 0.01, L * 0.2),
+           "ring r=%g thick=%g y=%g seg=40 color=%s emit=0.6 group=spin spin=25" % (L * 0.7, L * 0.008, L * 0.15, g),
+           "greeble n=50 w=%g d=%g y=%g size=%g seed=%d color=%s" % (L * 0.6, L * 0.6, L * 0.16, L * 0.03, int(r(4) * 900), pl)],
+}
 
 
 def main():
@@ -380,7 +675,8 @@ def main():
         name = {("e%d_%s" % (ep, k)): "e%d_%s" % (ep, v[0]) for k, v in table.items()}
         popcorn = "e%d_%s" % (ep, list(table.values())[0][0])
         menv, eout = [], []
-        for k, (new, title, title_en, fac, shape) in table.items():
+        rows = [(k, v, False) for k, v in table.items()] + [(k, v, True) for k, v in ALT.get(ep, {}).items()]
+        for k, (new, title, title_en, fac, shape), alt in rows:
             src = "e%d_%s" % (ep, k)
             lines = tmpl[src]
             full = "e%d_%s" % (ep, new)
@@ -398,6 +694,8 @@ def main():
                     l = "  " + " ".join(w)
                 if key == "fire":
                     l = re.sub(r"color=#[0-9a-fA-F]{6}", "color=%s" % shots[fire_n % 2], l)
+                    if alt:
+                        l = re.sub(r"bullet=(\w+)", lambda m: "bullet=" + ALT_BULLET.get(m.group(1), m.group(1)), l)
                     l = re.sub(r"spawn=(\S+)", lambda m: "spawn=" + name.get(m.group(1), popcorn), l)
                     fire_n += 1
                 if key == "hp" and full in HP_SCALE:
@@ -414,7 +712,7 @@ def main():
         with open(os.path.join(ROOT, "data", "models", "e%d.txt" % ep), "w", encoding="utf-8", newline="\n") as f:
             f.write("# Episode %d of part two: the models of its enemies (tools/gen_enemies2.py).\n" % ep)
             f.write("\n".join(models_out[ep]) + "\n")
-        print("e%d: %d enemies" % (ep, len(T[ep])))
+        print("e%d: %d enemies" % (ep, len(T[ep]) + len(ALT.get(ep, {}))))
 
 
 if __name__ == "__main__":

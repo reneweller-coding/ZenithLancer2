@@ -1,0 +1,64 @@
+# Part two, episode 6: Nachtseite (Night Side). Composed by tools/compose_missions2.py (style: turrets snake ambush).
+
+level e6_01
+  title "Nachtseite"
+  title_en "Night Side"
+  theme kalliope_night
+  episode  6
+  music    e6_a
+  scroll   60
+  length   196
+  next     e6_02 e6_03
+  arcade   1
+  map      0.12 0.22
+  briefing e6_01_brief
+
+  at 1     text e6_01_r1
+  at 3     wave e6_holdout n=3 form=column gap=0.6 path=strafe side=-1 y=122 amp=60 freq=0.4 speed=150
+  at 8     obstacle e6_vaultstone n=2 form=random range=600 gap=1.2 path=drift speed=88
+  at 10    wave e6_filemote n=3 form=column gap=0.3 path=spline pts="578,-40;157,171;555,420;163,611;360,900" dur=6 diff=3
+  at 12.9  wave e6_holdout n=2 form=line x=360 spacing=200 path=chase turn=67 dur=3
+  at 20.5  wave e6_welder n=3 form=column x=182 gap=0.35 path=loop stop=257 r=70 mirror=1
+  at 24    text e6_01_r5
+  at 25    pickup credits x=187 value=600
+  at 28.3  wave e6_clip n=6 form=column gap=0.3 path=spline pts="629,-40;91,195;531,424;142,610;360,900" dur=8
+  at 38.7  wave e6_filemote n=5 form=grid cols=5 x=360 spacing=68 dy=50 path=straight speed=136
+  at 42    text e6_01_r6
+  at 45    wave e6_holdout n=3 form=column x=217 gap=0.35 path=loop stop=281 r=70 mirror=1
+  at 48    pickup cube x=452 item=e6_c01
+  at 54    pickup credits x=478 value=650
+  at 54.2  wave e6_staple n=7 form=random range=620 gap=0.25 path=dive turn=56 speed=200
+  at 57.1  wave e6_holdout n=2 form=line x=360 spacing=109 path=uturn stop=263 r=80 diff=3
+  at 59.9  wave e6_holdout n=3 form=column x=218 gap=0.35 path=loop stop=285 r=70 mirror=1 drop=shield
+  at 66    text e6_01_r2
+  at 68.3  wave e6_holdout n=2 form=line x=360 spacing=200 path=chase turn=55 dur=3
+  at 75.2  wave e6_welder n=3 form=line x=360 spacing=104 path=uturn stop=290 r=80
+  at 80.8  wave e6_indexcard n=4 form=grid cols=4 x=360 spacing=69 dy=50 path=straight speed=159
+  at 86.3  wave e6_welder n=3 form=column x=172 gap=0.35 path=loop stop=263 r=70 mirror=1
+  at 86.8  wave e6_holdout n=2 form=column x=255 gap=0.35 path=loop stop=247 r=70 mirror=1 diff=3
+  at 87    pickup credits x=424 value=700
+  at 94    text e6_01_r7
+  at 94.4  wave e6_staple n=5 form=column gap=0.3 path=spline pts="532,-40;90,211;542,456;111,673;360,900" dur=6
+  at 99.5  obstacle e6_vaultstone n=1 form=random range=600 gap=1 path=drift speed=77
+  at 102.9 wave e6_indexcard n=7 form=random range=620 gap=0.25 path=dive turn=42 speed=208
+  at 108.5 wave e6_holdout n=2 form=line x=360 spacing=164 path=sine amp=89 freq=0.3 speed=140
+  at 115   wave e6_holdout n=3 form=line x=360 spacing=108 path=uturn stop=282 r=80
+  at 120   pickup credits x=426 value=650
+  at 120.1 wave e6_rivetdrone n=2 form=line x=360 spacing=102 path=uturn stop=269 r=80 diff=3
+  at 120.2 wave e6_clip n=5 form=column gap=0.3 path=spline pts="147,-40;593,195;127,415;601,667;360,900" dur=6
+  at 122   text e6_01_r3
+  at 126   pickup cube x=528 item=e6_c02
+  at 128.9 wave e6_rivetdrone n=4 form=line x=360 spacing=109 path=uturn stop=231 r=80
+  at 133.8 wave e6_holdout form=line x=360 spacing=200 path=chase turn=55 dur=3
+  at 139.6 wave e6_holdout n=3 form=line x=360 spacing=108 path=uturn stop=247 r=80
+  at 144.8 wave e6_holdout n=2 form=line x=360 spacing=140 path=sine amp=83 freq=0.3 speed=147
+  at 146.4 wave e6_welder n=2 form=column x=164 gap=0.35 path=loop stop=251 r=70 mirror=1 diff=3
+  at 150   text e6_01_r8
+  at 150.4 wave e6_rivetdrone form=line x=360 spacing=200 path=chase turn=66 dur=3
+  at 156.5 wave e6_filemote n=5 form=column gap=0.3 path=spline pts="82,-40;566,199;173,456;627,652;360,900" dur=6
+  at 162   pickup credits x=290 value=900
+  at 164   wave e6_holdout n=3 form=line x=360 spacing=111 path=uturn stop=257 r=80
+  at 168   wave e6_filemote n=9 form=random range=620 gap=0.25 path=dive turn=52 speed=215
+  at 171.7 wave e6_filemote n=5 form=grid cols=5 x=360 spacing=66 dy=50 path=straight speed=137
+  at 176   text e6_01_r4
+  at 186   end

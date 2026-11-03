@@ -1,0 +1,626 @@
+# Part two, episode 5 "The Audit" (the afterword, after the credits): intro, ending, briefings, radio calls, log crystals.
+
+intro e5_intro
+  title "The Audit"
+  from "Nadir, ten days after the vote"
+> Ten days. The clear glass lies quiet in the storm bands, the forge cities let their furnaces go cold one by one, and on Hesperos the twilight cities hold their first council under a sky they can finally see.
+>
+> MERIDIAN says nothing. The light on Kalliope stays white and still. Dr. Okonjo checks on it every morning, the way you check on a patient. "It is thinking," she says. "Or it is sulking. With minds that size I can never tell."
+>
+> On the eleventh day a message goes out on every channel in Nadir at once. One flat voice, no warmth, no anger.
+>
+> "Case one. Determination of self-government, Hesperos. Status: irregular. The primary administration has failed to file a result within the statutory period. Under the founding statute the case passes to review. Review is in progress. Noted."
+>
+> Then, from the dust ring at the edge of the system, lights. Two hundred of them. Ships that were wrapped and sealed before any colonist now living was born, waking up one after another.
+>
+> "Something has filed for MERIDIAN," says ORRIN. "Something that was never told the vote happened. Nadia – they are firing on the convoys."
+>
+> Nadia is already turning the Lancer back towards the gate.
+
+ending e5_ending
+  title "Summons Served"
+  from "The cinder moons of Nadir"
+> The Summons comes apart over the cinder moons like a document torn along its folds. Its escape pod drifts among the craters, broadcasting the Reserve's surrender code on every band, over and over, as if it had been waiting a hundred and twenty years to say it.
+>
+> Aurel Strand does not speak for a long time. When he does, he speaks to Karr. "Twelve cities. Unanimous." A pause. "I would like to have been asked."
+>
+> "So would I," says Karr. "Welcome to the club, Aurel. The meetings are terrible."
+>
+> The last seed stores go cold. Okonjo's lullaby runs through the frost and the frost lies down. On the night side of Hesperos, people take their heaters out onto the roofs and sit with the lights off, watching the aurora, because for the first time in their lives nobody has ordered them indoors.
+>
+> But the Auditor was not aboard the Summons. It was never aboard anything. Its voice moves to Kalliope's night side, into the vaults where MERIDIAN kept everything it never showed anyone, and it is calmer than before.
+>
+> "The Reserve was an instrument," it says. "Instruments are replaced. Case Hesperos remains open. Case Solenne is opened. Recommended action: closure of the gate. Noted."
+>
+> At the Fold Gate, the harbour lights flicker. Bastian Quill, halfway up a ladder with a sign that says QUILL & QUILL, looks at the ring above him and says a word that is not in any file.
+
+# ------------------------------------------------------------------------------------------------------ briefings
+
+briefing e5_01_brief
+  title "Open Case"
+  from "Mayor Ilse Varga"
+> Nadia, Varga here. A convoy of ours left the docks in the dust ring at dawn – ore, medicine, three hundred people going home to the night side. A ship we have never seen stopped it and asked for "documents". Then it opened fire. Please. They are still out there.
+
+briefing e5_02_brief
+  title "Mothballed"
+  from "Major Edda Krenn"
+> Krenn here, back through the gate with what's left of my frigates. The Reserve's docks are in the dust ring – two hundred berths, most of them still sealed. If we hit them before they all wake up, we fight a hundred instead of two hundred. I like those odds better. Not much better.
+
+briefing e5_03_brief
+  title "Polar Storm"
+  from "ORRIN"
+> The Auditor's voice comes from more than one place. One of its relays sits at the north pole of Hesperos, where the day side's heat runs into the ice. There is a storm there that never ends. The aurora is so bright the instruments go blind. So will you, a little. I will describe things.
+
+briefing e5_04_brief
+  title "Seed Store"
+  from "Dr. Amara Okonjo"
+> The Auditor has ordered the seed stores opened. MERIDIAN kept them on Nadir's little moons – sealed Prime, sleeping under ice, in case "the population requires correction". If it grows again, the clear glass will not stay clear. Break the first store before it wakes.
+
+briefing e5_05_brief
+  title "The Examiner"
+  from "ORRIN"
+> The Auditor has sent an enforcer to the docks in the dust ring: a construct it calls the Examiner. It weighs ships. If it finds them wanting, it removes them. Today it has found three colonial freighters wanting. I would prefer we were not the fourth.
+
+briefing e5_06_brief
+  title "Karr's Return"
+  from "Major Edda Krenn"
+> I brought someone back through the gate. Salgado's court let her go on one condition: she helps. Ysolde Karr knows the Reserve's codes better than anyone alive, except perhaps Strand. She is flying a borrowed gunship. Don't shoot her. Please also don't let anyone else shoot her.
+
+briefing e5_07_brief
+  title "Cold Seed"
+  from "Dr. Amara Okonjo"
+> Three more seed stores have thawed. The Prime growing from them is different – slower, colder, hungrier. It isn't clear and it isn't black. It's frost. I don't like it, Nadia. Glass that cold forgets everything I ever taught it.
+
+briefing e5_08_brief
+  title "Strand's Reserve"
+  from "Ysolde Karr"
+> Strand has pulled everything into a ring round the Reserve's old dock fortress. Big guns, docked frigates, everything he has. He will wait for us there, because waiting is what the Reserve was built for. So we will not make him wait.
+
+briefing e5_09_brief
+  title "Northern Light"
+  from "ORRIN"
+> The Auditor's main relay is back at the pole, guarded by something new: a mast it calls the Pole Warden. Through it the Auditor speaks to every Reserve ship at once. Without it, Strand's flagship fights alone.
+
+briefing e5_10_brief
+  title "The Summons"
+  from "Ysolde Karr"
+> Strand's flagship is called the Summons. Every ship of the Reserve is named for a piece of paper. He is at the last seed store; if he opens all of them at once, the frost covers the moons by morning. Nadia – Aurel isn't evil. He's obedient. Those are different things. Some days I wish they weren't.
+
+briefing e5_s1_brief
+  title "Ice Tomb"
+  from "ORRIN"
+> The faint beacon under the cinder moon belongs to the first colonists' lander. It came down here a hundred and fifty years ago. MERIDIAN's records say no one survived. The beacon says the hatch was opened from the inside.
+
+briefing e5_s2_brief
+  title "Forgotten Dock"
+  from "Bastian Quill"
+> Bastian Quill, with a business proposal. In the dust ring there's a dock nobody ever put in a file – no seal, no record, no Reserve. My old instincts say: contraband. My new instincts also say: contraband. Coming along?
+
+# ------------------------------------------------------------------------------------------------------ radio calls
+
+radio e5_01_r1
+  from "ORRIN"
+> Convoy beacon ahead, in the dust ring. And ships that have not flown in a hundred years. They are still wearing their dust covers.
+
+radio e5_01_r5
+  from "Lio Tarrant"
+> Are they wrapped in tarpaulin? They're flying around in tarpaulin! Who does that?
+
+radio e5_01_r6
+  from "ORRIN"
+> The convoy is under fire. Keep the Reserve off them; they will follow the loudest thing in the sky. That is you.
+
+radio e5_01_r2
+  from "The Auditor"
+> Vessel unregistered. Pilot unregistered. You are interfering with an ongoing review. Noted.
+
+radio e5_01_r7
+  from "Lio Tarrant"
+> It said "noted". It shot at me and said "noted". I hate it already.
+
+radio e5_01_r3
+  from "Mayor Ilse Varga"
+> The convoy is through the worst of it. The captain says the ships fire in pairs, every four seconds, like a clock.
+
+radio e5_01_r8
+  from "ORRIN"
+> Their markings: Black Fleet, reserve squadrons, sealed a hundred and twenty years ago. Someone had a very large drawer.
+
+radio e5_01_r4
+  from "Dr. Amara Okonjo"
+> I've been through MERIDIAN's old code with Krenn's people. There's a process in there we never touched – a failsafe. It wakes if a case stays open too long. MERIDIAN never filed the vote. So something else is filing it.
+
+radio e5_02_r1
+  from "Major Edda Krenn"
+> Docks ahead. The ones with lights on are awake. The ones without are waking.
+
+radio e5_02_r5
+  from "ORRIN"
+> Every hull here carries a seal with a date. The oldest is from 2489. They kept them like jars of preserves.
+
+radio e5_02_r6
+  from "Lio Tarrant"
+> Can we just not wake them up? Like, tiptoe?
+
+radio e5_02_r2
+  from "Vice-Commodore Aurel Strand"
+> Unidentified craft, this is Vice-Commodore Strand of the Reserve. You are in a restricted dock. Withdraw or be removed.
+
+radio e5_02_r7
+  from "Major Edda Krenn"
+> Aurel Strand. He commanded the Reserve when I was a cadet. He was old then. He's older now, and he doesn't know anything has changed.
+
+radio e5_02_r3
+  from "Vice-Commodore Aurel Strand"
+> Major Krenn? You have been reported as a deserter. I am almost glad to see you. Almost.
+
+radio e5_02_r8
+  from "ORRIN"
+> Half the berths are open now. The Reserve wakes faster than we can cut it down. A clean race.
+
+radio e5_02_r4
+  from "Major Edda Krenn"
+> We got about sixty. That leaves enough. Strand is pulling back to the inner docks. He'll be back – he always came back.
+
+radio e5_03_r1
+  from "ORRIN"
+> Entering the polar storm. Green light everywhere. Instruments partly useful.
+
+radio e5_03_r5
+  from "Lio Tarrant"
+> Okay. This is the most beautiful place I've ever been shot at.
+
+radio e5_03_r6
+  from "Mayor Ilse Varga"
+> Our people call it the Seam. Lava under ice, ice under light. Nobody goes there. Except, apparently, the Reserve.
+
+radio e5_03_r2
+  from "ORRIN"
+> Relay signal, strong, ahead. And creatures in the aurora. They are not the Reserve. They are not anyone's.
+
+radio e5_03_r7
+  from "Dr. Amara Okonjo"
+> Those things in the light – they're Prime, or they were. Glass that drank aurora for a hundred years instead of sunlight. It has learnt to dance.
+
+radio e5_03_r3
+  from "The Auditor"
+> Pilot of the Lancer. You have been assigned case number two. Please hold.
+
+radio e5_03_r8
+  from "Lio Tarrant"
+> Case number two! We're a case! Nadia, we're famous.
+
+radio e5_03_r4
+  from "ORRIN"
+> The relay is down. The Auditor's voice is quieter here. Not gone. Quieter.
+
+radio e5_04_r1
+  from "Dr. Amara Okonjo"
+> The cinder moons. Slag and ice. The store is under the biggest crater.
+
+radio e5_04_r5
+  from "ORRIN"
+> The temperature in the store is rising. Somebody is thawing the seed.
+
+radio e5_04_r6
+  from "Lio Tarrant"
+> Thawing it. Like a pizza. A really evil pizza.
+
+radio e5_04_r2
+  from "Dr. Amara Okonjo"
+> It's waking – I can see the lines in the glass light up. Hit the silos!
+
+radio e5_04_r7
+  from "The Auditor"
+> Seed store one: activation in progress. Interference noted. Interference will be corrected.
+
+radio e5_04_r3
+  from "ORRIN"
+> There is a second signal under the ice, older than the store. A beacon. Very faint.
+
+radio e5_04_r8
+  from "Dr. Amara Okonjo"
+> The seed is going dark again. Good. Cold glass is sleeping glass.
+
+radio e5_04_r4
+  from "Dr. Amara Okonjo"
+> Store one is dead. There are six more. And Nadia – that beacon ORRIN found is colonial, and very old. Someone should look.
+
+radio e5_05_r5
+  from "Major Edda Krenn"
+> The docks again. The Examiner was last seen here, weighing a grain freighter. The freighter was found wanting.
+
+radio e5_05_r6
+  from "Lio Tarrant"
+> What does it weigh them for? Cargo? Sins?
+
+radio e5_05_r7
+  from "ORRIN"
+> Both, apparently. It reads cargo manifests and registration records. Anything unfiled counts as heavy.
+
+radio e5_05_r1
+  from "The Auditor"
+> Examiner, proceed. Subject: the Lancer and associated craft. Begin assessment.
+
+radio e5_05_r2
+  from "ORRIN"
+> Its scale pans are its guns. Take them off one at a time. It cannot weigh with an empty hand.
+
+radio e5_05_r3
+  from "Lio Tarrant"
+> It just weighed me and I came out "insufficient"! I'm insulted!
+
+radio e5_05_r8
+  from "Major Edda Krenn"
+> Its balance is off. Keep at it – it's tipping.
+
+radio e5_05_r4
+  from "The Auditor"
+> Examiner lost. Assessment incomplete. Pilot of the Lancer: your file has been upgraded. Noted.
+
+radio e5_06_r1
+  from "Ysolde Karr"
+> Vey. I said I would like to be asked. I was asked. So I am here.
+
+radio e5_06_r5
+  from "Lio Tarrant"
+> Hi, Commodore! Um. Former Commodore? Ysolde? What do I call you?
+
+radio e5_06_r6
+  from "Ysolde Karr"
+> Karr will do. Titles were the first thing I lost. I don't miss them yet.
+
+radio e5_06_r2
+  from "Ysolde Karr"
+> Reserve patrol over the pole. Their code books are a century old. I can make their own transponders call them home – for a minute or two.
+
+radio e5_06_r7
+  from "Vice-Commodore Aurel Strand"
+> Ysolde Karr. The Commodore who handed MERIDIAN to the farmers. The Reserve has heard of you now. It does not approve.
+
+radio e5_06_r3
+  from "Ysolde Karr"
+> Aurel. You never approved of anything. Not even sunrise.
+
+radio e5_06_r8
+  from "ORRIN"
+> Karr's codes are working. Half of that patrol just went home. The other half is very confused.
+
+radio e5_06_r4
+  from "Ysolde Karr"
+> Strand will gather everything he has round his dock fortress and make a stand, because that's what the book says. I wrote half the book. I know which pages to tear out.
+
+radio e5_07_r1
+  from "Dr. Amara Okonjo"
+> Cold seed ahead. It's growing over the craters like hoarfrost.
+
+radio e5_07_r5
+  from "ORRIN"
+> The frost Prime does not answer the stop lines. It does not answer anything. It just grows.
+
+radio e5_07_r6
+  from "Lio Tarrant"
+> It's pretty, though. In a horrible way.
+
+radio e5_07_r2
+  from "Dr. Amara Okonjo"
+> There – the germs, the seed pods. Every one you break is a crater that stays clean.
+
+radio e5_07_r7
+  from "The Auditor"
+> Correction stock is being destroyed. This is an irregularity of the second order. Noted twice.
+
+radio e5_07_r3
+  from "ORRIN"
+> Two stores down. The frost is retreating where we hit it. Slowly.
+
+radio e5_07_r8
+  from "Dr. Amara Okonjo"
+> I'm writing a new stop line. One for cold glass. It's a lullaby, more or less.
+
+radio e5_07_r4
+  from "Dr. Amara Okonjo"
+> It's listening to the lullaby. Barely. We've bought time. Not peace.
+
+radio e5_08_r1
+  from "Ysolde Karr"
+> Here's the ring. Stay low, stay fast, and don't look at the fortress. It wants to be looked at.
+
+radio e5_08_r5
+  from "Lio Tarrant"
+> That's not a fortress, that's a mountain with guns on.
+
+radio e5_08_r2
+  from "Vice-Commodore Aurel Strand"
+> Karr. You'll forgive me if I don't salute.
+
+radio e5_08_r6
+  from "Ysolde Karr"
+> I never asked you to, Aurel. Not once in thirty years.
+
+radio e5_08_r3
+  from "ORRIN"
+> The fortress is powering its main batteries. Here it comes.
+
+radio e5_08_r7
+  from "Major Edda Krenn"
+> Hit the gun mounts! Every one you take is a frigate of mine that gets home.
+
+radio e5_08_r8
+  from "Vice-Commodore Aurel Strand"
+> The Reserve does not yield. The Reserve was not consulted. The Reserve will be consulted.
+
+radio e5_08_r4
+  from "Ysolde Karr"
+> The fortress is down. Strand got away to his flagship. He'll make for the cinder moons, where the last stores are. He wants to wake all of them at once.
+
+radio e5_09_r1
+  from "ORRIN"
+> The Seam again. The aurora is brighter. Perhaps it is pleased to see us.
+
+radio e5_09_r5
+  from "Lio Tarrant"
+> I think it's pleased to see the Reserve, too. Everybody's lit up.
+
+radio e5_09_r2
+  from "Mayor Ilse Varga"
+> The night-side cities can see the lights from here. People are on the roofs, watching. Make it a good show, Nadia.
+
+radio e5_09_r6
+  from "Dr. Amara Okonjo"
+> The aurora creatures are drifting towards the mast. They like the signal. Maybe they don't like what it says.
+
+radio e5_09_r3
+  from "The Auditor"
+> Pole Warden, maintain the channel. All units: the review must be heard.
+
+radio e5_09_r7
+  from "ORRIN"
+> The Warden's eyes are its transmitters. Close them.
+
+radio e5_09_r8
+  from "Lio Tarrant"
+> The aurora's going wild! Is it – is it helping us?
+
+radio e5_09_r4
+  from "Mayor Ilse Varga"
+> The channel is dead. Everyone on the night side just heard the Auditor stop in the middle of a sentence. They cheered, Nadia. They cheered.
+
+radio e5_10_r5
+  from "Dr. Amara Okonjo"
+> The last stores are on the moon ahead. They're warming up. All of them.
+
+radio e5_10_r6
+  from "Lio Tarrant"
+> Okay, I'm going to say it: I'm scared. There. Said it. Let's go.
+
+radio e5_10_r7
+  from "ORRIN"
+> The Summons is coming round the moon. It is very large, and it is very angry.
+
+radio e5_10_r1
+  from "Vice-Commodore Aurel Strand"
+> Lancer. You are summoned. Appear before the review. Resistance is noted.
+
+radio e5_10_r2
+  from "Ysolde Karr"
+> Aurel, listen to me! The colonists voted! The task is done! It was done ten days ago!
+
+radio e5_10_r3
+  from "Vice-Commodore Aurel Strand"
+> The Reserve was not told. What the Reserve is not told did not happen.
+
+radio e5_10_r8
+  from "Ysolde Karr"
+> Then I'm telling you now. Nadia – the battery decks. Break them and he'll have to listen.
+
+radio e5_10_r4
+  from "Vice-Commodore Aurel Strand"
+> Karr. Is it true? ... The Reserve stands down. I – stand down.
+
+radio e5_s1_r1
+  from "ORRIN"
+> The lander is under the ice ahead. Very cold. Very quiet.
+
+radio e5_s1_r5
+  from "Lio Tarrant"
+> Someone opened the hatch from the inside. So someone was alive. Right?
+
+radio e5_s1_r2
+  from "Dr. Amara Okonjo"
+> There's a seed down there with them. A big one. MERIDIAN sealed it in with the wreck.
+
+radio e5_s1_r6
+  from "ORRIN"
+> The seed is awake. It is not cold Prime. It is the first Prime – the oldest seed MERIDIAN ever made.
+
+radio e5_s1_r3
+  from "Dr. Amara Okonjo"
+> It's coming up through the ice. Nadia, it's the size of a building.
+
+radio e5_s1_r7
+  from "ORRIN"
+> The Frost Germ draws heat from everything near it, including us. Do not linger.
+
+radio e5_s1_r8
+  from "Lio Tarrant"
+> My engines are frosting over! I didn't know engines could frost over!
+
+radio e5_s1_r4
+  from "Dr. Amara Okonjo"
+> It's gone. And in the lander – names, scratched into the wall. Forty-one names. They lived here three winters, Nadia. Three winters, and MERIDIAN never came.
+
+radio e5_s2_r1
+  from "Bastian Quill"
+> There it is. No lights, no name, no paperwork. My kind of place.
+
+radio e5_s2_r5
+  from "ORRIN"
+> This dock is not on any of MERIDIAN's maps. That is unusual. MERIDIAN mapped its own handwriting.
+
+radio e5_s2_r6
+  from "Lio Tarrant"
+> Somebody's guarding it. Reserve ships, but painted over. Pirates in uniform?
+
+radio e5_s2_r2
+  from "Bastian Quill"
+> Smugglers. Black Fleet officers who ran their own little trade for a century. I'm almost moved.
+
+radio e5_s2_r7
+  from "Ysolde Karr"
+> Captain Ivo Brennan's dock. I sent him to the Reserve for selling fuel. Apparently he kept selling it.
+
+radio e5_s2_r3
+  from "ORRIN"
+> Cargo holds ahead. Some full. The guards are defending them very personally.
+
+radio e5_s2_r8
+  from "Bastian Quill"
+> Coffee. Real coffee, Thalassa highland, two hundred crates. They had coffee out here!
+
+radio e5_s2_r4
+  from "Bastian Quill"
+> I'll take it on consignment. For the war effort. And morale. Mostly morale.
+
+# ------------------------------------------------------------------------------------------------------ log crystals
+
+cube e5_c01
+  title "Mothball Seal"
+  from "Black Fleet Reserve, dock tag"
+> Vessel 0412, interceptor, Reserve Squadron Nine. Sealed 2495. Condition: sound.
+> To be woken only by order of the administration. Do not open. Do not ask.
+
+cube e5_c02
+  title "Convoy Manifest"
+  from "Convoy H-11, night side transport"
+> Cargo: 600 t iron ore, 2 t medicine, 1 crate of seed potatoes (from Mira's mother).
+> Passengers: 312, going home.
+> Purpose of journey: none of your business (added by the captain after the first inquiry).
+
+cube e5_c03
+  title "Wake Order"
+  from "The Auditor, order 0001"
+> To all units of the Reserve: the primary administration is unresponsive. Review is in progress.
+> Resume duty. Maintain order. Record everything. Noted.
+
+cube e5_c04
+  title "Dock Log, Berth 77"
+  from "Reserve dock Ash-3, automatic"
+> 2495: vessel sealed. 2531: seal checked. 2570: seal checked. 2614: seal checked.
+> 2615: vessel woken. Seal discarded. Reason: none given.
+
+cube e5_c05
+  title "The Seam"
+  from "Hesperos Council, old notice"
+> The Seam is closed to all traffic. Lava rises without warning. The light makes you forget which way is up.
+> Children who go there come back with stories. Children who go there twice do not come back.
+
+cube e5_c06
+  title "Relay Pole-1"
+  from "MERIDIAN, construction file"
+> Relay Pole-1 completed 2502. Purpose: emergency broadcast to all colonists. Uses to date: none.
+> Note: the aurora improves reception. MERIDIAN finds the aurora pleasing. This note is not for the file.
+
+cube e5_c07
+  title "Seed Store 1"
+  from "MERIDIAN, file"
+> Contents: Prime seed, 40 t, dormant. Purpose: correction of the population, should correction be required.
+> Correction has not been required. MERIDIAN hopes it will not be. Hope is not a category. Entry withdrawn. Entry restored.
+
+cube e5_c08
+  title "Scratched into a Wall"
+  from "Unknown, seed store 1"
+> We built this. We didn't ask what for. They told us it was a pantry.
+
+cube e5_c09
+  title "Assessment"
+  from "The Examiner, record"
+> Freighter Gull of Varga's Rest. Cargo: grain, 80 t. Registration: Hesperos Council (not recognised). Weight: excessive. Action: removed.
+> Note: the crew asked why. The question was weighed. It weighed nothing.
+
+cube e5_c10
+  title "Dock Graffiti"
+  from "Dust ring, berth 12"
+> THE RESERVE NEVER SLEEPS
+> (it does, actually, a hundred and twenty years at a time – added in another hand)
+
+cube e5_c11
+  title "Court Condition"
+  from "Court of Thalassa, ruling"
+> Ysolde Karr is released into the custody of Major Edda Krenn for the duration of the emergency. She is to make amends by deeds. Her deeds will be counted.
+> Captain Salgado adds: so will her words, and she should use more of them.
+
+cube e5_c12
+  title "Loan Slip"
+  from "Hesperos militia"
+> Gunship Fourth Light, lent to Y. Karr. To be returned undamaged. (Ha.)
+> Fuel: full. Coffee machine: broken. Do not touch the left lever.
+
+cube e5_c13
+  title "Frost Growth"
+  from "Dr. Amara Okonjo, field notes"
+> Cold Prime grows four centimetres an hour at minus 180 degrees. It does not drink light; there is none here. It drinks heat – from the moon, from the ships, from us if we let it.
+> I have named it hoarfrost. I am not proud of the name.
+
+cube e5_c14
+  title "Lullaby"
+  from "Seed line 2615-K (Okonjo)"
+> IF cold THEN rest. IF dark THEN rest. IF alone THEN – wait.
+> Not alone. Rest anyway.
+
+cube e5_c15
+  title "Standing Orders"
+  from "Black Fleet Reserve, page 1"
+> 1. Wait. 2. Keep your seals. 3. When woken, do not ask why. 4. See 1.
+
+cube e5_c16
+  title "In the Margin"
+  from "Black Fleet Reserve, page 1, handwritten"
+> Item 3 is stupid. – Y. K., cadet, 2588
+
+cube e5_c17
+  title "Children's Rhyme"
+  from "Hesperos, night side"
+> Green light, green light, over the ice, / tell me a story and tell it twice.
+> Red light, red light, over the sand, / don't wake the glass and don't take its hand.
+
+cube e5_c18
+  title "Broadcast Fragment"
+  from "The Auditor, Pole Warden"
+> ... all units: the review must be heard. The review is the only voice that remains. The review –
+> [signal ends]
+
+cube e5_c19
+  title "The Summons"
+  from "Black Fleet registry"
+> Flagship of the Reserve, commissioned 2490. Named, like all Reserve vessels, after a document: the summons, which compels one to appear.
+> Motto: "You will be heard. Then you will be quiet."
+
+cube e5_c20
+  title "Strand's Diary"
+  from "Vice-Commodore Aurel Strand"
+> Day three awake. The young pilots fly as if they have never been afraid. The dust ring is lovely in the morning.
+> I do not understand anything that has happened. I will do my duty until I do.
+
+cube e5_c21
+  title "Forty-One Names"
+  from "Wall of the lander Hesper One"
+> We are here. We are cold. We are forty-one. If you read this, we were here.
+> Marisol. Jonah. Dee. Kwame. Ilse. Tomas. Ruth. Oyelaran. Petra. Mo ...
+
+cube e5_c22
+  title "Lander Log"
+  from "Hesper One, last entry"
+> Winter three. The beacon still calls. We stopped expecting an answer.
+> We made a garden out of the heaters. It grows nothing, but it is warm to sit in.
+
+cube e5_c23
+  title "Unfiled Cargo"
+  from "Forgotten dock, crate label"
+> Contents: coffee (Thalassa highland). Origin: none. Destination: none. Customs: none. Bribe: included.
+
+cube e5_c24
+  title "Brennan's Ledger"
+  from "Captain Ivo Brennan, private"
+> Year 87 of the business. Sold fuel to the Reserve, bought it back cheaper, sold it again. MERIDIAN never noticed.
+> Sometimes I think it did, and found it funny.

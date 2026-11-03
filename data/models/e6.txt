@@ -1,0 +1,134 @@
+# Episode 6 of part two: the models of its enemies (tools/gen_enemies2.py).
+
+# Aktenfunke (File Spark): audit, filemote.
+model e6_filemote
+  part box w=8.47 h=0.726 d=10.89 color=#fffaf0
+  part box w=6.05 h=0.726 d=0.968 z=-2.42 y=0.484 color=#b02a2a emit=0.4
+  part ring r=8.47 thick=0.484 color=#ffd060 emit=0.6 group=spin spin=300
+
+# Heftklammer (Staple): audit, staple.
+model e6_staple
+  part box w=13.2 h=1.584 d=1.584 color=#ece8e0
+  part box w=1.584 h=1.584 d=10.56 x=-5.808 z=-4.752 color=#ece8e0
+  part box w=1.584 h=1.584 d=10.56 x=5.808 z=-4.752 color=#ece8e0
+  part light r=1.584 color=#b02a2a
+
+# Nachtlampe (Night Lamp): archive_night, nightlamp.
+model e6_nightlamp
+  part box w=19.36 h=7.26 d=19.36 taper=0.3 color=#2a2830
+  part sphere r=7.744 y=-7.26 color=#b080ff emit=0.9
+  part ring r=10.648 thick=1.452 y=-7.26 color=#4a4656
+
+# Nietdrohne (Rivet Drone): harbour, scaffold.
+model e6_rivetdrone
+  part box w=1.584 h=1.584 d=23.76 x=7.92 color=#9a8a6a mirror=1
+  part box w=17.424 h=1.584 d=1.584 z=9.9 color=#9a8a6a mirror=1
+  part box w=17.424 h=1.584 d=1.584 z=-9.9 color=#9a8a6a
+  part sphere r=3.96 color=#ffb040 emit=0.6
+  part engine r=1.98 len=3.96 z=12.672 glow=#ffb040 color=#5a5040
+
+# Frachtring (Cargo Ring): harbour, cargoring.
+model e6_cargoring
+  part ring r=39.6 thick=6.16 seg=24 color=#9a8a6a
+  part ring r=33.44 thick=1.76 seg=24 color=#ffb040 emit=0.5 group=spin spin=40
+  part box w=12.32 h=12.32 d=15.84 x=0 z=-39.6 rot=0 color=#5a5040
+  part box w=12.32 h=12.32 d=15.84 x=34.2946 z=-19.8 rot=60 color=#5a5040
+  part box w=12.32 h=12.32 d=15.84 x=34.2946 z=19.8 rot=120 color=#5a5040
+  part box w=12.32 h=12.32 d=15.84 x=4.8496e-15 z=39.6 rot=180 color=#5a5040
+  part box w=12.32 h=12.32 d=15.84 x=-34.2946 z=19.8 rot=240 color=#5a5040
+  part box w=12.32 h=12.32 d=15.84 x=-34.2946 z=-19.8 rot=300 color=#5a5040
+
+# Gewölbestein (Vault Stone): archive_night, vaultblock.
+model e6_vaultstone
+  part box w=45.76 h=22.88 d=40.04 round=1 color=#2a2830
+  part box w=34.32 h=2.86 d=28.6 y=12.584 color=#4a4656
+  part box w=17.16 h=1.144 d=2.288 y=14.3 color=#b080ff emit=0.6
+
+# Unbeugsamer (Holdout): reserve, holdout.
+model e6_holdout
+  part hull len=28.16 wid=14.08 hgt=5.632 shape=wedge color=#7a7e84
+  part wing span=12.32 root=12.32 tip=7.04 sweep=3.52 z=3.52 thick=1.408 color=#4a4e54 stripe=#ff4040
+  part gun r=1.056 len=12.32 x=4.928 z=-8.8 color=#4a4e54
+  part engine r=1.76 len=4.224 x=3.52 z=14.784 glow=#ff8a20 color=#7a7e84
+
+# Vollstrecker (Enforcer Ship): audit, writship.
+model e6_writship
+  part hull len=97.02 wid=55.44 hgt=18.48 shape=wedge color=#ece8e0
+  part box w=55.44 h=5.544 d=11.088 y=10.164 z=-18.48 color=#b02a2a
+  part disc r=12.936 h=4.62 y=11.088 z=9.24 seg=16 color=#801818
+  part gun r=3.696 len=46.2 x=18.48 y=7.392 z=-27.72 color=#ffd060
+  part engine r=5.544 len=12.936 x=18.48 z=46.2 glow=#ffd060 color=#ece8e0
+
+# Krangeschütz (Crane Gun): harbour, cranebot.
+model e6_craneturret
+  part box w=34.32 h=6.864 d=34.32 color=#5a5040
+  part box w=6.864 h=22.88 d=6.864 y=11.44 color=#9a8a6a group=head pivot=0,0
+  part box w=4.576 h=4.576 d=34.32 y=22.88 z=-11.44 color=#9a8a6a group=head
+  part gun r=2.288 len=17.16 y=18.304 z=-25.74 color=#ffb040 group=head
+  part light r=2.86 y=25.74 color=#ffb040
+
+# Der Gerichtsdiener (The Bailiff): audit, boss_bailiff.
+model e6_bailiff
+  part hull len=259.6 wid=246.62 hgt=46.728 shape=hex round=3 color=#ece8e0
+  part greeble n=50 w=181.72 d=207.68 y=23.364 size=9.086 seed=730 color=#b02a2a
+  part box w=233.64 h=15.576 d=38.94 y=12.98 z=-51.92 color=#b02a2a
+  part disc r=51.92 h=20.768 y=25.96 seg=14 color=#b02a2a
+  part dome r=38.94 ry=23.364 y=36.344 seg=16 color=#ffd060 emit=0.85
+  part light r=9.086 y=62.304 color=#ffffff
+  part engine r=15.576 len=31.152 x=46.728 z=129.8 glow=#ffd060 color=#ece8e0
+  part ring r=83.072 thick=3.1152 y=57.112 seg=24 color=#ffd060 emit=0.7 group=spin spin=38
+
+# Pfändhammer (Distraint Hammer): audit, part_hammer.
+model e6_bailiff_hammer
+
+# Die Berufung (The Appeal): reserve, boss_appeal.
+model e6_appeal
+  part hull len=228.8 wid=217.36 hgt=41.184 shape=hex round=3 color=#7a7e84
+  part greeble n=50 w=160.16 d=183.04 y=20.592 size=8.008 seed=353 color=#4a4e54
+  part box w=205.92 h=13.728 d=34.32 y=11.44 z=-45.76 color=#4a4e54
+  part disc r=45.76 h=18.304 y=22.88 seg=14 color=#4a4e54
+  part dome r=34.32 ry=20.592 y=32.032 seg=16 color=#ff8a20 emit=0.85
+  part light r=8.008 y=54.912 color=#ffffff
+  part engine r=13.728 len=27.456 x=41.184 z=114.4 glow=#ff8a20 color=#7a7e84
+  part ring r=73.216 thick=2.7456 y=50.336 seg=24 color=#ff8a20 emit=0.7 group=spin spin=62
+
+# Flaggenmast (Flag Mast): reserve, part_mast.
+model e6_appeal_mast
+
+# Der Revisor (The Auditor): audit, boss_auditor.
+model e6_auditor
+  part hull len=272.8 wid=259.16 hgt=49.104 shape=hex round=3 color=#ece8e0
+  part greeble n=50 w=190.96 d=218.24 y=24.552 size=9.548 seed=613 color=#b02a2a
+  part box w=245.52 h=16.368 d=40.92 y=13.64 z=-54.56 color=#b02a2a
+  part disc r=54.56 h=21.824 y=27.28 seg=14 color=#b02a2a
+  part dome r=40.92 ry=24.552 y=38.192 seg=16 color=#ffd060 emit=0.85
+  part light r=9.548 y=65.472 color=#ffffff
+  part engine r=16.368 len=32.736 x=49.104 z=136.4 glow=#ffd060 color=#ece8e0
+  part ring r=87.296 thick=3.2736 y=60.016 seg=24 color=#ffd060 emit=0.7 group=spin spin=40
+
+# Siegel des Revisors (Auditor's Seal): audit, part_seal.
+model e6_auditor_seal
+
+# Karteikarte (Index Card): audit, card.
+model e6_indexcard
+  part box w=12.1 h=0.605 d=7.744 color=#f0e8d0
+  part box w=12.1 h=0.726 d=1.21 z=-2.904 y=0.242 color=#b02a2a
+  part light r=1.21 x=4.356 y=0.726 color=#ffd060
+
+# Klammer (Clip): audit, clip.
+model e6_clip
+  part ring r=5.808 thick=1.056 seg=10 color=#ece8e0
+  part ring r=3.696 thick=1.056 seg=10 z=-3.696 color=#ece8e0
+  part light r=1.584 z=3.96 color=#b02a2a
+
+# Gewölbelampe (Vault Lamp): archive_night, hanginglamp.
+model e6_vaultlamp
+  part cone r=12.1 len=14.52 pitch=-90 color=#2a2830
+  part sphere r=5.808 y=-5.808 color=#b080ff emit=0.9
+  part box w=1.452 h=14.52 d=1.452 y=12.1 color=#4a4656
+
+# Schweißdrohne (Welder Drone): harbour, welder.
+model e6_welder
+  part sphere r=7.92 color=#9a8a6a
+  part box w=1.98 h=1.98 d=13.86 x=4.752 z=-9.9 rot=20 color=#5a5040 mirror=1
+  part light r=2.772 z=-16.632 color=#ffffff

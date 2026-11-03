@@ -268,3 +268,137 @@ enemy e4_smoth
   drop power 0.01 mode=arcade
   explode small
   contact 8
+
+enemy e5_sdart
+  title "Reservepfeil"
+  title_en "Reserve Dart"
+  model e5_sdart
+  swarm 1
+  worth 0.2
+  hp 24
+  radius 9
+  score 28
+  speed 240
+  path swoop cx=360 cy=320 dur=4.5
+  face move
+  fire aimed every=4.0 delay=1.5 speed=210 bullet=needle color=#a8c8ff cap=1 diff=3
+  drop power 0.01 mode=arcade
+  explode small
+  contact 8
+
+enemy e5_sring
+  title "Frostflocke"
+  title_en "Frost Flake"
+  model e5_sring
+  swarm 1
+  worth 0.2
+  hp 33.6
+  radius 11
+  score 28
+  speed 170
+  path sine amp=70 freq=0.5
+  face spin
+  fire ring n=4 every=5.0 delay=2.2 speed=130 bullet=orb color=#a8c8ff cap=1 diff=4
+  drop power 0.01 mode=arcade
+  explode small
+  contact 8
+
+enemy e5_sneedle
+  title "Meldenadel"
+  title_en "Dispatch Needle"
+  model e5_sneedle
+  swarm 1
+  worth 0.2
+  hp 19.2
+  radius 9
+  score 28
+  speed 300
+  path dive turn=70
+  face move
+  drop power 0.01 mode=arcade
+  explode small
+  contact 8
+
+enemy e5_smoth
+  title "Polarband"
+  title_en "Polar Ribbon"
+  model e5_smoth
+  swarm 1
+  worth 0.2
+  hp 24
+  radius 9
+  score 28
+  speed 190
+  path zigzag amp=90 freq=0.7
+  face move
+  fire aimed every=4.5 delay=2.0 speed=180 bullet=orb color=#a8c8ff cap=1 diff=3
+  drop power 0.01 mode=arcade
+  explode small
+  contact 8
+
+enemy e6_sdart
+  title "Aktenpfeil"
+  title_en "File Dart"
+  model e6_sdart
+  swarm 1
+  worth 0.2
+  hp 30
+  radius 9
+  score 32
+  speed 240
+  path swoop cx=360 cy=320 dur=4.5
+  face move
+  fire aimed every=4.0 delay=1.5 speed=210 bullet=needle color=#ff4040 cap=1 diff=3
+  drop power 0.01 mode=arcade
+  explode small
+  contact 8
+
+enemy e6_sring
+  title "Stempelring"
+  title_en "Stamp Ring"
+  model e6_sring
+  swarm 1
+  worth 0.2
+  hp 42
+  radius 11
+  score 32
+  speed 170
+  path sine amp=70 freq=0.5
+  face spin
+  fire ring n=4 every=5.0 delay=2.2 speed=130 bullet=orb color=#ff4040 cap=1 diff=4
+  drop power 0.01 mode=arcade
+  explode small
+  contact 8
+
+enemy e6_sneedle
+  title "Federnadel"
+  title_en "Pen Needle"
+  model e6_sneedle
+  swarm 1
+  worth 0.2
+  hp 24
+  radius 9
+  score 32
+  speed 300
+  path dive turn=70
+  face move
+  drop power 0.01 mode=arcade
+  explode small
+  contact 8
+
+enemy e6_smoth
+  title "Lampenfalter"
+  title_en "Lamp Moth"
+  model e6_smoth
+  swarm 1
+  worth 0.2
+  hp 30
+  radius 9
+  score 32
+  speed 190
+  path zigzag amp=90 freq=0.7
+  face move
+  fire aimed every=4.5 delay=2.0 speed=180 bullet=orb color=#ff4040 cap=1 diff=3
+  drop power 0.01 mode=arcade
+  explode small
+  contact 8

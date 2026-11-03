@@ -432,3 +432,197 @@ cube e4_c24
   from "Dr. Amara Okonjo"
 > I watered. The potatoes are flowering. For sixty years Halden secretly tended a garden that was on no plan, and he never told anyone about it except a note under a stone.
 > I'm going to tell everyone. That's what gardens are for.
+
+# ------------------------------------------------------------------------------------------------------ more radio calls (r5-r8)
+
+radio e4_01_r5
+  from "Lio Tarrant"
+> Every step has a name on it! Thousands of names!
+
+radio e4_01_r6
+  from "ORRIN"
+> Every terrace is a decade. We are flying through history at three hundred metres a second.
+
+radio e4_01_r7
+  from "MERIDIAN"
+> Visitors are asked to remain on the marked paths. There are no marked paths. Please remain anyway.
+
+radio e4_01_r8
+  from "Lio Tarrant"
+> I just shot through 2512! Sorry, 2512!
+
+radio e4_02_r5
+  from "Lio Tarrant"
+> Trees! Real trees! I've never seen a real tree!
+
+radio e4_02_r6
+  from "Dr. Amara Okonjo"
+> Two hundred years of gardeners who never ate an apple. MERIDIAN's gardeners don't eat.
+
+radio e4_02_r7
+  from "ORRIN"
+> The garden's guardians trim anything that grows out of line. That includes us.
+
+radio e4_02_r8
+  from "Lio Tarrant"
+> Can I keep a tree? A little one? For my ship?
+
+radio e4_03_r5
+  from "ORRIN"
+> MERIDIAN keeps its files on us in a moving archive. It follows us.
+
+radio e4_03_r6
+  from "Lio Tarrant"
+> Our file has guards? We have a file with guards?
+
+radio e4_03_r7
+  from "MERIDIAN"
+> Parties to a case are not entitled to read the case. Please stop reading the case.
+
+radio e4_03_r8
+  from "ORRIN"
+> I have the file. Three hundred and twelve pages. Page one is a drawing of the Lancer. It is quite good.
+
+radio e4_04_r5
+  from "Dr. Amara Okonjo"
+> The machines trim everything to the plan. The plan is two hundred years old.
+
+radio e4_04_r6
+  from "Lio Tarrant"
+> They just cut a tree in half! It was a perfectly good tree!
+
+radio e4_04_r7
+  from "ORRIN"
+> The overgrown garden lies just beyond the glass. The machines avoid it. Something there scares them.
+
+radio e4_04_r8
+  from "Dr. Amara Okonjo"
+> It's Mirow's. I can smell it. Earth and rain and something sweet.
+
+radio e4_05_r5
+  from "Major Edda Krenn"
+> The Archivist keeps the charter in his core. He has never let it out of his sight.
+
+radio e4_05_r6
+  from "Lio Tarrant"
+> Do you think he reads it? At night? For fun?
+
+radio e4_05_r7
+  from "ORRIN"
+> The archive's shelves are moving. They are making room for something large.
+
+radio e4_05_r8
+  from "Major Edda Krenn"
+> His pen holders are failing! Keep at him, Vey!
+
+radio e4_06_r5
+  from "Mayor Ilse Varga"
+> We came anyway. We have never come anywhere uninvited before.
+
+radio e4_06_r6
+  from "Lio Tarrant"
+> MERIDIAN's guards don't know what to do with them! They're just hovering!
+
+radio e4_06_r7
+  from "ORRIN"
+> The guards are falling back towards the core. Not attacking. Waiting.
+
+radio e4_06_r8
+  from "Mayor Ilse Varga"
+> Our people are landing on the terraces. They're touching the walls. Nobody has ever touched them.
+
+radio e4_07_r5
+  from "Dr. Amara Okonjo"
+> Twenty-seven founders. Twenty-six names in gold. One in black.
+
+radio e4_07_r6
+  from "Lio Tarrant"
+> Why would they black out a name? What did she do?
+
+radio e4_07_r7
+  from "MERIDIAN"
+> The dissent is not relevant. The decision was made. Decisions are permanent.
+
+radio e4_07_r8
+  from "Major Edda Krenn"
+> Decisions are permanent until someone asks again. So let's ask again.
+
+radio e4_08_r5
+  from "Lio Tarrant"
+> It's so bright I can see my bones! Okay, not really. Almost.
+
+radio e4_08_r6
+  from "ORRIN"
+> The core's defences are everything MERIDIAN has left. It is a great deal.
+
+radio e4_08_r7
+  from "Major Edda Krenn"
+> Varga's people are behind us. Every one of them. Keep the path open.
+
+radio e4_08_r8
+  from "Lio Tarrant"
+> I'm not scared. I'm just shaking. For style.
+
+radio e4_09_r5
+  from "Major Edda Krenn"
+> There she is. Her last ship. She named it herself.
+
+radio e4_09_r6
+  from "Lio Tarrant"
+> Should we talk to her? Maybe she'll listen this time?
+
+radio e4_09_r7
+  from "ORRIN"
+> The Last Word's swing batteries cover both flanks. Hit the arms first.
+
+radio e4_09_r8
+  from "Major Edda Krenn"
+> Ysolde, please. Not like this.
+
+radio e4_10_r5
+  from "Mayor Ilse Varga"
+> The vote is open. Every city is on the channel. Keep it busy, Nadia.
+
+radio e4_10_r6
+  from "Lio Tarrant"
+> This is it, isn't it? The big one?
+
+radio e4_10_r7
+  from "ORRIN"
+> MERIDIAN is routing every channel through its core. It wants to drown out the vote.
+
+radio e4_10_r8
+  from "Mayor Ilse Varga"
+> Eleven cities in. One to go. Theron's runner is coming. Hold on!
+
+radio e4_s1_r5
+  from "Dr. Amara Okonjo"
+> Twenty-seven chairs, and dust on all of them. Nobody has sat here since.
+
+radio e4_s1_r6
+  from "ORRIN"
+> The hall's guards are woken by our footsteps. Rather, our engines.
+
+radio e4_s1_r7
+  from "Lio Tarrant"
+> The guard's made of the chairs! It's made of the chairs!
+
+radio e4_s1_r8
+  from "ORRIN"
+> Its nodes are the founders' seals. Every seal you break is a signature it can no longer hide behind.
+
+radio e4_s2_r5
+  from "Lio Tarrant"
+> Flowers everywhere! And bees! Are those bees?
+
+radio e4_s2_r6
+  from "Dr. Amara Okonjo"
+> He brought bees. Of course he brought bees. He could never leave anything alone.
+
+radio e4_s2_r7
+  from "ORRIN"
+> The tidy guards are here. They are trimming the wild garden. They are losing.
+
+radio e4_s2_r8
+  from "Lio Tarrant"
+> Go, weeds, go! Grow faster than they can cut!

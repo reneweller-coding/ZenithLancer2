@@ -21,6 +21,7 @@ level e1_s2
   at 20    pickup credits x=180 value=200
   at 22.7  wave e1_glint n=3 form=column x=600 gap=0.3 path=orbit cx=357 cy=259 r=137 dur=4 side=-1 diff=3
   at 24.2  wave e1_needle n=9 form=column gap=0.3 path=spline pts="185,-40;611,170;179,431;582,673;360,900" dur=8
+  at 26    text e1_s2_r5
   at 28.8  ground e1_beacontower form=random range=520 gap=0.8
   at 35.8  wave e1_frostwing n=2 form=column gap=0.6 path=strafe side=-1 y=127 amp=60 freq=0.4 speed=150 diff=3
   at 36.7  wave e1_frostwing n=4 form=column x=223 gap=0.35 path=loop stop=244 r=70 mirror=1
@@ -34,6 +35,7 @@ level e1_s2
   at 60.3  wave e1_frostwing n=2 form=line x=360 spacing=200 path=chase turn=59 dur=3
   at 63    pickup credits x=342 value=200
   at 67.3  wave e1_broodshell x=346 path=hover stop=175 wait=7
+  at 71    text e1_s2_r6
   at 74.7  wave e1_glint n=3 form=column x=600 gap=0.3 path=orbit cx=386 cy=267 r=120 dur=4 side=-1 diff=3
   at 76.1  wave e1_frostwing n=4 form=line x=360 spacing=156 path=sine amp=75 freq=0.3 speed=136
   at 79    ground e1_beacontower form=line x=344 spacing=220
@@ -61,3 +63,5 @@ level e1_s2
   at 137   boss e1_signalghost
   at 138   text e1_s2_r4
   at 143   end
+  at 143   text e1_s2_r7 hold=0
+  at 155   text e1_s2_r8 hold=0

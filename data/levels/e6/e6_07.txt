@@ -1,0 +1,69 @@
+# Part two, episode 6: Gegenprobe (Cross-Check). Composed by tools/compose_missions2.py (style: ambush snake grid).
+
+level e6_07
+  title "Gegenprobe"
+  title_en "Cross-Check"
+  theme kalliope_night
+  episode  6
+  music    e6_b
+  scroll   60
+  length   184
+  next     e6_08
+  arcade   4
+  map      0.70 0.40
+  briefing e6_07_brief
+
+  at 1     text e6_07_r1
+  at 3     wave e6_holdout n=3 form=column x=185 gap=0.35 path=loop stop=236 r=70 mirror=1
+  at 8     obstacle e6_vaultstone n=2 form=random range=600 gap=1 path=drift speed=65
+  at 10    wave e6_filemote n=5 form=grid cols=5 x=360 spacing=72 dy=50 path=straight speed=134 diff=3
+  at 11.8  wave e6_staple n=6 form=column gap=0.3 path=spline pts="631,-40;87,181;552,424;84,608;360,900" dur=8
+  at 19    pickup credits x=482 value=800
+  at 22.5  wave e6_indexcard n=8 form=random range=620 gap=0.25 path=dive turn=53 speed=205
+  at 23    text e6_07_r5
+  at 29.3  wave e6_rivetdrone n=6 form=sides x=60 gap=0.4 path=arc side=1 turn=72
+  at 34.6  wave e6_filemote n=3 form=column gap=0.3 path=spline pts="613,-40;109,166;609,417;146,606;360,900" dur=8 diff=3
+  at 36.3  wave e6_welder n=4 form=line x=360 spacing=104 path=uturn stop=247 r=80
+  at 39    text e6_07_r6
+  at 42.6  obstacle e6_vaultstone n=1 form=random range=600 gap=1 path=drift speed=67
+  at 43.5  wave e6_welder n=4 form=column x=209 gap=0.35 path=loop stop=277 r=70 mirror=1
+  at 47    pickup cube x=353 item=e6_c13
+  at 49    pickup credits x=512 value=820
+  at 50.7  wave e6_filemote n=7 form=column gap=0.3 path=spline pts="118,-40;523,201;124,410;553,601;360,900" dur=7
+  at 60.3  wave e6_rivetdrone n=4 form=column x=210 gap=0.35 path=loop stop=263 r=70 mirror=1
+  at 62    text e6_07_r2
+  at 66.3  wave e6_welder n=2 form=line x=360 spacing=107 path=uturn stop=235 r=80 diff=3
+  at 67.2  wave e6_filemote n=5 form=column gap=0.3 path=spline pts="573,-40;113,186;586,413;103,648;360,900" dur=7 drop=shield
+  at 72.8  obstacle e6_vaultstone n=1 form=random range=600 gap=0.8 path=drift speed=80
+  at 78    wave e6_indexcard n=4 form=column x=112 gap=0.3 path=arc side=1 turn=71 mirror=1
+  at 84.8  wave e6_welder n=3 form=column x=182 gap=0.35 path=loop stop=230 r=70 mirror=1
+  at 87.7  wave e6_staple n=3 form=column gap=0.3 path=spline pts="170,-40;586,212;130,437;583,660;360,900" dur=7 diff=3
+  at 88    text e6_07_r7
+  at 89    pickup credits x=315 value=840
+  at 93.1  wave e6_filemote n=5 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=259 dur=4
+  at 95.6  wave e6_indexcard n=5 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=259 dur=4
+  at 99.1  wave e6_clip n=7 form=column gap=0.3 path=spline pts="523,-40;178,205;606,386;134,610;360,900" dur=6
+  at 103.3 obstacle e6_vaultstone n=1 form=random range=600 gap=0.8 path=drift speed=67
+  at 107   wave e6_rivetdrone n=3 form=column x=195 gap=0.35 path=loop stop=235 r=70 mirror=1
+  at 111   pickup credits x=163 value=860
+  at 113.9 wave e6_indexcard n=2 form=column x=99 gap=0.3 path=arc side=1 turn=76 mirror=1 diff=3
+  at 114   text e6_07_r3
+  at 114.2 wave e6_clip n=4 form=grid cols=4 x=360 spacing=67 dy=50 path=straight speed=158
+  at 115   pickup cube x=485 item=e6_c14
+  at 119.2 wave e6_filemote n=7 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=239 dur=4
+  at 122.2 wave e6_indexcard n=7 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=239 dur=4
+  at 124.7 wave e6_rivetdrone n=5 form=sides x=60 gap=0.4 path=arc side=1 turn=80
+  at 126.3 obstacle e6_vaultstone n=1 form=random range=600 gap=0.8 path=drift speed=75
+  at 130.7 wave e6_welder n=3 form=line x=360 spacing=127 path=uturn stop=256 r=80
+  at 132   wave e6_staple n=5 form=grid cols=5 x=360 spacing=63 dy=50 path=straight speed=159 diff=3
+  at 135.5 wave e6_indexcard n=5 form=column x=130 gap=0.3 path=arc side=1 turn=75 mirror=1
+  at 140   text e6_07_r8
+  at 141   wave e6_welder n=4 form=line x=360 spacing=115 path=uturn stop=290 r=80
+  at 145.3 wave e6_welder n=4 form=column x=198 gap=0.35 path=loop stop=257 r=70 mirror=1
+  at 146.7 obstacle e6_vaultstone n=1 form=random range=600 gap=1 path=drift speed=67
+  at 148.1 wave e6_vaultlamp x=546 path=hover stop=174 wait=6 diff=3
+  at 150   wave e6_welder n=3 form=line x=360 spacing=170 path=sine amp=78 freq=0.3 speed=142
+  at 151   pickup credits x=507 value=900
+  at 154.8 wave e6_welder n=4 form=column x=193 gap=0.35 path=loop stop=287 r=70 mirror=1
+  at 164   text e6_07_r4
+  at 174   end

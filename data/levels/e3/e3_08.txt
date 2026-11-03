@@ -21,6 +21,7 @@ level e3_08
   at 14    ground e3_forgeturret form=random range=520 gap=0.8 diff=3
   at 14    obstacle e3_seedrock n=1 form=random range=600 gap=0.8 path=drift speed=73 diff=3
   at 22.5  wave e3_cinder n=5 form=column gap=0.6 path=strafe side=-1 y=145 amp=60 freq=0.4 speed=150
+  at 26    text e3_08_r5
   at 26.7  wave e3_glasswing n=3 form=column gap=0.3 path=spline pts="536,-40;165,235;558,397;167,637;360,900" dur=7 diff=3
   at 27.2  ground e3_forgeturret form=line x=215 spacing=220
   at 28    pickup credits x=213 value=350
@@ -28,6 +29,7 @@ level e3_08
   at 35.3  obstacle e3_seedrock n=1 form=random range=600 gap=0.8 path=drift speed=71
   at 39.3  wave e3_forgemite n=4 form=column gap=0.6 path=strafe side=-1 y=139 amp=60 freq=0.4 speed=150
   at 41.1  ground e3_forgeturret form=random range=520 gap=0.8
+  at 45    text e3_08_r6
   at 49.1  wave e3_forgemite n=4 form=column x=211 gap=0.35 path=loop stop=249 r=70 mirror=1
   at 52    pickup cube x=568 item=e3_c15
   at 52.5  wave e3_forgemite n=2 form=column gap=0.6 path=strafe side=1 y=152 amp=60 freq=0.4 speed=150 diff=3
@@ -50,6 +52,7 @@ level e3_08
   at 95.5  ground e3_forgeturret form=column x=524 gap=1.5 path=ground dir=180 speed=24
   at 97    scroll 80
   at 98.9  wave e3_cinder n=7 form=column x=120 gap=0.3 path=orbit cx=400 cy=259 r=128 dur=4 side=1
+  at 102   text e3_08_r7
   at 106.8 wave e3_cinder n=5 form=column gap=0.6 path=strafe side=1 y=109 amp=60 freq=0.4 speed=150
   at 111.7 wave e3_forgemite n=2 form=column gap=0.6 path=strafe side=1 y=169 amp=60 freq=0.4 speed=150 diff=3
   at 112.4 ground e3_forgeturret form=line x=298 spacing=220
@@ -76,6 +79,7 @@ level e3_08
   at 156.8 ground e3_forgeturret form=line x=236 spacing=220
   at 157.9 wave e3_forgemite n=2 form=sides x=60 gap=0.35 path=arc side=1 turn=72 diff=3
   at 161.5 wave e3_cinder n=4 form=column gap=0.6 path=strafe side=-1 y=166 amp=60 freq=0.4 speed=150
+  at 163   text e3_08_r8
   at 166.2 ground e3_forgeturret form=random range=520 gap=0.8
   at 167.3 wave e3_cinder n=10 form=grid cols=5 x=360 spacing=63 dy=50 path=straight speed=133
   at 169   pickup credits x=427 value=520

@@ -1,0 +1,77 @@
+# Part two, episode 6: Versiegelte Akten (Sealed Files). Composed by tools/compose_missions2.py (style: grid turrets mines).
+
+level e6_03
+  title "Versiegelte Akten"
+  title_en "Sealed Files"
+  theme kalliope_night
+  episode  6
+  music    e6_b
+  scroll   70
+  length   200
+  next     e6_04
+  arcade   2
+  map      0.26 0.34
+  briefing e6_03_brief
+
+  at 1     text e6_03_r1
+  at 3     wave e6_holdout n=4 form=grid cols=4 x=360 spacing=69 dy=50 path=straight speed=150
+  at 8     obstacle e6_vaultstone n=2 form=random range=600 gap=1.2 path=drift speed=76
+  at 9.6   wave e6_holdout n=3 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=310 dur=3.5
+  at 10    wave e6_holdout n=5 form=grid cols=5 x=360 spacing=64 dy=50 path=straight speed=147 diff=3
+  at 12.1  wave e6_holdout n=3 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=310 dur=3.5
+  at 16    pickup credits x=233 value=650
+  at 16.6  wave e6_filemote n=6 form=grid cols=6 x=360 spacing=66 dy=50 path=straight speed=139
+  at 21.7  wave e6_writship n=2 form=column x=260 gap=0.35 path=loop stop=264 r=70 mirror=1
+  at 24    text e6_03_r5
+  at 27.9  wave e6_welder form=line x=360 spacing=200 path=chase turn=58 dur=3
+  at 35    wave e6_welder n=2 form=line x=360 spacing=178 path=sine amp=88 freq=0.3 speed=149
+  at 41.5  wave e6_vaultlamp x=360 path=hover stop=179 wait=8
+  at 42    text e6_03_r6
+  at 43.5  wave e6_filemote n=2 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=285 dur=4 mirror=1
+  at 51    pickup credits x=297 value=700
+  at 51    pickup cube x=341 item=e6_c05
+  at 51.4  wave e6_rivetdrone n=2 form=column gap=0.6 path=strafe side=-1 y=112 amp=60 freq=0.4 speed=150
+  at 58.5  wave e6_welder n=3 form=v x=305 spacing=67 path=dive turn=75
+  at 62.2  wave e6_welder n=2 form=column gap=0.6 path=strafe side=1 y=144 amp=60 freq=0.4 speed=150
+  at 67    text e6_03_r2
+  at 68    wave e6_indexcard n=6 form=grid cols=6 x=360 spacing=66 dy=50 path=straight speed=149
+  at 72.8  wave e6_filemote n=3 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=291 dur=4
+  at 76.3  wave e6_indexcard n=3 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=291 dur=4
+  at 77.9  wave e6_vaultlamp x=193 path=hover stop=195 wait=8
+  at 83.7  wave e6_rivetdrone n=3 form=v x=394 spacing=63 path=dive turn=51
+  at 84.4  wave e6_clip n=4 form=random range=620 gap=0.25 path=dive turn=60 speed=221 diff=3
+  at 87.9  wave e6_holdout n=4 form=random range=620 gap=0.25 path=dive turn=47 speed=199
+  at 91.7  wave e6_indexcard n=3 form=column gap=0.3 path=spline pts="107,-40;556,238;184,407;522,671;360,900" dur=7
+  at 92    pickup credits x=448 value=720
+  at 96    text e6_03_r7
+  at 98.6  wave e6_rivetdrone form=line x=360 spacing=200 path=chase turn=59 dur=3
+  at 103.4 wave e6_rivetdrone n=2 form=line x=360 spacing=188 path=sine amp=73 freq=0.3 speed=144
+  at 108.7 wave e6_clip n=6 form=grid cols=6 x=360 spacing=62 dy=50 path=straight speed=139 drop=shield
+  at 113.3 wave e6_filemote n=3 form=column x=120 gap=0.3 path=orbit cx=369 cy=234 r=104 dur=4 side=1
+  at 118.8 wave e6_holdout n=3 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=272 dur=4
+  at 121.3 wave e6_indexcard n=3 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=272 dur=4
+  at 122.8 obstacle e6_vaultstone n=1 form=random range=600 gap=1 path=drift speed=69
+  at 123   pickup cube x=166 item=e6_c06
+  at 123.1 wave e6_filemote n=4 form=grid cols=4 x=360 spacing=72 dy=50 path=straight speed=148
+  at 125   text e6_03_r3
+  at 127.3 wave e6_vaultlamp x=360 path=hover stop=153 wait=10
+  at 129   pickup credits x=445 value=700
+  at 129.3 wave e6_staple n=2 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=288 dur=4 mirror=1
+  at 129.6 wave e6_holdout n=4 form=grid cols=4 x=360 spacing=71 dy=50 path=straight speed=160 diff=3
+  at 133.9 wave e6_welder form=line x=360 spacing=200 path=chase turn=62 dur=3
+  at 138.3 wave e6_holdout n=4 form=grid cols=4 x=360 spacing=63 dy=50 path=straight speed=160
+  at 142.5 wave e6_vaultlamp x=360 path=hover stop=180 wait=7
+  at 144.5 wave e6_holdout n=2 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=246 dur=4 mirror=1
+  at 149.3 wave e6_clip n=3 form=column gap=0.3 path=spline pts="558,-40;166,220;532,413;86,616;360,900" dur=8
+  at 153   text e6_03_r8
+  at 154.6 wave e6_cargoring x=360 path=hover stop=180 wait=9
+  at 156.6 wave e6_holdout n=2 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=242 dur=4 mirror=1
+  at 159   pickup credits x=403 value=900
+  at 161.3 wave e6_filemote n=3 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=295 dur=4.5
+  at 163.8 wave e6_indexcard n=3 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=295 dur=4.5
+  at 165   wave e6_holdout n=4 form=random range=620 gap=0.2 path=dive turn=49 speed=214
+  at 168.1 wave e6_indexcard n=6 form=grid cols=6 x=360 spacing=67 dy=50 path=straight speed=136
+  at 171.7 wave e6_nightlamp x=426 path=hover stop=157 wait=9
+  at 175.9 wave e6_writship n=2 form=line x=360 spacing=167 path=sine amp=87 freq=0.3 speed=127
+  at 180   text e6_03_r4
+  at 190   end

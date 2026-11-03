@@ -23,12 +23,14 @@ level e3_01
   at 18    pickup credits x=199 value=350
   at 21.2  obstacle e3_ashrock n=1 form=random range=600 gap=1.2 path=drift speed=89
   at 24.7  wave e3_forgemite n=5 form=v x=461 spacing=59 path=dive turn=89
+  at 26    text e3_01_r5
   at 28.6  obstacle e3_ashrock n=2 form=random range=600 gap=1.2 path=drift speed=86
   at 31.5  wave e3_cinder n=11 form=random range=620 gap=0.2 path=dive turn=60 speed=214 drop=credits value=435
   at 32.1  wave e3_cinder n=2 form=sides x=60 gap=0.3 path=arc side=1 turn=83 diff=3
   at 34.4  obstacle e3_ashrock n=1 form=random range=600 gap=1 path=drift speed=62
   at 38.4  wave e3_cauldron x=427 path=hover stop=147 wait=9
   at 40.1  obstacle e3_ashrock n=1 form=random range=600 gap=1.2 path=drift speed=60
+  at 45    text e3_01_r6
   at 46.1  obstacle e3_seedrock n=1 form=random range=600 gap=1.2 path=drift speed=86
   at 46.8  obstacle e3_anvil x=407 path=drift speed=65
   at 49.1  wave e3_forgemite n=5 form=v x=403 spacing=65 path=dive turn=67
@@ -57,6 +59,7 @@ level e3_01
   at 98.7  obstacle e3_anvil x=501 path=drift speed=42 diff=3
   at 100.1 obstacle e3_ashrock n=1 form=random range=600 gap=0.8 path=drift speed=60
   at 101.4 wave e3_cinder n=7 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=291 dur=4.5
+  at 103   text e3_01_r7
   at 104.9 wave e3_forgemite n=7 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=291 dur=4.5
   at 106.4 obstacle e3_ashrock n=1 form=random range=600 gap=1.2 path=drift speed=81
   at 109.2 wave e3_forgemite n=4 form=v x=250 spacing=69 path=dive turn=75
@@ -90,6 +93,7 @@ level e3_01
   at 160.1 obstacle e3_anvil x=338 path=drift speed=40
   at 161.7 obstacle e3_ashrock n=2 form=random range=600 gap=1.2 path=drift speed=72
   at 163   wave e3_cinder n=7 form=column x=600 gap=0.3 path=orbit cx=378 cy=282 r=139 dur=4 side=-1
+  at 164   text e3_01_r8
   at 166   obstacle e3_glassrock n=2 form=random range=600 gap=0.8 path=drift speed=64
   at 168.6 wave e3_forgecarrier x=360 path=hover stop=162 wait=10 diff=3
   at 169.6 obstacle e3_ashrock n=1 form=random range=600 gap=1 path=drift speed=90

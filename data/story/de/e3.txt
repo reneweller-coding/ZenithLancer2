@@ -439,3 +439,197 @@ cube e3_c24
   title "Okonjo"
   from "Dr. Amara Okonjo"
 > Ich habe vierzig Jahre geglaubt, du hättest mich im Stich gelassen. Du hast nur in eine Richtung gearbeitet, die ich nicht sehen konnte. Ich werde es ihnen beibringen, Halden. Ich habe schon damit angefangen. Es hat bei einem geklappt. Es wird bei allen klappen.
+
+# ------------------------------------------------------------------------------------------------------ weitere Funksprüche (r5-r8)
+
+radio e3_01_r5
+  from "ORRIN"
+> Druck neun Atmosphären. Zehn. Der Rumpf knarrt höflich.
+
+radio e3_01_r6
+  from "Lio Tarrant"
+> Alles ist rot und dreht sich. Ich glaube, ich hänge kopfüber. Hänge ich kopfüber?
+
+radio e3_01_r7
+  from "ORRIN"
+> Glashagel, stark. Die Städte über uns arbeiten Tag und Nacht.
+
+radio e3_01_r8
+  from "Lio Tarrant"
+> Ich hab aufgehört zu summen. Nur damit du's weißt. Das hier ist jetzt ernsthaftes Fliegen.
+
+radio e3_02_r5
+  from "Dr. Amara Okonjo"
+> Sieh dir die Förderbänder an. Saatglas rein, Urgitter raus. Wie beim Ziegelbrennen.
+
+radio e3_02_r6
+  from "Lio Tarrant"
+> Aus dem Hauptofen klettert etwas Riesiges!
+
+radio e3_02_r7
+  from "ORRIN"
+> Ein Schmiedetitan. Er besteht aus dem Ofen, den er bewacht. Er ist sehr heiß.
+
+radio e3_02_r8
+  from "Lio Tarrant"
+> Er hat einen Klumpen geschmolzenes Glas nach mir geworfen! Unverschämt!
+
+radio e3_03_r5
+  from "Lio Tarrant"
+> Der Fluss fließt hier bergauf! Okay, jetzt hab ich Angst.
+
+radio e3_03_r6
+  from "Dr. Amara Okonjo"
+> Das Glas fließt, wohin die Linien es schicken. Die Schwerkraft ist nur ein Vorschlag.
+
+radio e3_03_r7
+  from "ORRIN"
+> Ein Hund im Sturm, der unserer Spur folgt. Karrs Jäger haben uns gefunden.
+
+radio e3_03_r8
+  from "Lio Tarrant"
+> Der ist schnell! Richtig schnell! Schneller als ich, und ich bin schnell!
+
+radio e3_04_r5
+  from "Dr. Amara Okonjo"
+> Der Türcode ist mein Geburtstag. Er hat meinen Geburtstag benutzt. Mit Codes war er immer furchtbar.
+
+radio e3_04_r6
+  from "ORRIN"
+> Die Wachen des Labors sind alte Modelle. Sie haben lange darauf gewartet, jemanden hinauszuwerfen.
+
+radio e3_04_r7
+  from "Lio Tarrant"
+> Überall Notizen! An den Wänden, an der Decke! War er in Ordnung?
+
+radio e3_04_r8
+  from "Dr. Amara Okonjo"
+> Er hat an der Stoppklausel geschrieben. Er war so nah dran, Nadia. So nah.
+
+radio e3_05_r5
+  from "ORRIN"
+> Das Herz der Unterschmiede. Die Temperatur ist keine Zahl, die ich laut sagen möchte.
+
+radio e3_05_r6
+  from "Lio Tarrant"
+> Ich sehe es schlagen! Der ganze Sturm schlägt mit!
+
+radio e3_05_r7
+  from "Dr. Amara Okonjo"
+> Jede Saatlinie in Nadir beginnt hier. Wenn es stillsteht, verstummen sie alle.
+
+radio e3_05_r8
+  from "ORRIN"
+> Die Klappen versagen. Das Herz stottert. Noch ein Stoß.
+
+radio e3_06_r5
+  from "Lio Tarrant"
+> Das ist kein Ring, das ist eine Krone! Eine Krone aus Stürmen!
+
+radio e3_06_r6
+  from "Major Edda Krenn"
+> Karrs Flotte steht in Paradeordnung. Paraden hat sie schon immer geliebt.
+
+radio e3_06_r7
+  from "Kapitänin Halvard"
+> Treue greift die Flanke an. Krenn, die sind gut. Die sind sehr gut.
+
+radio e3_06_r8
+  from "ORRIN"
+> Das Signal im Ring wird stärker. Okonjo hat aufgehört zu sprechen.
+
+radio e3_07_r5
+  from "Dr. Amara Okonjo"
+> Da – eine frische Linie, sie wächst noch. Dort schreibe ich.
+
+radio e3_07_r6
+  from "ORRIN"
+> MERIDIANs Wachen ziehen sich zusammen. Sie wissen, wo sie ist.
+
+radio e3_07_r7
+  from "Lio Tarrant"
+> Schreib schneller! Mir gehen die Ausweichmanöver aus!
+
+radio e3_07_r8
+  from "Dr. Amara Okonjo"
+> Halt sie auf! Nur noch eine Zeile! Nur eine!
+
+radio e3_08_r5
+  from "Major Edda Krenn"
+> Ihre Träger starten in Wellen zu zwölft. Triff die Träger zwischen den Wellen.
+
+radio e3_08_r6
+  from "Lio Tarrant"
+> Das sind so viele! Sind die alle für uns? Wir fühlen uns geschmeichelt!
+
+radio e3_08_r7
+  from "Kapitänin Halvard"
+> Treue getroffen, fliegt noch. Fliegt noch. Fliegt größtenteils.
+
+radio e3_08_r8
+  from "Major Edda Krenn"
+> Ihre Formation bricht. Ysolde hat gebrochene Formationen immer gehasst.
+
+radio e3_09_r5
+  from "ORRIN"
+> Anker eins voraus. Er wird von seinen eigenen Geschützen bewacht. Sehr treuen Geschützen.
+
+radio e3_09_r6
+  from "Lio Tarrant"
+> Die Schmiedestädte hängen an Ketten aus Glas! Da oben sind Tausende Menschen!
+
+radio e3_09_r7
+  from "ORRIN"
+> Der Anker wehrt sich. Er wurde gebaut, um zu halten. Loslassen gefällt ihm nicht.
+
+radio e3_09_r8
+  from "Lio Tarrant"
+> Er bekommt Risse! Komm schon, komm schon, lass los!
+
+radio e3_10_r5
+  from "Major Edda Krenn"
+> Da ist sie. Das Urteil. Sie war schön, als man sie vom Stapel ließ. Sie ist es noch.
+
+radio e3_10_r6
+  from "Lio Tarrant"
+> Es ist so groß! Hier ist alles so groß!
+
+radio e3_10_r7
+  from "ORRIN"
+> Karr ist auf der Brücke. Ich höre sie Befehle geben. Sie klingt müde.
+
+radio e3_10_r8
+  from "Major Edda Krenn"
+> Ysolde, es ist vorbei! Die Batterien sind hin! In eine Kapsel!
+
+radio e3_s1_r5
+  from "Lio Tarrant"
+> Hier drin ist es warm! Wie in einer Küche! Es riecht sogar nach etwas. Ist das Suppe?
+
+radio e3_s1_r6
+  from "ORRIN"
+> Jemand hat die Wachen der Esse repariert. Sehr sorgfältig. Mit Ersatzteilen aus der Küche.
+
+radio e3_s1_r7
+  from "Lio Tarrant"
+> An der Wand hängt das Bild eines Hundes. Und ein Name: 'Keks'. Ich liebe Keks.
+
+radio e3_s1_r8
+  from "ORRIN"
+> Lebenszeichen. Drei. Versteckt. Sie sind sich bei uns noch nicht sicher.
+
+radio e3_s2_r5
+  from "ORRIN"
+> Der Block treibt im Sturm. Er treibt seit Jahren, und er kommt immer an dieselbe Stelle zurück.
+
+radio e3_s2_r6
+  from "Dr. Amara Okonjo"
+> Er kannte die Strömungen. Er hat sich ausgesucht, wohin er treibt. Natürlich hat er das.
+
+radio e3_s2_r7
+  from "Lio Tarrant"
+> Wieder der Hund! Derselbe! Er hört nie auf zu jagen!
+
+radio e3_s2_r8
+  from "ORRIN"
+> Er bewacht den Block. MERIDIAN wollte nicht, dass man Mirow findet. Es wollte ihn ablegen.

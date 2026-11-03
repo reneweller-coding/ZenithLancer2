@@ -28,6 +28,7 @@ level e1_08
   at 24.2  ground e1_frostturret form=random range=520 gap=0.8
   at 29.9  wave e1_frostwing n=2 form=line x=360 spacing=200 path=chase turn=63 dur=3
   at 31    obstacle e1_cometrock n=1 form=random range=600 gap=1.2 path=drift speed=79
+  at 31    text e1_08_r5
   at 32.6  ground e1_frostturret form=line x=429 spacing=220
   at 34    pickup credits x=419 value=150
   at 38.1  wave e1_frostwing n=5 form=line x=360 spacing=120 path=uturn stop=261 r=80
@@ -56,6 +57,7 @@ level e1_08
   at 80.4  ground e1_icecrawler form=column x=437 gap=1.5 path=ground dir=180 speed=18
   at 82.7  wave e1_frostwing n=2 form=column x=149 gap=0.35 path=loop stop=240 r=70 mirror=1 diff=3
   at 84    pickup credits x=192 value=200
+  at 84    text e1_08_r6
   at 86.5  wave e1_frostwing n=4 form=column gap=0.6 path=strafe side=-1 y=170 amp=60 freq=0.4 speed=150
   at 86.8  obstacle e1_cometrock n=1 form=random range=600 gap=1 path=drift speed=67
   at 88    scroll 130
@@ -101,3 +103,5 @@ level e1_08
   at 162   boss e1_icewyrm
   at 163   text e1_08_r4
   at 168   end
+  at 168   text e1_08_r7 hold=0
+  at 180   text e1_08_r8 hold=0

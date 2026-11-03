@@ -13,6 +13,7 @@ level e2_05
   map 0.40 0.55
   briefing e2_05_brief
 
+  at 1     text e2_05_r5
   at 3     wave e2_swift n=6 form=column x=600 gap=0.3 path=orbit cx=378 cy=269 r=118 dur=4 side=-1
   at 6     ground e2_buggy form=random range=520 gap=0.8
   at 10    wave e2_ember n=3 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=317 dur=4 diff=3
@@ -27,6 +28,7 @@ level e2_05
   at 40    pickup cube x=142 item=e2_c09
   at 40.3  ground e2_buggy form=line x=418 spacing=220
   at 41.6  wave e2_lancer_b n=9 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=301 dur=4
+  at 45    text e2_05_r6
   at 45.1  wave e2_ember n=9 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=301 dur=4
   at 48.1  ground e2_pylon form=random range=520 gap=0.8
   at 51.3  wave e2_dustray n=3 form=line x=360 spacing=200 path=chase turn=67 dur=3
@@ -43,6 +45,7 @@ level e2_05
   at 85    ground e2_buggy form=line x=511 spacing=220
   at 88    scroll 95
   at 90.7  ground e2_buggy form=random range=520 gap=0.8
+  at 93    text e2_05_r7
   at 93.3  wave e2_lantern x=360 path=hover stop=141 wait=10 diff=3
   at 93.4  wave e2_dustray n=3 form=line x=360 spacing=200 path=chase turn=69 dur=3
   at 95.3  wave e2_swift n=2 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=291 dur=4 mirror=1 diff=3
@@ -74,3 +77,4 @@ level e2_05
   at 155   end
   at 155   text e2_05_r2 hold=0
   at 166   text e2_05_r3 hold=0
+  at 178   text e2_05_r8 hold=0

@@ -13,6 +13,7 @@ level e1_10
   map 0.93 0.44
   briefing e1_10_brief
 
+  at 1     text e1_10_r5
   at 3     wave e1_frostwing n=5 form=column x=233 gap=0.35 path=loop stop=232 r=70 mirror=1
   at 6     ground e1_cryokiln form=column x=366 gap=1.5 path=ground dir=180 speed=19
   at 10    wave e1_glint n=6 form=grid cols=6 x=360 spacing=61 dy=50 path=straight speed=159 diff=3
@@ -30,6 +31,7 @@ level e1_10
   at 41    wave e1_spinner x=381 path=hover stop=152 wait=9
   at 42    ground e1_icecrawler form=line x=441 spacing=220
   at 42    pickup cube x=253 item=e1_c19
+  at 44    text e1_10_r6
   at 48.1  ground e1_icecrawler form=column x=358 gap=1.5 path=ground dir=180 speed=25
   at 50.3  wave e1_glint n=7 form=column x=600 gap=0.3 path=orbit cx=351 cy=282 r=116 dur=4 side=-1
   at 56.9  wave e1_frostwing n=4 form=column gap=0.6 path=strafe side=1 y=167 amp=60 freq=0.4 speed=150
@@ -49,6 +51,7 @@ level e1_10
   at 86.1  ground e1_icecrawler form=column x=368 gap=1.5 path=ground dir=180 speed=18
   at 90.1  wave e1_frostwing n=6 form=sides x=60 gap=0.4 path=arc side=1 turn=84
   at 91    wave e1_broodshell x=453 path=hover stop=145 wait=9 diff=3
+  at 91    text e1_10_r7
   at 92.9  ground e1_beacontower form=line x=361 spacing=220
   at 94.7  wave e1_glint n=8 form=column x=120 gap=0.3 path=orbit cx=383 cy=232 r=124 dur=4 side=1
   at 97.8  ground e1_icecrawler form=random range=520 gap=0.8
@@ -82,3 +85,4 @@ level e1_10
   at 152   text e1_10_r2 hold=0
   at 154   end
   at 163   text e1_10_r3 hold=0
+  at 175   text e1_10_r8 hold=0

@@ -20,6 +20,7 @@ level e4_s1
   at 15    wave e4_prism n=4 form=v x=271 spacing=51 path=dive turn=65
   at 20.7  wave e4_prism n=3 form=line x=360 spacing=200 path=chase turn=57 dur=3
   at 21    pickup credits x=510 value=380
+  at 25    text e4_s1_r5
   at 27.5  wave e4_quill n=4 form=column x=179 gap=0.35 path=loop stop=270 r=70 mirror=1
   at 34.7  wave e4_prism n=4 form=line x=360 spacing=143 path=sine amp=62 freq=0.3 speed=148
   at 36    pickup cube x=203 item=e4_c21
@@ -30,6 +31,7 @@ level e4_s1
   at 50.7  wave e4_vault x=222 path=hover stop=149 wait=7
   at 58.5  wave e4_quill n=4 form=v x=333 spacing=65 path=dive turn=71
   at 62.6  wave e4_shard n=12 form=grid cols=6 x=360 spacing=60 dy=50 path=straight speed=134
+  at 67    text e4_s1_r6
   at 67.1  wave e4_quill n=6 form=sides x=60 gap=0.35 path=arc side=1 turn=79
   at 70    wave e4_stylus n=6 form=sides x=40 gap=0.3 path=arc side=1 turn=110 speed=300 drop=plan item=mirowglider
   at 71.5  wave e4_shard n=12 form=grid cols=6 x=360 spacing=66 dy=50 path=straight speed=132
@@ -55,4 +57,6 @@ level e4_s1
   at 131   text e4_s1_r4
   at 132   music secret
   at 134   pickup credits x=360 value=1140
+  at 136   text e4_s1_r7 hold=0
   at 143   end
+  at 148   text e4_s1_r8 hold=0

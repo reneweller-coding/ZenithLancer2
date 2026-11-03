@@ -22,9 +22,11 @@ level e3_06
   at 12.8  wave e3_hunter n=7 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=247 dur=4 mirror=1
   at 23.6  wave e3_glasswing n=6 form=sides x=60 gap=0.35 path=arc side=1 turn=85
   at 26    pickup credits x=360 value=350
+  at 26    text e3_06_r5
   at 30.3  wave e3_slagbomb n=4 form=random range=560 gap=0.8 path=drift speed=70
   at 37    wave e3_forgemite n=7 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=230 dur=4
   at 39.5  wave e3_hunter n=7 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=230 dur=4 drop=credits value=435
+  at 45    text e3_06_r6
   at 46    wave e3_glasswing n=5 form=column gap=0.6 path=strafe side=1 y=134 amp=60 freq=0.4 speed=150
   at 52.9  wave e3_glasswing n=4 form=line x=360 spacing=111 path=uturn stop=246 r=80
   at 54    pickup cube x=492 item=e3_c11
@@ -39,6 +41,7 @@ level e3_06
   at 94    pickup credits x=163 value=435
   at 97.7  wave e3_glasswing n=5 form=column gap=0.6 path=strafe side=1 y=113 amp=60 freq=0.4 speed=150
   at 98.3  wave e3_glasswing form=line x=360 spacing=200 path=chase turn=50 dur=3 diff=3
+  at 103   text e3_06_r7
   at 104.4 wave e3_forgemite n=7 form=column x=120 gap=0.3 path=orbit cx=355 cy=234 r=129 dur=4 side=1
   at 110.8 wave e3_glasswing n=5 form=line x=360 spacing=118 path=uturn stop=280 r=80
   at 115   pickup key x=684 item=e3_key_graveyard
@@ -56,6 +59,7 @@ level e3_06
   at 156.6 wave e3_forgecarrier x=262 path=hover stop=175 wait=7 diff=3
   at 159.4 wave e3_glasswing n=5 form=column gap=0.6 path=strafe side=-1 y=142 amp=60 freq=0.4 speed=150
   at 165   wave e3_glasswing n=4 form=v x=251 spacing=50 path=dive turn=59
+  at 165   text e3_06_r8
   at 168.8 wave e3_glasswing n=2 form=line x=360 spacing=200 path=chase turn=69 dur=3
   at 174.8 wave e3_forgemite n=6 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=220 dur=3.5
   at 177.3 wave e3_cinder n=6 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=220 dur=3.5

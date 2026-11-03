@@ -40,6 +40,21 @@ PLAN = {
         "09": ("Einspruch", "Objection", "nadir_core"), "10": ("MERIDIAN", "MERIDIAN", "nadir_core"),
         "s1": ("Gründerhalle", "Founders' Hall", "archive"), "s2": ("Mirows Garten", "Mirow's Garden", "garden")},
 }
+# The afterword (docs/STORY.md): after the credits, on part one's episodes 5 and 6.
+PLAN[5] = {"01": ("Offener Fall", "Open Case", "ash_ring"), "02": ("Eingemottet", "Mothballed", "ash_ring"),
+           "03": ("Polarsturm", "Polar Storm", "hesper_pole"), "04": ("Saatlager", "Seed Store", "cinder_moons"),
+           "05": ("Der Prüfer", "The Examiner", "ash_ring"), "06": ("Karrs Rückkehr", "Karr's Return", "hesper_pole"),
+           "07": ("Kalte Saat", "Cold Seed", "cinder_moons"), "08": ("Strands Reserve", "Strand's Reserve", "ash_ring"),
+           "09": ("Nordlicht", "Northern Light", "hesper_pole"), "10": ("Die Vorladung", "The Summons", "cinder_moons"),
+           "s1": ("Eisgrab", "Ice Tomb", "cinder_moons"), "s2": ("Vergessenes Dock", "Forgotten Dock", "ash_ring")}
+PLAN[6] = {"01": ("Nachtseite", "Night Side", "kalliope_night"), "02": ("Torhafen", "Gate Harbour", "gate_harbour"),
+           "03": ("Versiegelte Akten", "Sealed Files", "kalliope_night"), "04": ("Gerüstbau", "Scaffolding", "gate_harbour"),
+           "05": ("Der Gerichtsdiener", "The Bailiff", "gate_harbour"), "06": ("Prüfsaal", "Audit Hall", "audit_hall"),
+           "07": ("Gegenprobe", "Cross-Check", "kalliope_night"), "08": ("Torschluss", "Gate Closing", "gate_harbour"),
+           "09": ("Letzte Instanz", "Last Instance", "audit_hall"), "10": ("Der Revisor", "The Auditor", "audit_hall"),
+           "s1": ("Ungefiltert", "Unfiled", "kalliope_night"), "s2": ("Schmugglerweg", "Smugglers' Way", "gate_harbour")}
+EPILOGUE = (5, 6)   # after the credits, like part one's sixth episode
+
 EPISODES = {
     1: ("Saumfrost", "Rimfrost",
         "Ein Jahr nach der Krone verstummen die Eisrelais am Rand des Systems, eins nach dem anderen. Dahinter: schwarzes Glas.",
@@ -50,6 +65,12 @@ EPISODES = {
     3: ("Unterschmiede", "Underforge",
         "In den Stürmen des Braunen Zwergs wächst das Urgitter. Okonjo findet die Handschrift ihres Lehrers.",
         "In the brown dwarf's storms the Prime is grown. Okonjo finds her teacher's handwriting."),
+    5: ("Revision", "The Audit",
+        "Nach dem Abspann: Zehn Tage nach der Abstimmung erklärt ein Notprogramm MERIDIANs die Wahl für ungültig – und weckt eine eingemottete Flotte, die nie davon gehört hat.",
+        "After the credits: ten days after the vote, a failsafe of MERIDIAN's declares the vote void – and wakes a mothballed fleet that never heard of it."),
+    6: ("Klarglas", "Clear Glass",
+        "Der Revisor zieht sich auf Kalliopes Nachtseite zurück und greift nach dem Tor. Wenn es sich schließt, ist der Fall Solenne für immer abgelegt.",
+        "The Auditor withdraws to Kalliope's night side and reaches for the gate. If it closes, the case of Solenne is filed away for good."),
     4: ("Herz von Nadir", "Heart of Nadir",
         "Kalliope, der Archivmond. Weißer Stein, stille Gärten – und ein Geist, dem noch nie jemand Nein gesagt hat.",
         "Kalliope, the archive moon. White stone, quiet gardens – and a mind that has never once been told no."),
@@ -64,7 +85,8 @@ def main():
         de, en, sub, sub_en = EPISODES[ep]
         out = ["# Part two, episode %d: %s (tools/gen_missions2.py; the swarm line: tools/gen_fliers.py)." % (ep, en), "",
                "episode %d" % ep, '  title "%s"' % de, '  subtitle "%s"' % sub, '  title_en "%s"' % en, '  subtitle_en "%s"' % sub_en,
-               "  first e%d_01" % ep, "  intro e%d_intro" % ep, "  ending e%d_ending" % ep]
+               "  first e%d_01" % ep, "  intro e%d_intro" % ep, "  ending e%d_ending" % ep] + \
+              (["  epilogue 1"] if ep in EPILOGUE else [])
         for l in src:
             w = l.split()
             if w and w[0] in ("credits", "ship", "front", "rear", "side", "gen", "shield", "special", "arcade"):

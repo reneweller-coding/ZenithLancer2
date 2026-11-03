@@ -67,6 +67,12 @@ PORTRAITS = {
             "black high-collared uniform with a thin red line, eyes that are perfectly patient, cold red rim light. " + STYLE,
     "varga": "Ilse Varga, the mayor of a twilight colony city, a woman in her late forties, dark curly hair with grey "
              "streaks, a heavy amber scarf over a worn work coat, a wary warm look, amber dusk rim light. " + STYLE,
+    "auditor": "The Auditor, a failsafe machine mind with no face: a tall austere console of white enamel, perfectly clean, "
+               "three red wax seals pressed into its front, two thin scales of golden light floating at its sides, a single "
+               "narrow red slit for an eye, cold archive light, a strict bureaucratic air, no person, no robot, flat front view. " + STYLE,
+    "strand": "Vice-Commodore Aurel Strand, a man fleet officer in his late sixties, grey crew cut, heavy tired face, deep-set "
+              "stubborn eyes, a faded black naval uniform with hazard-orange piping and old reserve insignia, a little dust on the "
+              "shoulders as if he had been in storage, harsh cold overhead light. " + STYLE,
     "meridian": "MERIDIAN, an ancient governing machine mind: a tall slender obelisk of white stone with a thin line "
                 "of gold light running down its centre, small engraved rings around it, standing in darkness, no face, "
                 "no person, no robot, flat front view. " + STYLE,

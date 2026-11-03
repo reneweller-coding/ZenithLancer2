@@ -831,6 +831,119 @@ def hatchery(c, glow):
         around(5, 15, lambda x, z, a: ["spike r=2.5 len=10 x=%g z=%g y=2 pitch=40 rot=%g color=%s mirror=0" % (x, z, a, c)])
 
 
+# ---------------------------------------------------------------------------------------------------- the afterword's builders
+def mothdock(c, wrap, light):
+    """A mothballed hull in its dock cradle, under wraps."""
+    return ["box w=40 h=3 d=16 color=%s" % c, "hull len=34 wid=10 hgt=6 shape=dart y=6 color=%s" % wrap] + \
+        [("box w=2 h=9 d=2 x=%g z=%g color=%s" % (x, z, c)) for x in (-8, 8) for z in (-10, 10)] + \
+        [("box w=12 h=0.6 d=1 y=9 z=%g color=%s emit=0.4" % (z, light)) for z in (-6, 4)]
+
+
+def gantry(c, beam, light):
+    return [("box w=2.4 h=26 d=2.4 x=%g color=%s" % (x, c)) for x in (-14, 14)] + \
+        ["box w=32 h=3 d=4 y=26 color=%s" % beam, "box w=4 h=4 d=6 y=22 x=4 color=%s" % c, "light r=1 y=28 x=-12 color=%s" % light] + \
+        [("box w=30 h=0.6 d=0.6 y=%g color=%s" % (y, light)) for y in (8, 16)]
+
+
+def fuelfarm(c, tank, stripe):
+    return ["box w=34 h=2 d=22 color=%s" % c] + [("disc r=5 h=10 seg=10 x=%g z=%g y=2 color=%s" % (x, z, tank)) for x in (-10, 0, 10) for z in (-5, 6)] + \
+        [("ring r=5.2 thick=0.6 seg=10 x=%g z=%g y=9 color=%s" % (x, z, stripe)) for x in (-10, 0, 10) for z in (-5, 6)]
+
+
+def auroramast(c, ring, glow):
+    return ["disc r=6 h=3 seg=8 color=%s" % c, "box w=2.4 h=40 d=2.4 y=3 taper=0.5 color=%s" % c] + \
+        [("ring r=%g thick=0.7 seg=16 y=%g color=%s emit=0.8 group=spin spin=%d" % (r, y, ring, sp)) for r, y, sp in ((8, 18, 40), (6, 28, -60), (4, 38, 80))] + \
+        ["light r=1.4 y=44 color=%s" % glow]
+
+
+def heatvent(c, glow):
+    return ["disc r=10 h=3 seg=10 color=%s" % c, "disc r=6 h=6 seg=10 y=3 color=%s" % c, "disc r=4 h=0.6 seg=10 y=9 color=%s emit=1" % glow] + \
+        around(5, 9, lambda x, z, a: ["box w=3 h=5 d=3 x=%g z=%g color=%s mirror=0" % (x, z, c)])
+
+
+def icebunker(c, ice, light):
+    return ["box w=26 h=8 d=18 round=2 color=%s" % c, "dome r=11 ry=5 y=8 color=%s" % ice, "box w=6 h=4 d=1 y=3 z=-9 color=%s emit=0.6" % light]
+
+
+def seedsilo(c, frost, glow):
+    return ["disc r=9 h=24 seg=12 color=%s" % c, "dome r=9 ry=5 y=24 color=%s" % c, "ring r=9.3 thick=1 seg=12 y=12 color=%s" % frost] + \
+        around(4, 9, lambda x, z, a: ["crystal r=1.6 len=9 x=%g z=%g y=24 pitch=60 rot=%g color=%s emit=0.7 mirror=0" % (x, z, a, glow)])
+
+
+def lander(c, burn, light):
+    return ["hull len=36 wid=14 hgt=10 shape=cigar rot=25 pitch=-10 color=%s" % c,
+            "box w=3 h=10 d=3 x=-8 z=6 rot=40 color=%s" % c, "box w=3 h=10 d=3 x=8 z=-6 rot=-20 pitch=30 color=%s" % c,
+            "greeble n=10 w=24 d=24 y=2 size=2 seed=61 color=%s" % burn, "light r=1 y=8 color=%s" % light]
+
+
+def frostcrown(c, glow):
+    return ["sphere r=8 ry=5 color=%s" % c] + \
+        around(7, 7, lambda x, z, a: ["crystal r=2 len=16 x=%g z=%g y=3 pitch=55 rot=%g color=%s emit=0.7 mirror=0" % (x, z, a, glow)])
+
+
+def ledgervault(c, stone, lamp):
+    return ["box w=30 h=14 d=22 color=%s" % stone, "box w=24 h=4 d=18 y=14 color=%s" % c] + \
+        [("box w=2 h=8 d=0.6 x=%g y=3 z=-11.2 color=%s emit=0.7" % (x, lamp)) for x in (-9, -3, 3, 9)] + \
+        ["light r=1.2 y=19 color=%s" % lamp]
+
+
+def filestacks(c, paper, lamp):
+    return ["box w=26 h=2 d=16 color=%s" % c] + [("box w=7 h=%g d=12 x=%g y=2 color=%s" % (h, x, paper)) for h, x in ((14, -9), (20, 0), (10, 9))] + \
+        ["light r=0.9 y=24 color=%s" % lamp]
+
+
+def lampcolumn(c, lamp, h=34):
+    return ["box w=4 h=%g d=4 color=%s" % (h, c), "box w=8 h=2 d=8 y=%g color=%s" % (h, c), "sphere r=2.4 y=%g color=%s emit=1" % (h + 3, lamp)]
+
+
+def scaffoldtower(c, plank, light):
+    return [("box w=1.4 h=36 d=1.4 x=%g z=%g color=%s" % (x, z, c)) for x in (-8, 8) for z in (-8, 8)] + \
+        [("box w=18 h=1.2 d=18 y=%g color=%s" % (y, plank)) for y in (10, 22, 34)] + ["light r=1 y=37 color=%s" % light]
+
+
+def cargostack(cols):
+    return [("box w=12 h=6 d=8 x=%g y=%g z=%g color=%s" % (x, y, z, cols[(i + j) % len(cols)])) for i, (x, z) in enumerate(((-7, -5), (7, -5), (-7, 5), (7, 5)))
+            for j, y in enumerate((0, 6)) if not (i == 3 and j == 1)]
+
+
+def shopfront(c, sign, light):
+    return ["box w=26 h=12 d=18 color=%s" % c, "box w=28 h=1.5 d=20 y=12 color=%s" % c, "box w=18 h=4 d=1 y=14 z=-10 color=%s emit=0.6" % sign,
+            "light r=1 x=-10 y=8 z=-9.5 color=%s" % light, "light r=1 x=10 y=8 z=-9.5 color=%s" % light]
+
+
+def sealpillar(c, seal, gold):
+    return ["box w=8 h=30 d=8 color=%s" % c, "disc r=6 h=2 seg=16 y=30 pitch=90 z=-4 color=%s" % seal, "disc r=3 h=2.2 seg=16 y=30 pitch=90 z=-4.2 color=%s emit=0.6" % gold]
+
+
+def scalemonument(c, gold, light):
+    return ["box w=10 h=4 d=10 color=%s" % c, "box w=2 h=26 d=2 y=4 color=%s" % c, "box w=34 h=1.6 d=1.6 y=30 color=%s" % gold] + \
+        [("disc r=6 h=1.2 seg=12 x=%g y=%g color=%s" % (x, y, gold)) for x, y in ((-16, 20), (16, 24))] + ["light r=1 y=32 color=%s" % light]
+
+
+def benchhall(c, roof, red):
+    return ["box w=40 h=10 d=24 color=%s" % c, "box w=42 h=3 d=26 y=10 taper=0.15 color=%s" % roof] + \
+        [("box w=2 h=10 d=2 x=%g z=-12.5 color=%s" % (x, c)) for x in (-15, -5, 5, 15)] + ["box w=10 h=3 d=1 y=6 z=-12.6 color=%s emit=0.5" % red]
+
+
+def sealstone(c, seal):
+    return ["box w=8 h=4 d=8 color=%s" % c, "disc r=3 h=1 seg=12 y=4 color=%s emit=0.4" % seal]
+
+
+def frostshard(c, glow):
+    return ["crystal r=2.4 len=10 pitch=70 y=3 seg=5 color=%s emit=0.6" % glow, "box w=6 h=1.5 d=6 color=%s" % c]
+
+
+def sealgun(c, d, seal):
+    return ["box w=16 h=5 d=16 color=%s" % d, "disc r=6 h=6 seg=12 y=5 color=%s group=head pivot=0,0" % c,
+            "gun r=1.4 len=14 y=9 z=-8 color=%s group=head" % d, "disc r=3 h=1 seg=12 y=11 color=%s emit=0.7 group=head" % seal]
+
+
+def dockcannon(c, d, light):
+    return ["box w=22 h=4 d=22 color=%s" % d, "box w=12 h=6 d=14 y=4 color=%s group=head pivot=0,0" % c,
+            "gun r=2.2 len=18 x=3 y=8 z=-10 color=%s group=head" % d, "gun r=2.2 len=18 x=-3 y=8 z=-10 color=%s group=head" % d,
+            "light r=1 y=12 color=%s group=head" % light]
+
+
 PALETTES = {
     "station": dict(base="#5a6474", dark="#3a424e", light="#9aa4b4", accent="#d8c040", glow="#60c0ff", warn="#ff5040", glass="#a0d8ff", shot="#ff7040"),
     "foundry": dict(base="#5a4a40", dark="#3a2e28", light="#7a6a5a", accent="#c09030", glow="#ff8030", warn="#ff6020", glass="#ffb070", shot="#ff9040"),
@@ -855,12 +968,20 @@ PALETTES = {
     "archive": dict(base="#c8c4bc", dark="#8a8680", light="#e8e4dc", accent="#ffd060", glow="#ffd060", warn="#c070ff", glass="#e0d0ff", shot="#ffd060"),
     "garden": dict(base="#6a6a80", dark="#44445a", light="#b8b8d0", accent="#ffd060", glow="#c070ff", warn="#ffd060", glass="#d0c0ff", shot="#c070ff"),
     "core": dict(base="#3a2a5a", dark="#22183a", light="#7a6aa0", accent="#ffd060", glow="#c090ff", warn="#ffd060", glass="#e0c0ff", shot="#c070ff"),
+    # Part two's afterword (docs/STORY.md "The afterword").
+    "reserve": dict(base="#5a5e64", dark="#34383e", light="#8a8e94", accent="#ff8a20", glow="#ff8a20", warn="#ff4040", glass="#c8d0d8", shot="#ff8a20"),
+    "pole": dict(base="#4a5a68", dark="#2a3440", light="#c8d8e4", accent="#ff7040", glow="#70ffb0", warn="#ff6040", glass="#b0ffe0", shot="#70ffb0"),
+    "cinder": dict(base="#3e3a40", dark="#24222a", light="#6a6670", accent="#a8c8ff", glow="#a8c8ff", warn="#c070ff", glass="#d0e0ff", shot="#a8c8ff"),
+    "vault": dict(base="#3a3842", dark="#222028", light="#5a5664", accent="#b080ff", glow="#b080ff", warn="#ffd060", glass="#d0c0ff", shot="#b080ff"),
+    "harbour": dict(base="#7a6a4a", dark="#4a4030", light="#b8a880", accent="#ffb040", glow="#ffb040", warn="#ff4040", glass="#ffe0a0", shot="#ffb040"),
+    "court": dict(base="#d8d4cc", dark="#9a948a", light="#f0ece4", accent="#b02a2a", glow="#ffd060", warn="#ff4040", glass="#fff0d0", shot="#ff4040"),
 }
 PREFIX = {"station": "st", "foundry": "fo", "desert": "de", "ocean": "oc", "ice": "ic", "city": "ci", "jungle": "ju", "hive": "hv",
           "lattice": "la", "corona": "co", "vael": "v6", "deep": "vd", "rim": "ri", "colony": "hc", "colony_day": "hd",
-          "colony_night": "hn", "dwarf": "dw", "forge": "fg", "blackglass": "bg", "archive": "ar", "garden": "ga", "core": "nc"}
+          "colony_night": "hn", "dwarf": "dw", "forge": "fg", "blackglass": "bg", "archive": "ar", "garden": "ga", "core": "nc",
+          "reserve": "rs", "pole": "po", "cinder": "cm", "vault": "kv", "harbour": "gh", "court": "au"}
 # What a launch pad sends up, by the mission's episode (World picks the one of its episode).
-LAUNCHED = "e1_needle|e2_lancer_b|e3_forgemite|e4_stylus"
+LAUNCHED = "e1_needle|e2_lancer_b|e3_forgemite|e4_stylus|e5_icicle|e6_staple"
 
 
 def recipes(p):
@@ -917,6 +1038,29 @@ def recipes(p):
         "emitter": ("Kristallwerfer", "Crystal Thrower", emitter(d, a, g), 90, 150, "ruin_crystal"),
         "launchpad": ("Startrampe", "Launch Pad", launchpad(b, d, w), 110, 160, "ruin_metal"),
         "hatchery": ("Brutsack", "Hatchery", hatchery(b, g), 100, 160, "ruin_crystal"),
+        # The afterword's own.
+        "mothdock": ("Eingemottetes Dock", "Mothball Dock", mothdock(d, l, a), 130, 150, "ruin_metal"),
+        "gantry": ("Werftportal", "Dock Gantry", gantry(b, d, a), 90, 110, "ruin_metal"),
+        "fuelfarm": ("Tanklager", "Fuel Farm", fuelfarm(d, l, a), 110, 130, "ruin_metal"),
+        "auroramast": ("Polarlichtmast", "Aurora Mast", auroramast(d, g, w), 80, 110, "ruin_metal"),
+        "heatvent": ("Wärmeschlot", "Heat Vent", heatvent(d, w), 70, 90, "ruin_rubble"),
+        "icebunker": ("Eisbunker", "Ice Bunker", icebunker(b, l, g), 110, 130, "ruin_rubble"),
+        "seedsilo": ("Saatsilo", "Seed Silo", seedsilo(b, l, g), 120, 140, "ruin_crystal"),
+        "lander": ("Gestrandeter Lander", "Stranded Lander", lander(l, d, w), 100, 120, "ruin_metal"),
+        "frostcrown": ("Frostkrone", "Frost Crown", frostcrown(d, g), 80, 100, "ruin_crystal"),
+        "ledgervault": ("Aktengewölbe", "Ledger Vault", ledgervault(b, d, g), 130, 150, "ruin_rubble"),
+        "filestacks": ("Aktenstapel", "File Stacks", filestacks(d, l, g), 70, 90, "ruin_rubble"),
+        "lampcolumn": ("Lampensäule", "Lamp Column", lampcolumn(b, g), 60, 90, "ruin_rubble"),
+        "scaffoldtower": ("Baugerüst", "Scaffold Tower", scaffoldtower(b, l, a), 70, 90, "ruin_metal"),
+        "cargostack": ("Containerstapel", "Container Stack", cargostack([a, l, b, w]), 90, 110, "ruin_metal"),
+        "shopfront": ("Quills zweiter Laden", "Quill's Second Shop", shopfront(b, a, g), 110, 140, "ruin_rubble"),
+        "sealpillar": ("Siegelsäule", "Seal Pillar", sealpillar(b, a, g), 80, 110, "ruin_rubble"),
+        "scalemonument": ("Waage", "Scales", scalemonument(d, g, w), 90, 110, "ruin_metal"),
+        "benchhall": ("Gerichtshalle", "Court Hall", benchhall(b, l, a), 130, 150, "ruin_rubble"),
+        "sealstone": ("Siegelstein", "Seal Stone", sealstone(d, a), 12, 25, ""),
+        "frostshard": ("Frostsplitter", "Frost Shard", frostshard(d, g), 12, 25, ""),
+        "sealgun": ("Siegelgeschütz", "Seal Gun", sealgun(b, d, a), 80, 140, "ruin_metal"),
+        "dockcannon": ("Dockkanone", "Dock Cannon", dockcannon(b, d, a), 100, 150, "ruin_metal"),
     }
 
 
@@ -926,6 +1070,8 @@ FIRE = {
     "sporegun": ["fire aimed n=3 spread=18 every=4.6 delay=2.0 speed=160 bullet=orb color=%s"],
     "emitter": ["fire ring n=6 rot=30 every=5.0 delay=2.5 speed=130 bullet=orb color=%s"],
     "launchpad": ["fire spawn every=7 delay=2.5 cap=3 spawn=" + LAUNCHED],
+    "sealgun": ["fire fan n=3 spread=24 every=4.2 delay=2.0 speed=180 bullet=needle color=%s"],
+    "dockcannon": ["fire aimed n=2 spread=8 every=3.8 delay=1.8 speed=230 bullet=big color=%s"],
     "hatchery": ["fire spawn every=7 delay=2.5 cap=3 spawn=" + LAUNCHED],
 }
 # Each world's extra kinds: buildings, small things, guns and launch pads.
@@ -963,6 +1109,20 @@ THIRD = {
                "turbine habitat antennas radar watchtower lattice_tower helipad", "fungus spore pebble panel drone", "sporegun emitter hatchery"),
     "core": ("spinarms orbs obelisk lattice_tower membrane domes3 radar stalks antennas shell rootknot tendrils silos3 conveyor "
              "habitat watertank weather gastanks helipad shuttle", "fuelcells dish pebble spore drone", "emitter flak launchpad"),
+
+    # Part two's afterword: own builders first, then the common ones, as in the others.
+    "reserve": ("mothdock gantry fuelfarm warehouse watchtower radar helipad habitat antennas lattice_tower silos3 conveyor "
+                "shuttle domes3 watertank gastanks weather turbine minehead obelisk", "barrier fuelcells drone pallet valve", "dockcannon rockets launchpad"),
+    "pole": ("auroramast heatvent icebunker watchtower watertank turbine radar helipad habitat antennas domes3 lattice_tower "
+             "weather greenhouse silos3 minehead pumpjack oreheap obelisk shuttle", "barrier panel fuelcells drone dish", "flak rockets launchpad"),
+    "cinder": ("seedsilo lander frostcrown icebunker heatvent spinarms orbs obelisk membrane shell stalks rootknot domes3 "
+               "radar antennas lattice_tower minehead oreheap silos3 watertank", "frostshard pebble spore fuelcells dish", "emitter flak launchpad"),
+    "vault": ("ledgervault filestacks lampcolumn obelisk lattice_tower domes3 habitat antennas radar orbs spinarms warehouse "
+              "silos3 watertank helipad weather membrane shell watchtower conveyor", "sealstone fuelcells dish pebble drone", "sealgun emitter launchpad"),
+    "harbour": ("scaffoldtower cargostack shopfront gantry fuelfarm warehouse watchtower radar helipad habitat antennas "
+                "lattice_tower silos3 conveyor shuttle domes3 watertank gastanks train stalls", "barrier fuelcells drone pallet valve", "flak rockets launchpad"),
+    "court": ("sealpillar scalemonument benchhall ledgervault lampcolumn obelisk lattice_tower domes3 habitat antennas radar "
+              "orbs spinarms silos3 watertank helipad weather membrane shell warehouse", "sealstone fuelcells dish drone pallet", "sealgun flak launchpad"),
 }
 for world in THIRD:
     WORLDS.setdefault(world, [])
@@ -1049,6 +1209,8 @@ THEMES = {
     "rim_ice": (100, "rim"), "relay": (95, "rim"), "hesper_day": (105, "colony_day"), "hesper_dusk": (90, "colony"),
     "hesper_night": (105, "colony_night"), "dwarf_bands": (120, "dwarf"), "forge_city": (90, "forge"),
     "blackglass": (100, "blackglass"), "archive": (95, "archive"), "garden": (105, "garden"), "nadir_core": (115, "core"),
+    "ash_ring": (95, "reserve"), "hesper_pole": (105, "pole"), "cinder_moons": (110, "cinder"), "kalliope_night": (95, "vault"),
+    "gate_harbour": (90, "harbour"), "audit_hall": (95, "court"),
 }
 for path in (os.path.join(ROOT, "data", "themes.txt"), os.path.join(ROOT, "data", "themes_nadir.txt")):
     s = open(path, encoding="utf-8", newline="").read()

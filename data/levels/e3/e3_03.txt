@@ -20,6 +20,7 @@ level e3_03
   at 16    pickup credits x=424 value=350
   at 22.2  wave e3_glasswing n=6 form=v x=350 spacing=58 path=dive turn=62
   at 29.5  wave e3_ram n=3 form=line x=360 spacing=243 path=straight speed=107
+  at 33    text e3_03_r5
   at 37.4  wave e3_forgemite n=8 form=column gap=0.3 path=spline pts="603,-40;157,165;565,409;181,604;360,900" dur=7
   at 42.1  wave e3_cinder n=2 form=column x=95 gap=0.3 path=arc side=1 turn=65 mirror=1 diff=3
   at 46    pickup cube x=571 item=e3_c05
@@ -34,6 +35,7 @@ level e3_03
   at 79.8  wave e3_glasswing n=6 form=v x=364 spacing=67 path=dive turn=61
   at 86.3  wave e3_destroyer x=360 path=hover stop=162 wait=7
   at 88.3  wave e3_cinder n=5 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=284 dur=4 mirror=1
+  at 92    text e3_03_r6
   at 93    pickup credits x=259 value=350
   at 96.8  wave e3_glasswing n=6 form=sides x=60 gap=0.4 path=arc side=1 turn=78
   at 102.4 wave e3_glasswing n=2 form=line x=360 spacing=200 path=chase turn=56 dur=3
@@ -62,4 +64,6 @@ level e3_03
   at 177   boss e3_stormhound
   at 178   text e3_03_r4
   at 181   pickup credits x=360 value=520
+  at 183   text e3_03_r7 hold=0
   at 184   end
+  at 195   text e3_03_r8 hold=0

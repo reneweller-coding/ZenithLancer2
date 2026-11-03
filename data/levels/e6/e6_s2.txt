@@ -1,0 +1,59 @@
+# Part two, episode 6: Schmugglerweg (Smugglers' Way). Composed by tools/compose_missions2.py (style: strafe swoop convoy).
+
+level e6_s2
+  title "Schmugglerweg"
+  title_en "Smugglers' Way"
+  theme gate_harbour
+  episode  6
+  music    secret
+  scroll   45
+  length   154
+  next     e6_09
+  issecret 1
+  map      0.92 0.10
+  briefing e6_s2_brief
+
+  at 1     text e6_s2_r1
+  at 3     wave e6_holdout n=4 form=line x=360 spacing=145 path=sine amp=79 freq=0.3 speed=128
+  at 8     obstacle e6_vaultstone n=1 form=random range=600 gap=1.2 path=drift speed=86
+  at 10    wave e6_indexcard n=3 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=268 dur=4 diff=3
+  at 11.3  wave e6_nightlamp x=541 path=hover stop=194 wait=6
+  at 13.5  wave e6_indexcard n=3 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=268 dur=4 diff=3
+  at 16    pickup credits x=530 value=1000
+  at 19    text e6_s2_r5
+  at 20.5  wave e6_filemote n=8 form=random range=620 gap=0.2 path=dive turn=51 speed=203
+  at 27.2  wave e6_rivetdrone n=3 form=line x=360 spacing=169 path=sine amp=73 freq=0.3 speed=126
+  at 32    text e6_s2_r6
+  at 36    pickup cube x=409 item=e6_c23
+  at 36.5  wave e6_clip n=6 form=column x=134 gap=0.3 path=arc side=1 turn=68 mirror=1
+  at 43    pickup credits x=382 value=1000
+  at 43.3  wave e6_welder n=6 form=sides x=60 gap=0.3 path=arc side=1 turn=78
+  at 51    text e6_s2_r2
+  at 51.2  wave e6_filemote n=6 form=column x=600 gap=0.3 path=orbit cx=341 cy=237 r=114 dur=4 side=-1
+  at 55.7  wave e6_indexcard n=6 form=grid cols=6 x=360 spacing=65 dy=50 path=straight speed=137 diff=3
+  at 58.7  wave e6_welder n=3 form=column x=240 gap=0.35 path=loop stop=273 r=70 mirror=1
+  at 61.9  obstacle e6_vaultstone n=1 form=random range=600 gap=1.2 path=drift speed=66
+  at 66.3  wave e6_indexcard n=6 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=317 dur=4 drop=credits value=1600
+  at 67    pickup credits x=403 value=1050
+  at 68.8  wave e6_clip n=6 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=317 dur=4
+  at 72    text e6_s2_r7
+  at 73.3  wave e6_holdout n=4 form=column gap=0.6 path=strafe side=-1 y=156 amp=60 freq=0.4 speed=150
+  at 80.5  wave e6_clip n=7 form=column x=600 gap=0.3 path=orbit cx=367 cy=279 r=123 dur=4 side=-1
+  at 87.9  wave e6_welder n=3 form=line x=360 spacing=181 path=sine amp=70 freq=0.3 speed=125
+  at 88.3  wave e6_clip n=3 form=column gap=0.3 path=spline pts="556,-40;180,237;581,411;95,646;360,900" dur=7 diff=3
+  at 93    text e6_s2_r3
+  at 94.8  wave e6_filemote n=7 form=column x=133 gap=0.3 path=arc side=1 turn=69 mirror=1
+  at 96    pickup cube x=466 item=e6_c24
+  at 100.4 wave e6_rivetdrone n=3 form=column gap=0.6 path=strafe side=1 y=144 amp=60 freq=0.4 speed=150
+  at 102   pickup credits x=522 value=1050
+  at 107.1 wave e6_filemote n=6 form=column x=600 gap=0.3 path=orbit cx=340 cy=254 r=108 dur=4 side=-1
+  at 108.3 obstacle e6_vaultstone n=1 form=random range=600 gap=0.8 path=drift speed=69
+  at 112.3 wave e6_staple n=10 form=random range=620 gap=0.25 path=dive turn=41 speed=223
+  at 115   text e6_s2_r8
+  at 115.9 wave e6_rivetdrone n=6 form=sides x=60 gap=0.3 path=arc side=1 turn=90
+  at 120   pickup credits x=471 value=900
+  at 120.4 wave e6_cargoring x=245 path=hover stop=181 wait=9
+  at 127.2 wave e6_filemote n=8 form=random range=620 gap=0.25 path=dive turn=54 speed=220
+  at 130.9 wave e6_rivetdrone n=7 form=sides x=60 gap=0.35 path=arc side=1 turn=85
+  at 134   text e6_s2_r4
+  at 144   end

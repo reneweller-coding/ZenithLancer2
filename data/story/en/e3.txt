@@ -439,3 +439,197 @@ cube e3_c24
   title "Okonjo"
   from "Dr. Amara Okonjo"
 > For forty years I believed you had abandoned me. You were only working in a direction I couldn't see. I'll teach them, Halden. I've already begun. It worked with one. It will work with all of them.
+
+# ------------------------------------------------------------------------------------------------------ more radio calls (r5-r8)
+
+radio e3_01_r5
+  from "ORRIN"
+> Pressure nine atmospheres. Ten. The hull is creaking politely.
+
+radio e3_01_r6
+  from "Lio Tarrant"
+> Everything's red and spinning. I think I'm upside down. Am I upside down?
+
+radio e3_01_r7
+  from "ORRIN"
+> Glass hail, heavy. The cities above are working day and night.
+
+radio e3_01_r8
+  from "Lio Tarrant"
+> I've stopped humming. Just so you know. This is serious flying now.
+
+radio e3_02_r5
+  from "Dr. Amara Okonjo"
+> Look at the conveyors. Seed glass in, Prime out. Like making bricks.
+
+radio e3_02_r6
+  from "Lio Tarrant"
+> Something huge is climbing out of the main furnace!
+
+radio e3_02_r7
+  from "ORRIN"
+> A forge titan. It is made of the furnace it guards. It is very hot.
+
+radio e3_02_r8
+  from "Lio Tarrant"
+> It just threw a lump of molten glass at me! Rude!
+
+radio e3_03_r5
+  from "Lio Tarrant"
+> The river's flowing uphill here! Okay, now I'm scared.
+
+radio e3_03_r6
+  from "Dr. Amara Okonjo"
+> The glass flows where the lines tell it to. Gravity is only a suggestion.
+
+radio e3_03_r7
+  from "ORRIN"
+> A hound in the storm, following our scent. Karr's hunters have found us.
+
+radio e3_03_r8
+  from "Lio Tarrant"
+> It's fast! It's really fast! Faster than me, and I'm fast!
+
+radio e3_04_r5
+  from "Dr. Amara Okonjo"
+> The door code is my birthday. He used my birthday. He was always terrible at codes.
+
+radio e3_04_r6
+  from "ORRIN"
+> The lab's guards are old models. They have waited a long time for someone to throw out.
+
+radio e3_04_r7
+  from "Lio Tarrant"
+> There are notes everywhere! On the walls, on the ceiling! Was he okay?
+
+radio e3_04_r8
+  from "Dr. Amara Okonjo"
+> He was writing the stopping clause. He was so close, Nadia. So close.
+
+radio e3_05_r5
+  from "ORRIN"
+> The heart of the Underforge. The temperature is not a number I want to say aloud.
+
+radio e3_05_r6
+  from "Lio Tarrant"
+> I can see it beating! The whole storm is beating with it!
+
+radio e3_05_r7
+  from "Dr. Amara Okonjo"
+> Every seed line in Nadir starts here. If it stops, they all go quiet.
+
+radio e3_05_r8
+  from "ORRIN"
+> The valves are failing. The heart is stuttering. One more push.
+
+radio e3_06_r5
+  from "Lio Tarrant"
+> That's not a ring, that's a crown! A crown made of storms!
+
+radio e3_06_r6
+  from "Major Edda Krenn"
+> Karr's fleet is in parade order. She always did love a parade.
+
+radio e3_06_r7
+  from "Captain Halvard"
+> Fealty engaging the flank. Krenn, they're good. They're very good.
+
+radio e3_06_r8
+  from "ORRIN"
+> The signal in the ring is stronger. Okonjo has stopped speaking.
+
+radio e3_07_r5
+  from "Dr. Amara Okonjo"
+> There – a fresh line, still growing. That's where I'll write.
+
+radio e3_07_r6
+  from "ORRIN"
+> MERIDIAN's guards are converging. They know where she is.
+
+radio e3_07_r7
+  from "Lio Tarrant"
+> Write faster! I'm running out of ways to dodge!
+
+radio e3_07_r8
+  from "Dr. Amara Okonjo"
+> Hold them off! Just one more line! Just one!
+
+radio e3_08_r5
+  from "Major Edda Krenn"
+> Their carriers launch in waves of twelve. Hit the carriers between the waves.
+
+radio e3_08_r6
+  from "Lio Tarrant"
+> There are so many! Are they all for us? We're flattered!
+
+radio e3_08_r7
+  from "Captain Halvard"
+> Fealty hit, still flying. Still flying. Mostly flying.
+
+radio e3_08_r8
+  from "Major Edda Krenn"
+> Their formation's breaking. Ysolde always hated a broken formation.
+
+radio e3_09_r5
+  from "ORRIN"
+> Anchor one ahead. It is guarded by its own guns. Very loyal guns.
+
+radio e3_09_r6
+  from "Lio Tarrant"
+> The forge cities are hanging on chains of glass! Thousands of people up there!
+
+radio e3_09_r7
+  from "ORRIN"
+> The anchor is fighting back. It was built to hold. It does not like letting go.
+
+radio e3_09_r8
+  from "Lio Tarrant"
+> It's cracking! Come on, come on, let go!
+
+radio e3_10_r5
+  from "Major Edda Krenn"
+> There she is. The Verdict. She was beautiful when they launched her. She still is.
+
+radio e3_10_r6
+  from "Lio Tarrant"
+> It's so big! Everything here is so big!
+
+radio e3_10_r7
+  from "ORRIN"
+> Karr is on the bridge. I can hear her giving orders. She sounds tired.
+
+radio e3_10_r8
+  from "Major Edda Krenn"
+> Ysolde, it's over! The batteries are gone! Get to a pod!
+
+radio e3_s1_r5
+  from "Lio Tarrant"
+> It's warm in here! Like a kitchen! There's even a smell. Is that soup?
+
+radio e3_s1_r6
+  from "ORRIN"
+> Someone has been repairing the forge's guards. Very carefully. With spare parts from the kitchen.
+
+radio e3_s1_r7
+  from "Lio Tarrant"
+> There's a picture of a dog on the wall. And a name: 'Biscuit'. I love Biscuit.
+
+radio e3_s1_r8
+  from "ORRIN"
+> Life signs. Three. Hiding. They are not sure about us yet.
+
+radio e3_s2_r5
+  from "ORRIN"
+> The block drifts in the storm. It has drifted for years, and it always comes back to the same place.
+
+radio e3_s2_r6
+  from "Dr. Amara Okonjo"
+> He knew the currents. He chose where to drift. Of course he did.
+
+radio e3_s2_r7
+  from "Lio Tarrant"
+> The hound again! The same one! It never stops hunting!
+
+radio e3_s2_r8
+  from "ORRIN"
+> It is guarding the block. MERIDIAN did not want Mirow found. It wanted him filed.

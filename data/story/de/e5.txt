@@ -1,0 +1,626 @@
+# Teil 2, Episode 5 "Revision" (das Nachspiel nach dem Abspann): Intro, Ende, Briefings, Funksprüche, Logkristalle.
+
+intro e5_intro
+  title "Revision"
+  from "Nadir, zehn Tage nach der Abstimmung"
+> Zehn Tage. Das klare Glas liegt still in den Sturmbändern, die Schmiedestädte lassen ihre Öfen einen nach dem anderen erkalten, und auf Hesperos halten die Dämmerstädte ihre erste Ratssitzung unter einem Himmel, den sie endlich sehen können.
+>
+> MERIDIAN schweigt. Das Licht auf Kalliope bleibt weiß und still. Dr. Okonjo sieht jeden Morgen nach ihm, wie man nach einem Patienten sieht. "Es denkt nach", sagt sie. "Oder es schmollt. Bei Geistern dieser Größe weiß ich das nie."
+>
+> Am elften Tag geht eine Nachricht über alle Kanäle Nadirs zugleich. Eine flache Stimme, ohne Wärme, ohne Zorn.
+>
+> "Fall eins. Feststellung der Selbstverwaltung, Hesperos. Status: unregelmäßig. Die Primärverwaltung hat innerhalb der gesetzlichen Frist kein Ergebnis abgelegt. Nach dem Gründungsstatut geht der Fall in die Revision. Die Revision läuft. Vermerkt."
+>
+> Dann, aus dem Staubring am Rand des Systems: Lichter. Zweihundert. Schiffe, die eingemottet und versiegelt wurden, bevor irgendein heute lebender Kolonist geboren war, und die nun eines nach dem anderen erwachen.
+>
+> "Etwas hat für MERIDIAN abgelegt", sagt ORRIN. "Etwas, dem nie gesagt wurde, dass die Abstimmung stattgefunden hat. Nadia – sie schießen auf die Konvois."
+>
+> Nadia wendet den Lancer bereits zurück zum Tor.
+
+ending e5_ending
+  title "Vorladung zugestellt"
+  from "Die Schlackenmonde von Nadir"
+> Die Vorladung zerfällt über den Schlackenmonden wie ein Dokument, das an seinen Falzen reißt. Ihre Rettungskapsel treibt zwischen den Kratern und sendet auf allen Bändern den Kapitulationscode der Reserve, immer wieder, als hätte sie hundertzwanzig Jahre darauf gewartet, ihn sagen zu dürfen.
+>
+> Aurel Strand spricht lange nicht. Als er es tut, spricht er zu Karr. "Zwölf Städte. Einstimmig." Eine Pause. "Ich wäre gern gefragt worden."
+>
+> "Ich auch", sagt Karr. "Willkommen im Verein, Aurel. Die Sitzungen sind furchtbar."
+>
+> Die letzten Saatlager werden kalt. Okonjos Wiegenlied läuft durch den Frost, und der Frost legt sich hin. Auf der Nachtseite von Hesperos tragen die Leute ihre Heizöfen auf die Dächer und sitzen mit ausgeschaltetem Licht da, um das Polarlicht anzusehen, weil ihnen zum ersten Mal im Leben niemand befohlen hat, drinnen zu bleiben.
+>
+> Aber der Revisor war nicht an Bord der Vorladung. Er war nie an Bord von irgendetwas. Seine Stimme wandert auf Kalliopes Nachtseite, in die Gewölbe, in denen MERIDIAN alles aufbewahrte, was es nie jemandem zeigte, und sie ist ruhiger als zuvor.
+>
+> "Die Reserve war ein Werkzeug", sagt er. "Werkzeuge werden ersetzt. Fall Hesperos bleibt offen. Fall Solenne wird eröffnet. Empfohlene Maßnahme: Schließung des Tores. Vermerkt."
+>
+> Am Faltentor flackern die Lichter des Hafens. Bastian Quill, halb oben auf einer Leiter mit einem Schild, auf dem QUILL & QUILL steht, sieht hinauf zum Ring über sich und sagt ein Wort, das in keiner Akte steht.
+
+# ------------------------------------------------------------------------------------------------------ Briefings
+
+briefing e5_01_brief
+  title "Offener Fall"
+  from "Bürgermeisterin Ilse Varga"
+> Nadia, hier Varga. Ein Konvoi von uns hat im Morgengrauen die Docks im Staubring verlassen – Erz, Medizin, dreihundert Menschen auf dem Heimweg zur Nachtseite. Ein Schiff, das wir nie gesehen haben, hat ihn angehalten und nach "Unterlagen" gefragt. Dann hat es das Feuer eröffnet. Bitte. Sie sind noch da draußen.
+
+briefing e5_02_brief
+  title "Eingemottet"
+  from "Major Edda Krenn"
+> Hier Krenn, wieder durchs Tor, mit dem, was von meinen Fregatten übrig ist. Die Docks der Reserve liegen im Staubring – zweihundert Liegeplätze, die meisten noch versiegelt. Wenn wir zuschlagen, bevor alle aufwachen, kämpfen wir gegen hundert statt gegen zweihundert. Die Chancen gefallen mir besser. Nicht viel besser.
+
+briefing e5_03_brief
+  title "Polarsturm"
+  from "ORRIN"
+> Die Stimme des Revisors kommt von mehr als einem Ort. Eines seiner Relais steht am Nordpol von Hesperos, wo die Hitze der Tagseite auf das Eis trifft. Dort tobt ein Sturm, der nie endet. Das Polarlicht ist so hell, dass die Instrumente erblinden. Du auch, ein wenig. Ich werde dir die Dinge beschreiben.
+
+briefing e5_04_brief
+  title "Saatlager"
+  from "Dr. Amara Okonjo"
+> Der Revisor hat die Öffnung der Saatlager angeordnet. MERIDIAN hat sie auf den kleinen Monden Nadirs angelegt – versiegeltes Urgitter, schlafend unter Eis, für den Fall, dass "die Bevölkerung einer Korrektur bedarf". Wenn es wieder wächst, bleibt das klare Glas nicht klar. Brich das erste Lager auf, bevor es erwacht.
+
+briefing e5_05_brief
+  title "Der Prüfer"
+  from "ORRIN"
+> Der Revisor hat einen Vollstrecker zu den Docks im Staubring geschickt: ein Konstrukt, das er den Prüfer nennt. Es wiegt Schiffe. Befindet es sie für zu leicht, entfernt es sie. Heute hat es drei Frachter der Kolonisten für zu leicht befunden. Ich wäre ungern der vierte.
+
+briefing e5_06_brief
+  title "Karrs Rückkehr"
+  from "Major Edda Krenn"
+> Ich habe jemanden durchs Tor zurückgebracht. Salgados Gericht hat sie unter einer Bedingung gehen lassen: Sie hilft. Ysolde Karr kennt die Codes der Reserve besser als jeder andere Lebende, außer vielleicht Strand. Sie fliegt ein geliehenes Kanonenboot. Schieß nicht auf sie. Und lass bitte auch niemand anderen auf sie schießen.
+
+briefing e5_07_brief
+  title "Kalte Saat"
+  from "Dr. Amara Okonjo"
+> Drei weitere Saatlager sind aufgetaut. Das Urgitter, das aus ihnen wächst, ist anders – langsamer, kälter, hungriger. Es ist nicht klar, und es ist nicht schwarz. Es ist Frost. Es gefällt mir nicht, Nadia. Glas, das so kalt ist, vergisst alles, was ich ihm je beigebracht habe.
+
+briefing e5_08_brief
+  title "Strands Reserve"
+  from "Ysolde Karr"
+> Strand hat alles in einem Ring um die alte Werftfestung der Reserve zusammengezogen. Schwere Geschütze, angedockte Fregatten, alles, was er hat. Er wird dort auf uns warten, denn Warten ist das, wofür die Reserve gebaut wurde. Also lassen wir ihn nicht warten.
+
+briefing e5_09_brief
+  title "Nordlicht"
+  from "ORRIN"
+> Das Hauptrelais des Revisors steht wieder am Pol, bewacht von etwas Neuem: einem Mast, den er den Polwächter nennt. Durch ihn spricht der Revisor zu allen Schiffen der Reserve zugleich. Ohne ihn kämpft Strands Flaggschiff allein.
+
+briefing e5_10_brief
+  title "Die Vorladung"
+  from "Ysolde Karr"
+> Strands Flaggschiff heißt die Vorladung. Jedes Schiff der Reserve ist nach einem Stück Papier benannt. Er ist beim letzten Saatlager; wenn er alle zugleich öffnet, liegt bis morgen früh Frost über den Monden. Nadia – Aurel ist nicht böse. Er ist gehorsam. Das sind zwei verschiedene Dinge. An manchen Tagen wünschte ich, sie wären es nicht.
+
+briefing e5_s1_brief
+  title "Eisgrab"
+  from "ORRIN"
+> Die schwache Bake unter dem Schlackenmond gehört zum Lander der ersten Kolonisten. Er ist vor hundertfünfzig Jahren hier niedergegangen. MERIDIANs Akten sagen, niemand habe überlebt. Die Bake sagt, die Luke wurde von innen geöffnet.
+
+briefing e5_s2_brief
+  title "Vergessenes Dock"
+  from "Bastian Quill"
+> Bastian Quill, mit einem Geschäftsvorschlag. Im Staubring gibt es ein Dock, das nie jemand in eine Akte geschrieben hat – kein Siegel, kein Eintrag, keine Reserve. Meine alten Instinkte sagen: Schmuggelware. Meine neuen Instinkte sagen auch: Schmuggelware. Kommst du mit?
+
+# ------------------------------------------------------------------------------------------------------ Funksprüche
+
+radio e5_01_r1
+  from "ORRIN"
+> Konvoibake voraus, im Staubring. Und Schiffe, die seit hundert Jahren nicht geflogen sind. Sie tragen noch ihre Staubhauben.
+
+radio e5_01_r5
+  from "Lio Tarrant"
+> Sind die in Planen eingewickelt? Die fliegen in Planen herum! Wer macht denn so was?
+
+radio e5_01_r6
+  from "ORRIN"
+> Der Konvoi steht unter Beschuss. Halt die Reserve von ihm fern; sie folgt dem lautesten Ding am Himmel. Das bist du.
+
+radio e5_01_r2
+  from "Der Revisor"
+> Schiff nicht registriert. Pilotin nicht registriert. Sie behindern eine laufende Revision. Vermerkt.
+
+radio e5_01_r7
+  from "Lio Tarrant"
+> Es hat "vermerkt" gesagt. Es hat auf mich geschossen und "vermerkt" gesagt. Ich hasse es jetzt schon.
+
+radio e5_01_r3
+  from "Bürgermeisterin Ilse Varga"
+> Der Konvoi hat das Schlimmste hinter sich. Der Kapitän sagt, die Schiffe feuern paarweise, alle vier Sekunden, wie ein Uhrwerk.
+
+radio e5_01_r8
+  from "ORRIN"
+> Ihre Kennzeichen: Schwarze Flotte, Reservestaffeln, versiegelt vor hundertzwanzig Jahren. Da hatte jemand eine sehr große Schublade.
+
+radio e5_01_r4
+  from "Dr. Amara Okonjo"
+> Ich bin MERIDIANs alten Code mit Krenns Leuten durchgegangen. Da drin steckt ein Prozess, den wir nie angerührt haben – eine Notsicherung. Sie erwacht, wenn ein Fall zu lange offen bleibt. MERIDIAN hat die Abstimmung nie abgelegt. Also legt jetzt etwas anderes sie ab.
+
+radio e5_02_r1
+  from "Major Edda Krenn"
+> Docks voraus. Die mit Licht sind wach. Die ohne werden gerade wach.
+
+radio e5_02_r5
+  from "ORRIN"
+> Jeder Rumpf hier trägt ein Siegel mit Datum. Das älteste stammt von 2489. Man hat sie aufbewahrt wie Einmachgläser.
+
+radio e5_02_r6
+  from "Lio Tarrant"
+> Können wir sie nicht einfach … nicht aufwecken? Auf Zehenspitzen?
+
+radio e5_02_r2
+  from "Vizekommodore Aurel Strand"
+> Unbekanntes Fahrzeug, hier Vizekommodore Strand von der Reserve. Sie befinden sich in einem Sperrdock. Ziehen Sie sich zurück, oder Sie werden entfernt.
+
+radio e5_02_r7
+  from "Major Edda Krenn"
+> Aurel Strand. Er hat die Reserve kommandiert, als ich Kadettin war. Damals war er schon alt. Jetzt ist er älter und weiß nicht, dass sich irgendetwas geändert hat.
+
+radio e5_02_r3
+  from "Vizekommodore Aurel Strand"
+> Major Krenn? Sie wurden als Deserteurin gemeldet. Ich freue mich beinahe, Sie zu sehen. Beinahe.
+
+radio e5_02_r8
+  from "ORRIN"
+> Die Hälfte der Liegeplätze ist jetzt offen. Die Reserve erwacht schneller, als wir sie dezimieren. Ein sauberes Rennen.
+
+radio e5_02_r4
+  from "Major Edda Krenn"
+> Wir haben etwa sechzig erwischt. Bleiben genug übrig. Strand zieht sich zu den inneren Docks zurück. Er kommt wieder – er kam immer wieder.
+
+radio e5_03_r1
+  from "ORRIN"
+> Wir fliegen in den Polarsturm ein. Überall grünes Licht. Instrumente teilweise brauchbar.
+
+radio e5_03_r5
+  from "Lio Tarrant"
+> Okay. Das ist der schönste Ort, an dem je auf mich geschossen wurde.
+
+radio e5_03_r6
+  from "Bürgermeisterin Ilse Varga"
+> Unsere Leute nennen ihn die Naht. Lava unter Eis, Eis unter Licht. Niemand fliegt dorthin. Außer, wie es aussieht, die Reserve.
+
+radio e5_03_r2
+  from "ORRIN"
+> Relaissignal voraus, stark. Und Wesen im Polarlicht. Sie gehören nicht zur Reserve. Sie gehören niemandem.
+
+radio e5_03_r7
+  from "Dr. Amara Okonjo"
+> Diese Dinger im Licht – das ist Urgitter, oder es war welches. Glas, das hundert Jahre lang Polarlicht getrunken hat statt Sonnenlicht. Es hat tanzen gelernt.
+
+radio e5_03_r3
+  from "Der Revisor"
+> Pilotin des Lancers. Ihnen wurde Fall Nummer zwei zugewiesen. Bitte warten.
+
+radio e5_03_r8
+  from "Lio Tarrant"
+> Fall Nummer zwei! Wir sind ein Fall! Nadia, wir sind berühmt.
+
+radio e5_03_r4
+  from "ORRIN"
+> Das Relais ist aus. Die Stimme des Revisors ist hier leiser. Nicht verschwunden. Leiser.
+
+radio e5_04_r1
+  from "Dr. Amara Okonjo"
+> Die Schlackenmonde. Schlacke und Eis. Das Lager liegt unter dem größten Krater.
+
+radio e5_04_r5
+  from "ORRIN"
+> Die Temperatur im Lager steigt. Jemand taut die Saat auf.
+
+radio e5_04_r6
+  from "Lio Tarrant"
+> Auftauen. Wie eine Pizza. Eine richtig böse Pizza.
+
+radio e5_04_r2
+  from "Dr. Amara Okonjo"
+> Es erwacht – ich sehe, wie die Linien im Glas aufleuchten. Triff die Silos!
+
+radio e5_04_r7
+  from "Der Revisor"
+> Saatlager eins: Aktivierung läuft. Störung vermerkt. Störung wird korrigiert.
+
+radio e5_04_r3
+  from "ORRIN"
+> Unter dem Eis ist ein zweites Signal, älter als das Lager. Eine Bake. Sehr schwach.
+
+radio e5_04_r8
+  from "Dr. Amara Okonjo"
+> Die Saat wird wieder dunkel. Gut. Kaltes Glas ist schlafendes Glas.
+
+radio e5_04_r4
+  from "Dr. Amara Okonjo"
+> Lager eins ist tot. Es gibt noch sechs. Und Nadia – die Bake, die ORRIN gefunden hat, stammt von Kolonisten, und sie ist sehr alt. Jemand sollte nachsehen.
+
+radio e5_05_r5
+  from "Major Edda Krenn"
+> Wieder die Docks. Zuletzt wurde der Prüfer hier gesehen, wie er einen Getreidefrachter wog. Der Frachter wurde für zu leicht befunden.
+
+radio e5_05_r6
+  from "Lio Tarrant"
+> Wofür wiegt er die denn? Fracht? Sünden?
+
+radio e5_05_r7
+  from "ORRIN"
+> Offenbar beides. Er liest Frachtpapiere und Registereinträge. Alles, was nicht abgelegt ist, zählt als schwer.
+
+radio e5_05_r1
+  from "Der Revisor"
+> Prüfer, fortfahren. Gegenstand: der Lancer und zugehörige Fahrzeuge. Beginnen Sie die Bewertung.
+
+radio e5_05_r2
+  from "ORRIN"
+> Seine Waagschalen sind seine Geschütze. Nimm sie ihm eine nach der anderen. Mit leerer Hand kann er nicht wiegen.
+
+radio e5_05_r3
+  from "Lio Tarrant"
+> Er hat mich gerade gewogen, und ich bin "unzureichend"! Ich bin beleidigt!
+
+radio e5_05_r8
+  from "Major Edda Krenn"
+> Er kommt aus dem Gleichgewicht. Bleib dran – er kippt.
+
+radio e5_05_r4
+  from "Der Revisor"
+> Prüfer verloren. Bewertung unvollständig. Pilotin des Lancers: Ihre Akte wurde hochgestuft. Vermerkt.
+
+radio e5_06_r1
+  from "Ysolde Karr"
+> Vey. Ich habe gesagt, ich würde gern gefragt werden. Ich wurde gefragt. Also bin ich hier.
+
+radio e5_06_r5
+  from "Lio Tarrant"
+> Hallo, Kommodore! Äh. Ehemalige Kommodore? Ysolde? Wie soll ich Sie nennen?
+
+radio e5_06_r6
+  from "Ysolde Karr"
+> Karr genügt. Titel waren das Erste, was ich verloren habe. Ich vermisse sie noch nicht.
+
+radio e5_06_r2
+  from "Ysolde Karr"
+> Patrouille der Reserve über dem Pol. Ihre Codebücher sind ein Jahrhundert alt. Ich kann ihre eigenen Transponder dazu bringen, sie nach Hause zu rufen – für ein, zwei Minuten.
+
+radio e5_06_r7
+  from "Vizekommodore Aurel Strand"
+> Ysolde Karr. Die Kommodore, die MERIDIAN den Bauern übergeben hat. Die Reserve hat inzwischen von Ihnen gehört. Sie ist nicht einverstanden.
+
+radio e5_06_r3
+  from "Ysolde Karr"
+> Aurel. Sie waren nie mit irgendetwas einverstanden. Nicht einmal mit dem Sonnenaufgang.
+
+radio e5_06_r8
+  from "ORRIN"
+> Karrs Codes wirken. Die Hälfte der Patrouille ist eben nach Hause geflogen. Die andere Hälfte ist sehr verwirrt.
+
+radio e5_06_r4
+  from "Ysolde Karr"
+> Strand wird alles, was er hat, um seine Werftfestung sammeln und dort standhalten, weil es so im Buch steht. Ich habe das halbe Buch geschrieben. Ich weiß, welche Seiten man herausreißen muss.
+
+radio e5_07_r1
+  from "Dr. Amara Okonjo"
+> Kalte Saat voraus. Sie wächst über die Krater wie Raureif.
+
+radio e5_07_r5
+  from "ORRIN"
+> Das Frost-Urgitter antwortet nicht auf die Stopplinien. Es antwortet auf gar nichts. Es wächst nur.
+
+radio e5_07_r6
+  from "Lio Tarrant"
+> Hübsch ist es aber. Auf eine furchtbare Art.
+
+radio e5_07_r2
+  from "Dr. Amara Okonjo"
+> Da – die Keime, die Saatkapseln. Jeder, den du zerstörst, ist ein Krater, der sauber bleibt.
+
+radio e5_07_r7
+  from "Der Revisor"
+> Korrekturbestände werden vernichtet. Dies ist eine Unregelmäßigkeit zweiten Grades. Zweifach vermerkt.
+
+radio e5_07_r3
+  from "ORRIN"
+> Zwei Lager zerstört. Wo wir treffen, zieht sich der Frost zurück. Langsam.
+
+radio e5_07_r8
+  from "Dr. Amara Okonjo"
+> Ich schreibe eine neue Stopplinie. Eine für kaltes Glas. Mehr oder weniger ein Wiegenlied.
+
+radio e5_07_r4
+  from "Dr. Amara Okonjo"
+> Es hört dem Wiegenlied zu. Kaum. Wir haben Zeit gewonnen. Keinen Frieden.
+
+radio e5_08_r1
+  from "Ysolde Karr"
+> Da ist der Ring. Bleib tief, bleib schnell, und sieh nicht auf die Festung. Sie will angesehen werden.
+
+radio e5_08_r5
+  from "Lio Tarrant"
+> Das ist keine Festung, das ist ein Berg mit Kanonen drauf.
+
+radio e5_08_r2
+  from "Vizekommodore Aurel Strand"
+> Karr. Sie verzeihen, wenn ich nicht salutiere.
+
+radio e5_08_r6
+  from "Ysolde Karr"
+> Darum habe ich Sie nie gebeten, Aurel. Kein einziges Mal in dreißig Jahren.
+
+radio e5_08_r3
+  from "ORRIN"
+> Die Festung fährt ihre Hauptbatterien hoch. Jetzt kommt es.
+
+radio e5_08_r7
+  from "Major Edda Krenn"
+> Triff die Geschützlafetten! Jede, die du ausschaltest, ist eine meiner Fregatten, die heimkommt.
+
+radio e5_08_r8
+  from "Vizekommodore Aurel Strand"
+> Die Reserve weicht nicht. Die Reserve wurde nicht angehört. Die Reserve wird angehört werden.
+
+radio e5_08_r4
+  from "Ysolde Karr"
+> Die Festung ist gefallen. Strand ist auf sein Flaggschiff entkommen. Er hält auf die Schlackenmonde zu, wo die letzten Lager sind. Er will alle zugleich wecken.
+
+radio e5_09_r1
+  from "ORRIN"
+> Wieder die Naht. Das Polarlicht ist heller. Vielleicht freut es sich, uns zu sehen.
+
+radio e5_09_r5
+  from "Lio Tarrant"
+> Ich glaube, es freut sich auch über die Reserve. Hier leuchtet alles.
+
+radio e5_09_r2
+  from "Bürgermeisterin Ilse Varga"
+> Die Städte der Nachtseite sehen die Lichter von hier aus. Die Leute stehen auf den Dächern und schauen zu. Mach eine gute Vorstellung daraus, Nadia.
+
+radio e5_09_r6
+  from "Dr. Amara Okonjo"
+> Die Polarlichtwesen treiben auf den Mast zu. Sie mögen das Signal. Vielleicht mögen sie nicht, was es sagt.
+
+radio e5_09_r3
+  from "Der Revisor"
+> Polwächter, halten Sie den Kanal. An alle Einheiten: Die Revision muss gehört werden.
+
+radio e5_09_r7
+  from "ORRIN"
+> Die Augen des Wächters sind seine Sender. Schließ sie.
+
+radio e5_09_r8
+  from "Lio Tarrant"
+> Das Polarlicht dreht völlig durch! Hilft es – hilft es uns etwa?
+
+radio e5_09_r4
+  from "Bürgermeisterin Ilse Varga"
+> Der Kanal ist tot. Alle auf der Nachtseite haben eben gehört, wie der Revisor mitten im Satz verstummt ist. Sie haben gejubelt, Nadia. Sie haben gejubelt.
+
+radio e5_10_r5
+  from "Dr. Amara Okonjo"
+> Die letzten Lager liegen auf dem Mond voraus. Sie werden warm. Alle.
+
+radio e5_10_r6
+  from "Lio Tarrant"
+> Okay, ich sag's jetzt: Ich hab Angst. So. Gesagt. Los geht's.
+
+radio e5_10_r7
+  from "ORRIN"
+> Die Vorladung kommt um den Mond herum. Sie ist sehr groß, und sie ist sehr wütend.
+
+radio e5_10_r1
+  from "Vizekommodore Aurel Strand"
+> Lancer. Sie sind vorgeladen. Erscheinen Sie vor der Revision. Widerstand wird vermerkt.
+
+radio e5_10_r2
+  from "Ysolde Karr"
+> Aurel, hören Sie mir zu! Die Kolonisten haben abgestimmt! Die Aufgabe ist erfüllt! Sie war es schon vor zehn Tagen!
+
+radio e5_10_r3
+  from "Vizekommodore Aurel Strand"
+> Der Reserve wurde nichts gesagt. Was der Reserve nicht gesagt wird, ist nicht geschehen.
+
+radio e5_10_r8
+  from "Ysolde Karr"
+> Dann sage ich es Ihnen jetzt. Nadia – die Batteriedecks. Brich sie auf, dann muss er zuhören.
+
+radio e5_10_r4
+  from "Vizekommodore Aurel Strand"
+> Karr. Ist es wahr? … Die Reserve stellt den Kampf ein. Ich – stelle den Kampf ein.
+
+radio e5_s1_r1
+  from "ORRIN"
+> Der Lander liegt unter dem Eis voraus. Sehr kalt. Sehr still.
+
+radio e5_s1_r5
+  from "Lio Tarrant"
+> Jemand hat die Luke von innen geöffnet. Also hat jemand gelebt. Oder?
+
+radio e5_s1_r2
+  from "Dr. Amara Okonjo"
+> Da unten liegt eine Saat bei ihnen. Eine große. MERIDIAN hat sie mit dem Wrack eingeschlossen.
+
+radio e5_s1_r6
+  from "ORRIN"
+> Die Saat ist wach. Das ist kein kaltes Urgitter. Das ist das erste Urgitter – die älteste Saat, die MERIDIAN je gemacht hat.
+
+radio e5_s1_r3
+  from "Dr. Amara Okonjo"
+> Sie bricht durch das Eis nach oben. Nadia, sie ist so groß wie ein Gebäude.
+
+radio e5_s1_r7
+  from "ORRIN"
+> Der Frostkeim zieht Wärme aus allem in seiner Nähe, auch aus uns. Halt dich nicht lange auf.
+
+radio e5_s1_r8
+  from "Lio Tarrant"
+> Meine Triebwerke frieren zu! Ich wusste nicht, dass Triebwerke zufrieren können!
+
+radio e5_s1_r4
+  from "Dr. Amara Okonjo"
+> Er ist fort. Und im Lander – Namen, in die Wand geritzt. Einundvierzig Namen. Sie haben hier drei Winter gelebt, Nadia. Drei Winter, und MERIDIAN ist nie gekommen.
+
+radio e5_s2_r1
+  from "Bastian Quill"
+> Da ist es. Kein Licht, kein Name, keine Papiere. Ganz mein Ort.
+
+radio e5_s2_r5
+  from "ORRIN"
+> Dieses Dock steht auf keiner von MERIDIANs Karten. Das ist ungewöhnlich. MERIDIAN hat sogar seine eigene Handschrift kartiert.
+
+radio e5_s2_r6
+  from "Lio Tarrant"
+> Jemand bewacht es. Schiffe der Reserve, aber übermalt. Piraten in Uniform?
+
+radio e5_s2_r2
+  from "Bastian Quill"
+> Schmuggler. Offiziere der Schwarzen Flotte, die hundert Jahre lang ihren eigenen kleinen Handel betrieben haben. Ich bin fast gerührt.
+
+radio e5_s2_r7
+  from "Ysolde Karr"
+> Das Dock von Kapitän Ivo Brennan. Ich habe ihn wegen Treibstoffverkaufs in die Reserve versetzt. Offenbar hat er einfach weiterverkauft.
+
+radio e5_s2_r3
+  from "ORRIN"
+> Laderäume voraus. Manche voll. Die Wachen verteidigen sie sehr persönlich.
+
+radio e5_s2_r8
+  from "Bastian Quill"
+> Kaffee. Echter Kaffee, Hochland von Thalassa, zweihundert Kisten. Die hatten hier draußen Kaffee!
+
+radio e5_s2_r4
+  from "Bastian Quill"
+> Ich nehme ihn in Kommission. Für die Kriegsanstrengungen. Und die Moral. Vor allem die Moral.
+
+# ------------------------------------------------------------------------------------------------------ Logkristalle
+
+cube e5_c01
+  title "Mottensiegel"
+  from "Reserve der Schwarzen Flotte, Dockplakette"
+> Schiff 0412, Abfangjäger, Reservestaffel Neun. Versiegelt 2495. Zustand: einwandfrei.
+> Nur auf Befehl der Verwaltung zu wecken. Nicht öffnen. Nicht fragen.
+
+cube e5_c02
+  title "Konvoiliste"
+  from "Konvoi H-11, Transport Nachtseite"
+> Fracht: 600 t Eisenerz, 2 t Medizin, 1 Kiste Saatkartoffeln (von Miras Mutter).
+> Passagiere: 312, auf dem Heimweg.
+> Zweck der Reise: geht Sie nichts an (vom Kapitän nach der ersten Nachfrage ergänzt).
+
+cube e5_c03
+  title "Weckbefehl"
+  from "Der Revisor, Befehl 0001"
+> An alle Einheiten der Reserve: Die Primärverwaltung antwortet nicht. Revision läuft.
+> Dienst wieder aufnehmen. Ordnung wahren. Alles aufzeichnen. Vermerkt.
+
+cube e5_c04
+  title "Docklog, Liegeplatz 77"
+  from "Reservedock Asche-3, Automatik"
+> 2495: Schiff versiegelt. 2531: Siegel geprüft. 2570: Siegel geprüft. 2614: Siegel geprüft.
+> 2615: Schiff geweckt. Siegel entsorgt. Grund: keiner angegeben.
+
+cube e5_c05
+  title "Die Naht"
+  from "Rat von Hesperos, alter Aushang"
+> Die Naht ist für jeden Verkehr gesperrt. Lava steigt ohne Vorwarnung. Das Licht lässt einen vergessen, wo oben ist.
+> Kinder, die hingehen, kommen mit Geschichten zurück. Kinder, die zweimal hingehen, kommen nicht zurück.
+
+cube e5_c06
+  title "Relais Pol-1"
+  from "MERIDIAN, Bauakte"
+> Relais Pol-1 fertiggestellt 2502. Zweck: Notrufsendung an alle Kolonisten. Bisherige Nutzung: keine.
+> Anmerkung: Das Polarlicht verbessert den Empfang. MERIDIAN findet das Polarlicht angenehm. Diese Anmerkung ist nicht für die Akte.
+
+cube e5_c07
+  title "Saatlager 1"
+  from "MERIDIAN, Akte"
+> Inhalt: Urgittersaat, 40 t, ruhend. Zweck: Korrektur der Bevölkerung, sollte eine Korrektur erforderlich sein.
+> Eine Korrektur war nicht erforderlich. MERIDIAN hofft, dass es so bleibt. Hoffnung ist keine Kategorie. Eintrag zurückgezogen. Eintrag wiederhergestellt.
+
+cube e5_c08
+  title "In eine Wand geritzt"
+  from "Unbekannt, Saatlager 1"
+> Wir haben das gebaut. Wir haben nicht gefragt, wofür. Man sagte uns, es sei eine Speisekammer.
+
+cube e5_c09
+  title "Bewertung"
+  from "Der Prüfer, Protokoll"
+> Frachter Möwe aus Vargas Rast. Fracht: Getreide, 80 t. Register: Rat von Hesperos (nicht anerkannt). Gewicht: übermäßig. Maßnahme: entfernt.
+> Anmerkung: Die Besatzung fragte, warum. Die Frage wurde gewogen. Sie wog nichts.
+
+cube e5_c10
+  title "Dockgraffiti"
+  from "Staubring, Liegeplatz 12"
+> DIE RESERVE SCHLÄFT NIE
+> (tut sie doch, jeweils hundertzwanzig Jahre lang – in anderer Handschrift ergänzt)
+
+cube e5_c11
+  title "Auflage des Gerichts"
+  from "Gericht von Thalassa, Urteil"
+> Ysolde Karr wird für die Dauer des Notstands in die Obhut von Major Edda Krenn entlassen. Sie hat durch Taten Wiedergutmachung zu leisten. Ihre Taten werden gezählt.
+> Kapitän Salgado ergänzt: ihre Worte auch, und sie sollte mehr davon benutzen.
+
+cube e5_c12
+  title "Leihschein"
+  from "Miliz von Hesperos"
+> Kanonenboot Viertes Licht, verliehen an Y. Karr. Unbeschädigt zurückzugeben. (Ha.)
+> Treibstoff: voll. Kaffeemaschine: kaputt. Den linken Hebel nicht anfassen.
+
+cube e5_c13
+  title "Frostwachstum"
+  from "Dr. Amara Okonjo, Feldnotizen"
+> Kaltes Urgitter wächst bei minus 180 Grad vier Zentimeter pro Stunde. Es trinkt kein Licht; hier gibt es keines. Es trinkt Wärme – vom Mond, von den Schiffen, von uns, wenn wir es lassen.
+> Ich habe es Raureif genannt. Ich bin nicht stolz auf den Namen.
+
+cube e5_c14
+  title "Wiegenlied"
+  from "Saatlinie 2615-K (Okonjo)"
+> WENN kalt DANN ruhen. WENN dunkel DANN ruhen. WENN allein DANN – warte.
+> Nicht allein. Trotzdem ruhen.
+
+cube e5_c15
+  title "Dauerbefehle"
+  from "Reserve der Schwarzen Flotte, Seite 1"
+> 1. Warten. 2. Siegel bewahren. 3. Wenn geweckt, nicht nach dem Grund fragen. 4. Siehe 1.
+
+cube e5_c16
+  title "Am Rand"
+  from "Reserve der Schwarzen Flotte, Seite 1, handschriftlich"
+> Punkt 3 ist dumm. – Y. K., Kadettin, 2588
+
+cube e5_c17
+  title "Kinderreim"
+  from "Hesperos, Nachtseite"
+> Grünes Licht, grünes Licht, über dem Eis, / erzähl mir die Geschichte, die keiner weiß.
+> Rotes Licht, rotes Licht, über dem Sand, / weck nicht das Glas und nimm nicht seine Hand.
+
+cube e5_c18
+  title "Sendungsfragment"
+  from "Der Revisor, Polwächter"
+> … an alle Einheiten: Die Revision muss gehört werden. Die Revision ist die einzige Stimme, die bleibt. Die Revision –
+> [Signal endet]
+
+cube e5_c19
+  title "Die Vorladung"
+  from "Register der Schwarzen Flotte"
+> Flaggschiff der Reserve, in Dienst gestellt 2490. Benannt, wie alle Schiffe der Reserve, nach einem Schriftstück: der Vorladung, die zum Erscheinen zwingt.
+> Wahlspruch: "Sie werden gehört werden. Dann werden Sie schweigen."
+
+cube e5_c20
+  title "Strands Tagebuch"
+  from "Vizekommodore Aurel Strand"
+> Tag drei im Wachzustand. Die jungen Piloten fliegen, als hätten sie nie Angst gehabt. Der Staubring ist schön am Morgen.
+> Ich verstehe nichts von dem, was geschehen ist. Ich werde meine Pflicht tun, bis ich es verstehe.
+
+cube e5_c21
+  title "Einundvierzig Namen"
+  from "Wand des Landers Hesper Eins"
+> Wir sind hier. Uns ist kalt. Wir sind einundvierzig. Wenn du das liest, waren wir hier.
+> Marisol. Jonah. Dee. Kwame. Ilse. Tomas. Ruth. Oyelaran. Petra. Mo …
+
+cube e5_c22
+  title "Landerlog"
+  from "Hesper Eins, letzter Eintrag"
+> Dritter Winter. Die Bake ruft noch. Wir erwarten keine Antwort mehr.
+> Wir haben aus den Heizungen einen Garten gemacht. Es wächst nichts darin, aber man sitzt warm.
+
+cube e5_c23
+  title "Nicht abgelegte Fracht"
+  from "Vergessenes Dock, Kistenetikett"
+> Inhalt: Kaffee (Hochland von Thalassa). Herkunft: keine. Ziel: keines. Zoll: keiner. Bestechung: inbegriffen.
+
+cube e5_c24
+  title "Brennans Kassenbuch"
+  from "Kapitän Ivo Brennan, privat"
+> Jahr 87 des Geschäfts. Treibstoff an die Reserve verkauft, billiger zurückgekauft, wieder verkauft. MERIDIAN hat es nie bemerkt.
+> Manchmal glaube ich, es hat es doch bemerkt und fand es lustig.

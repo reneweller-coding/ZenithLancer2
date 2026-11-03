@@ -24,6 +24,7 @@ level e3_09
   at 24.3  wave e3_forgemite n=9 form=column x=127 gap=0.3 path=arc side=1 turn=63 mirror=1
   at 24.5  ground e3_forgeturret form=line x=503 spacing=220
   at 31.1  wave e3_hunter n=8 form=sides x=60 gap=0.4 path=arc side=1 turn=75
+  at 32    text e3_09_r5
   at 32.8  ground e3_forgeturret form=random range=520 gap=0.8
   at 38.7  wave e3_cinder n=18 form=random range=620 gap=0.2 path=dive turn=52 speed=225
   at 42    ground e3_cutter form=line x=404 spacing=220
@@ -46,6 +47,7 @@ level e3_09
   at 86    scroll 95
   at 86.3  wave e3_destroyer x=360 path=hover stop=159 wait=8
   at 86.4  ground e3_cutter form=random range=520 gap=0.8
+  at 88    text e3_09_r6
   at 88.3  wave e3_forgemite n=7 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=256 dur=4 mirror=1
   at 89    pickup credits x=542 value=435
   at 94.1  ground e3_cutter form=column x=460 gap=1.5 path=ground dir=180 speed=24
@@ -83,4 +85,6 @@ level e3_09
   at 170   boss e3_ringanchor
   at 171   text e3_09_r4
   at 174   pickup credits x=360 value=695
+  at 176   text e3_09_r7 hold=0
   at 178   end
+  at 188   text e3_09_r8 hold=0

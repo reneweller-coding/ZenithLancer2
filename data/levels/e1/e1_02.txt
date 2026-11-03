@@ -20,12 +20,14 @@ level e1_02
   at 11.8  wave e1_glint n=11 form=random range=620 gap=0.25 path=dive turn=44 speed=214
   at 19.8  wave e1_frostwing n=6 form=v x=464 spacing=70 path=dive turn=86
   at 22.6  obstacle e1_cometrock n=1 form=random range=600 gap=1 path=drift speed=85
+  at 24    text e1_02_r5
   at 25.6  wave e1_glint n=3 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=307 dur=3.5 diff=3
   at 26.3  wave e1_glint n=12 form=grid cols=6 x=360 spacing=69 dy=50 path=straight speed=133
   at 28.1  wave e1_glint n=3 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=307 dur=3.5 diff=3
   at 35    obstacle e1_cometrock n=2 form=random range=600 gap=0.8 path=drift speed=68
   at 35    pickup credits x=199 value=150
   at 35.8  wave e1_frostwing n=6 form=v x=432 spacing=61 path=dive turn=53
+  at 41    text e1_02_r6
   at 41.7  wave e1_glint n=11 form=random range=620 gap=0.2 path=dive turn=41 speed=209
   at 47    wave e1_frostwing n=3 form=v x=413 spacing=63 path=dive turn=90 diff=3
   at 47.6  obstacle e1_cometrock n=2 form=random range=600 gap=0.8 path=drift speed=68
@@ -43,6 +45,7 @@ level e1_02
   at 84.7  wave e1_glint n=8 form=column x=600 gap=0.3 path=orbit cx=384 cy=285 r=113 dur=4 side=-1
   at 84.8  obstacle e1_cometrock n=2 form=random range=600 gap=1.2 path=drift speed=84
   at 91.9  wave e1_spinner x=270 path=hover stop=178 wait=7
+  at 93    text e1_02_r7
   at 95    pickup credits x=181 value=200
   at 95.4  obstacle rock n=1 form=random range=600 gap=1.2 path=drift speed=85
   at 96.4  wave e1_frostwing n=3 form=v x=469 spacing=54 path=dive turn=82 diff=3
@@ -70,6 +73,7 @@ level e1_02
   at 145   pickup credits x=249 value=200
   at 146   obstacle e1_cometrock n=1 form=random range=600 gap=0.8 path=drift speed=85
   at 147.8 wave e1_glint n=4 form=random range=620 gap=0.2 path=dive turn=49 speed=202 diff=3
+  at 148   text e1_02_r8
   at 148.3 wave e1_glint n=8 form=column x=102 gap=0.3 path=arc side=1 turn=80 mirror=1
   at 153.8 wave e1_frostwing n=4 form=line x=360 spacing=120 path=uturn stop=247 r=80
   at 155.8 obstacle rock n=1 form=random range=600 gap=0.8 path=drift speed=89

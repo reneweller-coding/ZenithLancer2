@@ -442,3 +442,197 @@ cube e1_c24
   title "Last Record"
   from "Probe Far-3, ship's log"
 > 2615. Someone has answered. The answer is: done. The probe does not know what that means. The probe was very pleased about it anyway.
+
+# ------------------------------------------------------------------------------------------------------ more radio calls (r5-r8)
+
+radio e1_01_r5
+  from "ORRIN"
+> Lio's manifest lists forty kilograms of tomatoes. I have adjusted the escort priority accordingly.
+
+radio e1_01_r6
+  from "Lio Tarrant"
+> Rim-7's docking lights are blinking. That's the 'welcome' pattern. Or 'help'. They look the same from here.
+
+radio e1_01_r7
+  from "ORRIN"
+> The relay's defences have been taken over. They are shooting at the people they were built to protect. The gun mounts first.
+
+radio e1_01_r8
+  from "Lio Tarrant"
+> Who builds a relay with that many guns? Okay, I'm glad someone did. Just not like this!
+
+radio e1_02_r5
+  from "ORRIN"
+> The comet's tail is eleven thousand kilometres long. We will fly most of them.
+
+radio e1_02_r6
+  from "Lio Tarrant"
+> Those black things are riding the tail like it's a sledge.
+
+radio e1_02_r7
+  from "ORRIN"
+> The glass sheds pieces as the comet warms. Every piece flies.
+
+radio e1_02_r8
+  from "Lio Tarrant"
+> Okay, it's definitely heading somewhere. Comets don't have a somewhere!
+
+radio e1_03_r5
+  from "Major Edda Krenn"
+> Eleven was built when I was a child. I used to wonder what it listened for.
+
+radio e1_03_r6
+  from "ORRIN"
+> The post's antennas all point outward. All of them at the same patch of dark.
+
+radio e1_03_r7
+  from "ORRIN"
+> Something has nested in the post's ice. A maw. It is very hungry and very cold.
+
+radio e1_03_r8
+  from "Lio Tarrant"
+> It's trying to swallow the antenna! Don't let it eat the antenna!
+
+radio e1_04_r5
+  from "Dr. Amara Okonjo"
+> Look at the nests. They grow in rings, like trees. One ring a day.
+
+radio e1_04_r6
+  from "Lio Tarrant"
+> The ice is cracking under them. Something big is moving down there.
+
+radio e1_04_r7
+  from "ORRIN"
+> A construct with blades, harvesting the nests – or guarding them. Either way, it is cutting towards us.
+
+radio e1_04_r8
+  from "Dr. Amara Okonjo"
+> Careful with the samples, Nadia! I mean – careful with yourself too. Mostly the samples.
+
+radio e1_05_r5
+  from "ORRIN"
+> Yesterday's comet, ahead. It is smaller than yesterday. A great deal smaller.
+
+radio e1_05_r6
+  from "Lio Tarrant"
+> There's a hole in it! A big round hole, like a bite!
+
+radio e1_05_r7
+  from "Dr. Amara Okonjo"
+> Whatever is eating it isn't Tessellate. It doesn't want the ice. It wants the light trapped in it.
+
+radio e1_05_r8
+  from "Lio Tarrant"
+> It's sucking at my engines! Let go of my engines!
+
+radio e1_06_r5
+  from "Captain Halvard"
+> Fealty to all. Tight formation. We are three; let's look like five.
+
+radio e1_06_r6
+  from "Lio Tarrant"
+> They're slower than I thought. Can I fly loops round them? Just one loop?
+
+radio e1_06_r7
+  from "Major Edda Krenn"
+> The relays are glowing. The glass is using them as stepping stones.
+
+radio e1_06_r8
+  from "Captain Halvard"
+> Corridor clear for now. The Fealty thanks the Lancer. And the courier with the tomatoes.
+
+radio e1_07_r5
+  from "Bastian Quill"
+> Look at that view! Ice, stars, glass! I'd sell postcards of this if anybody lived out here.
+
+radio e1_07_r6
+  from "Lio Tarrant"
+> There's a ship at the end of the bridge. A big one. It's listening.
+
+radio e1_07_r7
+  from "ORRIN"
+> A Directorate listening frigate, taken over by the glass. Its ears are its guns.
+
+radio e1_07_r8
+  from "Bastian Quill"
+> If you could aim away from the expensive bits, that would be lovely. Ah. Too late.
+
+radio e1_08_r5
+  from "ORRIN"
+> Visibility forty metres. I am counting your heartbeats instead of radar contacts. Seventy-two.
+
+radio e1_08_r6
+  from "ORRIN"
+> Something long is moving in the dust. Very long. Seventy-four.
+
+radio e1_08_r7
+  from "ORRIN"
+> A wyrm of ice and glass. Its segments shield each other. Ninety. Please calm down. I cannot.
+
+radio e1_08_r8
+  from "ORRIN"
+> The head, Nadia. Everything else follows the head.
+
+radio e1_09_r5
+  from "Dr. Amara Okonjo"
+> The ring is covered in writing. Not the founders' writing. Older.
+
+radio e1_09_r6
+  from "Lio Tarrant"
+> I can feel it humming in my teeth.
+
+radio e1_09_r7
+  from "Major Edda Krenn"
+> My instruments are lying. They say the ring is a hundred metres away and a million kilometres away.
+
+radio e1_09_r8
+  from "ORRIN"
+> The stream of glass is thinning. Whatever sends it has noticed us.
+
+radio e1_10_r5
+  from "Major Edda Krenn"
+> The gate is glowing brighter. Whatever holds it is under strain.
+
+radio e1_10_r6
+  from "Lio Tarrant"
+> The glass is swarming out of the ring like bees!
+
+radio e1_10_r7
+  from "Dr. Amara Okonjo"
+> That construct is enormous. It isn't holding the gate shut. It's holding it for someone.
+
+radio e1_10_r8
+  from "ORRIN"
+> The lock is cracking. Keep going, Nadia. I can see the other side.
+
+radio e1_s1_r5
+  from "Major Edda Krenn"
+> The seal carries my old unit's codes. They don't work. They never worked.
+
+radio e1_s1_r6
+  from "ORRIN"
+> Shelves of glass in the dark, row after row. A pantry for a famine that never came.
+
+radio e1_s1_r7
+  from "Lio Tarrant"
+> The keeper's waking up! It's all glass and teeth!
+
+radio e1_s1_r8
+  from "Major Edda Krenn"
+> Keep at it, Vey. Whatever this store is for, it isn't for anyone good.
+
+radio e1_s2_r5
+  from "ORRIN"
+> The probe is tiny. Two metres, a dish and a battery that should have died a century ago.
+
+radio e1_s2_r6
+  from "Lio Tarrant"
+> It's been listening all alone for two hundred years? That's so sad.
+
+radio e1_s2_r7
+  from "ORRIN"
+> The glass guards are forming a ghost round the probe. It wants us to leave.
+
+radio e1_s2_r8
+  from "Lio Tarrant"
+> We're not leaving! We're here for the little probe!

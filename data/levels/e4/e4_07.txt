@@ -19,9 +19,11 @@ level e4_07
   at 10.7  wave e4_blackdart n=5 form=column gap=0.6 path=strafe side=1 y=162 amp=60 freq=0.4 speed=150
   at 19.3  wave e4_glyph n=10 form=column x=80 gap=0.3 path=arc side=1 turn=73 mirror=1
   at 23    pickup credits x=524 value=340
+  at 26    text e4_07_r5
   at 26.2  wave e4_blackdart n=8 form=v x=225 spacing=59 path=dive turn=51
   at 32.3  wave e4_mote n=10 form=grid cols=5 x=360 spacing=61 dy=50 path=straight speed=153
   at 38.1  wave e4_seal x=399 path=hover stop=195 wait=7
+  at 45    text e4_07_r6
   at 47    wave e4_mote n=10 form=grid cols=5 x=360 spacing=69 dy=50 path=straight speed=139
   at 51    pickup cube x=485 item=e4_c13
   at 52.6  wave e4_warden x=360 path=hover stop=176 wait=10
@@ -37,6 +39,7 @@ level e4_07
   at 91.1  wave e4_warden x=360 path=hover stop=177 wait=7
   at 93.1  wave e4_glyph n=8 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=264 dur=4 mirror=1
   at 99.2  wave e4_seal x=440 path=hover stop=157 wait=8
+  at 101   text e4_07_r7
   at 102   wave e4_stylus n=5 form=column x=40 gap=0.28 path=sine amp=18 freq=0.5 speed=300 drop=key item=e4_key_heart
   at 107.1 wave e4_blackdart n=5 form=column gap=0.6 path=strafe side=-1 y=132 amp=60 freq=0.4 speed=150
   at 114   wave e4_ledger x=206 path=hover stop=183 wait=7
@@ -53,6 +56,7 @@ level e4_07
   at 150.6 wave e4_glyph n=8 form=grid cols=4 x=360 spacing=70 dy=50 path=straight speed=148
   at 155.3 wave e4_blackdart n=9 form=sides x=60 gap=0.35 path=arc side=1 turn=76
   at 159.8 wave e4_ledger x=308 path=hover stop=196 wait=6
+  at 162   text e4_07_r8
   at 163   pickup credits x=214 value=610
   at 164.9 wave e4_glyph n=10 form=grid cols=5 x=360 spacing=71 dy=50 path=straight speed=150
   at 169.1 wave e4_mote n=9 form=column gap=0.3 path=spline pts="170,-40;620,168;158,414;575,646;360,900" dur=7

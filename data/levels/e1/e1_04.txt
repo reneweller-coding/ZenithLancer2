@@ -23,6 +23,7 @@ level e1_04
   at 21.8  wave e1_skater n=6 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=254 dur=4 mirror=1
   at 21.9  ground e1_icecrawler form=line x=511 spacing=220
   at 29.6  ground e1_cryokiln x=194
+  at 32    text e1_04_r5
   at 33    pickup credits x=459 value=150
   at 33.4  wave e1_glint n=14 form=random range=620 gap=0.2 path=dive turn=53 speed=220
   at 37.9  ground e1_icecrawler form=line x=161 spacing=220
@@ -43,6 +44,7 @@ level e1_04
   at 78    pickup credits x=379 value=200
   at 82.2  wave e1_frostwing n=6 form=line x=360 spacing=109 path=uturn stop=278 r=80
   at 86.2  ground e1_icecrawler form=line x=305 spacing=220
+  at 89    text e1_04_r6
   at 90.7  wave e1_skater n=6 form=column x=99 gap=0.3 path=arc side=1 turn=63 mirror=1
   at 91.8  ground e1_icecrawler form=random range=520 gap=0.8
   at 98.8  wave e1_frostwing n=3 form=line x=360 spacing=200 path=chase turn=53 dur=3
@@ -78,3 +80,5 @@ level e1_04
   at 171   boss e1_snowreaper
   at 172   text e1_04_r4
   at 177   end
+  at 177   text e1_04_r7 hold=0
+  at 189   text e1_04_r8 hold=0

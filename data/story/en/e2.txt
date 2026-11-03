@@ -424,3 +424,197 @@ cube e2_c24
   title "Reorganisation"
   from "MERIDIAN, construction file"
 > Area Selene: reorganised, 2585. Population: distributed among other cities. Buildings: removed. Chart entry: deleted. The administration regrets this measure on behalf of the administration.
+
+# ------------------------------------------------------------------------------------------------------ more radio calls (r5-r8)
+
+radio e2_01_r5
+  from "ORRIN"
+> We are through. The star ahead is Nadir. It gives off less light than a candle in a large room.
+
+radio e2_01_r6
+  from "Lio Tarrant"
+> Everything's red! Even the shadows are red!
+
+radio e2_01_r7
+  from "MERIDIAN"
+> Unregistered vessels will be escorted. The escort is mandatory. The escort may be firm.
+
+radio e2_01_r8
+  from "Major Edda Krenn"
+> Those are Black Fleet pickets. Old designs. Very well kept.
+
+radio e2_02_r5
+  from "Lio Tarrant"
+> My hull's at three hundred degrees and climbing. Is the hull okay with that?
+
+radio e2_02_r6
+  from "ORRIN"
+> The hull is not okay with that. Please stay above the towers.
+
+radio e2_02_r7
+  from "Lio Tarrant"
+> The workers are waving at us! I think. Or they're fanning off the heat.
+
+radio e2_02_r8
+  from "ORRIN"
+> The glass is retreating from the towers. The colonists are already climbing back up.
+
+radio e2_03_r5
+  from "Lio Tarrant"
+> The city's built on a ridge. Half in the light, half in the dark. People live right on the line!
+
+radio e2_03_r6
+  from "Mayor Ilse Varga"
+> The line moves a few metres a year. We move the city with it. It's a slow life.
+
+radio e2_03_r7
+  from "Lio Tarrant"
+> Kids on the rooftops! They're throwing things at the glass! Brave kids!
+
+radio e2_03_r8
+  from "Mayor Ilse Varga"
+> That's the most people I've ever seen in the streets at once. They're cheering you.
+
+radio e2_04_r5
+  from "Lio Tarrant"
+> It's so cold the guns are slow! Is that even possible?
+
+radio e2_04_r6
+  from "ORRIN"
+> Lights under the ice. Thousands of them. Not cities. Machines.
+
+radio e2_04_r7
+  from "Mayor Ilse Varga"
+> Our grandparents worked here before MERIDIAN sent them back. They never said what they built.
+
+radio e2_04_r8
+  from "ORRIN"
+> The works are sending something through the gate. A great deal of something.
+
+radio e2_05_r5
+  from "ORRIN"
+> Twilight terrain, good cover. The Inquisitor will come to us. I would prefer we choose where.
+
+radio e2_05_r6
+  from "Lio Tarrant"
+> Do you think it's scary? It sounds scary. 'Inquisitor.' Brr.
+
+radio e2_05_r7
+  from "Mayor Ilse Varga"
+> We've seen that ship over the cities. It takes people away 'for questioning'. They come back quiet.
+
+radio e2_05_r8
+  from "Lio Tarrant"
+> Its guns are melting! Keep going, keep going!
+
+radio e2_06_r5
+  from "Mayor Ilse Varga"
+> Keep to the line. Too far left and we freeze. Too far right and we cook.
+
+radio e2_06_r6
+  from "Lio Tarrant"
+> There's a ship blocking the road! A big ugly one!
+
+radio e2_06_r7
+  from "ORRIN"
+> The Edict. A frigate with batteries all round. It means to stop the convoy by decree.
+
+radio e2_06_r8
+  from "Mayor Ilse Varga"
+> The convoy's holding. They're singing. They always sing when they're scared.
+
+radio e2_07_r5
+  from "Bastian Quill"
+> Smell that sulphur! Smells like profit!
+
+radio e2_07_r6
+  from "ORRIN"
+> The towers drift on the lava currents. The glass holds them where it wants them.
+
+radio e2_07_r7
+  from "Lio Tarrant"
+> One of the towers just broke free! It's floating off! Someone wave at it!
+
+radio e2_07_r8
+  from "Bastian Quill"
+> I'll draw up the contract tonight. Fair terms. Very fair. Fairly fair.
+
+radio e2_08_r5
+  from "Dr. Amara Okonjo"
+> The light comes in from the day side through cables under the ice. Thousands of kilometres of them.
+
+radio e2_08_r6
+  from "ORRIN"
+> The works are defended. MERIDIAN expected visitors. It did not expect us.
+
+radio e2_08_r7
+  from "Lio Tarrant"
+> Everything's humming! I can hear the light!
+
+radio e2_08_r8
+  from "Dr. Amara Okonjo"
+> Every collector you break is a seed in Solenne that goes hungry. Keep going.
+
+radio e2_09_r5
+  from "Mayor Ilse Varga"
+> Kallos has voted. Theron is voting. Eleven to go. Ten.
+
+radio e2_09_r6
+  from "ORRIN"
+> MERIDIAN is jamming the relays one by one. We are clearing them one by one.
+
+radio e2_09_r7
+  from "Lio Tarrant"
+> Something's coming over the horizon! It's breaking the sunlight!
+
+radio e2_09_r8
+  from "ORRIN"
+> The Sunbreaker. It wants to plunge the relays into darkness. Keep it busy until the vote is in.
+
+radio e2_10_r5
+  from "Mayor Ilse Varga"
+> There it is, on the horizon. The shadow that never stops. We could set our clocks by it.
+
+radio e2_10_r6
+  from "Lio Tarrant"
+> It's as big as Kallos! It IS a Kallos! On tracks!
+
+radio e2_10_r7
+  from "ORRIN"
+> Light collectors on its back, full. It has harvested all day. It is heavy, slow and very angry.
+
+radio e2_10_r8
+  from "Mayor Ilse Varga"
+> It's slowing! For the first time in my life, it's slowing!
+
+radio e2_s1_r5
+  from "ORRIN"
+> The bunker entrance is under a lava flow. MERIDIAN put the flow there. Deliberately.
+
+radio e2_s1_r6
+  from "Mayor Ilse Varga"
+> My great-grandmother wrote about this place. She said the walls were warm and the nights were long.
+
+radio e2_s1_r7
+  from "Lio Tarrant"
+> The guard's coming out of the wall! It's made of the wall!
+
+radio e2_s1_r8
+  from "ORRIN"
+> Its lens is its eye and its gun. Break the lens.
+
+radio e2_s2_r5
+  from "Lio Tarrant"
+> Streets. Squares. A fountain. It's all here except the people.
+
+radio e2_s2_r6
+  from "ORRIN"
+> There are names on the doors. MERIDIAN took the city off its charts, but not off its stones.
+
+radio e2_s2_r7
+  from "ORRIN"
+> Something guards the line where the city stood. It does not want it remembered.
+
+radio e2_s2_r8
+  from "Lio Tarrant"
+> We're remembering it! Every street!

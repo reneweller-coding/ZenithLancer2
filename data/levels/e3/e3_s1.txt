@@ -22,11 +22,13 @@ level e3_s1
   at 13    wave e3_forgemite n=5 form=column x=120 gap=0.3 path=orbit cx=363 cy=237 r=124 dur=4 side=1
   at 14    obstacle e3_seedrock n=1 form=random range=600 gap=0.8 path=drift speed=88 diff=3
   at 19.3  wave e3_forgemite n=9 form=random range=620 gap=0.25 path=dive turn=43 speed=207
+  at 23    text e3_s1_r5
   at 24.5  wave e3_forgemite n=3 form=line x=360 spacing=117 path=uturn stop=249 r=80 drop=credits value=695
   at 27.5  obstacle e3_seedrock n=1 form=random range=600 gap=0.8 path=drift speed=72
   at 30.4  wave e3_slagbomb n=4 form=random range=560 gap=0.8 path=drift speed=70
   at 37.2  wave e3_forgemite n=4 form=column x=600 gap=0.3 path=orbit cx=397 cy=267 r=121 dur=4 side=-1
   at 39    pickup credits x=280 value=520
+  at 40    text e3_s1_r6
   at 43    wave e3_glasswing n=4 form=grid cols=4 x=360 spacing=65 dy=50 path=straight speed=159
   at 46    obstacle e3_seedrock n=2 form=random range=600 gap=1.2 path=drift speed=82
   at 49.3  wave e3_forgecarrier x=360 path=hover stop=169 wait=9
@@ -44,6 +46,7 @@ level e3_s1
   at 82.5  wave e3_forgecarrier x=360 path=hover stop=153 wait=7
   at 84.5  wave e3_glasswing n=3 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=266 dur=4 mirror=1
   at 90.4  wave e3_ram form=line x=360 spacing=196 path=straight speed=109
+  at 91    text e3_s1_r7
   at 94.4  obstacle e3_seedrock n=2 form=random range=600 gap=1.2 path=drift speed=82
   at 96.1  wave e3_glasswing n=3 form=column gap=0.6 path=strafe side=1 y=118 amp=60 freq=0.4 speed=150 drop=credits value=695
   at 101.9 wave e3_cinder n=5 form=column x=120 gap=0.3 path=orbit cx=366 cy=256 r=118 dur=4 side=1
@@ -70,6 +73,7 @@ level e3_s1
   at 142.5 wave e3_forgemite n=5 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=264 dur=4
   at 142.9 wave e3_cinder n=3 form=v x=325 spacing=54 path=dive turn=83 diff=3
   at 144.2 wave e3_glasswing n=4 form=column x=600 gap=0.3 path=orbit cx=378 cy=287 r=136 dur=4 side=-1
+  at 145   text e3_s1_r8
   at 148.6 wave e3_cinder n=3 form=column x=209 gap=0.35 path=loop stop=251 r=70 mirror=1
   at 151   obstacle e3_seedrock n=2 form=random range=600 gap=1 path=drift speed=69
   at 153   wave e3_cinder n=4 form=column x=600 gap=0.3 path=orbit cx=377 cy=267 r=122 dur=4 side=-1

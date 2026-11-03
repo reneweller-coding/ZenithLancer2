@@ -13,6 +13,7 @@ level e3_10
   map 0.95 0.72
   briefing e3_10_brief
 
+  at 1     text e3_10_r5
   at 3     wave e3_cinder n=5 form=v x=320 spacing=68 path=dive turn=61
   at 6     ground e3_forgeturret form=random range=520 gap=0.8
   at 8     obstacle e3_seedrock n=1 form=random range=600 gap=1.2 path=drift speed=69
@@ -34,6 +35,7 @@ level e3_10
   at 48    pickup credits x=552 value=260
   at 52    pickup cube x=182 item=e3_c19
   at 52.5  wave e3_forgemite n=3 form=v x=500 spacing=62 path=dive turn=80 diff=3
+  at 53    text e3_10_r6
   at 54.5  wave e3_forgemite n=8 form=column x=120 gap=0.3 path=orbit cx=361 cy=260 r=122 dur=4 side=1
   at 60.6  obstacle e3_seedrock n=1 form=random range=600 gap=1 path=drift speed=61
   at 61.4  ground e3_cutter form=column x=428 gap=1.5 path=ground dir=180 speed=24
@@ -57,6 +59,7 @@ level e3_10
   at 106.3 obstacle e3_ashrock n=1 form=random range=600 gap=1 path=drift speed=79
   at 107.3 ground e3_cutter form=random range=520 gap=0.8
   at 108.2 obstacle e3_seedrock n=2 form=random range=600 gap=0.8 path=drift speed=77 diff=3
+  at 110   text e3_10_r7
   at 113   wave e3_cinder n=10 form=grid cols=5 x=360 spacing=63 dy=50 path=straight speed=135
   at 117   pickup cube x=150 item=e3_c20
   at 117.1 wave e3_cinder n=3 form=v x=260 spacing=57 path=dive turn=79 diff=3
@@ -92,3 +95,4 @@ level e3_10
   at 183   text e3_10_r2 hold=0
   at 186   end
   at 194   text e3_10_r3 hold=0
+  at 206   text e3_10_r8 hold=0

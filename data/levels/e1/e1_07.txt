@@ -20,6 +20,7 @@ level e1_07
   at 14.6  ground turret form=column x=484 gap=1.5 path=ground dir=180 speed=26
   at 17.8  wave drone n=11 form=column gap=0.3 path=spline pts="117,-40;535,180;119,442;553,619;360,900" dur=6
   at 28.8  wave mine n=6 form=random range=560 gap=0.8 path=drift speed=70
+  at 30    text e1_07_r5
   at 30.1  ground turret form=line x=253 spacing=220
   at 31    pickup credits x=378 value=150
   at 34.7  wave e1_frostwing n=6 form=v x=337 spacing=62 path=dive turn=79
@@ -43,6 +44,7 @@ level e1_07
   at 80.2  wave mine n=2 form=random range=560 gap=0.8 path=drift speed=60 diff=3
   at 80.5  ground turret form=line x=318 spacing=220
   at 82    wave e1_glint n=10 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=306 dur=4
+  at 83    text e1_07_r6
   at 85.5  wave e1_glint n=10 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=306 dur=4
   at 87.7  wave drone n=10 form=grid cols=5 x=360 spacing=72 dy=50 path=straight speed=141
   at 88.1  ground turret form=column x=464 gap=1.5 path=ground dir=180 speed=26
@@ -81,3 +83,5 @@ level e1_07
   at 160   boss e1_listener
   at 161   text e1_07_r4
   at 166   end
+  at 166   text e1_07_r7 hold=0
+  at 178   text e1_07_r8 hold=0

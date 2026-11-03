@@ -1,0 +1,66 @@
+# Part two, episode 5: Vergessenes Dock (Forgotten Dock). Composed by tools/compose_missions2.py (style: turrets ambush convoy).
+
+level e5_s2
+  title "Vergessenes Dock"
+  title_en "Forgotten Dock"
+  theme ash_ring
+  episode 5
+  music secret
+  scroll 60
+  length 190
+  next e5_08
+  issecret 1
+  map 0.66 0.13
+  briefing e5_s2_brief
+
+  at 1     text e5_s2_r1
+  at 3     wave e5_tug n=4 form=column x=182 gap=0.35 path=loop stop=282 r=70 mirror=1
+  at 9     pickup credits x=464 value=670
+  at 10    wave e5_glassdart n=3 form=column x=120 gap=0.3 path=orbit cx=348 cy=242 r=123 dur=4 side=1 diff=3
+  at 11.7  wave e5_glassdart n=8 form=column x=600 gap=0.3 path=orbit cx=365 cy=251 r=120 dur=4 side=-1
+  at 19    wave e5_rimefleck n=7 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=271 dur=4.5
+  at 21    text e5_s2_r5
+  at 21.5  wave e5_glassdart n=7 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=271 dur=4.5
+  at 26.9  wave e5_rimefleck n=10 form=grid cols=5 x=360 spacing=68 dy=50 path=straight speed=151
+  at 33.6  wave e5_lighter n=4 form=line x=360 spacing=116 path=uturn stop=242 r=80
+  at 35    pickup credits x=481 value=840
+  at 37    text e5_s2_r6
+  at 40.6  wave e5_lighter n=4 form=v x=307 spacing=56 path=dive turn=70
+  at 43    pickup cube x=567 item=e5_c23
+  at 46    wave e5_lighter n=5 form=column x=211 gap=0.35 path=loop stop=290 r=70 mirror=1
+  at 49.1  wave e5_lighter n=2 form=line x=360 spacing=123 path=uturn stop=263 r=80 diff=3
+  at 52.3  wave e5_lighter n=6 form=line x=360 spacing=128 path=uturn stop=267 r=80 drop=shield
+  at 58    text e5_s2_r2
+  at 58.6  wave e5_gaveldrone x=197 path=hover stop=191 wait=7
+  at 62    pickup credits x=332 value=755
+  at 66    wave e5_lighter n=7 form=sides x=60 gap=0.35 path=arc side=1 turn=77
+  at 72.5  wave e5_gaveldrone x=360 path=hover stop=173 wait=9
+  at 74.5  wave e5_wrapped n=5 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=268 dur=4 mirror=1
+  at 77    pickup credits x=316 value=840
+  at 78.3  wave e5_wrapped n=3 form=column gap=0.3 path=spline pts="602,-40;134,239;538,388;108,601;360,900" dur=6 diff=3
+  at 82.1  wave e5_lighter n=5 form=line x=360 spacing=116 path=uturn stop=285 r=80
+  at 83    text e5_s2_r7
+  at 87    wave e5_glassdart n=7 form=column x=119 gap=0.3 path=arc side=1 turn=69 mirror=1
+  at 91.7  wave e5_tug n=4 form=column x=205 gap=0.35 path=loop stop=286 r=70 mirror=1
+  at 98.6  wave e5_lighter n=5 form=line x=360 spacing=130 path=uturn stop=266 r=80 drop=credits value=1010
+  at 99    pickup credits x=348 value=755
+  at 102.9 wave e5_rimefleck n=8 form=grid cols=4 x=360 spacing=72 dy=50 path=straight speed=137
+  at 107   text e5_s2_r3
+  at 107.4 wave e5_frostspark n=12 form=random range=620 gap=0.2 path=dive turn=57 speed=218
+  at 108   pickup cube x=484 item=e5_c24
+  at 111.6 wave e5_wrapped n=8 form=column x=130 gap=0.3 path=arc side=1 turn=70 mirror=1
+  at 116.3 wave e5_lighter n=5 form=column x=200 gap=0.35 path=loop stop=264 r=70 mirror=1
+  at 118.4 wave e5_gaveldrone x=302 path=hover stop=168 wait=7 diff=3
+  at 122.1 wave e5_tug n=4 form=line x=360 spacing=184 path=sine amp=81 freq=0.3 speed=141
+  at 127   pickup credits x=509 value=840
+  at 128   wave e5_tug n=4 form=v x=347 spacing=70 path=dive turn=89 drop=credits value=1680
+  at 131.3 wave e5_frostspark n=12 form=grid cols=6 x=360 spacing=65 dy=50 path=straight speed=136
+  at 132   text e5_s2_r8
+  at 135.8 wave e5_lighter n=4 form=column x=241 gap=0.35 path=loop stop=277 r=70 mirror=1
+  at 141.3 wave e5_lighter n=6 form=line x=360 spacing=128 path=uturn stop=243 r=80
+  at 144.7 wave e5_lighter n=4 form=column x=223 gap=0.35 path=loop stop=267 r=70 mirror=1
+  at 145   pickup credits x=437 value=840
+  at 149.2 wave e5_frostspark n=12 form=grid cols=6 x=360 spacing=63 dy=50 path=straight speed=154
+  at 152.9 wave e5_gaveldrone x=398 path=hover stop=194 wait=9
+  at 154   text e5_s2_r4
+  at 164   end

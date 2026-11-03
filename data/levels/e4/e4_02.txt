@@ -18,9 +18,11 @@ level e4_02
   at 16.5  wave e4_inkmine n=5 form=random range=560 gap=0.8 path=drift speed=53
   at 22    pickup credits x=482 value=340
   at 24.6  wave e4_stylus n=5 form=column gap=0.6 path=strafe side=1 y=141 amp=60 freq=0.4 speed=150
+  at 26    text e4_02_r5
   at 32.7  wave e4_jet n=7 form=column x=120 gap=0.3 path=orbit cx=334 cy=247 r=122 dur=4 side=1
   at 38.8  wave e4_prism n=2 form=column x=171 gap=0.35 path=loop stop=261 r=70 mirror=1 diff=3
   at 41.6  wave e4_stylus n=7 form=sides x=60 gap=0.35 path=arc side=1 turn=86
+  at 45    text e4_02_r6
   at 48.8  wave e4_mote n=6 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=273 dur=4.5
   at 51.3  wave e4_quill n=6 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=273 dur=4.5
   at 53    pickup cube x=188 item=e4_c03
@@ -34,6 +36,7 @@ level e4_02
   at 91.4  wave e4_mote n=12 form=grid cols=6 x=360 spacing=63 dy=50 path=straight speed=145
   at 92.4  wave e4_gunboat x=202 path=hover stop=151 wait=7 diff=3
   at 98.6  wave e4_quill n=8 form=column gap=0.3 path=spline pts="188,-40;595,200;128,438;569,634;360,900" dur=6
+  at 102   text e4_02_r7
   at 109.4 wave e4_stylus n=7 form=sides x=60 gap=0.35 path=arc side=1 turn=84
   at 115.9 wave e4_inkmine n=5 form=random range=560 gap=0.8 path=drift speed=64
   at 115.9 wave e4_quill n=3 form=column gap=0.3 path=spline pts="584,-40;187,206;566,443;193,633;360,900" dur=6 diff=3
@@ -49,6 +52,7 @@ level e4_02
   at 154   wave e4_shard n=3 form=column gap=0.3 path=spline pts="166,-40;529,211;82,395;616,673;360,900" dur=6 diff=3
   at 156   wave e4_quill n=8 form=column x=120 gap=0.3 path=orbit cx=364 cy=281 r=118 dur=4 side=1
   at 161.4 wave e4_jet n=7 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=258 dur=4.5
+  at 163   text e4_02_r8
   at 163.9 wave e4_mote n=7 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=258 dur=4.5
   at 168.2 wave e4_jet n=7 form=column x=600 gap=0.3 path=orbit cx=377 cy=261 r=133 dur=4 side=-1
   at 173   pickup credits x=175 value=610

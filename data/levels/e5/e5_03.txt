@@ -1,0 +1,87 @@
+# Part two, episode 5: Polarsturm (Polar Storm). Composed by tools/compose_missions2.py (style: storm dive swoop).
+
+level e5_03
+  title "Polarsturm"
+  title_en "Polar Storm"
+  theme hesper_pole
+  episode 5
+  music e5_b
+  scroll 90
+  length 210
+  next e5_04
+  arcade 1
+  map 0.18 0.72
+  briefing e5_03_brief
+
+  at 1     text e5_03_r1
+  at 3     wave e5_rimefleck n=12 form=grid cols=6 x=360 spacing=65 dy=50 path=straight speed=152
+  at 8.2   wave e5_rimefleck n=5 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=272 dur=4.5
+  at 10    wave e5_frostspark n=3 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=247 dur=4 diff=3
+  at 11.7  wave e5_icicle n=5 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=272 dur=4.5
+  at 12.5  wave e5_frostspark n=3 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=247 dur=4 diff=3
+  at 15.4  wave e5_aurorette n=5 form=column x=96 gap=0.3 path=arc side=1 turn=65 mirror=1
+  at 20.8  wave e5_polemoth n=4 form=v x=431 spacing=68 path=dive turn=69
+  at 25.7  wave e5_aurorette n=7 form=column gap=0.3 path=spline pts="529,-40;170,194;560,427;108,607;360,900" dur=8
+  at 26    text e5_03_r5
+  at 30    pickup credits x=456 value=420
+  at 34.2  wave e5_reservelance n=4 form=column gap=0.6 path=strafe side=1 y=139 amp=60 freq=0.4 speed=150 drop=shield
+  at 37.8  wave e5_polemoth n=3 form=v x=279 spacing=50 path=dive turn=75 diff=3
+  at 40    wave e5_aurorawisp n=5 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=253 dur=4
+  at 43    wave e5_rimefleck n=5 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=253 dur=4
+  at 46    text e5_03_r6
+  at 46.2  wave e5_frostspark n=5 form=column gap=0.3 path=spline pts="101,-40;640,224;181,451;521,604;360,900" dur=6
+  at 53.6  wave e5_witness n=5 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=273 dur=4.5
+  at 56.1  wave e5_aurorawisp n=5 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=273 dur=4.5
+  at 57.1  wave e5_aurorette n=3 form=column gap=0.3 path=spline pts="173,-40;569,211;168,415;550,662;360,900" dur=7 diff=3
+  at 60.1  wave e5_polemoth n=4 form=v x=424 spacing=52 path=dive turn=76
+  at 62    pickup cube x=524 item=e5_c05
+  at 64.8  wave e5_aurorawisp n=6 form=column gap=0.3 path=spline pts="568,-40;86,187;559,415;146,660;360,900" dur=7
+  at 73    wave e5_aurorette n=8 form=grid cols=4 x=360 spacing=71 dy=50 path=straight speed=145
+  at 73    text e5_03_r2
+  at 76    pickup credits x=316 value=505
+  at 78.9  wave e5_rimefleck n=6 form=column x=120 gap=0.3 path=orbit cx=362 cy=266 r=125 dur=4 side=1
+  at 84.9  wave e5_frostspark n=6 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=223 dur=4
+  at 87.9  wave e5_frostspark n=6 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=223 dur=4
+  at 90.1  wave e5_witness n=6 form=column x=92 gap=0.3 path=arc side=1 turn=71 mirror=1
+  at 93.3  wave e5_aurorawisp n=4 form=random range=620 gap=0.25 path=dive turn=59 speed=213 diff=3
+  at 94.9  wave e5_polarveil n=3 form=line x=360 spacing=123 path=uturn stop=243 r=80
+  at 99.6  wave e5_wrapped n=4 form=column x=154 gap=0.35 path=loop stop=276 r=70 mirror=1
+  at 104   text e5_03_r7
+  at 104.7 wave e5_frostspark n=5 form=column x=120 gap=0.3 path=orbit cx=369 cy=246 r=103 dur=4 side=1
+  at 109.9 wave e5_aurorette n=10 form=random range=620 gap=0.2 path=dive turn=53 speed=196 drop=credits value=670
+  at 112.4 wave e5_polemoth n=2 form=column x=217 gap=0.35 path=loop stop=243 r=70 mirror=1 diff=3
+  at 114.2 wave e5_reservelance n=3 form=line x=360 spacing=174 path=sine amp=90 freq=0.3 speed=129
+  at 119   scroll 130
+  at 119.5 wave e5_glassdart n=10 form=random range=620 gap=0.25 path=dive turn=53 speed=214
+  at 123.3 wave e5_witness n=7 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=273 dur=3.5
+  at 125.8 wave e5_glassdart n=7 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=273 dur=3.5
+  at 129   pickup credits x=162 value=545
+  at 129.2 wave e5_glassdart n=8 form=random range=620 gap=0.2 path=dive turn=54 speed=197
+  at 132.5 wave e5_sealer n=5 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=246 dur=3.5
+  at 132.7 wave e5_aurorette n=4 form=random range=620 gap=0.25 path=dive turn=43 speed=211 diff=3
+  at 135   pickup cube x=365 item=e5_c06
+  at 135   text e5_03_r3
+  at 135.5 wave e5_aurorette n=5 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=246 dur=3.5
+  at 137   scroll 90
+  at 137   wave e5_aurorette n=6 form=column x=120 gap=0.3 path=orbit cx=373 cy=279 r=101 dur=4 side=1
+  at 141.7 wave e5_rimefleck n=6 form=column x=94 gap=0.3 path=arc side=1 turn=62 mirror=1
+  at 145.4 wave e5_reservelance n=4 form=column gap=0.6 path=strafe side=-1 y=166 amp=60 freq=0.4 speed=150
+  at 147.4 wave e5_reservelance n=2 form=column gap=0.6 path=strafe side=-1 y=133 amp=60 freq=0.4 speed=150 diff=3
+  at 150.6 wave e5_sealer n=5 form=column x=111 gap=0.3 path=arc side=1 turn=69 mirror=1
+  at 155.1 wave e5_clerk x=404 path=hover stop=174 wait=9
+  at 159.6 wave e5_aurorette n=5 form=column x=120 gap=0.3 path=orbit cx=351 cy=257 r=129 dur=4 side=1
+  at 163.1 wave e5_rimefleck n=3 form=column gap=0.3 path=spline pts="602,-40;80,160;608,390;149,633;360,900" dur=6 diff=3
+  at 164.2 wave e5_polemoth n=5 form=line x=360 spacing=118 path=uturn stop=284 r=80
+  at 166   text e5_03_r8
+  at 167.5 wave e5_icicle n=6 form=column x=115 gap=0.3 path=arc side=1 turn=66 mirror=1 drop=credits value=1050
+  at 171.1 wave e5_monitor x=360 path=hover stop=143 wait=7
+  at 173.1 wave e5_aurorette n=5 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=281 dur=4 mirror=1
+  at 174   pickup credits x=495 value=630
+  at 177.3 wave e5_aurorawisp n=8 form=random range=620 gap=0.2 path=dive turn=51 speed=200
+  at 179.9 wave e5_reservelance n=6 form=sides x=60 gap=0.4 path=arc side=1 turn=71
+  at 182.8 wave e5_reservelance n=2 form=column gap=0.6 path=strafe side=1 y=103 amp=60 freq=0.4 speed=150 diff=3
+  at 183.5 wave e5_wrapped n=4 form=column gap=0.6 path=strafe side=-1 y=137 amp=60 freq=0.4 speed=150
+  at 187.2 wave e5_lightsail n=3 form=column x=219 gap=0.35 path=loop stop=276 r=70 mirror=1
+  at 190.8 wave e5_aurorette n=11 form=random range=620 gap=0.25 path=dive turn=43 speed=212
+  at 195   text e5_03_r4
+  at 205   end

@@ -1,0 +1,21 @@
+# Part two, episode 6: Clear Glass (tools/gen_missions2.py; the swarm line: tools/gen_fliers.py).
+
+episode 6
+  title "Klarglas"
+  subtitle "Der Revisor zieht sich auf Kalliopes Nachtseite zurück und greift nach dem Tor. Wenn es sich schließt, ist der Fall Solenne für immer abgelegt."
+  title_en "Clear Glass"
+  subtitle_en "The Auditor withdraws to Kalliope's night side and reaches for the gate. If it closes, the case of Solenne is filed away for good."
+  first e6_01
+  intro e6_intro
+  ending e6_ending
+  swarm every=3.6 group=6 e6_sdart e6_sring e6_sneedle e6_smoth
+  epilogue 1
+  credits 160000
+  ship sibyl
+  front tribunal 8
+  rear cinderstorm 6
+  side herald prismdrone
+  gen nadirheart
+  shield corona
+  special nadirlance
+  arcade e6_01 e6_03 e6_05 e6_07 e6_09 e6_10

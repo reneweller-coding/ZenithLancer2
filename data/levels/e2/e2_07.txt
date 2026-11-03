@@ -20,12 +20,14 @@ level e2_07
   at 12    wave e2_interceptor n=4 form=column x=214 gap=0.35 path=loop stop=265 r=70 mirror=1
   at 17    pickup credits x=458 value=145
   at 21.7  wave e2_sentry n=8 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=234 dur=4 drop=credits value=220
+  at 24    text e2_07_r5
   at 24.7  ground e2_tank form=column x=564 gap=1.5 path=ground dir=180 speed=26
   at 25.2  wave e2_ember n=8 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=234 dur=4
   at 27    obstacle e2_slagfloe n=1 form=random range=600 gap=1.2 path=drift speed=67
   at 29.9  wave e2_interceptor n=2 form=column x=153 gap=0.35 path=loop stop=283 r=70 mirror=1 diff=3
   at 30.6  wave e2_bomber n=3 form=line x=360 spacing=260 path=straight speed=117
   at 40.5  wave e2_sentry n=6 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=245 dur=3.5
+  at 42    text e2_07_r6
   at 44    wave e2_sentry n=6 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=245 dur=3.5
   at 44.3  obstacle e2_slagfloe n=2 form=random range=600 gap=1.2 path=drift speed=77
   at 47    wave e2_ember n=4 form=random range=620 gap=0.25 path=dive turn=50 speed=199 diff=3
@@ -48,6 +50,7 @@ level e2_07
   at 87.9  ground e2_tank form=line x=303 spacing=220
   at 90.9  wave e2_sentry n=4 form=random range=620 gap=0.2 path=dive turn=46 speed=209 diff=3
   at 96    scroll 100
+  at 96    text e2_07_r7
   at 97.5  wave e2_lantern x=339 path=hover stop=144 wait=7
   at 98    pickup credits x=296 value=220
   at 101.3 obstacle e2_slagfloe n=2 form=random range=600 gap=0.8 path=drift speed=64
@@ -75,6 +78,7 @@ level e2_07
   at 148.5 wave e2_sentry n=4 form=random range=620 gap=0.2 path=dive turn=47 speed=216 diff=3
   at 148.8 ground e2_tank form=line x=193 spacing=220
   at 149.4 wave e2_lancer_b n=6 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=245 dur=4 mirror=1
+  at 153   text e2_07_r8
   at 155.1 obstacle e2_slagfloe n=1 form=random range=600 gap=0.8 path=drift speed=67
   at 155.6 wave e2_interceptor n=3 form=line x=360 spacing=143 path=sine amp=87 freq=0.3 speed=129
   at 158.2 wave e2_interceptor n=2 form=column gap=0.6 path=strafe side=1 y=154 amp=60 freq=0.4 speed=150 diff=3

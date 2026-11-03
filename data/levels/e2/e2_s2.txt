@@ -18,6 +18,7 @@ level e2_s2
   at 10    wave e2_slagmine n=2 form=random range=560 gap=0.8 path=drift speed=51 diff=3
   at 11.1  wave e2_slagmine n=6 form=random range=560 gap=0.8 path=drift speed=51
   at 18.2  wave e2_dustray n=8 form=sides x=60 gap=0.3 path=arc side=1 turn=87
+  at 24    text e2_s2_r5
   at 25    pickup credits x=245 value=220
   at 25.5  wave e2_swift n=7 form=column x=600 gap=0.3 path=orbit cx=354 cy=250 r=111 dur=4 side=-1
   at 33.5  wave e2_dustray n=2 form=line x=360 spacing=200 path=chase turn=60 dur=3
@@ -30,6 +31,7 @@ level e2_s2
   at 56    pickup credits x=342 value=255
   at 62.2  wave e2_dustray n=2 form=line x=360 spacing=200 path=chase turn=65 dur=3
   at 62.3  wave e2_slagmine n=2 form=random range=560 gap=0.8 path=drift speed=59 diff=3
+  at 65    text e2_s2_r6
   at 69.3  wave e2_dustray n=8 form=sides x=60 gap=0.35 path=arc side=1 turn=80 drop=shield
   at 75.4  wave e2_dustray n=4 form=line x=360 spacing=114 path=uturn stop=273 r=80
   at 79    pickup cube x=490 item=e2_c24
@@ -51,3 +53,5 @@ level e2_s2
   at 126   boss e2_linekeeper
   at 127   text e2_s2_r4
   at 131   end
+  at 132   text e2_s2_r7 hold=0
+  at 144   text e2_s2_r8 hold=0

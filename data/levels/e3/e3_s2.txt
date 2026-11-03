@@ -22,6 +22,7 @@ level e3_s2
   at 14    obstacle e3_forgehulk n=2 form=random range=600 gap=1 path=drift speed=64 diff=3
   at 19.9  wave e3_glasswing n=2 form=line x=360 spacing=200 path=chase turn=52 dur=3
   at 28.9  wave e3_glasswing n=3 form=line x=360 spacing=173 path=sine amp=70 freq=0.3 speed=131
+  at 31    text e3_s2_r5
   at 36.2  obstacle e3_forgehulk n=2 form=random range=600 gap=1 path=drift speed=82
   at 38.2  wave e3_hunter n=13 form=random range=620 gap=0.2 path=dive turn=45 speed=200
   at 43.7  wave e3_glasswing n=3 form=line x=360 spacing=200 path=chase turn=56 dur=3
@@ -37,6 +38,7 @@ level e3_s2
   at 78.1  wave e3_glasswing n=2 form=line x=360 spacing=108 path=uturn stop=261 r=80 diff=3
   at 81.7  wave e3_destroyer x=360 path=hover stop=162 wait=10
   at 83.7  wave e3_hunter n=6 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=247 dur=4 mirror=1
+  at 86    text e3_s2_r6
   at 88    pickup credits x=351 value=695
   at 88.1  obstacle e3_forgehulk n=1 form=random range=600 gap=0.8 path=drift speed=70
   at 91.3  wave e3_hunter n=7 form=column x=120 gap=0.3 path=orbit cx=330 cy=277 r=124 dur=4 side=1
@@ -64,4 +66,6 @@ level e3_s2
   at 165   boss e3_stormhound
   at 166   text e3_s2_r4
   at 169   pickup credits x=360 value=870
+  at 171   text e3_s2_r7 hold=0
   at 172   end
+  at 183   text e3_s2_r8 hold=0

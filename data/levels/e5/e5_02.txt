@@ -1,0 +1,77 @@
+# Part two, episode 5: Eingemottet (Mothballed). Composed by tools/compose_missions2.py (style: turrets convoy gunship).
+
+level e5_02
+  title "Eingemottet"
+  title_en "Mothballed"
+  theme ash_ring
+  episode 5
+  music e5_b
+  scroll 70
+  length 215
+  next e5_04
+  map 0.18 0.28
+  briefing e5_02_brief
+
+  at 1     text e5_02_r1
+  at 3     wave e5_frostspark n=10 form=random range=620 gap=0.2 path=dive turn=57 speed=216
+  at 8     obstacle e5_mothhulk n=1 form=random range=600 gap=1 path=drift speed=70
+  at 10    wave e5_wrapped n=3 form=v x=465 spacing=52 path=dive turn=61 diff=3
+  at 11.1  wave e5_reservelance n=4 form=line x=360 spacing=125 path=uturn stop=283 r=80
+  at 19.4  wave e5_reservelance n=7 form=sides x=60 gap=0.3 path=arc side=1 turn=75
+  at 23.6  wave e5_wrapped n=2 form=sides x=60 gap=0.35 path=arc side=1 turn=72 diff=3
+  at 27    text e5_02_r5
+  at 28    pickup credits x=445 value=420
+  at 29.4  wave e5_aurorawisp n=8 form=column x=95 gap=0.3 path=arc side=1 turn=68 mirror=1
+  at 37.2  wave e5_polarveil n=5 form=column x=184 gap=0.35 path=loop stop=274 r=70 mirror=1 drop=credits value=630
+  at 40.1  wave e5_glassdart n=3 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=254 dur=3.5 diff=3
+  at 43.1  wave e5_glassdart n=3 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=254 dur=3.5 diff=3
+  at 46.1  wave e5_wrapped n=5 form=line x=360 spacing=106 path=uturn stop=260 r=80
+  at 47    text e5_02_r6
+  at 54.4  wave e5_monitor x=360 path=hover stop=144 wait=9
+  at 56.4  wave e5_glassdart n=5 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=253 dur=4 mirror=1
+  at 57    pickup cube x=302 item=e5_c03
+  at 57.8  wave e5_balance x=360 path=hover stop=157 wait=9 diff=3
+  at 59.8  wave e5_glassdart n=2 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=247 dur=4 mirror=1 diff=3
+  at 67.5  obstacle e5_mothhulk n=1 form=random range=600 gap=0.8 path=drift speed=88
+  at 68.3  wave e5_polarveil n=5 form=column gap=0.6 path=strafe side=-1 y=160 amp=60 freq=0.4 speed=150
+  at 75    text e5_02_r2
+  at 77.9  wave e5_frostspark n=13 form=random range=620 gap=0.2 path=dive turn=48 speed=217
+  at 82    pickup credits x=448 value=460
+  at 84.2  wave e5_rimefleck n=5 form=grid cols=5 x=360 spacing=67 dy=50 path=straight speed=141 diff=3
+  at 84.7  wave e5_polarveil n=4 form=column x=205 gap=0.35 path=loop stop=243 r=70 mirror=1
+  at 92.7  wave e5_polemoth n=6 form=v x=388 spacing=56 path=dive turn=73
+  at 98    pickup shield x=360
+  at 98.2  wave e5_frostspark n=7 form=column x=600 gap=0.3 path=orbit cx=352 cy=233 r=133 dur=4 side=-1
+  at 100.7 wave e5_polarveil n=2 form=line x=360 spacing=182 path=sine amp=68 freq=0.3 speed=143 diff=3
+  at 105.9 wave e5_glassdart n=8 form=column gap=0.3 path=spline pts="543,-40;188,163;626,445;149,652;360,900" dur=6
+  at 106   text e5_02_r7
+  at 115.4 wave e5_wrapped n=2 form=line x=360 spacing=110 path=uturn stop=264 r=80 diff=3
+  at 118.1 wave e5_wrapped n=6 form=sides x=60 gap=0.3 path=arc side=1 turn=83
+  at 118.4 obstacle e5_mothhulk n=2 form=random range=600 gap=1 path=drift speed=68
+  at 124   pickup shield x=200
+  at 125.8 wave e5_wrapped n=4 form=column gap=0.6 path=strafe side=-1 y=140 amp=60 freq=0.4 speed=150
+  at 127.2 wave e5_aurorawisp n=3 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=307 dur=3.5 diff=3
+  at 130   pickup credits x=408 value=505
+  at 130.7 wave e5_rimefleck n=3 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=307 dur=3.5 diff=3
+  at 133.9 wave e5_balance x=360 path=hover stop=149 wait=10
+  at 135.9 wave e5_rimefleck n=6 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=299 dur=4 mirror=1
+  at 138   text e5_02_r3
+  at 141.5 wave e5_reservelance n=2 form=line x=360 spacing=183 path=sine amp=90 freq=0.3 speed=125 diff=3
+  at 142   pickup cube x=391 item=e5_c04
+  at 144.4 wave e5_polarveil n=4 form=column x=248 gap=0.35 path=loop stop=262 r=70 mirror=1
+  at 152.7 wave e5_reservelance n=4 form=column gap=0.6 path=strafe side=-1 y=116 amp=60 freq=0.4 speed=150
+  at 153.7 wave e5_reservelance form=line x=360 spacing=200 path=chase turn=58 dur=3 diff=3
+  at 158.6 obstacle e5_mothhulk n=1 form=random range=600 gap=1 path=drift speed=78
+  at 159.4 wave e5_seedstore x=256 path=hover stop=182 wait=6
+  at 165.7 wave e5_notary x=169 path=hover stop=191 wait=9 diff=3
+  at 167.5 wave e5_wrapped n=4 form=line x=360 spacing=126 path=uturn stop=285 r=80
+  at 170   text e5_02_r8
+  at 174   wave e5_notary x=360 path=hover stop=180 wait=8
+  at 176   wave e5_aurorette n=5 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=271 dur=4 mirror=1
+  at 180.6 wave e5_polemoth n=2 form=column gap=0.6 path=strafe side=-1 y=128 amp=60 freq=0.4 speed=150 diff=3
+  at 181   pickup credits x=359 value=590
+  at 182.4 wave e5_polarveil n=5 form=column gap=0.6 path=strafe side=1 y=139 amp=60 freq=0.4 speed=150 drop=credits value=840
+  at 189.4 wave e5_polemoth n=3 form=line x=360 spacing=149 path=sine amp=82 freq=0.3 speed=127
+  at 195.5 wave e5_polemoth n=4 form=column x=244 gap=0.35 path=loop stop=240 r=70 mirror=1
+  at 200   text e5_02_r4
+  at 210   end

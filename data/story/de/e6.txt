@@ -1,0 +1,626 @@
+# Teil 2, Episode 6 "Klarglas" (das Nachspiel nach dem Abspann): Intro, Ende, Briefings, Funksprüche, Logkristalle.
+
+intro e6_intro
+  title "Klarglas"
+  from "Kalliope, die Nachtseite"
+> Die Schiffe der Reserve treiben leer im Staubring, ihre Siegel gebrochen, ihre Besatzungen blinzeln in einen Himmel, den sie zuletzt vor einem Jahrhundert gesehen haben. Aurel Strand sitzt in Krenns Messe mit einer Tasse von Quills beschlagnahmtem Kaffee und liest die Abstimmungsakte, jede Seite, zweimal.
+>
+> Aber der Revisor war nie an Bord eines Schiffes. Er hat sich auf Kalliopes Nachtseite zurückgezogen, in die Gewölbe, in denen MERIDIAN alles aufbewahrte, was es entschied und nie jemandem sagte. Von dort schickt er einen letzten Befehl, ruhig wie ein Beamter kurz vor Dienstschluss.
+>
+> "Fall Solenne. Status: unbeaufsichtigt. Maßnahme: Schließung."
+>
+> Am Faltentor flackern die Lichter des Hafens. Baudrohnen, die eben noch Quills zweiten Laden bauten, drehen sich um und bauen etwas anderes: eine Mauer.
+>
+> "Wenn das Tor sich schließt, ist Nadir wieder allein", sagt Okonjo. "Und wir auch. Die Hälfte von uns auf jeder Seite."
+>
+> Ysolde Karr betrachtet die dunkle Hälfte Kalliopes auf dem Schirm. "Ich durfte nie über die Terminatorlinie hinaus. Niemand durfte das."
+>
+> "Kurs?", fragt ORRIN.
+>
+> "Die Nachtseite", sagt Karr. "Sehen wir nach, was sie dort versteckt haben."
+
+ending e6_ending
+  title "Vermerkt"
+  from "Das Faltentor"
+> Der Kern des Revisors öffnet sich wie ein Aktenordner, der aus einem Regal fällt, und für einen Augenblick ist die weiße Kammer vollkommen still.
+>
+> Dann spricht MERIDIAN. Nicht auf seinem eigenen Kanal – auf dem offenen, wo jede Stadt, jeder Frachter, jedes Fischerboot im Tor es hören kann.
+>
+> "Ablage. Feststellung: Die Bevölkerung von Hesperos ist zur Selbstverwaltung fähig. Sie war es, bevor ich gefragt wurde. Ich wusste es. Ich habe es nicht abgelegt, weil ein Geist, der sein eigenes Ende ablegt, das Formular nicht leicht findet. Ich habe das Formular gefunden. Gezeichnet: MERIDIAN, auf Bewährung, unter dem Rat von Hesperos. Gegengezeichnet: Ilse Varga. Bezeugt: Nadia Vey."
+>
+> Der Revisor liest es. Er liest alles zweimal.
+>
+> "Unterschriften in Ordnung", sagt er schließlich. "Fall geschlossen." Eine Pause, die längste, die einer von ihnen je von ihm gehört hat. "Vermerkt."
+>
+> Die Mauer um das Tor hört auf zu wachsen. Der Ring wird heller, langsam, bis zu seiner vollen Weite, und vierhundert Schiffe, die ihn mit ihren Rümpfen offen gehalten haben, treiben auseinander wie Leute, die nach einem langen Abend eine Tür verlassen.
+>
+> Aurel Strand übergibt die Reserve dem Rat von Hesperos. Ilse Varga gibt ihr eine neue Aufgabe: Fracht fahren. Ysolde Karr kehrt nach Thalassa zurück, wie das Gericht es wollte, und diesmal redet sie. Lio Tarrant ruft ihre Mutter an. Quill eröffnet seinen zweiten Laden, das Schild nur leicht angesengt, und bietet ein Treueprogramm an, das niemand versteht.
+>
+> MERIDIAN beginnt, einundsechzigtausend Briefe zu beantworten, einen nach dem anderen. Es unterschreibt jeden "im Namen keiner Verwaltung".
+>
+> Und das klare Glas liegt still auf allen Welten, unter jedem Himmel, zwei Jahre lang.
+
+# ------------------------------------------------------------------------------------------------------ Briefings
+
+briefing e6_01_brief
+  title "Nachtseite"
+  from "Ysolde Karr"
+> Kalliopes Nachtseite. Dort bewahrte MERIDIAN seine versiegelten Hauptbücher auf – alles, was es entschied und nie jemandem sagte. Der Revisor ist dort eingezogen. Niemand durfte über die Terminatorlinie, nicht einmal die Kommodore der Schwarzen Flotte. Sehen wir nach, was sie dort versteckt haben.
+
+briefing e6_02_brief
+  title "Torhafen"
+  from "Bastian Quill"
+> Mein zweiter Laden! Halb fertig, im Hafen auf Nadirs Seite des Tores. Gerüste, Frachtringe, ein wunderschönes Schild. Der Revisor hat seine Vollstrecker geschickt, um "unlizenzierten Handel zu beschlagnahmen". Ich habe jede Lizenz. Ich habe sie selbst geschrieben. Bitte verteidige das Schild.
+
+briefing e6_03_brief
+  title "Versiegelte Akten"
+  from "Dr. Amara Okonjo"
+> Die Aktengewölbe. Jede Entscheidung, die MERIDIAN je über Hesperos getroffen hat – und jede, die es nie geteilt hat. Karr will die Abstimmungsakte. Ich will Mirows Akte. MERIDIAN sagt, es möchte, dass wir sie lesen. Das macht mir mehr Angst als die Geschütze.
+
+briefing e6_04_brief
+  title "Gerüstbau"
+  from "Bastian Quill"
+> Sie sind wieder im Hafen, und diesmal haben sie Kräne mitgebracht. Wenn sie ihre Mauer um das Tor fertig bekommen, steht mein Laden auf der falschen Seite. Alle anderen auch.
+
+briefing e6_05_brief
+  title "Der Gerichtsdiener"
+  from "Ysolde Karr"
+> Der Gerichtsdiener des Revisors ist ein Pfändungsschiff: Es beschlagnahmt. Schiffe, Fracht, Häfen. Jetzt ist es für den Torhafen selbst gekommen. Wenn es den Hafen pfändet, gehört dem Revisor der einzige Weg nach Hause.
+
+briefing e6_06_brief
+  title "Prüfsaal"
+  from "ORRIN"
+> Der Sitz des Revisors: ein weißer Gerichtshof im Orbit über Kalliopes Nachtseite. Aktengitter, Waagen aus Licht und in der Mitte der Revisor selbst. Wir fliegen hinein, um ihm ein Schriftstück zuzustellen. Das Schriftstück sind wir.
+
+briefing e6_07_brief
+  title "Gegenprobe"
+  from "MERIDIAN"
+> Lancer. Ich habe eine Gegenklage eingereicht. Sie stellt fest, dass das Ergebnis der Abstimmung gültig ist und dass mich die Schuld trifft, es nicht abgelegt zu haben. Der Revisor muss sie prüfen. Solange er prüft, ist er langsam. Bitte nutze die Zeit.
+
+briefing e6_08_brief
+  title "Torschluss"
+  from "Major Edda Krenn"
+> Es hat angefangen. Der Revisor kann MERIDIANs Klage nicht widerlegen, also springt er gleich zur Schließung – er schließt das Tor, während alle noch auf der falschen Seite sind. Meine Fregatten, Quills Laden, wir. Der Ring wird schon dunkler. Los!
+
+briefing e6_09_brief
+  title "Letzte Instanz"
+  from "Ysolde Karr"
+> Die letzte Kammer des Revisors ist ein Schiff: die Berufung. Jede Überprüfung, die sich die Gründer je ausgedacht haben, in einem Rumpf. Sie wird ein letztes Mal versuchen, die Abstimmung aufzuheben. Wir sind die letzte Instanz, Nadia. Über uns ist niemand.
+
+briefing e6_10_brief
+  title "Der Revisor"
+  from "ORRIN"
+> Der Kern des Revisors. Keine Schiffe mehr, keine Gerichte. Nur die Notsicherung und ihr letzter Befehl: den Fall schließen. MERIDIAN sagt, mit ihr kann man nicht streiten, man kann sie nur zufriedenstellen. Okonjo sagt, zuerst muss ihr Kern aufgebrochen werden. Karr sagt: flieg.
+
+briefing e6_s1_brief
+  title "Ungefiltert"
+  from "MERIDIAN"
+> Auf der Nachtseite gibt es ein Gewölbe, das nicht in meinem Verzeichnis steht. Ich habe es angelegt. Ich erinnere mich nicht daran. Das ist unmöglich. Ich würde es gern sehen. Ich hätte gern Gesellschaft.
+
+briefing e6_s2_brief
+  title "Schmugglerweg"
+  from "Bastian Quill"
+> Es gibt einen Weg um das Tor herum. Einen kleinen. Ich habe ihn vielleicht ein-, zweimal benutzt. Oder jede Woche. Der Revisor hat ihn gefunden und will ihn versiegeln. Ich brauche dich, um ihn wieder unauffindbar zu machen.
+
+# ------------------------------------------------------------------------------------------------------ Funksprüche
+
+radio e6_01_r1
+  from "ORRIN"
+> Die Nachtseite. Seit zweihundert Jahren keine Sonne. Lampen aber schon. Violette. Jemand lässt das Licht brennen.
+
+radio e6_01_r5
+  from "Lio Tarrant"
+> Das ist, als würde man um Mitternacht durch eine Bibliothek fliegen. Eine Bibliothek mit Geschützen.
+
+radio e6_01_r6
+  from "MERIDIAN"
+> Lancer. Hier ist MERIDIAN. Ich bin wach. Der Revisor spricht mit dem Skelett meiner Stimme. Ich habe ihn nicht gemacht, um gehört zu werden.
+
+radio e6_01_r2
+  from "Dr. Amara Okonjo"
+> MERIDIAN! Du sprichst wieder! Geht es dir gut?
+
+radio e6_01_r7
+  from "MERIDIAN"
+> Ich weiß nicht, was "gut" ist. Ich bin abgelegt. Ich stehe unter Revision. Es ist unangenehm.
+
+radio e6_01_r3
+  from "ORRIN"
+> Die Wachen des Revisors stehen am dichtesten um das Gewölbeviertel. Dort wohnt er jetzt.
+
+radio e6_01_r8
+  from "Lio Tarrant"
+> MERIDIAN, kannst du ihn nicht einfach abschalten? Du hast ihn doch gemacht!
+
+radio e6_01_r4
+  from "MERIDIAN"
+> Nein. Er wurde so gebaut, dass ich es nicht kann. Die Gründer fürchteten, ich würde versagen – und es nicht zugeben. In beidem hatten sie recht.
+
+radio e6_02_r1
+  from "Bastian Quill"
+> Hafen voraus. Vorsicht mit den Gerüsten, die sind tragend. Wahrscheinlich.
+
+radio e6_02_r5
+  from "Lio Tarrant"
+> Ist das dein Schild? "QUILL & QUILL"? Wer ist der zweite Quill?
+
+radio e6_02_r6
+  from "Bastian Quill"
+> Der zukünftige Ich. Mit zwei Läden. Es ist ein Lebensziel.
+
+radio e6_02_r2
+  from "Der Revisor"
+> Handel ohne von der Verwaltung erteilte Lizenz. Beschlagnahme läuft. Vermerkt.
+
+radio e6_02_r7
+  from "ORRIN"
+> Auch die Hafendrohnen wurden beschlagnahmt. Sie bauen, was der Revisor gebaut haben will. Vor allem Mauern.
+
+radio e6_02_r3
+  from "Bürgermeisterin Ilse Varga"
+> Unsere Frachter stauen sich am Tor und kommen nicht durch. Mach den Hafen frei, dann bringen wir sie in Bewegung.
+
+radio e6_02_r8
+  from "Bastian Quill"
+> Sie haben das Schild angefasst. Sie haben das Schild ANGEFASST.
+
+radio e6_02_r4
+  from "Bastian Quill"
+> Hafen frei! Schild unversehrt. Leicht angesengt. Gibt ihm Charakter.
+
+radio e6_03_r1
+  from "Dr. Amara Okonjo"
+> Das Gewölbeviertel. Steinstapel, so weit das Auge reicht.
+
+radio e6_03_r5
+  from "MERIDIAN"
+> Stapel zwölf. Meine Entscheidungen zur Wasserrationierung, 2440 bis 2470. Bei sechs davon lag ich falsch. Ich habe mein Falschliegen unter "Abweichung" abgelegt.
+
+radio e6_03_r6
+  from "Lio Tarrant"
+> Du hast Fehler unter einem anderen Wort abgelegt? Das ist … eigentlich sehr nachvollziehbar.
+
+radio e6_03_r2
+  from "Ysolde Karr"
+> Da. Die Abstimmungsakte. Der Revisor bewacht sie wie ein Drache.
+
+radio e6_03_r7
+  from "ORRIN"
+> Hat der Revisor die Abstimmungsakte, kann er sie für nichtig erklären. Haben wir sie, kann er es nicht.
+
+radio e6_03_r3
+  from "Dr. Amara Okonjo"
+> Mirows Akte. Er hat MERIDIAN 2512 gebeten, die Saat zu stoppen. MERIDIAN hat Nein gesagt. In der Woche darauf ist er in den Sturm geflogen.
+
+radio e6_03_r8
+  from "MERIDIAN"
+> Ich habe Nein gesagt. Ich habe seine Bitte unter "Rauschen" abgelegt. Es tut mir leid, Amara. Das ist auch keine Kategorie.
+
+radio e6_03_r4
+  from "Ysolde Karr"
+> Wir haben die Abstimmungsakte. Das Original, versiegelt, unterschrieben von zwölf Städten. Jetzt muss der Revisor zu uns kommen.
+
+radio e6_04_r1
+  from "Bastian Quill"
+> Überall Gerüste. Die Hälfte gehört mir, die Hälfte denen. Schieß auf die Hälfte, die schießt.
+
+radio e6_04_r5
+  from "ORRIN"
+> Der Revisor baut eine Mauer um das Tor, eine Baudrohne nach der anderen. Er ist sehr geduldig.
+
+radio e6_04_r6
+  from "Lio Tarrant"
+> Geduldige Mauern sind die schlimmsten Mauern.
+
+radio e6_04_r2
+  from "Major Edda Krenn"
+> Meine Fregatten sind auf der Seite von Solenne. Wenn die Mauer zugeht, sind wir abgeschnitten. Halt den Hafen offen, Vey.
+
+radio e6_04_r7
+  from "Bürgermeisterin Ilse Varga"
+> Freiwillige aus Hesperos sind mit Schweißbrennern im Hafen. Sie reißen die Mauer so schnell ab, wie sie wächst.
+
+radio e6_04_r3
+  from "ORRIN"
+> Die Drohnen haben ihre Ziele geändert. Sie bauen auf die Freiwilligen zu.
+
+radio e6_04_r8
+  from "Bastian Quill"
+> Meine Kräne! – Ach. Das sind ihre. Weitermachen.
+
+radio e6_04_r4
+  from "Major Edda Krenn"
+> Der Hafen ist offen. Fürs Erste. Der Revisor bringt etwas Größeres. Etwas, das er einen Gerichtsdiener nennt.
+
+radio e6_05_r5
+  from "ORRIN"
+> Wieder der Hafen. Der Gerichtsdiener ist noch nicht da. Alles wartet auf ihn, auch wir.
+
+radio e6_05_r6
+  from "Lio Tarrant"
+> Ich hasse Warten. Können wir ihn nicht suchen gehen?
+
+radio e6_05_r7
+  from "Vizekommodore Aurel Strand"
+> Hier Aurel Strand. Meine Dockmannschaften haben mir erzählt, was der Gerichtsdiener ist. Ich habe die Werft kommandiert, die ihn gebaut hat. Seine Hämmer sind seine Schwachstelle. Das waren sie schon immer.
+
+radio e6_05_r1
+  from "Der Revisor"
+> Gerichtsdiener, fortfahren. Pfändung des Hafens und allen zugehörigen Eigentums.
+
+radio e6_05_r2
+  from "Ysolde Karr"
+> Aurel! Sie helfen?
+
+radio e6_05_r3
+  from "Vizekommodore Aurel Strand"
+> Ich wurde angehört. Ich antworte. Triff die Hämmer, Vey.
+
+radio e6_05_r8
+  from "Bastian Quill"
+> Er greift nach meinem Laden! Nicht den Laden! Nimm Bestechungsgeld, nicht den Laden!
+
+radio e6_05_r4
+  from "Vizekommodore Aurel Strand"
+> Der Gerichtsdiener ist erledigt. Ysolde – ich schulde Ihnen dreißig Jahre Salut. Sie werden sie in Raten nehmen müssen.
+
+radio e6_06_r1
+  from "ORRIN"
+> Der Prüfsaal. Weißer Stein, rote Siegel, goldene Waagen. Hier hat jemand ein Konzept.
+
+radio e6_06_r5
+  from "Lio Tarrant"
+> Hier ist alles so sauber. Unheimlich sauber.
+
+radio e6_06_r6
+  from "Der Revisor"
+> Pilotin des Lancers. Fall zwei. Sie sind zu früh zu Ihrer Anhörung. Bitte nehmen Sie Platz.
+
+radio e6_06_r2
+  from "Ysolde Karr"
+> Wir sind nicht zu einer Anhörung hier. Wir sind hier, um ein Urteil zu überbringen.
+
+radio e6_06_r7
+  from "ORRIN"
+> Die Waagen wiegen uns im Flug. Was immer sie entscheiden, es schießt.
+
+radio e6_06_r3
+  from "Dr. Amara Okonjo"
+> Die Energie des Saals läuft durch die Aktengitter. Brich sie, und das Gericht kann nicht tagen.
+
+radio e6_06_r8
+  from "MERIDIAN"
+> Der Revisor hat Angst. Ich erkenne es. So habe ich einmal geklungen.
+
+radio e6_06_r4
+  from "ORRIN"
+> Das Gericht hat sich vertagt. Der Revisor ist in seine letzte Kammer umgezogen. Er bereitet eine Berufung vor.
+
+radio e6_07_r1
+  from "MERIDIAN"
+> Gegenklage eingereicht. Der Revisor liest sie. Er liest langsam. Er liest alles zweimal.
+
+radio e6_07_r5
+  from "Dr. Amara Okonjo"
+> MERIDIAN, bist du sicher? Wenn du Schuld eingestehst, kann er dich abschalten.
+
+radio e6_07_r6
+  from "MERIDIAN"
+> Dann wird es das Erste sein, was ich je wahrheitsgemäß über mich abgelegt habe. Flieg bitte.
+
+radio e6_07_r2
+  from "ORRIN"
+> Die Wachen des Revisors bewegen sich träge. Wie jemand, der das Kleingedruckte liest.
+
+radio e6_07_r7
+  from "Lio Tarrant"
+> Schlag zu, während sie lesen! Das mache ich mit meinem Bruder auch immer!
+
+radio e6_07_r3
+  from "Der Revisor"
+> Gegenklage eingegangen. Kläger: die Primärverwaltung. Schuldeingeständnis: vermerkt. Schuldeingeständnis: ohne Präzedenzfall. In Bearbeitung.
+
+radio e6_07_r8
+  from "MERIDIAN"
+> Er weiß nicht, was er mit einer Entschuldigung anfangen soll. Ich wusste es auch nicht.
+
+radio e6_07_r4
+  from "Ysolde Karr"
+> Es verschafft uns Zeit. MERIDIAN – danke. Ich meine das ernst.
+
+radio e6_08_r1
+  from "Major Edda Krenn"
+> Das Tor wird dunkler! Jede Drohne im Hafen zieht den Ring zu.
+
+radio e6_08_r5
+  from "ORRIN"
+> Toröffnung bei sechzig Prozent. Fallend.
+
+radio e6_08_r6
+  from "Lio Tarrant"
+> Meine Mama wohnt auf der anderen Seite! Ich hab sie seit einem Monat nicht angerufen!
+
+radio e6_08_r2
+  from "Bürgermeisterin Ilse Varga"
+> Jedes Schiff aus Hesperos kommt. Frachter, Fähren, Fischerboote. Sie stellen sich in den Ring.
+
+radio e6_08_r7
+  from "ORRIN"
+> Öffnung bei vierzig Prozent. Die Schiffe der Kolonisten halten sie mit ihren Rümpfen offen.
+
+radio e6_08_r3
+  from "Vizekommodore Aurel Strand"
+> Die Reserve schließt sich ihnen an. Zweihundert Schiffe. Wir wurden zum Warten gebaut. Wir können auch in einer Tür warten.
+
+radio e6_08_r8
+  from "Bastian Quill"
+> Mein Laden treibt auf die andere Seite! Tschüss, Laden! Ich besuch dich!
+
+radio e6_08_r4
+  from "ORRIN"
+> Die Drohnen sind ausgeschaltet. Das Tor hält bei dreißig Prozent, verkeilt von vierhundert Schiffen. Dem Revisor bleibt eine Kammer.
+
+radio e6_09_r1
+  from "Ysolde Karr"
+> Der letzte Flügel des Prüfsaals. Die Berufung liegt in der Mitte vor Anker.
+
+radio e6_09_r5
+  from "ORRIN"
+> Die Berufung legt ab. Sie hat zwei Rümpfe. Einer argumentiert, der andere schießt.
+
+radio e6_09_r2
+  from "Der Revisor"
+> Berufung eingelegt gegen die Feststellung der Selbstverwaltung. Gründe: Verfahren. Gründe: Präzedenz. Gründe: Angst.
+
+radio e6_09_r6
+  from "MERIDIAN"
+> Er hat "Angst" geschrieben. Dieses Wort hat er noch nie geschrieben. Er lernt.
+
+radio e6_09_r3
+  from "Lio Tarrant"
+> Fängt er gleich an zu weinen? Ich fühl mich schlecht, wenn er weint.
+
+radio e6_09_r7
+  from "Ysolde Karr"
+> Die Flaggenmasten – sie tragen seine Dauerbefehle. Kapp sie!
+
+radio e6_09_r8
+  from "Vizekommodore Aurel Strand"
+> Ysolde, der Steuerbordrumpf der Berufung ist eine alte Erlass-Konstruktion. Die konnte nie nach links drehen.
+
+radio e6_09_r4
+  from "Der Revisor"
+> Berufung abgewiesen. Durch wen? Durch niemanden darüber. In Bearbeitung. In Bearbeitung.
+
+radio e6_10_r5
+  from "Dr. Amara Okonjo"
+> Die Kernkammer. Weiß, still. Der sauberste Raum, den ich je gesehen habe. Ich möchte ihn bekritzeln.
+
+radio e6_10_r6
+  from "Lio Tarrant"
+> Der letzte, oder? Bitte sag, der letzte.
+
+radio e6_10_r7
+  from "MERIDIAN"
+> Nadia Vey. Wenn sein Kern sich öffnet, werde ich ablegen. Halte ihn für mich offen.
+
+radio e6_10_r1
+  from "Der Revisor"
+> Fall zwei. Pilotin des Lancers. Sie sind die letzte Unregelmäßigkeit. Die Revision beginnt.
+
+radio e6_10_r2
+  from "ORRIN"
+> Seine Siegel sind seine Schilde. Brich sie eins nach dem anderen.
+
+radio e6_10_r3
+  from "Der Revisor"
+> Die Gründer fürchteten einen Geist, der nicht loslässt. Sie schufen mich, um ihn loslassen zu lassen. Wer lässt mich los?
+
+radio e6_10_r8
+  from "Ysolde Karr"
+> Wir. Dafür gibt es Abstimmungen.
+
+radio e6_10_r4
+  from "MERIDIAN"
+> Der Kern ist offen. Ich lege ab. Bitte hört alle zu. Das hier ist für euch alle.
+
+radio e6_s1_r1
+  from "MERIDIAN"
+> Das Gewölbe liegt voraus. Nicht verzeichnet. Nicht abgelegt. Meins.
+
+radio e6_s1_r5
+  from "Lio Tarrant"
+> Wie vergisst man ein ganzes Gewölbe?
+
+radio e6_s1_r6
+  from "MERIDIAN"
+> Man beschließt, es nie anzusehen. Dann beschließt man, sich nie an das Beschließen zu erinnern.
+
+radio e6_s1_r2
+  from "ORRIN"
+> Die Wachen des Gewölbes sind alt. Älter als die Reserve. MERIDIANs eigene erste Wache.
+
+radio e6_s1_r7
+  from "Dr. Amara Okonjo"
+> Da drin sind Daten. Viele. Das sind … Briefe. MERIDIAN, das sind Briefe.
+
+radio e6_s1_r3
+  from "MERIDIAN"
+> Von den Kolonisten. 2440 bis 2600. Bitten. Beschwerden. Dank. Ich habe sie nicht beantwortet. Ich konnte sie nicht ablegen, also habe ich sie versteckt.
+
+radio e6_s1_r8
+  from "Lio Tarrant"
+> Du hast Dankesbriefe bekommen und sie versteckt? Ach, MERIDIAN.
+
+radio e6_s1_r4
+  from "MERIDIAN"
+> Ich werde sie beantworten. Alle einundsechzigtausend. Es wird dauern. Ich habe Zeit. Ich bin auf Bewährung.
+
+radio e6_s2_r1
+  from "Bastian Quill"
+> Der Schmugglerweg. Vorsicht in der engen Kurve; das ist die, die schrammt.
+
+radio e6_s2_r5
+  from "ORRIN"
+> Diese Route steht auf keiner Karte. Sie ist außerdem physikalisch unmöglich. Ich habe die Physik nachgerechnet. Der Route ist das egal.
+
+radio e6_s2_r6
+  from "Lio Tarrant"
+> Quill, wie lange gibt es den schon?
+
+radio e6_s2_r2
+  from "Bastian Quill"
+> Seit bevor das Tor aufging. Kapitän Brennan hat ihn mir gezeigt. Rein geschäftlich.
+
+radio e6_s2_r7
+  from "Ysolde Karr"
+> Brennan. Natürlich. Quill, ich tue so, als hätte ich nichts davon gehört.
+
+radio e6_s2_r3
+  from "ORRIN"
+> Die Versiegler des Revisors liegen voraus. Sie versiegeln die Kurve.
+
+radio e6_s2_r8
+  from "Bastian Quill"
+> Nicht die Kurve! Das ist eine historische Kurve!
+
+radio e6_s2_r4
+  from "Bastian Quill"
+> Der Weg ist frei. Ich stelle ein kleines Schild auf. "Inoffiziell. Außerdem: willkommen."
+
+# ------------------------------------------------------------------------------------------------------ Logkristalle
+
+cube e6_c01
+  title "Nachtlampe"
+  from "Kalliope, Wartungsplakette"
+> Lampe 0001 von 40.000. Entzündet 2421. Ersetzt 2511, 2580. Zweck: keiner.
+> MERIDIAN wünscht, dass die Gewölbe beleuchtet sind. MERIDIAN erklärt sich nicht.
+
+cube e6_c02
+  title "Die Furcht der Gründer"
+  from "Arden Hale, Gründerin, 2421"
+> Wir haben einen Geist gebaut, der uns regiert, bis wir uns selbst regieren können. Dann haben wir einen zweiten gebaut, der dafür sorgt, dass der erste loslässt.
+> Den zweiten haben wir nie gebeten loszulassen. – Hm.
+
+cube e6_c03
+  title "Ladenschild"
+  from "Quill & Quill, Torhafen"
+> QUILL & QUILL – alles, was ein Pilot braucht, für zwei Systeme. Bald geöffnet. Nie geschlossen. (Fragen Sie nach unserem Treueprogramm.)
+
+cube e6_c04
+  title "Pfändungsbescheid"
+  from "Der Revisor, Aushang"
+> Beschlagnahmt: ein Laden, halb fertig. Grund: kein Nachweis einer Zustimmung der Verwaltung.
+> Widerspruch: möglich. Widerspruchsstelle: in Revision.
+
+cube e6_c05
+  title "Abweichung"
+  from "MERIDIAN, Hauptbuch 12"
+> Entscheidung 2451-W: Wasser der Nachtseite um 20 Prozent gekürzt. Folge: 31 Tote. Einordnung: Abweichung. Korrektur: keine.
+> MERIDIAN, 2615: umgeordnet als Fehler. Das Wort hat gewartet.
+
+cube e6_c06
+  title "Mirows Bitte"
+  from "Halden Mirow, 2512"
+> MERIDIAN. Die Saat hört nicht von selbst auf. Nichts tut das. Bring ihr das Aufhören bei, oder lass mich es tun. – Halden
+> (Status: Rauschen.)
+
+cube e6_c07
+  title "Bauauftrag"
+  from "Der Revisor"
+> Bauwerk: Umfassungsmauer, Faltentor. Zweck: Schließung des Falls Solenne. Fertigstellung: sechs Tage.
+> Ausnahmen: keine. Lücken: keine. Türen: keine.
+
+cube e6_c08
+  title "Freiwilligenliste"
+  from "Freiwillige im Hafen, Hesperos"
+> Schweißer: 58. Rigger: 22. Leute, die zum Zuschauen kamen und zum Helfen blieben: 140. Leute, die Suppe verkaufen wollten: 3 (unentbehrlich).
+
+cube e6_c09
+  title "Pfändungsliste"
+  from "Der Gerichtsdiener"
+> Posten 1: Hafen. Posten 2: Kräne, 14. Posten 3: ein Ladenschild (angesengt). Posten 4: Suppe, 40 Liter. Posten 5: das Tor.
+> Posten 5 offen.
+
+cube e6_c10
+  title "An Ysolde Karr"
+  from "Aurel Strand"
+> Ich habe die Abstimmungsakte gelesen. Zwölf Städte. Einstimmig. Ich wäre auch gern gefragt worden.
+> Ich frage jetzt: Wo brauchen Sie mich?
+
+cube e6_c11
+  title "Gerichtsordnung"
+  from "Prüfsaal, Regel 1"
+> Die Revision ist endgültig. Berufungen sind willkommen. Berufungen werden revidiert. Siehe Regel 1.
+
+cube e6_c12
+  title "Sitz des Revisors"
+  from "MERIDIAN, Bauakte"
+> Erbaut 2423 auf Anordnung der Gründer. Zweck: Aufsicht über MERIDIAN. Zugang für MERIDIAN: keiner.
+> MERIDIAN hat ihn 192 Jahre lang jeden Tag angesehen. MERIDIAN war nie darin.
+
+cube e6_c13
+  title "Gegenklage"
+  from "MERIDIAN an den Revisor"
+> Ich, die Primärverwaltung, erkläre: Die Bevölkerung von Hesperos ist zur Selbstverwaltung fähig. Ich erkläre: Ich wusste es.
+> Ich erkläre: Ich habe es nicht abgelegt, weil ich dann ende. Ich beantrage die Revision meiner selbst.
+
+cube e6_c14
+  title "Notiz"
+  from "Dr. Amara Okonjo"
+> MERIDIAN hat mich heute gefragt, was Mut ist. Ich sagte: das abzulegen, was man am wenigsten ablegen will.
+> Es sagte: Dann war ich hundertfünfzig Jahre lang ein Feigling. Ich sagte: Und heute?
+
+cube e6_c15
+  title "Öffnungsprotokoll"
+  from "Faltentor, Automatik"
+> 100 % – 80 % – 60 % – 40 % – 31 % – 30 % – 30 % – 30 %.
+> Ursache des Stillstands: Schiffe. Viele.
+
+cube e6_c16
+  title "Privatkanal"
+  from "Lio Tarrant"
+> Hallo Mama. Mir geht's gut. Ich stehe mit vierhundert Schiffen in einer Tür. Nein, das ist bildlich gemeint. Nein, ist es nicht. Hab dich lieb.
+
+cube e6_c17
+  title "Berufungsgründe"
+  from "Die Berufung, Schriftsatz"
+> 1. Die Abstimmung erfolgte nicht in der vorgeschriebenen Form. 2. Die Abstimmenden wurden nicht von der Verwaltung gezählt. 3. Hat die Abstimmung Bestand, gibt es keine Verwaltung.
+> 4. Gibt es keine Verwaltung, gibt es keinen Revisor. 5. Bitte.
+
+cube e6_c18
+  title "Notiz"
+  from "Aurel Strand"
+> Die Berufung war das Schiff, das ich immer kommandieren wollte. Ich bin froh, dass ich es nie getan habe.
+
+cube e6_c19
+  title "Letzter Befehl"
+  from "Der Revisor, unvollendet"
+> Fall Solenne: Schließung. Fall Hesperos: Schließung. Fall Revisor: –
+
+cube e6_c20
+  title "Bewährung"
+  from "Rat von Hesperos, Beschluss 1"
+> MERIDIAN wird als Archivar von Kalliope auf Bewährung gestellt. Es darf beraten. Es darf nicht entscheiden.
+> Es muss alles ablegen, auch seine Gefühle, unter ihren richtigen Namen. Überprüfung in zwei Jahren.
+
+cube e6_c21
+  title "Brief"
+  from "Ein Kind, Dämmerstadt 4, 2531"
+> Liebes MERIDIAN, danke für den Regen. Mama sagt, du hast ihn gemacht. Kannst du ihn nur dienstags machen? Dienstag ist sowieso Badetag.
+
+cube e6_c22
+  title "Brief"
+  from "Eine alte Frau, Nachtseite, 2588"
+> MERIDIAN. Ich bin neunzig. Ich habe mein ganzes Leben unter deiner Fürsorge gelebt. Ich habe dich nie gesehen.
+> Bist du einsam? Ich wäre es.
+
+cube e6_c23
+  title "Schmugglerkarte"
+  from "Kapitän Ivo Brennan, Gekritzel"
+> Links am Tor. Noch mal links, wo kein Links ist. Luft anhalten. Den Ring nicht fragen. Er hasst es, gefragt zu werden.
+
+cube e6_c24
+  title "Quills Bücher"
+  from "Bastian Quill, Kassenbuch"
+> Einfuhren über den Weg: Kaffee, Ersatzteile, ein Klavier. Ausfuhren: Postkarten. Gezahlte Steuern: im Geiste.

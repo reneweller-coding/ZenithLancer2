@@ -1,0 +1,21 @@
+# Part two, episode 5: The Audit (tools/gen_missions2.py; the swarm line: tools/gen_fliers.py).
+
+episode 5
+  title "Revision"
+  subtitle "Nach dem Abspann: Zehn Tage nach der Abstimmung erklärt ein Notprogramm MERIDIANs die Wahl für ungültig – und weckt eine eingemottete Flotte, die nie davon gehört hat."
+  title_en "The Audit"
+  subtitle_en "After the credits: ten days after the vote, a failsafe of MERIDIAN's declares the vote void – and wakes a mothballed fleet that never heard of it."
+  first e5_01
+  intro e5_intro
+  ending e5_ending
+  swarm every=3.6 group=6 e5_sdart e5_sring e5_sneedle e5_smoth
+  epilogue 1
+  credits 120000
+  ship sibyl
+  front graviton 6
+  rear nightray 5
+  side herald prismdrone
+  gen nadirheart
+  shield corona
+  special nadirlance
+  arcade e5_01 e5_03 e5_05 e5_07 e5_09 e5_10

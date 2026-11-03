@@ -12,6 +12,7 @@ level e4_10
   map 0.94 0.26
   briefing e4_10_brief
 
+  at 1     text e4_10_r5
   at 3     wave e4_frigate x=360 path=hover stop=163 wait=9
   at 5     wave e4_shard n=10 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=245 dur=4 mirror=1
   at 10    wave e4_shard n=2 form=column x=102 gap=0.3 path=arc side=1 turn=70 mirror=1 diff=3
@@ -23,6 +24,7 @@ level e4_10
   at 40.4  wave e4_shard n=2 form=column x=125 gap=0.3 path=arc side=1 turn=76 mirror=1 diff=3
   at 42    pickup cube x=413 item=e4_c19
   at 42.6  wave e4_warden x=431 path=hover stop=153 wait=7
+  at 49    text e4_10_r6
   at 51.2  wave e4_jet n=11 form=column x=90 gap=0.3 path=arc side=1 turn=78 mirror=1
   at 54    pickup credits x=371 value=420
   at 56.3  wave e4_shard n=4 form=random range=620 gap=0.25 path=dive turn=47 speed=208 diff=3
@@ -37,6 +39,7 @@ level e4_10
   at 85    wave e4_shard n=8 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=272 dur=4 mirror=1
   at 91.8  wave e4_frigate x=357 path=hover stop=155 wait=7
   at 98.6  wave e4_jet n=3 form=column x=600 gap=0.3 path=orbit cx=345 cy=244 r=106 dur=4 side=-1 diff=3
+  at 100   text e4_10_r7
   at 100.2 wave e4_blackdart n=11 form=sides x=60 gap=0.35 path=arc side=1 turn=81
   at 104   scroll 80
   at 106.2 wave e4_jet n=11 form=column x=600 gap=0.3 path=orbit cx=344 cy=241 r=103 dur=4 side=-1
@@ -69,3 +72,4 @@ level e4_10
   at 167   text e4_10_r2 hold=0
   at 175   end
   at 178   text e4_10_r3 hold=0
+  at 190   text e4_10_r8 hold=0

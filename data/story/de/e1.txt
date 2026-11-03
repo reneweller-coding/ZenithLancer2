@@ -442,3 +442,197 @@ cube e1_c24
   title "Letzte Aufzeichnung"
   from "Sonde Ferne-3, Bordlogbuch"
 > 2615. Jemand hat geantwortet. Die Antwort lautet: fertig. Die Sonde weiß nicht, was das bedeutet. Die Sonde hat sich trotzdem sehr darüber gefreut.
+
+# ------------------------------------------------------------------------------------------------------ weitere Funksprüche (r5-r8)
+
+radio e1_01_r5
+  from "ORRIN"
+> Lios Frachtliste nennt vierzig Kilo Tomaten. Ich habe die Priorität des Geleitschutzes entsprechend angepasst.
+
+radio e1_01_r6
+  from "Lio Tarrant"
+> Die Andocklichter von Saum-7 blinken. Das ist das Muster für 'Willkommen'. Oder 'Hilfe'. Von hier sieht beides gleich aus.
+
+radio e1_01_r7
+  from "ORRIN"
+> Die Abwehr des Relais wurde übernommen. Sie schießt auf die Leute, die sie schützen sollte. Zuerst die Geschützlafetten.
+
+radio e1_01_r8
+  from "Lio Tarrant"
+> Wer baut ein Relais mit so vielen Kanonen? Okay, gut, dass es jemand getan hat. Nur nicht so!
+
+radio e1_02_r5
+  from "ORRIN"
+> Der Kometenschweif ist elftausend Kilometer lang. Wir werden die meisten davon fliegen.
+
+radio e1_02_r6
+  from "Lio Tarrant"
+> Diese schwarzen Dinger reiten auf dem Schweif wie auf einem Schlitten.
+
+radio e1_02_r7
+  from "ORRIN"
+> Das Glas wirft Stücke ab, während der Komet sich erwärmt. Jedes Stück fliegt.
+
+radio e1_02_r8
+  from "Lio Tarrant"
+> Okay, der will definitiv irgendwohin. Kometen haben kein Irgendwohin!
+
+radio e1_03_r5
+  from "Major Edda Krenn"
+> Elf wurde gebaut, als ich ein Kind war. Ich habe mich immer gefragt, worauf es lauscht.
+
+radio e1_03_r6
+  from "ORRIN"
+> Die Antennen des Postens zeigen alle nach außen. Alle auf denselben Fleck Dunkelheit.
+
+radio e1_03_r7
+  from "ORRIN"
+> Im Eis des Postens hat sich etwas eingenistet. Ein Schlund. Er ist sehr hungrig und sehr kalt.
+
+radio e1_03_r8
+  from "Lio Tarrant"
+> Er will die Antenne verschlucken! Lass ihn nicht die Antenne fressen!
+
+radio e1_04_r5
+  from "Dr. Amara Okonjo"
+> Sieh dir die Nester an. Sie wachsen in Ringen, wie Bäume. Ein Ring pro Tag.
+
+radio e1_04_r6
+  from "Lio Tarrant"
+> Das Eis unter ihnen bricht. Da unten bewegt sich etwas Großes.
+
+radio e1_04_r7
+  from "ORRIN"
+> Ein Konstrukt mit Klingen, das die Nester erntet – oder bewacht. So oder so schneidet es sich auf uns zu.
+
+radio e1_04_r8
+  from "Dr. Amara Okonjo"
+> Vorsicht mit den Proben, Nadia! Ich meine – auch mit dir. Vor allem mit den Proben.
+
+radio e1_05_r5
+  from "ORRIN"
+> Der Komet von gestern, voraus. Er ist kleiner als gestern. Sehr viel kleiner.
+
+radio e1_05_r6
+  from "Lio Tarrant"
+> Da ist ein Loch drin! Ein großes rundes Loch, wie ein Biss!
+
+radio e1_05_r7
+  from "Dr. Amara Okonjo"
+> Was immer ihn frisst, ist kein Tessellat. Es will nicht das Eis. Es will das Licht, das darin gefangen ist.
+
+radio e1_05_r8
+  from "Lio Tarrant"
+> Er saugt an meinen Triebwerken! Lass meine Triebwerke los!
+
+radio e1_06_r5
+  from "Kapitänin Halvard"
+> Treue an alle. Enge Formation. Wir sind drei; sehen wir aus wie fünf.
+
+radio e1_06_r6
+  from "Lio Tarrant"
+> Die sind langsamer, als ich dachte. Darf ich Loopings um sie fliegen? Nur einen?
+
+radio e1_06_r7
+  from "Major Edda Krenn"
+> Die Relais glühen. Das Glas benutzt sie als Trittsteine.
+
+radio e1_06_r8
+  from "Kapitänin Halvard"
+> Korridor vorerst frei. Die Treue dankt dem Lancer. Und der Kurierin mit den Tomaten.
+
+radio e1_07_r5
+  from "Bastian Quill"
+> Sieh dir diese Aussicht an! Eis, Sterne, Glas! Ich würde Postkarten davon verkaufen, wenn hier draußen jemand wohnte.
+
+radio e1_07_r6
+  from "Lio Tarrant"
+> Am Ende der Brücke ist ein Schiff. Ein großes. Es lauscht.
+
+radio e1_07_r7
+  from "ORRIN"
+> Eine Horchfregatte des Direktorats, vom Glas übernommen. Ihre Ohren sind ihre Geschütze.
+
+radio e1_07_r8
+  from "Bastian Quill"
+> Wenn du an den teuren Teilen vorbeizielen könntest, wäre das reizend. Ah. Zu spät.
+
+radio e1_08_r5
+  from "ORRIN"
+> Sicht vierzig Meter. Ich zähle deine Herzschläge statt Radarkontakte. Zweiundsiebzig.
+
+radio e1_08_r6
+  from "ORRIN"
+> Im Staub bewegt sich etwas Langes. Sehr Langes. Vierundsiebzig.
+
+radio e1_08_r7
+  from "ORRIN"
+> Ein Wurm aus Eis und Glas. Seine Glieder schützen einander. Neunzig. Bitte beruhige dich. Ich kann es nicht.
+
+radio e1_08_r8
+  from "ORRIN"
+> Der Kopf, Nadia. Alles andere folgt dem Kopf.
+
+radio e1_09_r5
+  from "Dr. Amara Okonjo"
+> Der Ring ist mit Schrift bedeckt. Nicht mit der Schrift der Gründer. Älter.
+
+radio e1_09_r6
+  from "Lio Tarrant"
+> Ich spüre das Summen in meinen Zähnen.
+
+radio e1_09_r7
+  from "Major Edda Krenn"
+> Meine Instrumente lügen. Sie sagen, der Ring ist hundert Meter entfernt und eine Million Kilometer.
+
+radio e1_09_r8
+  from "ORRIN"
+> Der Glasstrom wird dünner. Was immer ihn schickt, hat uns bemerkt.
+
+radio e1_10_r5
+  from "Major Edda Krenn"
+> Das Tor glüht heller. Was immer es hält, steht unter Spannung.
+
+radio e1_10_r6
+  from "Lio Tarrant"
+> Das Glas schwärmt aus dem Ring wie Bienen!
+
+radio e1_10_r7
+  from "Dr. Amara Okonjo"
+> Das Konstrukt ist riesig. Es hält das Tor nicht zu. Es hält es für jemanden.
+
+radio e1_10_r8
+  from "ORRIN"
+> Das Schloss bekommt Risse. Weiter, Nadia. Ich kann die andere Seite sehen.
+
+radio e1_s1_r5
+  from "Major Edda Krenn"
+> Das Siegel trägt die Codes meiner alten Einheit. Sie funktionieren nicht. Sie haben nie funktioniert.
+
+radio e1_s1_r6
+  from "ORRIN"
+> Regale voller Glas im Dunkeln, Reihe um Reihe. Eine Vorratskammer für eine Hungersnot, die nie kam.
+
+radio e1_s1_r7
+  from "Lio Tarrant"
+> Der Wächter wacht auf! Er ist nur Glas und Zähne!
+
+radio e1_s1_r8
+  from "Major Edda Krenn"
+> Bleib dran, Vey. Wofür dieses Lager auch gedacht ist, es ist für niemanden Gutes.
+
+radio e1_s2_r5
+  from "ORRIN"
+> Die Sonde ist winzig. Zwei Meter, eine Schüssel und eine Batterie, die vor einem Jahrhundert hätte sterben müssen.
+
+radio e1_s2_r6
+  from "Lio Tarrant"
+> Sie lauscht seit zweihundert Jahren ganz allein? Das ist so traurig.
+
+radio e1_s2_r7
+  from "ORRIN"
+> Die gläsernen Wächter formen einen Geist um die Sonde. Er will, dass wir gehen.
+
+radio e1_s2_r8
+  from "Lio Tarrant"
+> Wir gehen nicht! Wir sind wegen der kleinen Sonde hier!

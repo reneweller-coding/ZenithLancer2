@@ -39,6 +39,10 @@ CAST = [
     ("Karr", "karr", "karr"),
     ("Varga", "varga", "varga"),
     ("MERIDIAN", "meridian", "meridian"),
+    # The afterword.
+    ("Revisor", "auditor", "auditor"),
+    ("Auditor", "auditor", "auditor"),
+    ("Aurel Strand", "strand", "strand"),
 ]
 MACHINE = ("Durchsage", "Ansage", "Automatik", "Automatisch", "Satellit", "Sonde", "Drohne", "Bordlogbuch", "Stellwerk",
            "Kühlkeller", "Hafenmeisterei", "Hafenamt", "Verkehrsamt", "Industrieaufsicht", "Versand", "Rundfunk",

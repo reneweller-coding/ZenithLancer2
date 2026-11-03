@@ -1,0 +1,648 @@
+# Episode 5 of part two: its enemies (each stands in for one of part one's, tools/gen_enemies2.py).
+
+enemy e5_rimefleck
+  title "Reifflocke"
+  title_en "Rime Fleck"
+  model e5_rimefleck
+  hp 30
+  radius 12
+  score 105
+  speed 160
+  path sine amp=70 freq=0.45
+  face down
+  fire aimed every=2.6 delay=1.0 speed=210 bullet=orb color=#a8c8ff
+  drop credits 0.12 value=90
+  explode small
+  contact 8
+
+enemy e5_icicle
+  title "Eiszapfen"
+  title_en "Icicle"
+  model e5_icicle
+  hp 36
+  radius 13
+  score 120
+  speed 260
+  path dive turn=80
+  face move
+  fire aimed every=2.0 delay=0.6 speed=250 bullet=needle color=#a8c8ff cap=1
+  drop credits 0.12 value=95
+  explode small
+  contact 9
+
+enemy e5_aurorette
+  title "Polarfunke"
+  title_en "Aurora Spark"
+  model e5_aurorette
+  hp 44
+  radius 14
+  score 135
+  speed 220
+  path swoop side=1 cx=360 cy=280 dur=4
+  face move
+  fire fan n=3 spread=14 every=2.2 delay=0.9 speed=200 bullet=orb color=#70ffb0 cap=2
+  drop credits 0.12 value=105
+  explode small
+  contact 8
+
+enemy e5_coldseed
+  title "Kaltkeim"
+  title_en "Cold Germ"
+  model e5_coldseed
+  hp 26
+  radius 10
+  score 70
+  speed 170
+  path chase turn=80 dur=2.2
+  face move
+  fire aimed every=3.0 delay=1.5 speed=180 bullet=shard color=#a8c8ff cap=1
+  explode small
+  contact 8
+
+enemy e5_wrapped
+  title "Eingemotteter"
+  title_en "Mothballed"
+  model e5_wrapped
+  hp 100
+  radius 15
+  score 285
+  speed 290
+  path dive turn=60
+  face move
+  fire aimed n=2 spread=6 every=1.6 delay=0.5 speed=270 bullet=needle color=#ff8a20 burst=3 gap=0.1 cap=1
+  drop credits 0.2 value=180
+  explode small
+  contact 12
+
+enemy e5_polarveil
+  title "Polarschleier"
+  title_en "Polar Veil"
+  model e5_polarveil
+  hp 120
+  radius 18
+  score 320
+  speed 200
+  path swoop side=1 cx=360 cy=300 dur=5
+  face move
+  fire fan n=5 spread=14 every=2.3 delay=1.0 speed=190 bullet=orb color=#70ffb0 cap=2
+  fire aimed every=2.9 delay=1.8 speed=240 bullet=needle color=#60e8ff diff=3
+  drop credits 0.2 value=195
+  explode medium
+  contact 12
+
+enemy e5_clerk
+  title "Schreiber"
+  title_en "Clerk"
+  model e5_clerk
+  hp 150
+  radius 18
+  score 380
+  speed 170
+  path hover stop=190 wait=4 amp=60 freq=0.3 exit=0
+  face down
+  fire aimed n=3 spread=18 every=1.9 delay=0.9 speed=230 bullet=shard color=#ff4040
+  fire ring n=10 rot=9 every=3.2 delay=2.0 speed=150 bullet=orb color=#ffd060
+  drop credits 0.3 value=240
+  explode medium
+  contact 12
+
+enemy e5_sealer
+  title "Siegler"
+  title_en "Sealer"
+  model e5_sealer
+  hp 90
+  radius 15
+  score 255
+  speed 200
+  path chase turn=55 dur=2.4
+  face move
+  fire rain n=3 spread=25 every=1.7 delay=0.8 speed=170 bullet=orb color=#ff4040
+  drop credits 0.2 value=170
+  explode small
+  contact 12
+
+enemy e5_balance
+  title "Waage"
+  title_en "Balance"
+  model e5_balance
+  hp 180
+  radius 22
+  score 455
+  speed 120
+  path hover stop=150 wait=7 amp=80 freq=0.2 exit=180
+  face down
+  fire wall n=14 every=5.0 delay=1.6 speed=120 bullet=shard color=#ff4040
+  fire aimed every=2.4 delay=1.0 speed=220 bullet=needle color=#ffd060
+  drop credits 0.4 value=270
+  explode medium
+  contact 14
+
+enemy e5_tug
+  title "Reserveschlepper"
+  title_en "Reserve Tug"
+  model e5_tug
+  hp 130
+  radius 16
+  score 330
+  speed 240
+  path arc side=1 turn=70
+  face move
+  fire aimed every=1.8 delay=0.6 speed=260 bullet=needle color=#ff8a20 burst=3 gap=0.12 cap=2
+  drop credits 0.2 value=215
+  explode medium
+  contact 12
+
+enemy e5_runner
+  title "Meldeboot"
+  title_en "Dispatch Boat"
+  model e5_runner
+  hp 95
+  radius 14
+  score 530
+  speed 420
+  path straight
+  face move
+  fire aimed every=9 delay=0.4 speed=260 bullet=needle color=#ff8a20 cap=1
+  drop credits 0.3 value=240
+  explode small
+  contact 12
+
+enemy e5_seedstore
+  title "Saatspeicher"
+  title_en "Seed Store"
+  model e5_seedstore
+  hp 520
+  radius 30
+  score 1360
+  speed 100
+  path hover stop=170 wait=8 amp=70 freq=0.2 exit=180
+  face down
+  fire spiral n=3 rot=14 every=0.34 delay=1.5 speed=150 bullet=orb color=#a8c8ff
+  fire aimed every=2.6 delay=2.2 speed=200 bullet=big color=#c070ff
+  drop credits 1 value=540
+  drop shield 0.15
+  explode large
+  contact 20
+
+enemy e5_monitor
+  title "Monitor"
+  title_en "Monitor"
+  model e5_monitor
+  hp 620
+  radius 34
+  score 1590
+  speed 90
+  path hover stop=160 wait=9 amp=50 freq=0.15 exit=180
+  face down
+  fire ring n=14 rot=7 every=1.6 delay=1.2 speed=140 bullet=ring color=#ff8a20
+  fire fan n=5 spread=12 every=2.4 delay=2.0 speed=200 bullet=orb color=#ff4040
+  fire ring n=20 rot=4 every=1.6 delay=2.0 speed=110 bullet=orb color=#ff8a20 diff=3
+  drop credits 1 value=660
+  explode large
+  contact 20
+
+enemy e5_gaveldrone
+  title "Gerichtsdrohne"
+  title_en "Gavel Drone"
+  model e5_gaveldrone
+  hp 680
+  radius 34
+  score 1665
+  speed 90
+  path hover stop=150 wait=9 amp=90 freq=0.2 exit=180
+  face down
+  fire missile every=3.4 delay=1.5 speed=170 turn=70 color=#ff4040 x=27 z=6 mirror=1
+  fire fan n=7 spread=11 every=2.6 delay=2.2 speed=210 bullet=orb color=#ffd060
+  fire aimed n=2 spread=5 burst=3 gap=0.12 every=3.0 delay=1.0 speed=270 bullet=needle color=#ff4040 x=8 z=40 mirror=1 diff=3
+  drop credits 1 value=720
+  explode large
+  contact 20
+
+enemy e5_lightsail
+  title "Lichtsegel"
+  title_en "Light Sail"
+  model e5_lightsail
+  hp 560
+  radius 36
+  score 1510
+  speed 70
+  path strafe side=1 y=110 amp=40 freq=0.2
+  face down
+  fire laser warn=1.1 dur=1.6 width=14 damage=26 every=5.0 delay=2.0 dir=1 z=36 color=#70ffb0
+  fire aimed n=3 spread=14 every=2.2 delay=1.2 speed=210 bullet=shard color=#60e8ff
+  drop credits 1 value=600
+  explode large
+  contact 20
+
+enemy e5_frostspire
+  title "Frostturm"
+  title_en "Frost Spire"
+  model e5_frostspire
+  kind ground
+  hp 190
+  radius 18
+  score 495
+  face fixed
+  aimhead 1
+  fire aimed n=3 spread=12 every=3.0 delay=1.2 speed=210 bullet=shard color=#a8c8ff
+  fire spiral n=2 rot=23 every=0.55 delay=2.0 speed=140 bullet=orb color=#c070ff diff=3
+  drop credits 0.5 value=180
+  explode medium
+
+enemy e5_relaymast
+  title "Prüfmast"
+  title_en "Audit Mast"
+  model e5_relaymast
+  kind ground
+  hp 320
+  radius 22
+  score 605
+  face fixed
+  fire ring n=12 rot=8 every=2.3 delay=1.2 speed=140 bullet=orb color=#ff4040
+  fire aimed n=2 spread=8 every=2.2 delay=1.5 speed=230 bullet=orb color=#ffd060
+  drop credits 0.5 value=240
+  explode large
+
+enemy e5_dockgun
+  title "Dockgeschütz"
+  title_en "Dock Gun"
+  model e5_dockgun
+  kind ground
+  hp 280
+  radius 20
+  score 530
+  face fixed
+  aimhead 1
+  fire aimed n=2 spread=5 burst=3 gap=0.15 every=2.5 delay=1.0 speed=250 bullet=needle color=#ff8a20
+  drop credits 0.5 value=215
+  explode medium
+
+enemy e5_mothhulk
+  title "Eingemottetes Wrack"
+  title_en "Mothballed Hulk"
+  model e5_mothhulk
+  kind obstacle
+  hp 420
+  radius 24
+  score 225
+  speed 60
+  path drift
+  face spin
+  drop credits 0.6 value=240
+  explode medium
+  contact 20
+
+enemy e5_examiner
+  title "Der Prüfer"
+  title_en "The Examiner"
+  model e5_examiner
+  kind boss
+  hp 8000
+  radius 105
+  score 2940
+  speed 110
+  path boss stop=270 amp=130 freq=0.25
+  face down
+  part e5_examiner_pan x=-80 z=12
+  part e5_examiner_pan x=80 z=12
+  fire fan n=9 spread=11 every=2.5 delay=2.0 speed=180 bullet=orb color=#ff4040 z=50
+  fire ring n=18 rot=10 every=2.2 delay=3.0 speed=130 bullet=ring color=#ffd060 until=0.5
+  fire spiral n=4 rot=13 every=0.26 delay=1.0 speed=150 bullet=orb color=#ff4040 from=0.66 until=0.33
+  fire laser warn=1.3 dur=2.6 width=16 damage=30 every=6.5 delay=1.0 dir=72 rot=-20 x=60 z=20 color=#ffd060 from=0.4
+  fire laser warn=1.3 dur=2.6 width=16 damage=30 every=6.5 delay=1.0 dir=-72 rot=20 x=-60 z=20 color=#ff4040 from=0.4
+  fire spawn spawn=e5_rimefleck every=5 delay=4 z=-40 until=0.2
+  fire ring n=24 rot=5 every=3.0 delay=2.5 speed=115 bullet=orb color=#ff4040 diff=3
+  drop credits 1 value=1260
+  explode huge
+
+enemy e5_examiner_pan
+  title "Waagschale"
+  title_en "Scale Pan"
+  model e5_examiner_pan
+  kind part
+  hp 700
+  radius 26
+  score 590
+  face down
+  aimhead 1
+  fire aimed n=3 spread=9 every=1.8 delay=1.5 speed=230 bullet=needle color=#ff4040
+  fire fan n=4 spread=20 every=3.4 delay=2.4 speed=170 bullet=big color=#ffd060 diff=3
+  drop credits 1 value=335
+  explode large
+
+enemy e5_dockfort
+  title "Die Werftfestung"
+  title_en "The Dock Fortress"
+  model e5_dockfort
+  kind boss
+  hp 10000
+  radius 110
+  score 3780
+  speed 100
+  path boss stop=262 amp=110 freq=0.22
+  face down
+  part e5_dockfort_gun x=-74 z=30
+  part e5_dockfort_gun x=74 z=30
+  part e5_dockfort_gun x=-52 z=-46
+  part e5_dockfort_gun x=52 z=-46
+  fire fan n=9 spread=13 every=3.2 delay=2.0 speed=180 bullet=orb color=#ff8a20 z=60
+  fire missile every=4.6 delay=3.0 speed=160 turn=45 color=#ff4040 x=60 z=0 mirror=1 until=0.5
+  fire wall n=14 every=6.4 delay=4.0 speed=115 bullet=needle color=#ff8a20 from=0.75 until=0.25
+  fire laser warn=1.2 dur=1.2 width=18 damage=16 every=5.0 delay=1.0 z=60 color=#ff4040 from=0.5
+  fire spawn spawn=e5_tug every=8 delay=2 x=40 z=40 from=0.5 until=0.25
+  fire spiral n=3 rot=17 every=0.3 delay=0.5 speed=150 bullet=orb color=#ff4040 from=0.25
+  fire ring n=14 rot=11 every=2.6 delay=1.0 speed=125 bullet=ring color=#ff8a20 from=0.25
+  fire ring n=22 rot=6 every=2.6 delay=2.0 speed=120 bullet=orb color=#ff4040 diff=3
+  drop credits 1 value=2100
+  explode huge
+
+enemy e5_dockfort_gun
+  title "Festungsgeschütz"
+  title_en "Fortress Gun"
+  model e5_dockfort_gun
+  kind part
+  hp 500
+  radius 22
+  score 505
+  face down
+  aimhead 1
+  fire aimed n=2 spread=6 burst=2 gap=0.15 every=2.3 delay=1.4 speed=240 bullet=needle color=#ff8a20
+  drop credits 1 value=250
+  explode large
+
+enemy e5_polewarden
+  title "Der Polwächter"
+  title_en "The Pole Warden"
+  model e5_polewarden
+  kind boss
+  hp 11500
+  radius 110
+  score 3780
+  speed 100
+  path boss stop=270 amp=120 freq=0.2
+  face down
+  part e5_polewarden_eye x=-62 z=-24
+  part e5_polewarden_eye x=62 z=-24
+  fire ring n=12 rot=11 every=2.3 delay=2.0 speed=130 bullet=orb color=#ff4040 until=0.25
+  fire spiral n=2 rot=19 every=0.19 delay=1.0 speed=165 bullet=orb color=#ffd060 from=0.8 until=0.45
+  fire laser warn=1.3 dur=3.0 width=16 damage=30 every=7.0 delay=1.0 dir=-74 rot=20 z=60 color=#ff4040 from=0.6
+  fire laser warn=1.3 dur=3.0 width=16 damage=30 every=7.0 delay=4.5 dir=74 rot=-20 z=60 color=#ffd060 from=0.45
+  fire spawn spawn=e5_icicle every=5.0 delay=2.0 x=50 z=60 mirror=1 from=0.45 until=0.15
+  fire ring n=24 rot=6 every=1.8 delay=0.5 speed=110 bullet=orb color=#ffd060 from=0.25
+  fire aimed n=3 spread=10 every=2.6 delay=1.5 speed=220 bullet=orb color=#ff4040 from=0.25
+  fire fan n=7 spread=10 every=2.6 delay=3.0 speed=190 bullet=shard color=#ffd060 diff=3
+  drop credits 1 value=2100
+  explode huge
+
+enemy e5_polewarden_eye
+  title "Polauge"
+  title_en "Pole Eye"
+  model e5_polewarden_eye
+  kind part
+  hp 600
+  radius 24
+  score 590
+  face down
+  aimhead 1
+  fire laser warn=1.2 dur=0.9 width=10 damage=15 every=5.5 delay=3.0 color=#70ffb0
+  fire aimed n=3 spread=10 every=2.1 delay=1.2 speed=220 bullet=needle color=#60e8ff
+  drop credits 1 value=335
+  explode large
+
+enemy e5_summons
+  title "Die Vorladung"
+  title_en "The Summons"
+  model e5_summons
+  kind boss
+  hp 14500
+  radius 122
+  score 3360
+  speed 90
+  path boss stop=280 amp=100 freq=0.18
+  face down
+  part e5_summons_battery x=-100 z=20
+  part e5_summons_battery x=100 z=20
+  part e5_summons_battery x=-64 z=-72
+  part e5_summons_battery x=64 z=-72
+  # I - the greeting (1.0 .. 0.75): slow gold fans, magenta rings, sparks
+  fire fan n=7 spread=14 every=2.4 delay=2.5 speed=170 bullet=orb color=#ff8a20 z=60 until=0.75
+  fire ring n=16 rot=9 every=2.4 delay=3.5 speed=120 bullet=ring color=#ff4040 size=6 damage=6 until=0.75
+  fire spawn spawn=e5_rimefleck every=7 delay=4 z=-60 until=0.75
+  # II - order (0.75 .. 0.5): two beams close in from the sides, a gold spiral
+  fire laser warn=1.4 dur=3.2 width=16 damage=30 every=6.5 delay=0.5 dir=76 rot=-18 x=70 z=40 color=#ff4040 from=0.75 until=0.5
+  fire laser warn=1.4 dur=3.2 width=16 damage=30 every=6.5 delay=0.5 dir=-76 rot=18 x=-70 z=40 color=#ff8a20 from=0.75 until=0.5
+  fire spiral n=3 rot=13 every=0.28 delay=1.0 speed=150 bullet=orb color=#ff4040 from=0.75 until=0.5
+  # III - the harvest (0.5 .. 0.2): a turning magenta spiral, walls of shards, seeds, the aimed beam
+  fire spiral n=3 rot=-11 every=0.28 delay=0.5 speed=135 bullet=orb color=#ff8a20 from=0.5 until=0.2
+  fire wall n=15 every=5.6 delay=2.0 speed=115 bullet=shard color=#ff4040 from=0.5 until=0.2
+  fire spawn spawn=e5_coldseed every=6 delay=1.5 x=60 z=30 mirror=1 from=0.5 until=0.2
+  fire laser warn=1.2 dur=1.0 width=20 damage=16 every=5.0 delay=3.0 z=60 color=#ff4040 from=0.5 until=0.2
+  # IV - letting go (0.2 .. 0): a flower of light, both spirals at once
+  fire ring n=30 rot=5 every=1.5 delay=0.5 speed=105 bullet=orb color=#ff8a20 from=0.2
+  fire spiral n=4 rot=7 every=0.38 delay=1.0 speed=150 bullet=ring color=#ff4040 size=6 damage=6 from=0.2
+  fire aimed n=3 spread=12 every=2.4 delay=1.2 speed=220 bullet=orb color=#ff8a20 from=0.2
+  fire fan n=11 spread=8 every=2.6 delay=2.0 speed=180 bullet=shard color=#ff4040 diff=3
+  drop credits 1 value=4200
+  explode huge
+
+enemy e5_summons_battery
+  title "Ladungsbatterie"
+  title_en "Writ Battery"
+  model e5_summons_battery
+  kind part
+  hp 450
+  radius 24
+  score 630
+  face down
+  aimhead 1
+  fire aimed n=2 spread=8 every=2.1 delay=1.6 speed=220 bullet=needle color=#ff8a20
+  fire fan n=3 spread=25 every=3.6 delay=3.0 speed=160 bullet=big color=#ff4040 diff=3
+  drop credits 1 value=380
+  explode large
+
+enemy e5_frostgerm
+  title "Der Frostkeim"
+  title_en "The Frost Germ"
+  model e5_frostgerm
+  kind boss
+  hp 9000
+  radius 100
+  score 3360
+  speed 90
+  path boss stop=272 amp=110 freq=0.2
+  face down
+  fire spiral n=1 rot=137.5 every=0.07 delay=2.0 speed=135 bullet=orb color=#a8c8ff
+  fire spawn spawn=e5_coldseed every=3.6 delay=3.0 x=40 z=40 mirror=1 until=0.15
+  fire aimed n=3 spread=14 every=2.4 delay=2.5 speed=220 bullet=needle color=#a8c8ff
+  fire ring n=13 rot=13.7 every=1.7 delay=1.0 speed=120 bullet=ring color=#c070ff from=0.5
+  fire spiral n=1 rot=-137.5 every=0.09 delay=0.5 speed=120 bullet=orb color=#a8c8ff from=0.25
+  fire ring n=21 rot=8 every=2.4 delay=2.0 speed=110 bullet=orb color=#c070ff diff=3
+  drop credits 1 value=1680
+  explode huge
+
+enemy e5_frostspark
+  title "Frostfunke"
+  title_en "Frost Spark"
+  model e5_frostspark
+  hp 30
+  radius 12
+  score 105
+  speed 160
+  path sine amp=70 freq=0.45
+  face down
+  fire aimed every=2.6 delay=1.0 speed=210 bullet=needle color=#a8c8ff
+  drop credits 0.12 value=90
+  explode small
+  contact 8
+
+enemy e5_glassdart
+  title "Glaspfeil"
+  title_en "Glass Dart"
+  model e5_glassdart
+  hp 36
+  radius 13
+  score 120
+  speed 260
+  path dive turn=80
+  face move
+  fire aimed every=2.0 delay=0.6 speed=250 bullet=shard color=#a8c8ff cap=1
+  drop credits 0.12 value=95
+  explode small
+  contact 9
+
+enemy e5_aurorawisp
+  title "Polarirrlicht"
+  title_en "Aurora Wisp"
+  model e5_aurorawisp
+  hp 44
+  radius 14
+  score 135
+  speed 220
+  path swoop side=1 cx=360 cy=280 dur=4
+  face move
+  fire fan n=3 spread=14 every=2.2 delay=0.9 speed=200 bullet=needle color=#70ffb0 cap=2
+  drop credits 0.12 value=105
+  explode small
+  contact 8
+
+enemy e5_frostbud
+  title "Frostknospe"
+  title_en "Frost Bud"
+  model e5_frostbud
+  hp 26
+  radius 10
+  score 70
+  speed 170
+  path chase turn=80 dur=2.2
+  face move
+  fire aimed every=3.0 delay=1.5 speed=180 bullet=orb color=#a8c8ff cap=1
+  explode small
+  contact 8
+
+enemy e5_reservelance
+  title "Reservelanze"
+  title_en "Reserve Lance"
+  model e5_reservelance
+  hp 100
+  radius 15
+  score 285
+  speed 290
+  path dive turn=60
+  face move
+  fire aimed n=2 spread=6 every=1.6 delay=0.5 speed=270 bullet=shard color=#ff8a20 burst=3 gap=0.1 cap=1
+  drop credits 0.2 value=180
+  explode small
+  contact 12
+
+enemy e5_polemoth
+  title "Polarmotte"
+  title_en "Pole Moth"
+  model e5_polemoth
+  hp 120
+  radius 18
+  score 320
+  speed 200
+  path swoop side=1 cx=360 cy=300 dur=5
+  face move
+  fire fan n=5 spread=14 every=2.3 delay=1.0 speed=190 bullet=needle color=#70ffb0 cap=2
+  fire aimed every=2.9 delay=1.8 speed=240 bullet=shard color=#60e8ff diff=3
+  drop credits 0.2 value=195
+  explode medium
+  contact 12
+
+enemy e5_notary
+  title "Notar"
+  title_en "Notary"
+  model e5_notary
+  hp 150
+  radius 18
+  score 380
+  speed 170
+  path hover stop=190 wait=4 amp=60 freq=0.3 exit=0
+  face down
+  fire aimed n=3 spread=18 every=1.9 delay=0.9 speed=230 bullet=orb color=#ff4040
+  fire ring n=10 rot=9 every=3.2 delay=2.0 speed=150 bullet=needle color=#ffd060
+  drop credits 0.3 value=240
+  explode medium
+  contact 12
+
+enemy e5_witness
+  title "Zeuge"
+  title_en "Witness"
+  model e5_witness
+  hp 90
+  radius 15
+  score 255
+  speed 200
+  path chase turn=55 dur=2.4
+  face move
+  fire rain n=3 spread=25 every=1.7 delay=0.8 speed=170 bullet=needle color=#ff4040
+  drop credits 0.2 value=170
+  explode small
+  contact 12
+
+enemy e5_arbiter
+  title "Schlichter"
+  title_en "Arbiter"
+  model e5_arbiter
+  hp 180
+  radius 22
+  score 455
+  speed 120
+  path hover stop=150 wait=7 amp=80 freq=0.2 exit=180
+  face down
+  fire wall n=14 every=5.0 delay=1.6 speed=120 bullet=orb color=#ff4040
+  fire aimed every=2.4 delay=1.0 speed=220 bullet=shard color=#ffd060
+  drop credits 0.4 value=270
+  explode medium
+  contact 14
+
+enemy e5_lighter
+  title "Leichter"
+  title_en "Lighter"
+  model e5_lighter
+  hp 130
+  radius 16
+  score 330
+  speed 240
+  path arc side=1 turn=70
+  face move
+  fire aimed every=1.8 delay=0.6 speed=260 bullet=shard color=#ff8a20 burst=3 gap=0.12 cap=2
+  drop credits 0.2 value=215
+  explode medium
+  contact 12
+
+enemy e5_flareboat
+  title "Leuchtboot"
+  title_en "Flare Boat"
+  model e5_flareboat
+  hp 95
+  radius 14
+  score 530
+  speed 420
+  path straight
+  face move
+  fire aimed every=9 delay=0.4 speed=260 bullet=shard color=#ff8a20 cap=1
+  drop credits 0.3 value=240
+  explode small
+  contact 12

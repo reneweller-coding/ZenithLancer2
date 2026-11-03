@@ -259,3 +259,120 @@ theme nadir_core
   glow #f0e0ff 0.5
   exposure 0.85
   bloom 1.0
+
+# The afterword (docs/STORY.md "The afterword"): the Reserve's dust ring, Hesperos' poles, Nadir's cinder moons,
+# Kalliope's night side, the gate harbour and the Auditor's court.
+
+theme ash_ring
+  structures every=71 group=3 rs_mothdock rs_gantry rs_fuelfarm rs_warehouse rs_watchtower rs_radar rs_helipad rs_habitat rs_antennas rs_lattice_tower rs_silos3 rs_conveyor rs_shuttle rs_domes3 rs_watertank rs_gastanks rs_weather rs_turbine rs_minehead rs_obelisk
+  structures every=43 group=4 rs_barrier rs_fuelcells rs_drone rs_pallet rs_valve
+  structures every=380 group=2 rs_dockcannon rs_rockets rs_launchpad
+  sky #08080a
+  fog #2a2622 0.0014
+  sun -0.5 -0.7 -0.5
+  suncolor #ffb090 1.0
+  ambient #5a5048 #141210
+  style plating
+  relief 40
+  scale 0.0032
+  plates 1
+  ground #1c1c1e #2a2a2e #3a3a40 #56565e
+  glow #ff8a20 0.35
+  props #5a5e64
+  mist #6a5a4a 0.3
+  groundlight 0.42
+
+theme hesper_pole
+  structures every=79 group=3 po_auroramast po_heatvent po_icebunker po_watchtower po_watertank po_turbine po_radar po_helipad po_habitat po_antennas po_domes3 po_lattice_tower po_weather po_greenhouse po_silos3 po_minehead po_pumpjack po_oreheap po_obelisk po_shuttle
+  structures every=47 group=4 po_barrier po_panel po_fuelcells po_drone po_dish
+  structures every=420 group=2 po_flak po_rockets po_launchpad
+  sky #04100c
+  fog #0c2a24 0.0011
+  sun -0.7 -0.4 -0.5
+  suncolor #b0ffe0 0.9
+  ambient #3a7a6a #0a1a16
+  style ice
+  fluid lava
+  relief 90
+  scale 0.003
+  ridge 0.7
+  ground #121e24 #24384a #5a7a90 #c0d8e8
+  water -0.45 #2a0a04 0.0
+  leads 0.9
+  crystals 0.3 #70ffb0 #60e8ff
+  mist #70ffb0 0.35
+  groundlight 0.34
+
+theme cinder_moons
+  structures every=82 group=3 cm_seedsilo cm_lander cm_frostcrown cm_icebunker cm_heatvent cm_spinarms cm_orbs cm_obelisk cm_membrane cm_shell cm_stalks cm_rootknot cm_domes3 cm_radar cm_antennas cm_lattice_tower cm_minehead cm_oreheap cm_silos3 cm_watertank
+  structures every=50 group=4 cm_frostshard cm_pebble cm_spore cm_fuelcells cm_dish
+  structures every=440 group=2 cm_emitter cm_flak cm_launchpad
+  sky #030306
+  fog #0a0a14 0.0008
+  sun -0.4 -0.8 -0.45
+  suncolor #ff9a7a 1.0
+  ambient #4a4258 #0a0810
+  style rock
+  relief 95
+  scale 0.0036
+  ridge 0.55
+  ground #141218 #24222c #3e3a48 #6a6678
+  craters 0.9
+  crystals 0.55 #a8c8ff #c070ff
+  groundlight 0.38
+
+theme kalliope_night
+  structures every=71 group=3 kv_ledgervault kv_filestacks kv_lampcolumn kv_obelisk kv_lattice_tower kv_domes3 kv_habitat kv_antennas kv_radar kv_orbs kv_spinarms kv_warehouse kv_silos3 kv_watertank kv_helipad kv_weather kv_membrane kv_shell kv_watchtower kv_conveyor
+  structures every=43 group=4 kv_sealstone kv_fuelcells kv_dish kv_pebble kv_drone
+  structures every=380 group=2 kv_sealgun kv_emitter kv_launchpad
+  sky #040308
+  fog #0e0a18 0.0012
+  sun -0.3 -0.85 -0.4
+  suncolor #b8a8e8 0.8
+  ambient #3a3458 #08060e
+  style plating
+  relief 50
+  scale 0.003
+  plates 1
+  ground #121016 #1c1a24 #2a2836 #46425a
+  glow #b080ff 0.5
+  crystals 0.15 #b080ff #ffd060
+  props #3a3842
+  mist #5a4a8a 0.25
+  groundlight 0.4
+
+theme gate_harbour
+  structures every=68 group=3 gh_scaffoldtower gh_cargostack gh_shopfront gh_gantry gh_fuelfarm gh_warehouse gh_watchtower gh_radar gh_helipad gh_habitat gh_antennas gh_lattice_tower gh_silos3 gh_conveyor gh_shuttle gh_domes3 gh_watertank gh_gastanks gh_train gh_stalls
+  structures every=40 group=4 gh_barrier gh_fuelcells gh_drone gh_pallet gh_valve
+  structures every=360 group=2 gh_flak gh_rockets gh_launchpad
+  sky #0a0610
+  fog #1a1220 0.0010
+  sun -0.5 -0.75 -0.4
+  suncolor #ffd0a0 1.15
+  ambient #6a5040 #120c0a
+  style plating
+  relief 35
+  scale 0.0028
+  plates 1
+  ground #1e1a16 #2c2620 #463c30 #6a5c48
+  glow #ffb040 0.45
+  props #7a6a4a
+  groundlight 0.5
+
+theme audit_hall
+  structures every=71 group=3 au_sealpillar au_scalemonument au_benchhall au_ledgervault au_lampcolumn au_obelisk au_lattice_tower au_domes3 au_habitat au_antennas au_radar au_orbs au_spinarms au_silos3 au_watertank au_helipad au_weather au_membrane au_shell au_warehouse
+  structures every=43 group=4 au_sealstone au_fuelcells au_dish au_drone au_pallet
+  structures every=380 group=2 au_sealgun au_flak au_launchpad
+  sky #0c0808
+  fog #2a2020 0.0010
+  sun -0.3 -0.9 -0.3
+  suncolor #fff0e0 1.25
+  ambient #8a7a74 #1a1414
+  style plating
+  relief 30
+  scale 0.0026
+  plates 1
+  ground #8a8680 #a8a49c #c8c4bc #e8e4dc
+  glow #ff4040 0.35
+  props #d8d4cc
+  groundlight 0.55
