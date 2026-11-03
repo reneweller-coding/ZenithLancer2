@@ -10,10 +10,10 @@ episode 1
   ending e1_ending
   swarm every=4.6 group=6 e1_sdart e1_sring e1_sneedle e1_smoth
   credits 3000
-  ship lancer
-  front pulse 1
+  ship lancer2
+  front dusk 1
   side - -
-  gen cell
-  shield veil
-  special nova_s
+  gen wick
+  shield haze
+  special flarebomb
   arcade e1_01 e1_02 e1_04 e1_05 e1_08 e1_10

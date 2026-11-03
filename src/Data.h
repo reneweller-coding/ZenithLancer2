@@ -340,14 +340,14 @@ struct LevelDef
 /** @brief What a pilot flies with. */
 struct Loadout
 {
-    std::string m_ship = "lancer";
-    std::string m_front = "pulse";
+    std::string m_ship = "lancer2";
+    std::string m_front = "dusk";
     int         m_frontLv = 1;
     std::string m_rear;
     int         m_rearLv = 1;
     std::string m_sideL, m_sideR;
-    std::string m_gen = "cell";
-    std::string m_shield = "veil";
+    std::string m_gen = "wick";
+    std::string m_shield = "haze";
     std::string m_special;
 };
 

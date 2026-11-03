@@ -1098,6 +1098,8 @@ void World::fireShots( int i, const std::vector<ShotDef> &shots, int level, int 
         int   split = (int)std::lround( V( "split", 0 ) );
         float ox = V( "x", 0 ), oy = V( "y", 0 ), length = V( "length", 0 ), slow = V( "slow", 0 );
         float phase = V( "phase", 0 ) * Deg;
+        float absorb = V( "absorb", 0 ), spanW = V( "span", 0 ), ripen = V( "ripen", 0 );
+        bool  boomerang = V( "return", 0 ) > 0;
         Color col = p.color( "color", { 120, 220, 255, 255 } );
         int   sprite = spriteOf( p.str( "sprite", s.m_kind == "homing" ? "rocket" : s.m_kind == "flame" ? "flame" : "pulse" ) );
         Vector2 origin = { from.x + ox, from.y + oy };
@@ -1127,11 +1129,37 @@ void World::fireShots( int i, const std::vector<ShotDef> &shots, int level, int 
             b.m_sprite = sprite;
             b.m_color = col;
             b.m_length = length;
+            b.m_absorb = absorb;
+            b.m_span = spanW;
+            b.m_ripen = ripen;
+            b.m_return = boomerang;
             m_bullets.push_back( b );
             return m_bullets.size() - 1;
         };
         if ( k == "row" || k == "bounce" )
             for ( int j = 0; j < n; ++j ) shoot( { origin.x + ( j - ( n - 1 ) * 0.5f ) * dx, origin.y }, baseDir + angle, speed );
+        else if ( k == "well" || k == "tether" || k == "seed" || k == "boomerang" )
+            for ( int j = 0; j < n; ++j )
+            {
+                size_t  bi = shoot( { origin.x + ( j - ( n - 1 ) * 0.5f ) * dx, origin.y }, baseDir + angle, speed );
+                Bullet &nb = m_bullets[bi];
+                // A well swallows bullets and passes through; a tether shot is a line; a seed bursts into a ring;
+                // a boomerang comes back.
+                if ( k == "well" )
+                {
+                    if ( nb.m_absorb <= 0 ) nb.m_absorb = 40.0f;
+                    if ( !p.has( "pierce" ) ) nb.m_pierce = 99;
+                }
+                else if ( k == "tether" && nb.m_span <= 0 )
+                    nb.m_span = 26.0f;
+                else if ( k == "seed" )
+                {
+                    if ( nb.m_ripen <= 0 ) nb.m_ripen = nb.m_life * 0.6f;
+                    if ( nb.m_split <= 0 ) nb.m_split = 8;
+                }
+                else if ( k == "boomerang" )
+                    nb.m_return = true;
+            }
         else if ( k == "fan" || k == "back" || k == "ripple" )
         {
             float base = baseDir + angle + ( k == "back" ? 180.0f : 0.0f );
@@ -1838,6 +1866,32 @@ void splinter( std::vector<Bullet> &out, const Bullet &b, Rng &rng )
         s.m_spin = 0;
         s.m_pierce = 0;
         s.m_dead = false;
+        s.m_absorb = s.m_span = s.m_ripen = 0;
+        s.m_return = s.m_back = false;
+        out.push_back( s );
+    }
+}
+
+/** @brief A pilot's seed ripens (ripen=t): its splinters (split=n) fly out in a ring all round. */
+void seedBurst( std::vector<Bullet> &out, const Bullet &b )
+{
+    for ( int j = 0; j < b.m_split; ++j )
+    {
+        Bullet s = b;
+        s.m_vel = mul( dirOf( 360.0f * j / b.m_split + b.m_age * 90.0f ), std::max( 420.0f, len( b.m_vel ) ) );
+        s.m_damage = b.m_damage * 0.5f;
+        s.m_radius = std::max( 2.0f, b.m_radius * 0.6f );
+        s.m_split = 0;
+        s.m_explode = 0;
+        s.m_age = 0;
+        s.m_life = 0.5f;
+        s.m_home = 0;
+        s.m_amp = 0;
+        s.m_spin = 0;
+        s.m_pierce = 0;
+        s.m_absorb = s.m_span = s.m_ripen = 0;
+        s.m_return = s.m_back = false;
+        s.m_dead = false;
         out.push_back( s );
     }
 }
@@ -1850,6 +1904,14 @@ void World::moveBullets()
         if ( b.m_dead ) continue;
         float dt = b.m_player ? Dt : Dt * m_slow;
         b.m_age += dt;
+        if ( b.m_ripen > 0 && b.m_age >= b.m_ripen )
+        {
+            // A seed ripens.
+            seedBurst( m_born, b );
+            b.m_dead = true;
+            emit( EvE::EXPLODE, b.m_pos, 0, 1, "", b.m_color );
+            continue;
+        }
         if ( b.m_age > b.m_life )
         {
             b.m_dead = true;
@@ -1888,6 +1950,29 @@ void World::moveBullets()
             b.m_origin.y += b.m_spin * dt;
             b.m_pos = add( p.m_pos, mul( dirOf( b.m_origin.y ), b.m_origin.x ) );
             continue;
+        }
+        if ( b.m_return )
+        {
+            // A boomerang: halfway it turns for home and may hit what it hit on the way out once more.
+            const Player &p = m_players[b.m_owner];
+            if ( !b.m_back && b.m_age > b.m_life * 0.45f )
+            {
+                b.m_back = true;
+                b.m_lastHit = -1;
+                b.m_life = b.m_age + 3.0f;
+            }
+            if ( b.m_back )
+            {
+                if ( dist2( p.m_pos, b.m_pos ) < 24.0f * 24.0f )
+                {
+                    b.m_dead = true;
+                    continue;
+                }
+                float spd = std::max( 380.0f, len( b.m_vel ) );
+                float want = angleOf( sub( p.m_pos, b.m_pos ) ), have = angleOf( b.m_vel );
+                float d = clampf( wrapDeg( want - have ), -720.0f * dt, 720.0f * dt );
+                b.m_vel = mul( dirOf( have + d ), spd );
+            }
         }
         if ( b.m_home > 0 )
         {
@@ -1934,6 +2019,9 @@ void World::moveBullets()
             b.m_pos.x = clampf( b.m_pos.x, 0, FieldW );
             --b.m_bounce;
         }
+        if ( b.m_absorb > 0 && b.m_player )
+            for ( Bullet &o : m_bullets )
+                if ( !o.m_dead && !o.m_player && dist2( o.m_pos, b.m_pos ) < b.m_absorb * b.m_absorb ) o.m_dead = true;
         float m = b.m_player ? 40.0f : 30.0f;
         if ( b.m_pos.x < -m || b.m_pos.x > FieldW + m || b.m_pos.y < -m - 40 || b.m_pos.y > FieldH + m ) b.m_dead = true;
     }
@@ -2410,11 +2498,19 @@ void World::collide()
             Enemy &en = m_enemies[e];
             if ( en.m_dead || en.m_gone || en.m_rise > 0 || (int)e == b.m_lastHit ) continue;
             float r = en.m_def->m_radius * ( en.m_ground ? GroundFactor : 1.0f ) * en.m_def->m_scale;
-            if ( dist2( b.m_pos, en.m_pos ) > ( r + b.m_radius ) * ( r + b.m_radius ) ) continue;
+            Vector2 at = b.m_pos;
+            if ( b.m_span > 0 )
+            {
+                // A tether shot: the nearest point of its line, which lies across its flight.
+                Vector2 d = len( b.m_vel ) > 1.0f ? norm( b.m_vel ) : Vector2{ 0, -1 };
+                float   u = clampf( ( en.m_pos.x - b.m_pos.x ) * -d.y + ( en.m_pos.y - b.m_pos.y ) * d.x, -b.m_span, b.m_span );
+                at = add( b.m_pos, mul( Vector2{ -d.y, d.x }, u ) );
+            }
+            if ( dist2( at, en.m_pos ) > ( r + b.m_radius ) * ( r + b.m_radius ) ) continue;
             if ( !en.m_def->m_solid && en.m_def->m_invulnerable ) continue;
             // (Read before the hit: a structure destroyed leaves a ruin, a new enemy, and en may then point nowhere.)
             bool scenery = en.m_def->m_scenery;
-            hitEnemy( (int)e, b.m_damage, b.m_owner, b.m_pos );
+            hitEnemy( (int)e, b.m_damage, b.m_owner, at );
             b.m_lastHit = (int)e;
             // A structure of the ground does not stop a shot: it flies on to what it was fired at.
             if ( scenery ) continue;

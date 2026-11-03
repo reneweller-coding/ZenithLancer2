@@ -1,127 +1,118 @@
-# The pilots' hulls. Nose towards -z, 32-44 long; the sidekicks' models are in gear.txt.
+# Part two's hulls (tools/gen_workshop2.py). Nose towards -z, 32-44 long.
 
-model lancer
-  part hull len=40 wid=11 hgt=7 shape=dart color=#c8d0dc
-  part hull len=18 wid=6 hgt=4 shape=cigar z=10 y=-1 x=9 color=#7a8494 mirror=1
-  part wing span=19 root=17 tip=5 sweep=11 z=6 thick=1.6 dihedral=-1 color=#aab4c4 stripe=#3a8adc
-  part fin h=7 root=9 tip=4 sweep=4 z=13 y=2 color=#9aa4b4
-  part dome rx=3 ry=2.6 rz=7 z=-5 y=2.6 color=#48c8ff emit=0.5
-  part engine r=2.6 len=7 x=9 z=19 glow=#58b8ff color=#5a6474
-  part engine r=3.2 len=6 z=20 glow=#80d8ff color=#5a6474
-  part gun r=0.9 len=12 x=4 z=-14 color=#4a5260
-  part light r=1 x=19 z=13 color=#ff4040
-  part light r=1 x=-19 z=13 color=#40ff70
-  part greeble n=6 w=6 d=12 z=4 y=3 size=1.4 seed=3 color=#8a94a4
+# Nadia's prototype, second hull: the old dart, canards, split tail fins, amber trim.
+model lancer2
+  part hull len=40 wid=11 hgt=7 shape=dart color=#c8ccd8
+  part hull len=16 wid=5 hgt=4 shape=cigar z=11 y=-1 x=10 color=#6a7486 mirror=1
+  part wing span=21 root=16 tip=4 sweep=13 z=7 thick=1.6 dihedral=-2 color=#a8b0c0 stripe=#ffb347
+  part wing span=8 root=6 tip=2 sweep=-3 z=-9 thick=1 color=#a8b0c0 stripe=#ffb347
+  part fin h=7 root=8 tip=3 sweep=5 x=5 z=14 y=1 roll=-18 mirror=1 color=#98a0b0
+  part dome rx=3 ry=2.6 rz=7 z=-5 y=2.6 color=#ffc860 emit=0.5
+  part engine r=2.6 len=7 x=10 z=19 glow=#ffb347 color=#5a6070
+  part engine r=3 len=6 z=20 glow=#ffd080 color=#5a6070
+  part gun r=0.9 len=12 x=4 z=-14 color=#4a5060
+  part light r=1 x=21 z=13 color=#ff4040
+  part light r=1 x=-21 z=13 color=#40ff70
+  part greeble n=6 w=6 d=12 z=4 y=3 size=1.4 seed=11 color=#8a92a4
 
-model kestrel
-  part hull len=36 wid=8 hgt=6 shape=needle color=#d8dce4
-  part wing span=22 root=12 tip=3 sweep=14 z=4 thick=1.2 color=#b8bec8 stripe=#e8a040
-  part wing span=9 root=8 tip=3 sweep=4 z=-8 thick=1 color=#a8aeb8
-  part dome rx=2.4 ry=2.2 rz=6 z=-4 y=2.2 color=#ffc860 emit=0.5
-  part engine r=2.4 len=8 z=18 glow=#ffb060 color=#6a6e76
-  part fin h=6 root=7 tip=3 sweep=4 x=4 z=13 roll=-20 mirror=1 color=#a8aeb8
-  part light r=0.9 x=21 z=10 color=#ffd060 mirror=1
+# A rim courier: needle hull, long swept wings, one hot engine.
+model swift
+  part hull len=40 wid=6 hgt=5 shape=needle color=#d8dce8
+  part wing span=24 root=10 tip=2 sweep=18 z=6 thick=1 color=#b8c0d0 stripe=#8ad8ff
+  part fin h=5 root=6 tip=2 sweep=4 z=15 y=1 color=#a8b0c0
+  part dome rx=2 ry=2 rz=6 z=-6 y=2 color=#8ad8ff emit=0.6 glass=1
+  part engine r=2.6 len=9 z=19 glow=#a0e8ff color=#5a6070
+  part light r=0.8 x=23 z=12 color=#8ad8ff mirror=1
 
-# A flying bunker: a boxy hull, armour shoulders, stubby thick wings, two heavy engines.
-model bastion
-  part hull len=38 wid=13 hgt=9 shape=hammer round=3 color=#7a7f6a
-  part hull len=24 wid=6 hgt=6 shape=box round=3 x=9 z=6 color=#5e6352 mirror=1
-  part wing span=20 root=15 tip=8 sweep=5 z=7 thick=3 color=#6a7060 stripe=#e8a030
-  part engine r=3.8 len=10 x=9 z=19 glow=#ff9a40 color=#4a4e44
-  part dome rx=3.2 ry=2.4 rz=5 z=-9 y=4 color=#ffb040 emit=0.55
-  part gun r=1.4 len=12 x=5 z=-17 color=#3a3d36
-  part box w=12 h=0.6 d=3 z=-14 y=4.2 color=#e8a030
-  part box w=1.6 h=0.6 d=18 z=4 y=4.4 color=#e8a030
-  part greeble n=8 w=8 d=12 z=6 y=4 size=1.6 seed=5 color=#6a7060
-  part light r=1.1 x=20 z=10 color=#ff5030 mirror=1
+# An Underforge tug: a block of a hull, ram plates, four engines, furnace glow.
+model anvil
+  part hull len=38 wid=15 hgt=10 shape=box round=2 color=#6a5e56
+  part plate pts="-9,-20;9,-20;11,-14;-11,-14" thick=2 y=2 color=#3e3632
+  part box w=5 h=6 d=24 x=10 z=4 taper=0.2 color=#54483f mirror=1
+  part wing span=16 root=14 tip=10 sweep=3 z=8 thick=3 color=#5e524a stripe=#ff5a3c
+  part engine r=3 len=8 x=6 z=19 glow=#ff6a3c color=#3a322c
+  part engine r=3 len=8 x=13 z=17 glow=#ff6a3c color=#3a322c
+  part dome rx=3 ry=2 rz=5 z=-8 y=5 color=#ff8a50 emit=0.6
+  part greeble n=10 w=10 d=20 z=4 y=5 size=1.8 seed=21 color=#7a6c62
+  part light r=1.1 x=17 z=6 color=#ff5030 mirror=1
 
-# Light as a breath: a teardrop, forward-swept crescent wings, one big glowing engine with a ring.
-model wisp
-  part hull len=32 wid=8 hgt=6 shape=tear color=#e8ecf4
-  part wing span=15 root=10 tip=3 sweep=-5 z=2 thick=1 dihedral=1.5 color=#d8dcec stripe=#9a6cff
-  part wing span=8 root=6 tip=2 sweep=5 z=11 thick=0.8 color=#c8ccdc
-  part engine r=3.4 len=8 z=15 glow=#a8f0ff color=#8890a0
-  part ring r=4.6 thick=0.6 z=14 pitch=90 color=#a8f0ff emit=0.8
-  part dome rx=2.6 ry=2.6 rz=6 z=-5 y=2.2 color=#80f0ff emit=0.6 glass=1
-  part light r=0.9 x=15 z=1 color=#c0a0ff mirror=1
+# A colonists' glider: a teardrop of clear glass, wide gull wings with amber edges.
+model lumen
+  part hull len=30 wid=9 hgt=6 shape=tear color=#e8e4dc
+  part dome rx=3.2 ry=3 rz=9 z=-3 y=2.4 color=#ffd890 emit=0.4 glass=1
+  part wing span=22 root=12 tip=4 sweep=2 z=3 thick=0.9 dihedral=3 color=#f0ece4 stripe=#ffb347
+  part wing span=10 root=6 tip=2 sweep=4 z=12 thick=0.7 color=#e0dcd4
+  part engine r=2.8 len=6 z=15 glow=#ffcf6a color=#8a8478
+  part ring r=3.8 thick=0.5 z=14 pitch=90 color=#ffcf6a emit=0.8
+  part light r=0.9 x=22 z=4 color=#ffb347 mirror=1
 
-# The smuggler: dark arrow hull, red stripes, canards, two nacelles with tail fins.
-model corsair
-  part hull len=40 wid=10 hgt=6.5 shape=arrow color=#3a3442
-  part wing span=17 root=15 tip=4 sweep=12 z=7 thick=1.4 color=#4a4252 stripe=#e02838
-  part wing span=7 root=6 tip=2 sweep=3 z=-10 thick=1 color=#4a4252 stripe=#e02838
-  part hull len=16 wid=5 hgt=4 shape=cigar x=7 z=10 y=-0.5 color=#2a2630 mirror=1
-  part engine r=2.4 len=6 x=7 z=19 glow=#ff4050 color=#2a2630
-  part fin h=7 root=8 tip=3 sweep=5 x=7 z=12 y=1 roll=-15 mirror=1 color=#4a4252
-  part dome rx=2.6 ry=2.2 rz=6 z=-6 y=2.6 color=#ff5060 emit=0.55
-  part gun r=0.9 len=10 x=3 z=-17 color=#1a1a20
-  part box w=1.2 h=0.5 d=24 y=3.3 z=2 color=#e02838
-  part light r=0.9 x=17 z=12 color=#ff3040 mirror=1
+# A Black Fleet picket: an arrow of black glass with violet seams and twin fins.
+model cutter
+  part hull len=42 wid=10 hgt=6 shape=arrow color=#2a2636
+  part plate pts="0,-21;6,0;0,18;-6,0" thick=0.8 y=3.2 color=#8a5cff emit=0.5
+  part wing span=18 root=16 tip=3 sweep=14 z=8 thick=1.2 color=#34304a stripe=#b48cff
+  part fin h=8 root=8 tip=2 sweep=6 x=6 z=13 y=1 roll=-10 mirror=1 color=#34304a
+  part engine r=2.4 len=7 x=6 z=20 glow=#b48cff color=#1e1a28
+  part dome rx=2.4 ry=2 rz=6 z=-7 y=2.6 color=#b48cff emit=0.6
+  part gun r=0.8 len=12 x=3 z=-16 color=#141218
+  part light r=0.9 x=18 z=13 color=#8a5cff mirror=1
 
-# The kingfisher: a blue needle with an orange belly, long slim wings and a beak.
-model halcyon
-  part hull len=38 wid=8 hgt=6 shape=needle color=#2a78d8
-  part hull len=26 wid=6 hgt=3 shape=cigar y=-1.8 z=3 color=#ff8a30
-  part wing span=21 root=11 tip=4 sweep=9 z=4 thick=1.1 dihedral=-1 color=#3a88e8 stripe=#ff8a30
-  part wing span=8 root=6 tip=2.5 sweep=4 z=15 thick=0.8 color=#2a68c0
-  part engine r=2.2 len=7 x=3.5 z=18 glow=#60c8ff color=#1a3a6a
-  part dome rx=2.3 ry=2.2 rz=6 z=-6 y=2.2 color=#80e8ff emit=0.6
-  part spike r=0.9 len=6 z=-21 color=#ffb050
-  part light r=0.8 x=21 z=8 color=#ffa040 mirror=1
+# The twilight patrol: a broad hammer hull, long straight wings, lanterns at the tips.
+model terminus
+  part hull len=36 wid=12 hgt=7 shape=hammer round=2 color=#b8a890
+  part wing span=26 root=12 tip=8 sweep=1 z=4 thick=1.8 color=#a89880 stripe=#ff8a3a
+  part box w=2 h=2 d=6 x=26 z=4 color=#ffcf6a emit=0.8 mirror=1
+  part fin h=7 root=9 tip=4 sweep=3 z=14 y=2 color=#988870
+  part engine r=2.8 len=7 x=7 z=18 glow=#ff9a50 color=#5e5444
+  part dome rx=3 ry=2.4 rz=6 z=-7 y=3 color=#ffcf6a emit=0.5
+  part gun r=1 len=10 x=8 z=-12 color=#4a4236
+  part greeble n=6 w=8 d=12 z=2 y=3.4 size=1.4 seed=31 color=#a89880
 
-# The Directorate's heavy fighter-bomber: broad swept wings, three engines, wing guns, missiles.
-model warhawk
-  part hull len=42 wid=12 hgt=8 shape=dart color=#6a7468
-  part wing span=23 root=20 tip=6 sweep=14 z=6 thick=2 dihedral=-1.5 color=#5a6458 stripe=#d0c040
-  part wing span=10 root=8 tip=3 sweep=5 z=17 thick=1.2 color=#5a6458
-  part fin h=8 root=10 tip=4 sweep=5 x=5 z=14 y=2 roll=-10 mirror=1 color=#5a6458
-  part engine r=3 len=8 z=21 glow=#ff8040 color=#3a403a
-  part engine r=2.4 len=7 x=7 z=19 glow=#ff8040 color=#3a403a
-  part gun r=1.2 len=10 x=13 z=-2 color=#2a2e2a
-  part hull len=10 wid=2.4 hgt=2.4 shape=cigar x=18 z=7 y=-1.6 color=#e0d8c0 mirror=1
-  part dome rx=3 ry=2.4 rz=7 z=-7 y=3.4 color=#ffd040 emit=0.5
-  part greeble n=6 w=8 d=14 z=4 y=3.6 size=1.3 seed=9 color=#7a8478
-  part light r=1 x=23 z=14 color=#40ff60 mirror=1
+# Krenn's interceptor: a heavy wedge, forward canards, three engines, Directorate blue.
+model vigil
+  part hull len=40 wid=13 hgt=7 shape=wedge color=#5a6a84
+  part hull len=20 wid=6 hgt=5 shape=cigar x=11 z=8 color=#46546a mirror=1
+  part wing span=20 root=18 tip=6 sweep=10 z=8 thick=2 color=#52627c stripe=#8ad8ff
+  part wing span=9 root=6 tip=3 sweep=-2 z=-10 thick=1.2 color=#52627c
+  part engine r=2.6 len=7 x=11 z=19 glow=#80c8ff color=#36404e
+  part engine r=3.2 len=7 z=20 glow=#a0e0ff color=#36404e
+  part dome rx=2.8 ry=2.4 rz=6 z=-6 y=3 color=#8ad8ff emit=0.5
+  part gun r=1.1 len=12 x=6 z=-14 color=#2a3240
+  part light r=1 x=20 z=12 color=#ff4040 mirror=1
 
-# Three pairs of wings in white and gold, a halo around the hull.
-model seraphim
-  part hull len=40 wid=7 hgt=6 shape=needle color=#f0f0f6
-  part wing span=17 root=10 tip=3 sweep=-3 z=-5 thick=0.9 dihedral=3 color=#cfcadc stripe=#ffc040
-  part wing span=22 root=12 tip=4 sweep=8 z=5 thick=0.9 color=#dcd8e6 stripe=#ffc040
-  part wing span=14 root=8 tip=3 sweep=10 z=14 thick=0.8 dihedral=-2 color=#c4c0d2 stripe=#ffc040
-  part ring r=7 thick=0.7 z=4 color=#ffd060 emit=0.5
-  part engine r=2.4 len=7 z=19 glow=#ffe090 color=#c8c0d0
-  part engine r=1.6 len=5 x=5 z=17 glow=#ffe090 color=#c8c0d0
-  part dome rx=2.2 ry=2.2 rz=7 z=-7 y=2.2 color=#ffe070 emit=0.65 glass=1
-  part light r=0.9 x=22 z=8 color=#ffffff mirror=1
+# A yacht of Kalliope's archive: white stone, a violet glass keel, a halo ring.
+model sibyl
+  part hull len=40 wid=10 hgt=7 shape=tear color=#f0ece6
+  part crystal r=2.6 len=26 z=4 y=-3 rot=90 color=#b48cff emit=0.6
+  part wing span=20 root=14 tip=6 sweep=8 z=5 thick=1.4 dihedral=1 color=#e8e4dc stripe=#b48cff
+  part ring r=7 thick=0.6 z=10 color=#d6c2ff emit=0.7 group=spin spin=60
+  part engine r=2.4 len=6 x=6 z=18 glow=#d6c2ff color=#9a948c
+  part dome rx=3 ry=2.6 rz=7 z=-6 y=2.8 color=#d6c2ff emit=0.6 glass=1
+  part light r=0.9 x=20 z=8 color=#b48cff mirror=1
 
-# Okonjo's last design: the Lancer grown up, white and sun-gold, a ring around the main engine.
-model zenithmk2
-  part hull len=44 wid=12 hgt=7.5 shape=dart color=#e8ecf2
-  part hull len=20 wid=6.5 hgt=4.5 shape=cigar z=10 y=-1 x=10 color=#9aa4b4 mirror=1
-  part wing span=21 root=19 tip=6 sweep=12 z=6 thick=1.7 dihedral=-1 color=#d4dae4 stripe=#ffb020
-  part wing span=8 root=7 tip=3 sweep=3 z=-12 thick=1 color=#c4cad4 stripe=#ffb020
-  part fin h=8 root=10 tip=4 sweep=5 z=14 y=2.5 color=#c4cad4
-  part engine r=3.6 len=7 z=22 glow=#ffd060 color=#5a6474
-  part engine r=2.8 len=7 x=10 z=21 glow=#ffd060 color=#5a6474
-  part ring r=5 thick=0.8 z=22 pitch=90 color=#ffc040 emit=0.9
-  part dome rx=3.2 ry=2.8 rz=8 z=-6 y=3 color=#ffc040 emit=0.6
-  part gun r=1 len=14 x=4.5 z=-16 color=#4a5260
-  part box w=1.6 h=0.5 d=30 y=3.8 z=-1 color=#ffb020
-  part light r=1.1 x=21 z=12 color=#ffd060 mirror=1
+# The Nadir Lancer: the dart grown long, black glass wings over amber, four engines.
+model nadirmk
+  part hull len=44 wid=12 hgt=7 shape=dart color=#d0d4e0
+  part hull len=22 wid=6 hgt=5 shape=cigar x=11 z=8 color=#2a2636 mirror=1
+  part wing span=24 root=20 tip=5 sweep=15 z=8 thick=1.8 dihedral=-2 color=#2e2a3c stripe=#ffb347
+  part wing span=10 root=7 tip=2 sweep=-4 z=-11 thick=1 color=#2e2a3c stripe=#b48cff
+  part fin h=8 root=9 tip=3 sweep=6 x=6 z=15 y=1 roll=-16 mirror=1 color=#2e2a3c
+  part engine r=2.6 len=8 x=11 z=21 glow=#ffb347 color=#3a3648
+  part engine r=2.2 len=7 x=5 z=21 glow=#b48cff color=#3a3648
+  part dome rx=3 ry=2.6 rz=7 z=-6 y=2.8 color=#ffc860 emit=0.6
+  part gun r=1 len=14 x=5 z=-16 color=#1e1a28
+  part plate pts="0,-22;5,-4;0,10;-5,-4" thick=0.8 y=3.6 color=#8a5cff emit=0.5
+  part light r=1 x=24 z=14 color=#ffb347 mirror=1
 
-# An ancient hull: bronze and verdigris, crystals glowing from within.
-model relic
-  part hull len=42 wid=11 hgt=8 shape=hex round=3 color=#8a6a3a
-  part wing span=18 root=18 tip=10 sweep=6 z=6 thick=2.2 dihedral=-2 color=#5a8a6a stripe=#3ad8c0
-  part crystal r=2.4 len=12 x=12 z=4 y=2 color=#40ffe0 emit=0.9 mirror=1
-  part crystal r=3 len=14 z=-6 y=4 color=#40ffe0 emit=0.8
-  part engine r=3.4 len=8 z=21 glow=#40ffd0 color=#6a5030
-  part engine r=2.2 len=6 x=6 z=20 glow=#40ffd0 color=#6a5030
-  part ring r=6.5 thick=1 z=9 color=#b08840
-  part spike r=1 len=7 x=17 z=3 color=#b08840 mirror=1
-  part greeble n=10 w=8 d=24 z=2 y=4 size=1.4 seed=21 color=#7a5a30
-  part light r=1 x=19 z=10 color=#40ffe0 mirror=1
+# Mirow's glider: green-gold petals around a seed pod, a hundred years old.
+model mirowglider
+  part sphere r=6 z=-2 color=#c8b88a
+  part plate pts="0,-20;8,-6;0,4;-8,-6" thick=1 y=0.5 color=#90d870 emit=0.3
+  part wing span=20 root=14 tip=3 sweep=-4 z=2 thick=1 dihedral=4 color=#a8c878 stripe=#ffe6a0
+  part wing span=12 root=8 tip=2 sweep=8 z=10 thick=0.8 color=#98b868
+  part engine r=2.4 len=6 z=12 glow=#c0ff9a color=#6a6450
+  part ring r=8 thick=0.4 z=0 color=#d0ff8a emit=0.7 group=spin spin=40
+  part dome rx=2.6 ry=2.4 rz=5 z=-8 y=3 color=#d0ff8a emit=0.5 glass=1
 
 model target
   part disc r=14 h=4 color=#5a6270

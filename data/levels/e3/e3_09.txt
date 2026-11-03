@@ -66,7 +66,7 @@ level e3_09
   at 127.3 ground e3_cutter form=column x=169 gap=1.5 path=ground dir=180 speed=21
   at 127.5 wave e3_cinder n=18 form=random range=620 gap=0.2 path=dive turn=44 speed=212
   at 131.3 wave e3_hunter n=5 form=column gap=0.6 path=strafe side=1 y=120 amp=60 freq=0.4 speed=150
-  at 135   pickup plan x=34 item=sunheart
+  at 135   pickup plan x=34 item=archivecore
   at 136.7 ground e3_forgeturret form=line x=251 spacing=220
   at 137.7 wave e3_destroyer x=360 path=hover stop=178 wait=10
   at 139.7 wave e3_forgemite n=7 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=260 dur=4 mirror=1

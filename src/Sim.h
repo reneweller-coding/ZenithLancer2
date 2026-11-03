@@ -181,6 +181,11 @@ struct Bullet
     float       m_length = 0.0f;     ///< drawn this long along its way
     float       m_phase = 0.0f;      ///< weaving shots: where in their swing they start (radians)
     bool        m_grazed = false;    ///< it has grazed a pilot (counts once)
+    float       m_absorb = 0.0f;     ///< a well: swallows the enemies' bullets this close
+    float       m_span = 0.0f;       ///< a tether shot: half the length of the burning line between its ends
+    float       m_ripen = 0.0f;      ///< a seed: bursts into a ring of its splinters at this age
+    bool        m_return = false;    ///< a boomerang: turns back to its pilot halfway
+    bool        m_back = false;      ///< ... and is on its way back
 };
 
 /** @brief A pilot's beam this step (the renderer draws it from its muzzle up the field). */

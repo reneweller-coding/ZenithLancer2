@@ -1,311 +1,297 @@
-# Sidekicks: they fly beside the ship and fire with the trigger (their shot lines use level 1).
-# place: fixed (beside the ship), orbit (circling it), trail (behind), front (ahead). aim: forward or nearest.
-# Balance: tier 1 ~12 dmg/s, tier 5 ~55 (ammo + reload: the sustained rate; charge: one shot per charge).
+# Sidekicks of part two's workshop (tools/gen_workshop2.py); their models are in data/models/gear.txt.
 
-# ---------------------------------------------------------------------------------------------------- tier 1
-
-sidekick pip
-  title "Pip-Drohne"
-  title_en "Pip Drone"
-  desc "Eine kleine Drohne mit einem einzigen Lauf. Schießt geradeaus, immer, ohne zu fragen."
-  desc_en "A small drone with a single barrel. Fires straight ahead, always, without asking."
+sidekick ashdrone
+  title "Aschendrohne"
+  title_en "Ash Drone"
+  desc "Eine kleine Drohne aus der Unterschmiede mit einem einzigen Lauf. Schießt bernsteinfarbene Bolzen geradeaus."
+  desc_en "A small Underforge drone with a single barrel. Fires amber bolts straight ahead."
   price 500
   tier 1
-  model pip
+  model ashdrone
   place fixed
   aim forward
   rate 4
-  shot row speed=900 dmg=3 size=3.5 color=#90ffd0 sprite=pulse
+  shot row speed=900 dmg=3 size=3.5 color=#ffb347 sprite=bolt
 
-sidekick spark
-  title "Funke"
-  title_en "Spark"
-  desc "Billig, flink und mit eigenem Zielsucher: kreist um das Schiff und schießt auf den nächsten Gegner, wo immer er ist."
-  desc_en "Cheap, nimble and with a seeker of its own: circles the ship and fires at the nearest enemy, wherever it is."
+sidekick firefly
+  title "Leuchtkäfer"
+  title_en "Firefly"
+  desc "Billig und flink: kreist um das Schiff und schießt Funken auf den nächsten Gegner."
+  desc_en "Cheap and nimble: circles the ship and shoots sparks at the nearest enemy."
   price 350
   tier 1
-  model spark
+  model firefly
   place orbit
   aim nearest
   rate 3
-  shot row speed=850 dmg=3.3 size=3 color=#ffe080 sprite=spark
+  shot row speed=850 dmg=3.3 size=3 color=#ffe08a sprite=spark
 
-sidekick sparrow
-  title "Sperling"
-  title_en "Sparrow"
-  desc "Ein winziger Jäger, der vor dir herfliegt und zwei Nadeln im Takt eines Vogelherzens abgibt."
-  desc_en "A tiny fighter that flies ahead of you and fires two needles to the beat of a bird's heart."
+sidekick swiftlet
+  title "Seglerchen"
+  title_en "Swiftlet"
+  desc "Ein winziger Kurier, der vor dem Bug fliegt und zwei Nadeln auf einmal abfeuert."
+  desc_en "A tiny courier that flies ahead of the nose and fires two needles at once."
   price 800
   tier 1
-  model sparrow
+  model swiftlet
   place front
   aim forward
   rate 6
-  shot row n=2 dx=4 speed=1150 dmg=1.1 size=2.5 color=#ffcf80 sprite=needle_p
+  shot row n=2 dx=4 speed=1150 dmg=1.1 size=2.5 color=#8ad8ff sprite=needle_p
 
-sidekick rocketpod
-  title "Raketenkapsel"
-  title_en "Rocket Pod"
-  desc "Sechs Lenkraketen in einer Kapsel. Feuert sie in schneller Folge ab und lädt dann eine nach der anderen nach."
-  desc_en "Six guided missiles in one pod. Fires them in quick succession, then reloads them one by one."
+sidekick minepod
+  title "Minenkapsel"
+  title_en "Mine Pod"
+  desc "Wirft kleine Treibminen, die kurz vor dir abbremsen und platzen. Sechs Stück, dann lädt sie nach."
+  desc_en "Throws small drift mines that brake just ahead of you and burst. Six of them, then it reloads."
   price 1600
   tier 1
-  model rocketpod
+  model minepod
   place fixed
   aim forward
   rate 5
   ammo 6
   reload 0.9
-  shot homing speed=420 accel=500 home=240 dmg=12 size=3.5 life=1.8 color=#ff8a50 sprite=rocket
+  shot bomb speed=520 drag=1.8 life=0.7 radius=30 dmg=12 size=4 color=#ff7a50 sprite=bomb
 
-sidekick bulwark
-  title "Bollwerk"
-  title_en "Bulwark"
-  desc "Ein schwer gepanzerter Begleiter, der hinter dir fliegt und Wachkugeln um dein Schiff kreisen lässt. Was dir zu nahe kommt, prallt dagegen."
-  desc_en "A heavily armoured escort that flies behind you and sets guard orbs circling your ship. Whatever comes too close bounces off."
+sidekick shardguard
+  title "Splitterwache"
+  title_en "Shard Guard"
+  desc "Folgt dir wie ein Schatten und lässt einen Kranz aus Glassplittern um sich kreisen, der Verfolger zerschneidet."
+  desc_en "Follows you like a shadow and keeps a wreath of glass splinters circling round it that cuts up pursuers."
   price 2200
   tier 1
-  model bulwark
+  model shardguard
   place trail
   aim forward
   rate 1.2
-  shot orbit n=2 range=34 spin=260 life=1.8 dmg=5 size=4.5 pierce=3 color=#b0c8ff sprite=orbit
+  shot orbit n=3 range=30 spin=-300 life=1.8 dmg=3.33 size=4 pierce=3 color=#b48cff sprite=shard
 
-# ---------------------------------------------------------------------------------------------------- tier 2
-
-sidekick glimmer
-  title "Glimmer"
-  title_en "Glimmer"
-  desc "Ein Kristallsplitter, der um dich kreist und funkelnde Sterne auf jeden Gegner in der Nähe wirft."
-  desc_en "A crystal shard that circles you and throws sparkling stars at every enemy nearby."
+sidekick lampion
+  title "Lampion"
+  title_en "Paper Lantern"
+  desc "Eine Papierlaterne aus den Dämmerstädten, in der statt einer Kerze ein Zielsucher brennt."
+  desc_en "A paper lantern from the twilight cities in which a seeker burns instead of a candle."
   price 3200
   tier 2
-  model glimmer
+  model lampion
   place orbit
   aim nearest
   rate 5
-  shot row speed=950 dmg=3.6 size=3 color=#e8d0ff sprite=star
+  shot row speed=950 dmg=3.6 size=3 color=#ffcf6a sprite=star
 
-sidekick lancet
-  title "Lanzette"
-  title_en "Lancet"
-  desc "Fliegt voraus und sticht mit einem schlanken Laser zu, der durch zwei Gegner hintereinander geht."
-  desc_en "Flies ahead and stabs with a slender laser that goes through two enemies in a row."
+sidekick stylus
+  title "Griffel"
+  title_en "Stylus"
+  desc "Ein schmaler Begleiter vor dem Bug, der Schienenbolzen durch zwei Ziele hintereinander treibt."
+  desc_en "A slender escort ahead of the nose that drives rail bolts through two targets in a row."
   price 4200
   tier 2
-  model lancet
+  model stylus
   place front
   aim forward
   rate 3
-  shot row speed=1400 dmg=6.5 size=2.8 pierce=2 color=#80ffe0 sprite=laser
+  shot row speed=1500 dmg=6.5 size=2.8 pierce=2 color=#d6c2ff sprite=rail
 
-sidekick charger
-  title "Ladekanone"
-  title_en "Charger"
-  desc "Sammelt anderthalb Sekunden lang Energie und entlädt sie dann in einer schweren Plasmakugel, die durch alles bricht."
-  desc_en "Gathers energy for a second and a half, then unloads it as a heavy plasma ball that breaks through everything."
+sidekick kiln
+  title "Brennofen"
+  title_en "Kiln"
+  desc "Heizt sich anderthalb Sekunden lang auf und stößt dann eine glühende Kugel aus, die durch die Reihen bricht und platzt."
+  desc_en "Heats up for a second and a half, then lets out a glowing ball that breaks through the ranks and bursts."
   price 5500
   tier 2
-  model charger
+  model kiln
   place fixed
   aim forward
   rate 4
   charge 1.5
-  shot row speed=520 accel=600 dmg=34 size=9 pierce=4 radius=40 life=1.6 color=#60a0ff sprite=plasma
+  shot row speed=480 accel=500 dmg=34 size=9 pierce=3 radius=44 life=1.6 color=#ff5a3c sprite=plasma
 
-sidekick flak
-  title "Flakturm"
-  title_en "Flak Tower"
-  desc "Ein kleiner Geschützturm, der hinter dir herfliegt und Splitterladungen auf den nächsten Gegner feuert. Sie platzen kurz vor dem Ziel."
-  desc_en "A small gun turret that trails behind you and fires fragmentation charges at the nearest enemy. They burst just short of the target."
+sidekick hailpod
+  title "Hagelkapsel"
+  title_en "Hail Pod"
+  desc "Fliegt hinter dir und schickt dem nächsten Gegner eine Ladung kleiner Brocken entgegen."
+  desc_en "Flies behind you and sends a load of small chunks at the nearest enemy."
   price 6800
   tier 2
-  model flak
+  model hailpod
   place trail
   aim nearest
   rate 1.6
-  shot burst n=4 spread=20 speed=900 life=0.45 radius=28 dmg=3.4 size=3 color=#ffb050 sprite=bolt
+  shot burst n=5 spread=24 speed=880 life=0.45 radius=24 dmg=2.72 size=3 color=#ff8a3a sprite=bolt
 
-# ---------------------------------------------------------------------------------------------------- tier 3
-
-sidekick warden
-  title "Wächter"
-  title_en "Warden"
-  desc "Ein treuer Wachposten an deiner Seite, der jeden Gegner in Reichweite mit grünen Plasmakugeln eindeckt."
-  desc_en "A loyal guard at your side that showers every enemy in range with green plasma orbs."
+sidekick watcher
+  title "Wächterauge"
+  title_en "Watcher"
+  desc "Ein Auge aus Schwarzglas neben dem Schiff, das schwere Kugeln auf den nächsten Gegner schießt."
+  desc_en "An eye of black glass beside the ship that fires heavy balls at the nearest enemy."
   price 8500
   tier 3
-  model warden
+  model watcher
   place fixed
   aim nearest
   rate 3.5
-  shot row speed=900 dmg=7.5 size=4.5 color=#70ff90 sprite=orbit
+  shot row speed=900 dmg=7.5 size=4.5 color=#8a5cff sprite=orb
 
-sidekick stinger
-  title "Stachel"
-  title_en "Stinger"
-  desc "Fliegt voraus wie eine Wespe und verteilt Dreierfächer aus Giftnadeln, die durch den ersten Gegner hindurchgehen."
-  desc_en "Flies ahead like a wasp and hands out three-way fans of poison needles that pass through the first enemy."
+sidekick gnat
+  title "Glasmücke"
+  title_en "Glass Gnat"
+  desc "Ein kleiner Splitterwerfer vor dem Bug: eine Garbe aus drei Glasnadeln, die durch das erste Ziel gehen."
+  desc_en "A small splinter thrower ahead of the nose: a sheaf of three glass needles that go through their first target."
   price 10000
   tier 3
-  model stinger
+  model gnat
   place front
   aim forward
   rate 3
-  shot fan n=3 spread=12 speed=1250 dmg=3.3 size=2.6 pierce=1 color=#ffe040 sprite=needle_p
+  shot burst n=3 spread=10 speed=1250 dmg=3.3 size=2.6 pierce=1 color=#b48cff sprite=needle_p
 
-sidekick cometpod
-  title "Kometenkapsel"
-  title_en "Comet Pod"
-  desc "Drei Kometen in einer Kapsel: Sie starten träge, werden immer schneller und zerplatzen in einer Glutwolke. Dann wird nachgeladen."
-  desc_en "Three comets in one pod: they start sluggishly, keep getting faster and burst in a cloud of embers. Then it reloads."
+sidekick slagpod
+  title "Schlackenkapsel"
+  title_en "Slag Pod"
+  desc "Drei schwere Schlackenkugeln, die langsam starten und dann rasend schnell werden. Danach muss sie nachladen."
+  desc_en "Three heavy slag balls that start slowly and then become furiously fast. Then it has to reload."
   price 13000
   tier 3
-  model cometpod
+  model slagpod
   place fixed
   aim forward
   rate 3
   ammo 3
   reload 1.6
-  shot row speed=260 accel=1300 dmg=46 size=7 pierce=1 radius=40 life=1.5 color=#ff7030 sprite=plasma
+  shot row speed=240 accel=1400 dmg=46 size=7 pierce=1 radius=40 life=1.5 color=#ff7a50 sprite=plasma
 
-sidekick arcpod
-  title "Bogenkapsel"
-  title_en "Arc Pod"
-  desc "Eine kreisende Spule, die Blitze auf den nächsten Gegner schleudert – und von dort auf zwei weitere."
-  desc_en "A circling coil that hurls lightning at the nearest enemy – and from there on to two more."
+sidekick relaynode
+  title "Relaisknoten"
+  title_en "Relay Node"
+  desc "Ein kreisender Knoten des alten Relaisnetzes. Er schickt Blitze, die über zwei Ziele springen."
+  desc_en "A circling node of the old relay network. It sends lightning that jumps across two targets."
   price 15500
   tier 3
-  model arcpod
+  model relaynode
   place orbit
   aim nearest
   rate 1.6
-  shot chain range=220 chain=2 dmg=7.5 color=#b080ff
+  shot chain range=230 chain=2 dmg=7.5 color=#8ad8ff
 
-# ---------------------------------------------------------------------------------------------------- tier 4
-
-sidekick phoenix
-  title "Phönix"
-  title_en "Phoenix"
-  desc "Ein Feuervogel aus Gießereistahl, der hinter dir fliegt und zwei Flammenzungen nach vorn speit."
-  desc_en "A firebird of foundry steel that flies behind you and spits two tongues of flame forward."
+sidekick salamander
+  title "Salamander"
+  title_en "Salamander"
+  desc "Eine Flammenechse aus der Esse, die hinter dir herzieht und einen breiten Feuerstrom nach vorn speit."
+  desc_en "A fire lizard from the furnace that trails behind you and spits a broad stream of flame forward."
   price 17000
   tier 4
-  model phoenix
+  model salamander
   place trail
   aim forward
   rate 8
-  shot flame n=2 spread=20 speed=520 life=0.5 dmg=1.7 size=5 color=#ff6a20
+  shot flame n=2 spread=24 speed=540 life=0.5 dmg=1.7 size=5 color=#ff5a3c
 
-sidekick hydra
-  title "Hydra"
-  title_en "Hydra"
-  desc "Drei Köpfe, drei Lenkraketen: Jede Salve fächert sich auf und sucht sich drei verschiedene Ziele."
-  desc_en "Three heads, three guided missiles: every salvo fans out and seeks three different targets."
+sidekick brood
+  title "Brut"
+  title_en "Brood"
+  desc "Ein Brutkorb des Urgitters, umgebaut: Er schickt drei Sucher los, die beim Einschlag zersplittern."
+  desc_en "A brood basket of the Prime, rebuilt: it sends out three seekers that shatter on impact."
   price 21000
   tier 4
-  model hydra
+  model brood
   place fixed
   aim forward
   rate 2.6
-  shot homing n=3 spread=40 speed=480 accel=300 home=280 dmg=5 size=3.5 life=1.8 color=#9cff50 sprite=rocket
+  shot homing n=3 spread=40 speed=480 accel=300 home=280 dmg=3.85 size=3.5 life=1.8 split=2 color=#b48cff sprite=spark
 
-sidekick lantern
-  title "Laterne"
-  title_en "Lantern"
-  desc "Eine kreisende Laterne aus Thalassa, die warme Lichtringe auf die Gegner wirft. Jeder Ring rollt durch zwei von ihnen."
-  desc_en "A circling lantern from Thalassa that casts warm rings of light at the enemy. Each ring rolls through two of them."
+sidekick wellspring
+  title "Quelle"
+  title_en "Wellspring"
+  desc "Ein kleiner Brunnen aus Schwarzglas, der um dich kreist und langsame Kugeln auf den nächsten Gegner wirft. Was ihnen zu nahe kommt, verschwindet."
+  desc_en "A small well of black glass that circles you and throws slow balls at the nearest enemy. Whatever comes too close to them vanishes."
   price 25000
   tier 4
-  model lantern
+  model wellspring
   place orbit
   aim nearest
   rate 2.5
-  shot row speed=600 dmg=15 size=6 pierce=2 life=1.2 color=#ffc860 sprite=ripple
+  shot well speed=420 life=1.2 absorb=22 dmg=15 size=6 color=#8a5cff sprite=orb
 
-sidekick sentinel
-  title "Wachposten"
-  title_en "Sentinel"
-  desc "Ein rotes Auge, das vor dir schwebt und jeden Gegner anvisiert. Fünf Schienenbolzen im Magazin, jeder durchschlägt drei Ziele."
-  desc_en "A red eye that hovers ahead of you and locks onto every enemy. Five rail bolts in the magazine, each one piercing three targets."
+sidekick marshal
+  title "Marschall"
+  title_en "Marshal"
+  desc "Ein Schienengeschütz der Schwarzen Flotte vor dem Bug: fünf Schüsse auf das nächste Ziel, jeder durch drei Gegner hindurch."
+  desc_en "A Black Fleet rail gun ahead of the nose: five shots at the nearest target, each through three enemies."
   price 30000
   tier 4
-  model sentinel
+  model marshal
   place front
   aim nearest
   rate 4
   ammo 5
   reload 0.6
-  shot row speed=1900 dmg=25 size=3.5 pierce=3 color=#ff6060 sprite=rail
+  shot row speed=1900 dmg=25 size=3.5 pierce=3 color=#8a5cff sprite=rail
 
-# ---------------------------------------------------------------------------------------------------- tier 5
-
-sidekick mirror
-  title "Spiegel"
-  title_en "Mirror"
-  desc "Eine Spiegelscherbe, die das Licht deiner Front auffängt und als Fächer aus drei Strahlen zurückwirft."
-  desc_en "A mirror shard that catches the light of your front gun and throws it back as a fan of three beams."
+sidekick prismdrone
+  title "Prismendrohne"
+  title_en "Prism Drone"
+  desc "Bricht Laserlicht in einen Fächer aus vier Strahlen, die geradeaus und schräg nach vorn gehen."
+  desc_en "Breaks laser light into a fan of four rays that go straight and diagonally forward."
   price 34000
   tier 5
-  model mirror
+  model prismdrone
   place fixed
   aim forward
   rate 4
-  shot fan n=3 spread=16 speed=1250 dmg=4 size=3 color=#e0f0ff sprite=laser
+  shot fan n=4 spread=24 speed=1250 dmg=3 size=3 color=#f2eeff sprite=laser
 
-sidekick seraph
-  title "Seraph"
-  title_en "Seraph"
-  desc "Ein geflügelter Begleiter aus weißem Gold. Er umkreist dich und schickt Paare suchender Sterne auf jeden Gegner in Sicht."
-  desc_en "A winged escort of white gold. It circles you and sends pairs of seeking stars at every enemy in sight."
+sidekick herald
+  title "Herold"
+  title_en "Herald"
+  desc "Ein weißer Bote aus Kalliope. Er umkreist dich und schickt Paare suchender Saatkörner auf jeden Gegner in Sicht."
+  desc_en "A white messenger from Kalliope. It circles you and sends pairs of seeking seeds at every enemy in sight."
   price 42000
   tier 5
-  model seraph
+  model herald
   place orbit
   aim nearest
   rate 4
-  shot homing n=2 spread=30 speed=700 home=300 dmg=6.5 size=4 life=1.4 color=#fff6c0 sprite=star
+  shot homing n=2 spread=30 speed=700 home=300 dmg=6.5 size=4 life=1.4 color=#f2eeff sprite=star
 
-sidekick eclipse
-  title "Finsternis"
-  title_en "Eclipse"
-  desc "Eine schwarze Kugel mit violetter Korona. Sie trinkt zwei Sekunden lang Licht und lässt es dann als verheerende Dunkelbombe frei."
-  desc_en "A black sphere with a violet corona. It drinks light for two seconds, then lets it go as a devastating dark bomb."
+sidekick nadircore
+  title "Nadirkern"
+  title_en "Nadir Core"
+  desc "Sammelt zwei Sekunden lang Licht und lässt dann ein Saatkorn fallen, das zu einem gewaltigen Ring aus Splittern aufbricht."
+  desc_en "Gathers light for two seconds, then drops a seed that bursts open into a huge ring of splinters."
   price 50000
   tier 5
-  model eclipse
+  model nadircore
   place trail
   aim forward
   rate 2
   charge 2.2
-  shot bomb speed=380 life=1 radius=110 dmg=125 size=12 color=#9040ff sprite=bomb
+  shot seed speed=360 life=1.2 ripen=0.7 split=16 radius=90 dmg=42.8 size=12 color=#ff5a3c sprite=big
 
-# ---------------------------------------------------------------------------------------------------- plans
-
-sidekick talon
-  title "Kralle"
-  title_en "Talon"
-  desc "Eine Jagddrohne der Fischer von Thalassa, aus Wrackteilen gebaut. Sie greift den nächsten Gegner an, und ihre Bolzen prallen von den Rändern zurück."
-  desc_en "A hunting drone the fishers of Thalassa built from wreckage. It goes for the nearest enemy, and its bolts bounce off the edges."
+sidekick liocharm
+  title "Lios Glücksbringer"
+  title_en "Lio's Charm"
+  desc "Ein Talisman, den Lio dir an den Bug geklebt hat, mit einer Kanone darin, die er nicht erklären will. Die Bolzen prallen von den Rändern ab."
+  desc_en "A charm Lio stuck to your nose, with a gun in it he will not explain. The bolts bounce off the edges."
   price 6000
   tier 9
   hidden 1
-  model talon
+  model liocharm
   place front
   aim nearest
   rate 4
-  shot bounce n=2 dx=6 bounce=2 speed=900 dmg=3.3 size=3 color=#ff9030 sprite=bolt
+  shot bounce n=2 dx=6 bounce=2 speed=900 dmg=3.3 size=3 color=#ffb347 sprite=bolt
 
-sidekick starling
-  title "Star"
-  title_en "Starling"
-  desc "Ein Geschenk des Chors: ein Schwarm aus Licht in Vogelgestalt. Er kreist um dich und schickt jeweils drei suchende Funken los."
-  desc_en "A gift from the Choir: a swarm of light in the shape of a bird. It circles you and sends out three seeking sparks at a time."
+sidekick mirowbee
+  title "Mirows Biene"
+  title_en "Mirow's Bee"
+  desc "Eine der kleinen Gärtnerinnen aus Mirows Garten. Sie kreist um dich und schickt drei suchende Pollen los."
+  desc_en "One of the little gardeners from Mirow's garden. It circles you and sends out three seeking pollen grains."
   price 26000
   tier 9
   hidden 1
-  model starling
+  model mirowbee
   place orbit
   aim nearest
   rate 3.8
-  shot homing n=3 spread=50 speed=650 home=360 dmg=4 size=3 life=1.4 color=#a0ffff sprite=spark
+  shot homing n=3 spread=50 speed=650 home=360 dmg=4 size=3 life=1.4 color=#d0ff8a sprite=spark

@@ -1321,6 +1321,49 @@ void Renderer::drawSprites( const World &w, const Catalog &cat )
         // Colour-blind aids: every enemy bullet in one colour that stands apart from the pilots' blue shots.
         if ( !b.m_player && m_bulletStyle == 2 ) c = { 255, 196, 40, 255 };
         else if ( !b.m_player && m_bulletStyle == 3 ) c = { 255, 50, 120, 255 };
+        if ( b.m_player && b.m_span > 0 )
+        {
+            // A tether shot: two bright ends and the burning line between them.
+            Vector2 side = { -dir.y, dir.x };
+            Vector2 ea = add( b.m_pos, mul( side, b.m_span ) ), eb = sub( b.m_pos, mul( side, b.m_span ) );
+            boost( 2.2f );
+            beam( ea, eb, r * 1.6f, c );
+            boost( 2.8f );
+            beam( ea, eb, r * 0.5f, WHITE );
+            sprite( T_SOFT, ea, r * 3.4f, c );
+            sprite( T_SOFT, eb, r * 3.4f, c );
+            sprite( T_CORE, ea, r * 1.6f, WHITE );
+            sprite( T_CORE, eb, r * 1.6f, WHITE );
+            continue;
+        }
+        if ( b.m_player && b.m_absorb > 0 )
+        {
+            // A well: a slow ring shows how far it drinks.
+            boost( 1.6f );
+            sprite( T_RING, b.m_pos, b.m_absorb * 2.1f, { c.r, c.g, c.b, 150 }, m_time * -120.0f );
+            sprite( T_SOFT, b.m_pos, r * 4.0f, c );
+            boost( 2.4f );
+            sprite( T_RING, b.m_pos, r * 2.2f, WHITE, m_time * 300.0f );
+            continue;
+        }
+        if ( b.m_player && b.m_ripen > 0 )
+        {
+            // A seed swells and brightens until it bursts.
+            float k = clampf( b.m_age / b.m_ripen, 0.0f, 1.0f );
+            boost( 1.8f + 1.2f * k );
+            sprite( T_SOFT, b.m_pos, r * ( 3.2f + 2.0f * k ), c );
+            sprite( T_HEX, b.m_pos, r * ( 2.0f + 1.2f * k ), mixColor( c, WHITE, k ), m_time * 200.0f );
+            continue;
+        }
+        if ( b.m_player && b.m_return )
+        {
+            // A boomerang: a spinning cross of blades.
+            boost( 2.2f );
+            sprite( T_SOFT, b.m_pos, r * 3.4f, c );
+            sprite( T_SHARD, b.m_pos, r * 2.6f, WHITE, m_time * 900.0f );
+            sprite( T_SHARD, b.m_pos, r * 2.6f, c, m_time * 900.0f + 90.0f );
+            continue;
+        }
         switch ( b.m_sprite )
         {
         case 0:   // orb

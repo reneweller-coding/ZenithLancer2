@@ -54,7 +54,7 @@ level e1_s1
   at 90.6  wave e1_frostwing n=3 form=line x=360 spacing=200 path=chase turn=55 dur=3
   at 94.6  ground e1_frostturret form=random range=520 gap=0.8
   at 95    pickup cube x=305 item=e1_c22
-  at 97    pickup plan x=360 item=ember_core
+  at 97    pickup plan x=360 item=quillcell
   at 98    wave e1_spinner x=272 path=hover stop=151 wait=8
   at 98    text e1_s1_r3
   at 98.7  obstacle e1_cometrock n=2 form=random range=600 gap=0.8 path=drift speed=60

@@ -185,10 +185,10 @@ int sim( const std::string &dir, const std::string &level, int diff, uint32_t se
         {
             load = cat.m_arcadeShips[0].m_loadout;
             load.m_frontLv = 11;
-            load.m_rear = load.m_rear.empty() ? "tailgun" : load.m_rear;
+            load.m_rear = load.m_rear.empty() ? "keelbolt" : load.m_rear;
             load.m_rearLv = 9;
-            load.m_gen = "singularity";
-            load.m_shield = "halo_s";
+            load.m_gen = "nadirheart";
+            load.m_shield = "corona";
         }
         // Survival is flown under arcade rules: the first arcade pilot's own gear and 3 lives.
         bool arcade = n == "survival" && !cat.m_arcadeShips.empty();
@@ -274,10 +274,10 @@ int replayTest( const std::string &dir, const std::string &level, int diff, uint
                 Loadout &o = h.m_load[0];
                 o = cat.m_arcadeShips[0].m_loadout;
                 o.m_frontLv = 11;
-                o.m_rear = o.m_rear.empty() ? "tailgun" : o.m_rear;
+                o.m_rear = o.m_rear.empty() ? "keelbolt" : o.m_rear;
                 o.m_rearLv = 9;
-                o.m_gen = "singularity";
-                o.m_shield = "halo_s";
+                o.m_gen = "nadirheart";
+                o.m_shield = "corona";
                 h.m_lives[0] = 2;
             }
             parseLoadout( h.m_load[0], loadout );
@@ -445,10 +445,10 @@ int goldenMake( const std::string &dataDir, const std::string &dir )
             {
                 Loadout &o = h.m_load[i];
                 o.m_frontLv = 11;
-                o.m_rear = o.m_rear.empty() ? "tailgun" : o.m_rear;
+                o.m_rear = o.m_rear.empty() ? "keelbolt" : o.m_rear;
                 o.m_rearLv = 9;
-                o.m_gen = "singularity";
-                o.m_shield = "halo_s";
+                o.m_gen = "nadirheart";
+                o.m_shield = "corona";
             }
         }
         startWorld( *w, cat, h );

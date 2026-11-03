@@ -434,7 +434,7 @@ void App::startSurvival()
     m_carry[0] = m_cat.m_arcadeShips[(size_t)m_pilot[0]].m_loadout;
     if ( m_rules & (int)RuleE::REAR )
     {
-        if ( m_carry[0].m_rear.empty() || !m_cat.weapon( m_carry[0].m_rear ) ) m_carry[0].m_rear = "tailgun";
+        if ( m_carry[0].m_rear.empty() || !m_cat.weapon( m_carry[0].m_rear ) ) m_carry[0].m_rear = "keelbolt";
         m_carry[0].m_rearLv = std::max( m_carry[0].m_rearLv, m_carry[0].m_frontLv );
     }
     m_lives[0] = m_rules & (int)RuleE::ONELIFE ? 1 : 3;

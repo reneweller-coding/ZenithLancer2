@@ -84,5 +84,5 @@ foreach( flow campaign arcade boss modes )
 endforeach()
 # The campaign's end: episode 4's last mission flown with strong gear, the ending film and text, the scores.
 add_test( NAME app_finale COMMAND ZenithLancer2 --apptest ${CMAKE_SOURCE_DIR}/tools/apptest_finale.txt --level e4_10
-          --difficulty 1 --loadout "front=tempest:11,rear=hailstorm:9,gen=singularity,shield=halo_s" )
+          --difficulty 1 --loadout "front=tribunal:11,rear=cinderstorm:9,gen=nadirheart,shield=corona" )
 set_tests_properties( app_finale PROPERTIES ENVIRONMENT "ZENITH_HOME=${CMAKE_BINARY_DIR}/testhome_finale" )

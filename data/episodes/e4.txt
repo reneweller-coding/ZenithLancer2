@@ -10,11 +10,11 @@ episode 4
   ending e4_ending
   swarm every=3.6 group=6 e4_sdart e4_sring e4_sneedle e4_smoth
   credits 60000
-  ship warhawk
-  front helix 4
-  rear halo 3
-  side hydra phoenix
-  gen starforge
-  shield prismshield
-  special supernova
+  ship vigil
+  front braid 4
+  rear wellring 3
+  side brood salamander
+  gen dwarfcore
+  shield glassward
+  special dwarfstorm
   arcade e4_01 e4_03 e4_05 e4_06 e4_09 e4_10

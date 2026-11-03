@@ -10,11 +10,11 @@ episode 2
   ending e2_ending
   swarm every=4 group=6 e2_sdart e2_sring e2_sneedle e2_smoth
   credits 12000
-  ship kestrel
-  front hornet 3
-  rear sweep 2
-  side glimmer pip
-  gen fusion
-  shield mantle
-  special drones
+  ship swift
+  front moth 3
+  rear pendulum 2
+  side lampion ashdrone
+  gen forgecore
+  shield duskveil
+  special fireflies
   arcade e2_01 e2_03 e2_05 e2_06 e2_08 e2_10

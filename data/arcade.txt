@@ -1,71 +1,71 @@
-# The arcade's pilots: a hull with its starting gear (power-ups and gun pickups change it in flight).
+# The arcade's pilots of part two (tools/gen_workshop2.py): a hull with its starting gear.
 
-pilot lancer
-  title "Lancer"
-  title_en "Lancer"
-  desc "Ausgewogen: solide Panzerung, die Pulslanze und ein Heckschütze, der dir den Rücken freihält. Die Nova räumt auf, wenn es eng wird."
-  desc_en "Balanced: solid armour, the Pulse Lance and a Tail Gunner that keeps your back clear. The Nova cleans up when it gets tight."
-  ship lancer
-  front pulse 1
-  rear tailgun 1
-  gen dynamo
-  shield ward
-  special nova_s
+pilot wing
+  title "Lancerflügel"
+  title_en "Lancer Wing"
+  desc "Ausgewogen wie Nadias eigener Flug: Dämmerbolzen, Kielbolzen für den Rücken und eine Leuchtbombe, wenn es eng wird."
+  desc_en "Balanced like Nadia's own flight: Dusk Bolts, Keel Bolts for your back and a Flare Bomb when it gets tight."
+  ship lancer2
+  front dusk 1
+  rear keelbolt 1
+  gen duskturbine
+  shield screen
+  special flarebomb
 
-pilot kestrel
-  title "Turmfalke"
-  title_en "Kestrel"
-  desc "Schnell und zerbrechlich, mit der gefräßigen Drehkanone und einem Funken als Begleiter. Die Barriere ist dein Rettungsring."
-  desc_en "Fast and fragile, with the energy-hungry Rotary Cannon and a Spark as escort. The Barrier is your lifeline."
-  ship kestrel
-  front vulcan 1
-  side spark -
-  gen dynamo
-  shield veil
-  special barrier
+pilot courier
+  title "Kurier"
+  title_en "Courier"
+  desc "Schnell und zerbrechlich wie Lio: die tanzende Nietkanone, ein Leuchtkäfer und die Glaskuppel als Rettungsring."
+  desc_en "Fast and fragile like Lio: the dancing Riveter, a Firefly and the Glass Dome as a lifeline."
+  ship swift
+  front rivet 1
+  side firefly -
+  gen duskturbine
+  shield haze
+  special glassdome
 
-pilot bastion
-  title "Bastion"
-  title_en "Bastion"
-  desc "Langsam wie ein Gießereikran, aber kaum kleinzukriegen: Streukanone vorn, Mörser hinten, ein dicker Mantel und Naniten für den Notfall."
-  desc_en "Slow as a foundry crane but hard to bring down: Scattergun up front, Mortar behind, a thick Mantle and nanites for emergencies."
-  ship bastion
-  front scatter 1
-  rear mortar 1
-  gen dynamo
-  shield mantle
-  special repair
+pilot smith
+  title "Schmied"
+  title_en "Smith"
+  desc "Langsam wie ein Schlepper aus der Unterschmiede, aber kaum kleinzukriegen: Glutschrot, Treibminen und Flickwerk."
+  desc_en "Slow as an Underforge tug but hard to bring down: Cinder Shot, Drift Mines and Patchwork."
+  ship anvil
+  front cinderburst 1
+  rear driftmine 1
+  gen duskturbine
+  shield duskveil
+  special patchwork
 
-pilot wisp
-  title "Irrlicht"
-  title_en "Wisp"
-  desc "Winzig und flink, mit dem Nadelwerfer und zwei Funken im Schlepptau. Ein Treffer tut weh – also lass dich nicht treffen."
-  desc_en "Tiny and nimble, with the Needler and two Sparks in tow. A hit hurts – so don't get hit."
-  ship wisp
-  front needle 1
-  side spark spark
-  gen dynamo
-  shield veil
-  special magnet
+pilot glider
+  title "Gleiter"
+  title_en "Glider"
+  desc "Leicht wie Glas: Glassplitter vorn, zwei Leuchtkäfer an den Seiten und ein Magnetstein für die Beute."
+  desc_en "Light as glass: Glass Splinters up front, two Fireflies at the sides and a Lodestone for the loot."
+  ship lumen
+  front shard 1
+  side firefly firefly
+  gen duskturbine
+  shield haze
+  special lodestone
 
-pilot corsair
-  title "Korsar"
-  title_en "Corsair"
-  desc "Quills alter Schmugglerjäger mit dem Hornissenschwarm, der sich seine Ziele selbst sucht. Ohne Heckwaffe, aber mit einem Schwarm Kampfdrohnen."
-  desc_en "Quill's old smuggler fighter with the Hornet Swarm, which finds its own targets. No rear gun, but a swarm of combat drones."
-  ship corsair
-  front hornet 1
-  gen dynamo
-  shield ward
-  special drones
+pilot picket
+  title "Vorposten"
+  title_en "Picket"
+  desc "Ein Boot der Schwarzen Flotte mit Motten vorn und einem Schwarm Glühwürmchen in Reserve."
+  desc_en "A Black Fleet boat with Moths up front and a swarm of Fireflies in reserve."
+  ship cutter
+  front moth 1
+  gen duskturbine
+  shield screen
+  special fireflies
 
-pilot halcyon
-  title "Eisvogel"
-  title_en "Halcyon"
-  desc "Der Aufklärer aus Thalassa mit dem Wellenbrecher, dessen Ringe durch ganze Reihen rollen. Die Zeitlupe verschafft dir Luft."
-  desc_en "The scout from Thalassa with the Wavebreaker, whose rings roll through whole rows. Slow Motion buys you breathing room."
-  ship halcyon
-  front ripple 1
-  gen dynamo
-  shield veil
-  special timeslow
+pilot patrol
+  title "Streife"
+  title_en "Patrol"
+  desc "Die Streife der Dämmerstädte: Terminatorwellen und ein Stillstand, wenn die Zeit knapp wird."
+  desc_en "The twilight cities' patrol: Terminator Waves and a Standstill when time runs short."
+  ship terminus
+  front terminator 1
+  gen duskturbine
+  shield haze
+  special standstill

@@ -1,13 +1,10 @@
-# Rear guns: two modes each (the mode button switches); shot lines take mode=1 or mode=2.
-# Balance: about 40-55 % of a front gun of the same tier in either mode (work/calc.py shows both).
+# Rear guns of part two's workshop (tools/gen_workshop2.py): each has two modes.
 
-# ---------------------------------------------------------------------------------------------------- tier 1
-
-rear tailgun
-  title "Heckschütze"
-  title_en "Tail Gunner"
-  desc "Zwei Läufe am Heck. Hält dir entweder die Verfolger vom Leib oder streut schräg nach vorn zu den Seiten."
-  desc_en "Two barrels in the tail. Keeps pursuers off your back – or sprays diagonally forward and out to the sides."
+rear keelbolt
+  title "Kielbolzen"
+  title_en "Keel Bolts"
+  desc "Zwei Läufe im Kiel. Feuert nach hinten in einem wachsenden Fächer – oder schräg in alle vier Richtungen, ein Kreuz um dein Schiff."
+  desc_en "Two barrels in the keel. Fires backwards in a widening fan – or diagonally in all four directions, a cross around your ship."
   price 600
   tier 1
   rate 4..6
@@ -15,21 +12,21 @@ rear tailgun
   sound pulse
   mode1 "Heck"
   mode1_en "Rear"
-  mode2 "Seiten"
-  mode2_en "Sides"
-  shot back lv=1-3 mode=1 n=1 speed=800 dmg=3.2..4.2 size=4 color=#ffb070 sprite=pulse
-  shot back lv=4-7 mode=1 n=2 spread=14..22 speed=800 dmg=3..4 size=4 color=#ffb070 sprite=pulse
-  shot back lv=8-11 mode=1 n=3 spread=24..32 speed=820 dmg=3.6..5.3 size=4.2 color=#ffc080 sprite=pulse
-  shot back lv=6-11 mode=1 n=2 spread=70..90 speed=760 dmg=1.5..3 size=3.5 color=#ffd0a0 sprite=pulse every=2
-  shot side lv=1-5 mode=2 n=1 angle=60..55 speed=800 dmg=1.6..2.6 size=4 color=#ffb070 sprite=pulse
-  shot side lv=6-11 mode=2 n=2 dx=12 angle=55..45 speed=820 dmg=1.7..3.6 size=4 color=#ffb070 sprite=pulse
-  shot side lv=9-11 mode=2 n=1 angle=88 speed=760 dmg=1.5..2.5 size=3.5 color=#ffd0a0 sprite=pulse
+  mode2 "Kreuz"
+  mode2_en "Cross"
+  shot back lv=1-3 mode=1 n=1 spread=0..6 speed=820 dmg=3.2..4.2 size=4 color=#ffb347 sprite=bolt
+  shot back lv=4-8 mode=1 n=2 spread=9..21 speed=820 dmg=2.89..5.62 size=4 color=#ffb347 sprite=bolt
+  shot back lv=9-11 mode=1 n=3 spread=24..30 speed=820 dmg=3.99..4.39 size=4 color=#ffb347 sprite=bolt
+  shot back lv=7-11 mode=1 n=2 spread=120..140 speed=760 dmg=0.12..5.75 size=3.5 color=#ffb347 sprite=bolt every=2
+  shot side lv=1-5 mode=2 n=1 dx=10 angle=45 speed=820 dmg=1.64..2.45 size=4 color=#ffb347 sprite=bolt
+  shot side lv=6-11 mode=2 n=2 dx=10 angle=45 speed=820 dmg=1.33..4.14 size=4 color=#ffb347 sprite=bolt
+  shot side lv=4-11 mode=2 n=1 angle=135 speed=760 dmg=0.06..1.24 size=3.5 color=#ffd27a sprite=bolt
 
-rear wingflare
-  title "Flügelfeuer"
-  title_en "Wingflare"
-  desc "Glühende Leuchtladungen aus den Flügelspitzen. Fegen die Flanken frei – oder feuern geradeaus und verbreitern so deine Front."
-  desc_en "Glowing flare charges from the wingtips. They sweep your flanks clear – or fire straight ahead and widen your front."
+rear sparkwing
+  title "Funkenflügel"
+  title_en "Spark Wings"
+  desc "Funkendüsen an den Flügelspitzen: Sie fegen die Flanken mit trägen Glutbällen frei – oder gabeln sich nach vorn zu einem schmalen Funkenfächer."
+  desc_en "Spark nozzles at the wingtips: they sweep the flanks with lazy embers – or fork forward into a narrow fan of sparks."
   price 1500
   tier 1
   rate 3.5..5.5
@@ -37,60 +34,59 @@ rear wingflare
   sound flame
   mode1 "Flanken"
   mode1_en "Flanks"
-  mode2 "Bug"
-  mode2_en "Nose"
-  shot side lv=1-5 mode=1 n=1 angle=90..84 speed=640 dmg=1.8..2.8 size=4 life=0.9 color=#ff9040 sprite=flame
-  shot side lv=6-11 mode=1 n=2 dx=12 angle=84..78 speed=660 dmg=2.2..3.6 size=4.5 life=0.9 color=#ff9040 sprite=flame
-  shot side lv=9-11 mode=1 n=1 angle=120 speed=600 dmg=2..3 size=4 life=0.8 color=#ffb060 sprite=flame
-  shot row lv=1-11 mode=2 n=1 x=-18 angle=-4 speed=820 dmg=1.8..6 size=3.5 color=#ffa050 sprite=bolt
-  shot row lv=1-11 mode=2 n=1 x=18 angle=4 speed=820 dmg=1.8..6 size=3.5 color=#ffa050 sprite=bolt
-  shot row lv=7-11 mode=2 n=1 x=-10 speed=860 dmg=1..4 size=3 color=#ffc070 sprite=bolt
-  shot row lv=7-11 mode=2 n=1 x=10 speed=860 dmg=1..4 size=3 color=#ffc070 sprite=bolt
+  mode2 "Gabel"
+  mode2_en "Fork"
+  shot side lv=1-5 mode=1 n=1 dx=12 angle=90 speed=620 drag=1.2 life=0.9 dmg=1.8..2.8 size=4.5 color=#ff8a3a sprite=flame
+  shot side lv=6-11 mode=1 n=2 dx=12 angle=90 speed=620 drag=1.2 life=0.9 dmg=1.98..5.05 size=4.5 color=#ff8a3a sprite=flame
+  shot fan lv=1-3 mode=2 n=2 spread=10..12.8 speed=860 dmg=1.8..2.64 size=3.5 color=#ffcf6a sprite=spark
+  shot fan lv=4-8 mode=2 n=3 spread=14.2..19.8 speed=860 dmg=1.85..4.08 size=3.5 color=#ffcf6a sprite=spark
+  shot fan lv=9-11 mode=2 n=4 spread=21.2..24 speed=860 dmg=3.83..5 size=3.5 color=#ffcf6a sprite=spark
 
-# ---------------------------------------------------------------------------------------------------- tier 2
-
-rear mortar
-  title "Mörser"
-  title_en "Mortar"
-  desc "Wirft schwere Granaten, die nach kurzer Strecke in einer Feuerwolke platzen – nach vorn über die eigene Salve hinweg oder hinter dich."
-  desc_en "Lobs heavy shells that burst into a fireball after a short flight – forward over your own volley, or behind you."
+rear driftmine
+  title "Treibminen"
+  title_en "Drift Mines"
+  desc "Minen aus der Unterschmiede, die eine Weile treiben, bevor sie zünden. Lass sie hinter dir zurück oder wirf sie in einem Bogen nach vorn."
+  desc_en "Underforge mines that drift a while before they go off. Leave them behind you or lob them forward in an arc."
   price 3500
   tier 2
   rate 1.2..2.2
   energy 4..14.5
   sound plasma
-  mode1 "Steilfeuer"
-  mode1_en "High Arc"
-  mode2 "Heckmörser"
-  mode2_en "Tail Mortar"
-  shot bomb lv=1-5 mode=1 n=1 speed=420 drag=1.4 life=0.85 radius=50..60 dmg=15..24 size=6 color=#ffa040 sprite=bomb
-  shot bomb lv=6-11 mode=1 n=2 dx=34 speed=440 drag=1.4 life=0.9 radius=60..80 dmg=17..33 size=6.5 color=#ffb050 sprite=bomb
-  shot back lv=1-5 mode=2 n=1 speed=360 drag=1.2 life=0.8 radius=50..60 dmg=15..24 size=6 color=#ff8030 sprite=bomb
-  shot back lv=6-11 mode=2 n=2 spread=40..60 speed=380 drag=1.2 life=0.8 radius=60..80 dmg=17..33 size=6.5 color=#ff9040 sprite=bomb
+  mode1 "Zurücklassen"
+  mode1_en "Leave"
+  mode2 "Werfen"
+  mode2_en "Lob"
+  shot back lv=1-5 mode=1 n=1 spread=0..20 speed=200 drag=1.6 life=1.4 radius=50..60.4 dmg=15..24 size=6 color=#ff7a50 sprite=bomb
+  shot back lv=6-11 mode=1 n=2 spread=25..50 speed=200 drag=1.6 life=1.4 radius=63..76 dmg=17..33 size=6 color=#ff7a50 sprite=bomb
+  shot bomb lv=1-5 mode=2 n=1 dx=30 speed=480 drag=1.6 life=0.85 radius=50..60.4 dmg=15..24 size=6 color=#ff7a50 sprite=bomb
+  shot bomb lv=6-11 mode=2 n=2 dx=30 speed=480 drag=1.6 life=0.85 radius=63..76 dmg=17..33 size=6 color=#ff7a50 sprite=bomb
 
-rear sweep
-  title "Fächerheck"
-  title_en "Fantail"
-  desc "Ein breiter Fächer aus Bolzen, der hinter dir den Himmel fegt. Im Schwenkmodus feuert er stattdessen quer nach links und rechts."
-  desc_en "A wide fan of bolts that sweeps the sky behind you. In Swing mode it fires crosswise to the left and right instead."
+rear pendulum
+  title "Pendel"
+  title_en "Pendulum"
+  desc "Bolzen, die weit hin und her schwingen. Nach hinten decken sie einen breiten Streifen ab, nach vorn ebenso."
+  desc_en "Bolts that swing far from side to side. Backwards they cover a wide strip, and forwards just as well."
   price 4500
   tier 2
   rate 3..5
   energy 2..6.4
   sound spread
-  mode1 "Fächer"
-  mode1_en "Fan"
-  mode2 "Schwenk"
-  mode2_en "Swing"
-  shot back lv=1-11 mode=1 n=3..7 spread=60..140 speed=700 dmg=2..4.1 size=4 life=0.8 color=#ffc860 sprite=bolt
-  shot fan lv=1-11 mode=2 n=1..3 angle=90 spread=0..30 speed=720 dmg=3..4.8 size=4 life=0.8 color=#ffd880 sprite=bolt
-  shot fan lv=1-11 mode=2 n=1..3 angle=-90 spread=0..30 speed=720 dmg=3..4.8 size=4 life=0.8 color=#ffd880 sprite=bolt
+  mode1 "Rückschwung"
+  mode1_en "Backswing"
+  mode2 "Vorschwung"
+  mode2_en "Foreswing"
+  shot wave lv=1-3 mode=1 angle=180 n=1 dx=18 amp=40..44 freq=1.8 speed=620 dmg=5.66..9.19 size=4.5 life=1 color=#ffcf6a sprite=pulse
+  shot wave lv=4-8 mode=1 angle=180 n=2 dx=18 amp=46..54 freq=1.8 speed=620 dmg=5.44..9.97 size=4.5 life=1 color=#ffcf6a sprite=pulse
+  shot wave lv=9-11 mode=1 angle=180 n=3 dx=18 amp=56..60 freq=1.8 speed=620 dmg=7.54..9.78 size=4.5 life=1 color=#ffcf6a sprite=pulse
+  shot wave lv=1-3 mode=2 n=1 dx=22 amp=50..54 freq=1.5 speed=640 dmg=6..6.72 size=4.5 life=1 color=#ffcf6a sprite=pulse
+  shot wave lv=4-8 mode=2 n=2 dx=22 amp=56..64 freq=1.5 speed=640 dmg=7.08..8.52 size=4.5 life=1 color=#ffcf6a sprite=pulse
+  shot wave lv=9-11 mode=2 n=3 dx=22 amp=66..70 freq=1.5 speed=640 dmg=8.88..9.6 size=4.5 life=1 color=#ffcf6a sprite=pulse
 
-rear seeker
-  title "Suchkopf"
-  title_en "Seeker"
-  desc "Lenkraketen mit eigenem Kopf: Sie starten nach hinten oder zur Seite, drehen dann um und jagen das nächste Ziel – oder fliegen als schnelle Salve nach vorn."
-  desc_en "Guided missiles with a mind of their own: they launch backwards or sideways, then turn and hunt the nearest target – or fly forward as a fast salvo."
+rear glowworm
+  title "Glühwürmer"
+  title_en "Glowworms"
+  desc "Kleine leuchtende Sucher aus den Gärten von Kalliope. Einzeln jagen sie, was hinter dir ist; im Schwarm schwirren sie nach vorn."
+  desc_en "Little glowing seekers from Kalliope's gardens. Singly they hunt what is behind you; as a swarm they buzz forward."
   price 5500
   tier 2
   rate 1.5..2.6
@@ -98,77 +94,83 @@ rear seeker
   sound missile
   mode1 "Jagd"
   mode1_en "Hunt"
-  mode2 "Salve"
-  mode2_en "Salvo"
-  shot homing lv=1-5 mode=1 n=1 angle=150 speed=360 accel=300 home=300 dmg=10..14 size=4 life=2.4 color=#ff6a50 sprite=rocket
-  shot homing lv=6-8 mode=1 n=2 spread=280..300 speed=380 accel=320 home=320..360 dmg=9..12 size=4 life=2.4 color=#ff6a50 sprite=rocket
-  shot homing lv=9-11 mode=1 n=3 spread=300 speed=400 accel=340 home=380 dmg=11..15.4 size=4 life=2.4 color=#ff8060 sprite=rocket
-  shot homing lv=1-5 mode=2 n=2 spread=30 speed=700 home=180 dmg=5..6.5 size=3.5 life=1.6 color=#ff9070 sprite=rocket
-  shot homing lv=6-8 mode=2 n=3 spread=40..50 speed=720 home=200 dmg=5.5..6.5 size=3.5 life=1.6 color=#ff9070 sprite=rocket
-  shot homing lv=9-11 mode=2 n=4 spread=50..60 speed=740 home=220 dmg=7..11.5 size=3.5 life=1.6 color=#ffa080 sprite=rocket
+  mode2 "Schwarm"
+  mode2_en "Swarm"
+  shot homing lv=1-3 mode=1 n=1 angle=150 spread=0..56 speed=340 accel=300 home=280..296 dmg=10..12 size=4 life=2.4 color=#d0ff8a sprite=spark
+  shot homing lv=4-8 mode=1 n=2 angle=150 spread=84..196 speed=340 accel=300 home=304..336 dmg=6.13..11.9 size=4 life=2.4 color=#d0ff8a sprite=spark
+  shot homing lv=9-11 mode=1 n=3 angle=150 spread=224..280 speed=340 accel=300 home=344..360 dmg=11..15.4 size=4 life=2.4 color=#d0ff8a sprite=spark
+  shot homing lv=1-2 mode=2 n=3 spread=40..44 speed=600 home=200 jitter=10 dmg=3.33..3.58 size=3 life=1.6 color=#d0ff8a sprite=spark
+  shot homing lv=3-5 mode=2 n=4 spread=48..56 speed=600 home=200 jitter=10 dmg=2.87..3.25 size=3 life=1.6 color=#d0ff8a sprite=spark
+  shot homing lv=6-9 mode=2 n=5 spread=60..72 speed=600 home=200 jitter=10 dmg=3.07..5.12 size=3 life=1.6 color=#d0ff8a sprite=spark
+  shot homing lv=10-11 mode=2 n=6 spread=76..80 speed=600 home=200 jitter=10 dmg=6.17..7.67 size=3 life=1.6 color=#d0ff8a sprite=spark
 
-# ---------------------------------------------------------------------------------------------------- tier 3
-
-rear orbiter
-  title "Kreisläufer"
-  title_en "Orbiter"
-  desc "Plasmakugeln, die das Schiff umkreisen und alles zerschlagen, was zu nahe kommt. Im zweiten Modus schleudert er sie schräg nach vorn."
-  desc_en "Plasma balls that circle the ship and smash anything that comes too close. The second mode slings them diagonally forward."
+rear satellites
+  title "Trabanten"
+  title_en "Satellites"
+  desc "Eismonde im Kleinformat: Sie kreisen gegen den Uhrzeigersinn um dein Schiff – oder werden als Fächer nach vorn geworfen."
+  desc_en "Ice moons in miniature: they circle your ship anticlockwise – or are tossed forward as a fan."
   price 9000
   tier 3
   rate 1.5..2.5
   energy 5..16
   sound plasma
-  mode1 "Kreis"
+  mode1 "Umlauf"
   mode1_en "Orbit"
-  mode2 "Schleuder"
-  mode2_en "Sling"
-  shot orbit lv=1-11 mode=1 n=2..5 range=44..60 spin=300..360 life=1.3 dmg=7.3..14.4 size=5..6 pierce=1..3 color=#80c0ff sprite=orbit
-  shot side lv=1-5 mode=2 n=1 angle=30..34 speed=600 dmg=7.3..12 size=5 pierce=1 color=#a0d0ff sprite=orbit
-  shot side lv=6-11 mode=2 n=2 dx=10 angle=34..40 speed=620 dmg=7..18 size=5..5.5 pierce=1 color=#a0d0ff sprite=orbit
+  mode2 "Wurf"
+  mode2_en "Toss"
+  shot orbit lv=1-2 mode=1 n=2 range=50..51.6 spin=-280..-286 life=1.4 dmg=7.3..8.01 size=5 pierce=1..1.2 color=#8ad8ff sprite=orbit
+  shot orbit lv=3-5 mode=1 n=3 range=53.2..56.4 spin=-292..-304 life=1.4 dmg=8.72..10.1 size=5 pierce=1.4..1.8 color=#8ad8ff sprite=orbit
+  shot orbit lv=6-9 mode=1 n=4 range=58..62.8 spin=-310..-328 life=1.4 dmg=10.9..13 size=5 pierce=2..2.6 color=#8ad8ff sprite=orbit
+  shot orbit lv=10-11 mode=1 n=5 range=64.4..66 spin=-334..-340 life=1.4 dmg=13.7..14.4 size=5 pierce=2.8..3 color=#8ad8ff sprite=orbit
+  shot fan lv=1-3 mode=2 n=2 spread=60..68 speed=560 drag=0.8 dmg=7.3..9.65 size=5 pierce=1 color=#8ad8ff sprite=orbit
+  shot fan lv=4-8 mode=2 n=3 spread=72..88 speed=560 drag=0.8 dmg=6.52..14.3 size=5 pierce=1 color=#8ad8ff sprite=orbit
+  shot fan lv=9-11 mode=2 n=4 spread=92..100 speed=560 drag=0.8 dmg=13.6..18 size=5 pierce=1 color=#8ad8ff sprite=orbit
 
-rear mines
-  title "Minenleger"
-  title_en "Minelayer"
-  desc "Legt treibende Minen hinter dir aus, die nach ein paar Sekunden oder bei Berührung detonieren. Oder wirft sie weit zur Seite."
-  desc_en "Drops drifting mines behind you that go off after a few seconds or on contact. Or throws them far out to the side."
+rear seedmine
+  title "Saatminen"
+  title_en "Seed Mines"
+  desc "Saatkörner des Urgitters, unschädlich gemacht – fast. Hinter dir gesät, reifen sie und zerspringen in Ringe; nach vorn gestreut, schneller."
+  desc_en "Seeds of the Prime, made harmless – almost. Sown behind you, they ripen and burst into rings; scattered forward, sooner."
   price 11000
   tier 3
   rate 0.9..1.6
   energy 8..25
   sound plasma
-  mode1 "Legen"
-  mode1_en "Lay"
-  mode2 "Werfen"
-  mode2_en "Throw"
-  shot back lv=1-5 mode=1 n=1 speed=70 drag=0.5 life=2.6..3 radius=60..72 dmg=24.4..40 size=6 color=#ff5050 sprite=bomb
-  shot back lv=6-11 mode=1 n=2 spread=40..60 speed=80 drag=0.5 life=3..3.4 radius=72..90 dmg=24..56 size=7 color=#ff6060 sprite=bomb
-  shot side lv=1-11 mode=2 n=1 angle=80 speed=420 drag=2 life=1.1 radius=55..80 dmg=12.2..56 size=6..7 color=#ff7050 sprite=bomb
+  mode1 "Säen"
+  mode1_en "Sow"
+  mode2 "Streuen"
+  mode2_en "Scatter"
+  shot seed lv=1-5 mode=1 angle=180 n=1 dx=20 speed=90 drag=0.6 life=2.6 ripen=1.6..1.44 split=8..10.4 dmg=10.9..17.8 size=6 color=#b48cff sprite=star
+  shot seed lv=6-11 mode=1 angle=180 n=2 dx=20 speed=90 drag=0.6 life=2.6 ripen=1.4..1.2 split=11..14 dmg=8.96..20.9 size=6 color=#b48cff sprite=star
+  shot seed lv=1-5 mode=2 n=1 dx=40 speed=420 drag=2 life=1.2 ripen=0.7 split=8..9.6 dmg=11.3..27.6 size=6 color=#b48cff sprite=star
+  shot seed lv=6-11 mode=2 n=2 dx=40 speed=420 drag=2 life=1.2 ripen=0.7 split=10..12 dmg=14..23 size=6 color=#b48cff sprite=star
 
-rear thunder
-  title "Donnerheck"
-  title_en "Thundertail"
-  desc "Ein Gewitter im Heck: Blitze springen auf alles in der Nähe über. Umgeschaltet donnert eine Ladung schwerer Plasmakugeln nach hinten."
-  desc_en "A thunderstorm in your tail: lightning leaps to anything nearby. Switch modes and a load of heavy plasma balls thunders out behind you."
+rear relayarc
+  title "Relaisbogen"
+  title_en "Relay Arc"
+  desc "Ein Stück der Relaiskette vom Saum: Ein Blitz springt von Gegner zu Gegner – oder entlädt sich als Funkenfächer nach hinten."
+  desc_en "A piece of the Rim's relay chain: lightning leaps from enemy to enemy – or discharges backwards as a fan of sparks."
   price 14000
   tier 3
   rate 1.6..2.6
   energy 5..15
   sound chain
-  mode1 "Gewitter"
-  mode1_en "Storm"
-  mode2 "Donnerschlag"
-  mode2_en "Thunderclap"
-  shot chain lv=1-11 mode=1 range=280..340 chain=1..3 dmg=8.1..22.3 color=#9ab8ff
-  shot burst lv=1-11 mode=2 angle=180 n=3..6 spread=60..90 speed=600 dmg=4.6..11.5 size=5 life=0.9 color=#7090ff sprite=plasma
+  mode1 "Kette"
+  mode1_en "Chain"
+  mode2 "Entladung"
+  mode2_en "Discharge"
+  shot chain lv=1-11 mode=1 range=300..360 chain=2..4 dmg=5.63..18.1 color=#8ad8ff
+  shot fan lv=1-2 mode=2 angle=180 n=4 spread=80..86 speed=640 dmg=3.45..3.97 size=4 life=0.8 color=#c0f0ff sprite=spark
+  shot fan lv=3-4 mode=2 angle=180 n=5 spread=92..98 speed=640 dmg=4.78..5.34 size=4 life=0.8 color=#c0f0ff sprite=spark
+  shot fan lv=5-7 mode=2 angle=180 n=6 spread=104..116 speed=640 dmg=5.07..7.5 size=4 life=0.8 color=#c0f0ff sprite=spark
+  shot fan lv=8-9 mode=2 angle=180 n=7 spread=122..128 speed=640 dmg=6.74..7.23 size=4 life=0.8 color=#c0f0ff sprite=spark
+  shot fan lv=10-11 mode=2 angle=180 n=8 spread=134..140 speed=640 dmg=8.11..8.63 size=4 life=0.8 color=#c0f0ff sprite=spark
 
-# ---------------------------------------------------------------------------------------------------- tier 4
-
-rear halo
-  title "Halo"
-  title_en "Halo"
-  desc "Ein Kranz aus goldenen Blättern, der dich langsam umkreist. Oder er öffnet sich zu einem Strahlenkranz, der in alle Richtungen zugleich feuert."
-  desc_en "A wreath of golden petals that slowly circles you. Or it opens into a sunburst that fires in every direction at once."
+rear wellring
+  title "Brunnenkranz"
+  title_en "Well Wreath"
+  desc "Ein Kranz aus Schwarzglas umkreist dein Schiff – oder du lässt zwei kleine Brunnen hinter dir, die schlucken, was dich verfolgt."
+  desc_en "A wreath of black glass circles your ship – or you leave two small wells behind you that swallow whatever is chasing you."
   price 18000
   tier 4
   rate 1.4..2.4
@@ -176,103 +178,125 @@ rear halo
   sound plasma
   mode1 "Kranz"
   mode1_en "Wreath"
-  mode2 "Strahlenkranz"
-  mode2_en "Sunburst"
-  shot orbit lv=1-11 mode=1 n=4..8 range=36..48 spin=240 life=1.6 dmg=5..11.2 size=4.5 pierce=2 color=#ffe890 sprite=petal
-  shot fan lv=1-11 mode=2 n=6..12 spread=300..330 speed=520 dmg=3.3..7.5 size=4 life=1.2 color=#fff4c0 sprite=petal
+  mode2 "Vorhang"
+  mode2_en "Curtain"
+  shot orbit lv=1-2 mode=1 n=3 range=40..41.2 spin=220 life=1.6 dmg=6.67..7.49 size=4.5 pierce=2 color=#8a5cff sprite=orbit
+  shot orbit lv=3-5 mode=1 n=4 range=42.4..44.8 spin=220 life=1.6 dmg=7.53..10.9 size=4.5 pierce=2 color=#8a5cff sprite=orbit
+  shot orbit lv=6-9 mode=1 n=5 range=46..49.6 spin=220 life=1.6 dmg=9.51..14.1 size=4.5 pierce=2 color=#8a5cff sprite=orbit
+  shot orbit lv=10-11 mode=1 n=6 range=50.8..52 spin=220 life=1.6 dmg=14.1..14.9 size=4.5 pierce=2 color=#8a5cff sprite=orbit
+  shot well lv=1-5 mode=2 angle=180 n=1 dx=40 speed=200 drag=0.6 life=1.6 absorb=30..35.6 dmg=20.1..40.3 size=6 color=#8a5cff sprite=orb
+  shot well lv=6-11 mode=2 angle=180 n=2 dx=40 speed=200 drag=0.6 life=1.6 absorb=37..44 dmg=24.3..44.1 size=6 color=#8a5cff sprite=orb
 
-rear spines
-  title "Stachelkranz"
-  title_en "Spine Ring"
-  desc "Ein Ring aus Stacheln schießt in alle Richtungen zugleich. Im zweiten Modus bündelt er sie zu wenigen langen Dornen, die nach hinten alles durchbohren."
-  desc_en "A ring of spines fires in every direction at once. The second mode bundles them into a few long thorns that skewer everything behind you."
+rear glassthorns
+  title "Glasdornen"
+  title_en "Glass Thorns"
+  desc "Dornen aus Glas, nach hinten gefächert – oder zu einer langen Lanze gebündelt, die durch eine ganze Kette von Verfolgern fährt."
+  desc_en "Thorns of glass fanned out behind you – or bundled into a long lance that goes through a whole chain of pursuers."
   price 22000
   tier 4
   rate 1.6..2.8
   energy 7..19
   sound spread
-  mode1 "Stachelkranz"
-  mode1_en "Spine Ring"
-  mode2 "Rückendorn"
-  mode2_en "Tail Spike"
-  shot fan lv=1-11 mode=1 n=8..16 spread=315..337 speed=900 dmg=2.2..4.8 size=3 life=0.9 pierce=1 color=#d0ff80 sprite=needle_p
-  shot back lv=1-11 mode=2 n=2..4 spread=6..18 speed=1400 dmg=8.75..19.2 size=3.5 pierce=2..4 color=#b8ff60 sprite=rail
+  mode1 "Fächer"
+  mode1_en "Fan"
+  mode2 "Lanze"
+  mode2_en "Lance"
+  shot back lv=1-1 mode=1 n=6 spread=120 speed=900 dmg=2.93 size=3 life=0.8 pierce=1 color=#d6c2ff sprite=needle_p
+  shot back lv=2-3 mode=1 n=7 spread=128..136 speed=900 dmg=3.16..3.89 size=3 life=0.8 pierce=1 color=#d6c2ff sprite=needle_p
+  shot back lv=4-5 mode=1 n=8 spread=144..152 speed=900 dmg=3.72..4.45 size=3 life=0.8 pierce=1 color=#d6c2ff sprite=needle_p
+  shot back lv=6-6 mode=1 n=9 spread=160 speed=900 dmg=4.67 size=3 life=0.8 pierce=1 color=#d6c2ff sprite=needle_p
+  shot back lv=7-8 mode=1 n=10 spread=168..176 speed=900 dmg=4.89..5.63 size=3 life=0.8 pierce=1 color=#d6c2ff sprite=needle_p
+  shot back lv=9-10 mode=1 n=11 spread=184..192 speed=900 dmg=5.45..6.19 size=3 life=0.8 pierce=1 color=#d6c2ff sprite=needle_p
+  shot back lv=11-11 mode=1 n=12 spread=200 speed=900 dmg=6.4 size=3 life=0.8 pierce=1 color=#d6c2ff sprite=needle_p
+  shot row lv=1-3 mode=2 angle=180 n=1 dx=8 speed=1400 dmg=17.5..21.7 size=3.5 pierce=2..2.4 color=#d6c2ff sprite=rail
+  shot row lv=4-8 mode=2 angle=180 n=2 dx=8 speed=1400 dmg=17.8..24.1 size=3.5 pierce=2.6..3.4 color=#d6c2ff sprite=rail
+  shot row lv=9-11 mode=2 angle=180 n=3 dx=8 speed=1400 dmg=22.8..25.6 size=3.5 pierce=3.6..4 color=#d6c2ff sprite=rail
 
-rear backbeam
-  title "Rückstrahl"
-  title_en "Backbeam"
-  desc "Ein Laserkristall im Heck. Er feuert durchschlagende Lichtpfeile nach hinten oder speist einen schmalen Stützstrahl nach vorn."
-  desc_en "A laser crystal in the tail. It fires piercing arrows of light backwards or feeds a narrow support beam forward."
+rear nightray
+  title "Nachtstrahl"
+  title_en "Night Ray"
+  desc "Ein Strahl von der Nachtseite: in Stößen nach hinten – oder als zwei schmale Strahlen links und rechts neben deinem Hauptgeschütz."
+  desc_en "A ray from the night side: in bursts backwards – or as two thin rays left and right of your main gun."
   price 28000
   tier 4
   rate 60
   energy 0.18..0.88
   sound laser
   mode1 "Heckstrahl"
-  mode1_en "Tail Beam"
-  mode2 "Stützstrahl"
-  mode2_en "Support Beam"
-  shot back lv=1-5 mode=1 n=1 speed=1500 dmg=4.7..9 size=3 pierce=2..3 life=0.7 color=#ff60a0 sprite=laser every=10
-  shot back lv=6-8 mode=1 n=2 spread=10..14 speed=1500 dmg=5..7 size=3 pierce=3..4 life=0.7 color=#ff60a0 sprite=laser every=10
-  shot back lv=9-11 mode=1 n=3 spread=16..20 speed=1550 dmg=7..12 size=3.2 pierce=4..5 life=0.7 color=#ff78b0 sprite=laser every=10
-  shot beam lv=1-11 mode=2 width=4..10 dmg=0.47..3.6 color=#ff80c0
+  mode1_en "Tail Ray"
+  mode2 "Doppelstrahl"
+  mode2_en "Twin Ray"
+  shot back lv=1-3 mode=1 n=1 spread=0..4 speed=1500 dmg=4.7..6.85 size=3 pierce=2..2.6 life=0.7 color=#8a5cff sprite=laser every=10
+  shot back lv=4-8 mode=1 n=2 spread=6..14 speed=1500 dmg=3.81..6.78 size=3 pierce=2.9..4.1 life=0.7 color=#8a5cff sprite=laser every=10
+  shot back lv=9-11 mode=1 n=3 spread=16..20 speed=1500 dmg=7..12 size=3 pierce=4.4..5 life=0.7 color=#8a5cff sprite=laser every=10
+  shot beam lv=1-11 mode=2 x=-14 width=4..8 dmg=0.23..1.8 color=#8a5cff
+  shot beam lv=1-11 mode=2 x=14 width=4..8 dmg=0.23..1.8 color=#8a5cff
 
-# ---------------------------------------------------------------------------------------------------- tier 5
-
-rear hailstorm
-  title "Hagelschauer"
-  title_en "Hailstorm"
-  desc "Eine Wolke aus Eissplittern, die hinter und neben dir niedergeht. Umgeschaltet prasselt ein dichter Graupel nach vorn."
-  desc_en "A cloud of ice splinters that comes down behind and beside you. Switch modes and a dense sleet rattles forward instead."
+rear cinderstorm
+  title "Aschensturm"
+  title_en "Cinder Storm"
+  desc "Eine Wolke glühender Asche hinter dir – oder ein Teppich kleiner Bomben, die vor dir in einer Reihe platzen."
+  desc_en "A cloud of glowing ash behind you – or a carpet of small bombs bursting in a row ahead."
   price 36000
   tier 5
   rate 3..4.5
   energy 4.4..15
   sound spread
-  mode1 "Hagel"
-  mode1_en "Hail"
-  mode2 "Graupel"
-  mode2_en "Sleet"
-  shot burst lv=1-11 mode=1 angle=180 n=6..14 spread=200..240 speed=640 dmg=1.95..4.1 size=3.5 life=0.9 color=#c8ecff sprite=petal
-  shot burst lv=1-11 mode=2 n=3..8 spread=30..50 speed=900 dmg=3.9..7.2 size=3 life=0.9 color=#e0f6ff sprite=petal
+  mode1 "Hinterher"
+  mode1_en "Behind"
+  mode2 "Teppich"
+  mode2_en "Carpet"
+  shot burst lv=1-1 mode=1 angle=180 n=6 spread=180 speed=620 drag=1 dmg=1.95 size=3.5 life=0.9 color=#ff8a3a sprite=spark
+  shot burst lv=2-2 mode=1 angle=180 n=7 spread=186 speed=620 drag=1 dmg=2.17 size=3.5 life=0.9 color=#ff8a3a sprite=spark
+  shot burst lv=3-4 mode=1 angle=180 n=8 spread=192..198 speed=620 drag=1 dmg=2.38..2.59 size=3.5 life=0.9 color=#ff8a3a sprite=spark
+  shot burst lv=5-5 mode=1 angle=180 n=9 spread=204 speed=620 drag=1 dmg=2.81 size=3.5 life=0.9 color=#ff8a3a sprite=spark
+  shot burst lv=6-6 mode=1 angle=180 n=10 spread=210 speed=620 drag=1 dmg=3.02 size=3.5 life=0.9 color=#ff8a3a sprite=spark
+  shot burst lv=7-7 mode=1 angle=180 n=11 spread=216 speed=620 drag=1 dmg=3.24 size=3.5 life=0.9 color=#ff8a3a sprite=spark
+  shot burst lv=8-9 mode=1 angle=180 n=12 spread=222..228 speed=620 drag=1 dmg=3.45..3.67 size=3.5 life=0.9 color=#ff8a3a sprite=spark
+  shot burst lv=10-10 mode=1 angle=180 n=13 spread=234 speed=620 drag=1 dmg=3.88 size=3.5 life=0.9 color=#ff8a3a sprite=spark
+  shot burst lv=11-11 mode=1 angle=180 n=14 spread=240 speed=620 drag=1 dmg=4.1 size=3.5 life=0.9 color=#ff8a3a sprite=spark
+  shot bomb lv=1-3 mode=2 n=2 dx=30 speed=700 drag=1.8 life=0.6 radius=36..38.4 dmg=6.1..9.47 size=5 color=#ffcf6a sprite=bomb
+  shot bomb lv=4-8 mode=2 n=3 dx=30 speed=700 drag=1.8 life=0.6 radius=39.6..44.4 dmg=7.74..13.9 size=5 color=#ffcf6a sprite=bomb
+  shot bomb lv=9-11 mode=2 n=4 dx=30 speed=700 drag=1.8 life=0.6 radius=45.6..48 dmg=11.7..14.7 size=5 color=#ffcf6a sprite=bomb
 
-rear wyrm
-  title "Wurmfeuer"
-  title_en "Wyrmfire"
-  desc "Feuerschlangen, die sich durch die Luft winden – quer zu den Seiten hinaus oder als lange, durchschlagende Lindwürmer nach vorn."
-  desc_en "Fire serpents that writhe through the air – out to the sides, or forward as long, piercing wyrms."
+rear aurora
+  title "Polarlicht"
+  title_en "Aurora"
+  desc "Bänder aus grünem Licht wie über den Polen von Hesperos: als Vorhang zu beiden Seiten – oder als breites, schwingendes Band nach vorn."
+  desc_en "Ribbons of green light like those over the poles of Hesperos: as a curtain to both sides – or as a broad, swinging ribbon forward."
   price 44000
   tier 5
   rate 4..6
   energy 3.3..11.3
   sound flame
-  mode1 "Seitenwurm"
-  mode1_en "Side Wyrm"
-  mode2 "Kopfwurm"
-  mode2_en "Fore Wyrm"
-  shot wave lv=1-5 mode=1 angle=90 n=1 amp=30 freq=2.5 speed=520 dmg=4.4..9 size=4.5 life=1.4 color=#ff5030 sprite=plasma
-  shot wave lv=1-5 mode=1 angle=-90 n=1 amp=30 freq=2.5 speed=520 dmg=4.4..9 size=4.5 life=1.4 color=#ff5030 sprite=plasma
-  shot wave lv=6-11 mode=1 angle=90 n=2 dx=10 amp=30..36 freq=2.5 speed=540 dmg=5..10.8 size=5 life=1.4 color=#ff6a30 sprite=plasma
-  shot wave lv=6-11 mode=1 angle=-90 n=2 dx=10 amp=30..36 freq=2.5 speed=540 dmg=5..10.8 size=5 life=1.4 color=#ff6a30 sprite=plasma
-  shot wave lv=1-5 mode=2 n=1 amp=40..48 freq=1.6 speed=650 dmg=8.75..15 size=5 pierce=2 life=1.3 color=#ff7040 sprite=plasma
-  shot wave lv=6-11 mode=2 n=2 dx=16 amp=48..56 freq=1.6 speed=660 dmg=9..21.7 size=5.5..6 pierce=3..4 life=1.3 color=#ff8850 sprite=plasma
+  mode1 "Vorhang"
+  mode1_en "Curtain"
+  mode2 "Band"
+  mode2_en "Ribbon"
+  shot side lv=1-5 mode=1 n=2 dx=14 angle=70 speed=480 drag=1.2 life=1.6 dmg=2.2..4.5 size=5 pierce=1 color=#70ffb0 sprite=plasma
+  shot side lv=6-11 mode=1 n=3 dx=14 angle=70 speed=480 drag=1.2 life=1.6 dmg=3.33..7.2 size=5 pierce=1 color=#70ffb0 sprite=plasma
+  shot wave lv=1-5 mode=2 n=2 dx=20 amp=60..68 freq=1.2 speed=600 dmg=4.37..7.5 size=5..5.4 pierce=2..2.4 life=1.3 color=#70ffb0 sprite=ripple
+  shot wave lv=6-11 mode=2 n=3 dx=20 amp=70..80 freq=1.2 speed=600 dmg=6..14.5 size=5.5..6 pierce=2.5..3 life=1.3 color=#70ffb0 sprite=ripple
 
-# ---------------------------------------------------------------------------------------------------- plans
-
-rear aegisfire
-  title "Ägisfeuer"
-  title_en "Aegisfire"
-  desc "Ein Verteidigungssystem der Thalassa-Werften, nie in Serie gebaut: ein dichter Wall aus Glut um das Schiff – oder Raketen, die jeden Angreifer zurückjagen."
-  desc_en "A defence system from the Thalassa shipyards, never built in series: a dense wall of embers around the ship – or missiles that strike back at every attacker."
+rear lanternguard
+  title "Vargas Laterne"
+  title_en "Varga's Lantern"
+  desc "Die Laterne, die Bürgermeisterin Varga in der Nacht der Abstimmung ins Fenster stellte. Quill hat einen Wachring daraus gebaut – sie weiß nichts davon."
+  desc_en "The lantern Mayor Varga put in her window on the night of the vote. Quill built a guard ring out of it – she knows nothing about it."
   price 7500
   tier 9
   hidden 1
   rate 1.8..3
   energy 4..11
   sound plasma
-  mode1 "Schildwall"
-  mode1_en "Shield Wall"
-  mode2 "Gegenschlag"
-  mode2_en "Counterstrike"
-  shot orbit lv=1-11 mode=1 n=6..10 range=30..36 spin=420 life=0.9 dmg=1.85..5.3 size=4 pierce=4 color=#ffd27a sprite=orbit
-  shot homing lv=1-11 mode=2 n=2..4 spread=200..260 speed=420 accel=300 home=300 dmg=5.6..13.3 size=3.5 life=2.2 color=#ffc040 sprite=rocket
+  mode1 "Wache"
+  mode1_en "Guard"
+  mode2 "Antwort"
+  mode2_en "Answer"
+  shot orbit lv=1-2 mode=1 n=6 range=30..30.8 spin=-420 life=0.9 dmg=1.85..2.2 size=4 pierce=4 color=#ffcf6a sprite=orbit
+  shot orbit lv=3-4 mode=1 n=7 range=31.6..32.4 spin=-420 life=0.9 dmg=2.54..2.89 size=4 pierce=4 color=#ffcf6a sprite=orbit
+  shot orbit lv=5-7 mode=1 n=8 range=33.2..34.8 spin=-420 life=0.9 dmg=3.23..3.92 size=4 pierce=4 color=#ffcf6a sprite=orbit
+  shot orbit lv=8-9 mode=1 n=9 range=35.6..36.4 spin=-420 life=0.9 dmg=4.26..4.61 size=4 pierce=4 color=#ffcf6a sprite=orbit
+  shot orbit lv=10-11 mode=1 n=10 range=37.2..38 spin=-420 life=0.9 dmg=4.95..5.3 size=4 pierce=4 color=#ffcf6a sprite=orbit
+  shot seed lv=1-5 mode=2 angle=180 n=1 dx=20 speed=300 life=1 ripen=0.6 split=8..9.6 dmg=4.56..11.7 size=5 color=#ffcf6a sprite=star
+  shot seed lv=6-11 mode=2 angle=180 n=2 dx=20 speed=300 life=1 ripen=0.6 split=10..12 dmg=5.41..11.1 size=5 color=#ffcf6a sprite=star

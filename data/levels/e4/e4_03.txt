@@ -44,7 +44,7 @@ level e4_03
   at 112   scroll 130
   at 116.2 wave e4_quill n=8 form=grid cols=4 x=360 spacing=61 dy=50 path=straight speed=151
   at 117   pickup credits x=265 value=455
-  at 119   wave e4_quill n=12 form=sides x=40 gap=0.22 path=arc side=1 turn=110 speed=290 drop=plan item=starling
+  at 119   wave e4_quill n=12 form=sides x=40 gap=0.22 path=arc side=1 turn=110 speed=290 drop=plan item=mirowbee
   at 121.1 wave e4_stylus n=3 form=line x=360 spacing=200 path=chase turn=64 dur=3
   at 126   pickup cube x=208 item=e4_c06
   at 126.5 wave e4_quill n=8 form=column x=107 gap=0.3 path=arc side=1 turn=66 mirror=1

@@ -74,6 +74,8 @@ def main():
         print("e%d: %d missions" % (ep, len(PLAN[ep])))
     import compose_missions2
     compose_missions2.main()
+    import apply_workshop
+    apply_workshop.data()   # part two's own workshop names for part one's
 
 
 if __name__ == "__main__":

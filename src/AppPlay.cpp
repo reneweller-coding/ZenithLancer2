@@ -104,10 +104,10 @@ void App::startBossRush()
     // The pilot's own guns at full power, with the strongest generator and shield to carry them.
     m_carry[0] = m_cat.m_arcadeShips[(size_t)m_pilot[0]].m_loadout;
     m_carry[0].m_frontLv = 11;
-    if ( m_carry[0].m_rear.empty() ) m_carry[0].m_rear = "tailgun";
+    if ( m_carry[0].m_rear.empty() ) m_carry[0].m_rear = "keelbolt";
     m_carry[0].m_rearLv = 9;
-    if ( m_cat.generator( "singularity" ) ) m_carry[0].m_gen = "singularity";
-    if ( m_cat.shield( "halo_s" ) ) m_carry[0].m_shield = "halo_s";
+    if ( m_cat.generator( "nadirheart" ) ) m_carry[0].m_gen = "nadirheart";
+    if ( m_cat.shield( "corona" ) ) m_carry[0].m_shield = "corona";
     m_lives[0] = 3;
     m_score[0] = 0;
     // For two: the second pilot's own hull and guns, made the same way.
@@ -115,7 +115,7 @@ void App::startBossRush()
     {
         m_carry[1] = m_cat.m_arcadeShips[(size_t)m_pilot[1]].m_loadout;
         m_carry[1].m_frontLv = 11;
-        if ( m_carry[1].m_rear.empty() ) m_carry[1].m_rear = "tailgun";
+        if ( m_carry[1].m_rear.empty() ) m_carry[1].m_rear = "keelbolt";
         m_carry[1].m_rearLv = 9;
         m_carry[1].m_gen = m_carry[0].m_gen;
         m_carry[1].m_shield = m_carry[0].m_shield;

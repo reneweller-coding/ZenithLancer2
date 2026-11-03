@@ -75,7 +75,7 @@ level e3_05
   at 130.3 wave e3_forgemite n=7 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=235 dur=4
   at 132.8 obstacle e3_ashrock n=1 form=random range=600 gap=0.8 path=drift speed=75
   at 134   wave e3_forgemite n=8 form=grid cols=4 x=360 spacing=69 dy=50 path=straight speed=148
-  at 137   pickup plan x=690 item=fang
+  at 137   pickup plan x=690 item=penance
   at 137.9 obstacle e3_glassrock n=2 form=random range=600 gap=1.2 path=drift speed=61
   at 138.7 wave e3_glasswing n=6 form=v x=355 spacing=57 path=dive turn=65
   at 142.7 wave e3_cinder n=4 form=line x=360 spacing=103 path=uturn stop=267 r=80

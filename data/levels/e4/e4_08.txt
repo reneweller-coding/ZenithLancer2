@@ -43,7 +43,7 @@ level e4_08
   at 91.1  wave e4_inkmine n=6 form=random range=560 gap=0.8 path=drift speed=56
   at 94.5  obstacle rock n=1 form=random range=600 gap=1.2 path=drift speed=72
   at 96.1  wave e4_shard n=11 form=random range=620 gap=0.25 path=dive turn=53 speed=195
-  at 97    wave e4_blackdart n=8 form=sides x=40 gap=0.25 path=arc side=1 turn=120 speed=320 drop=plan item=mirrorshield
+  at 97    wave e4_blackdart n=8 form=sides x=40 gap=0.25 path=arc side=1 turn=120 speed=320 drop=plan item=blackmirror
   at 97.9  wave e4_blackdart n=3 form=column x=600 gap=0.3 path=orbit cx=355 cy=277 r=100 dur=4 side=-1 diff=3
   at 100.3 wave e4_warden x=518 path=hover stop=147 wait=9
   at 104   pickup credits x=470 value=455

@@ -42,7 +42,7 @@ level e1_06
   at 83.6  wave e1_spinner x=551 path=hover stop=163 wait=8
   at 84.8  wave e1_glint n=4 form=random range=620 gap=0.25 path=dive turn=54 speed=205 diff=3
   at 86.7  ground e1_icecrawler form=random range=520 gap=0.8
-  at 91    pickup plan x=660 item=quill
+  at 91    pickup plan x=660 item=mirowstylus
   at 92.5  ground e1_sledge form=column x=524 gap=1.5 path=ground dir=180 speed=20
   at 94    wave e1_frostwing n=5 form=column gap=0.6 path=strafe side=-1 y=107 amp=60 freq=0.4 speed=150
   at 98    pickup credits x=181 value=200

@@ -1,98 +1,93 @@
-# Generators, shields and specials.
+# Generators, shields and specials of part two's workshop (tools/gen_workshop2.py).
 # A generator feeds the guns and the shield: power (energy a second) and capacity (what it stores).
-# A front gun at level 11 wants about the power of a generator of its tier (tier 1 ~55/s, tier 5 ~150/s).
 
-# ---------------------------------------------------------------------------------------------------- generators
-
-generator cell
-  title "Zellblock"
-  title_en "Cell Stack"
-  desc "Ein Stapel Batteriezellen. Reicht für eine Kanone und einen dünnen Schild."
-  desc_en "A stack of battery cells. Enough for one gun and a thin shield."
+generator wick
+  title "Dochtzelle"
+  title_en "Wick Cell"
+  desc "Eine Batterie der Kolonisten, die langsam und gleichmäßig brennt wie eine Kerze."
+  desc_en "A colonists' battery that burns slowly and evenly like a candle."
   price 500
   tier 1
-  power 34
-  capacity 60
+  power 33
+  capacity 66
 
-generator dynamo
-  title "Dynamo"
-  title_en "Dynamo"
-  desc "Ein kleiner Turbinengenerator. Spürbar mehr Leistung, gerade genug für Front und Heck."
-  desc_en "A small turbine generator. Noticeably more power, just enough for front and rear."
+generator duskturbine
+  title "Dämmerturbine"
+  title_en "Dusk Turbine"
+  desc "Eine kleine Windturbine von den Türmen am Terminator, umgebaut für den Raum."
+  desc_en "A small wind turbine from the towers on the terminator, rebuilt for space."
   price 2400
   tier 1
-  power 50
-  capacity 80
+  power 52
+  capacity 76
 
-generator fusion
-  title "Fusionskern"
-  title_en "Fusion Core"
-  desc "Ein Fusionsreaktor in Koffergröße, wie ihn die Frachter von Thalassa fliegen. Ruhig, zuverlässig und kräftig genug für zwei ausgebaute Waffen."
-  desc_en "A suitcase-sized fusion reactor, the kind Thalassa's freighters fly with. Quiet, reliable and strong enough for two upgraded guns."
+generator forgecore
+  title "Essenkern"
+  title_en "Forge Core"
+  desc "Der Kern einer kleinen Esse aus der Unterschmiede. Brummt warm und gleichmäßig."
+  desc_en "The core of a small Underforge furnace. Hums warmly and steadily."
   price 6500
   tier 2
-  power 70
-  capacity 110
+  power 72
+  capacity 104
 
-generator plasmaheart
-  title "Plasmaherz"
-  title_en "Plasma Heart"
-  desc "Eine pulsierende Plasmakammer aus einem Bergbaukreuzer des Splitters. Man hört sie schlagen, wenn das Cockpit still ist."
-  desc_en "A pulsing plasma chamber from a mining cruiser of the Shatter. You can hear it beat when the cockpit is quiet."
+generator glassheart
+  title "Glasherz"
+  title_en "Glass Heart"
+  desc "Ein Herz aus Primglas, das Licht speichert, statt es zu trinken. Viel Vorrat, etwas weniger Leistung."
+  desc_en "A heart of Prime glass that stores light instead of drinking it. Plenty in reserve, a little less power."
   price 15000
   tier 3
-  power 95
-  capacity 150
+  power 92
+  capacity 162
 
-generator starforge
-  title "Sternenschmiede"
-  title_en "Starforge"
-  desc "Ein Fusionsfeuer, eingeschlossen in Magnetfeldern, heiß wie die Oberfläche eines Sterns. Speist auch schwere Waffen ohne Murren."
-  desc_en "A fusion fire caged in magnetic fields, as hot as the surface of a star. Feeds even heavy guns without complaint."
+generator dwarfcore
+  title "Zwergenkern"
+  title_en "Dwarf Core"
+  desc "Ein Splitter aus dem Sturm des Braunen Zwergs, in einer Kammer aus Schwarzglas gefangen."
+  desc_en "A splinter of the brown dwarf's storm, caught in a chamber of black glass."
   price 32000
   tier 4
-  power 125
-  capacity 200
+  power 128
+  capacity 192
 
-generator singularity
-  title "Singularität"
-  title_en "Singularity"
-  desc "Ein winziges Schwarzes Loch in einem Käfig aus Kraftfeldern. Es gibt mehr Energie ab, als jede Waffe verbrauchen kann – solange der Käfig hält."
-  desc_en "A tiny black hole in a cage of force fields. It gives off more energy than any gun can use – as long as the cage holds."
+generator nadirheart
+  title "Nadirherz"
+  title_en "Nadir Heart"
+  desc "Das Herz eines Kreuzers der Schwarzen Flotte. Mehr Leistung, als irgendein Schiff dieser Größe haben sollte."
+  desc_en "The heart of a Black Fleet cruiser. More power than any ship this size should have."
   price 60000
   tier 5
-  power 170
-  capacity 280
+  power 172
+  capacity 272
 
-generator ember_core
-  title "Glutkern"
-  title_en "Ember Core"
-  desc "Ein Kern aus der Tiefe einer Gießerei, der nie ganz erkaltet. Mehr Leistung als ein Dynamo, aber fast kein Speicher: Wer zu lange feuert, steht im Dunkeln."
-  desc_en "A core from the depths of a foundry that never quite cools. More power than a Dynamo, but almost no storage: fire too long and you're left in the dark."
+generator quillcell
+  title "Quills Notzelle"
+  title_en "Quill's Spare Cell"
+  desc "Quills eigene Reserve, für den Fall, dass die Elster mal liegen bleibt. Kräftig, aber mit winzigem Speicher."
+  desc_en "Quill's own reserve, in case the Elster ever breaks down. Strong, but with a tiny store."
   price 3000
   tier 9
   hidden 1
   power 62
   capacity 36
 
-generator sunheart
-  title "Sonnenherz"
-  title_en "Sunheart"
-  desc "Okonjos Prototyp aus dem Splitter: ein Speicher aus Sonnenplasma, groß genug für minutenlanges Dauerfeuer, und eine Leistung, die mit den Großen mithält."
-  desc_en "Okonjo's prototype from the Shatter: a store of solar plasma big enough for minutes of sustained fire, and output that keeps up with the big ones."
+generator archivecore
+  title "Archivkern"
+  title_en "Archive Core"
+  desc "Ein Speicherkern aus Kalliope, der zweihundert Jahre lang Akten warm hielt. Speichert fast grenzenlos."
+  desc_en "A memory core from Kalliope that kept files warm for two hundred years. Stores almost without limit."
   price 19000
   tier 9
   hidden 1
-  power 110
-  capacity 420
+  power 106
+  capacity 440
 
-# ---------------------------------------------------------------------------------------------------- shields
-
-shield veil
-  title "Schleier"
-  title_en "Veil"
-  desc "Ein dünnes Feld, das ein paar Treffer schluckt und langsam nachwächst."
-  desc_en "A thin field that swallows a few hits and slowly grows back."
+shield haze
+  title "Dunst"
+  title_en "Haze"
+  desc "Ein dünner Schirm aus geladenem Staub. Besser als nichts."
+  desc_en "A thin screen of charged dust. Better than nothing."
   price 400
   tier 1
   max 10
@@ -100,23 +95,23 @@ shield veil
   cost 3
   delay 1.4
 
-shield ward
-  title "Schutzwall"
-  title_en "Ward"
-  desc "Fast doppelt so stark wie der Schleier und schneller wieder da. Zieht dafür mehr Energie."
-  desc_en "Almost twice as strong as the Veil and back up sooner. Draws more energy for it."
+shield screen
+  title "Schirm"
+  title_en "Screen"
+  desc "Der Standardschild der Kolonistenflieger. Hält ein paar Treffer und erholt sich schnell."
+  desc_en "The colonists' fliers' standard shield. Holds a few hits and recovers quickly."
   price 2200
   tier 1
-  max 18
-  regen 2.5
+  max 17
+  regen 2.7
   cost 3
   delay 1.2
 
-shield mantle
-  title "Mantel"
-  title_en "Mantle"
-  desc "Ein dichtes Feld, das sich wie ein schwerer Umhang um das Schiff legt. Hält eine ganze Salve aus und erholt sich zügig."
-  desc_en "A dense field that settles around the ship like a heavy cloak. Takes a whole volley and recovers quickly."
+shield duskveil
+  title "Dämmerschleier"
+  title_en "Dusk Veil"
+  desc "Ein Schild, der sich wie Dämmerlicht um den Rumpf legt."
+  desc_en "A shield that settles round the hull like twilight."
   price 6000
   tier 2
   max 26
@@ -124,23 +119,23 @@ shield mantle
   cost 3
   delay 1.1
 
-shield fortress
-  title "Festung"
-  title_en "Fortress"
-  desc "Ein Panzerfeld aus der Werft der Direktoratsflotte. Gewaltig stark, aber es braucht eine Weile, bis es nach einem Treffer wieder wächst."
-  desc_en "An armour field from the Directorate fleet's shipyards. Immensely strong, but it takes a while to grow back after a hit."
+shield rampart
+  title "Wall"
+  title_en "Rampart"
+  desc "Ein schwerer Schild aus den Bunkern der Glutseite. Viel Reserve, langsame Erholung."
+  desc_en "A heavy shield from the day side's bunkers. Plenty in reserve, slow to recover."
   price 14000
   tier 3
-  max 38
-  regen 4
+  max 40
+  regen 3.8
   cost 3.5
   delay 1.5
 
-shield prismshield
-  title "Prismenschild"
-  title_en "Prism Shield"
-  desc "Bricht einschlagende Energie wie ein Prisma und verteilt sie über die ganze Hülle. Stark und überraschend schnell wieder voll."
-  desc_en "Refracts incoming energy like a prism and spreads it over the whole hull. Strong and surprisingly quick to refill."
+shield glassward
+  title "Glaswehr"
+  title_en "Glass Ward"
+  desc "Ein Schild aus gefächertem Primglas, der Treffer auf viele Flächen verteilt und schnell wieder heil wird."
+  desc_en "A shield of fanned Prime glass that spreads hits over many facets and heals quickly."
   price 28000
   tier 4
   max 44
@@ -148,11 +143,11 @@ shield prismshield
   cost 3
   delay 0.9
 
-shield halo_s
-  title "Heiligenschein"
-  title_en "Nimbus"
-  desc "Ein goldener Ring aus Licht um das Schiff, der sich fast so schnell erneuert, wie man ihn verbraucht."
-  desc_en "A golden ring of light around the ship that renews itself almost as fast as you can use it up."
+shield corona
+  title "Korona"
+  title_en "Corona"
+  desc "Ein Ring aus Licht wie um den Braunen Zwerg bei einer Bedeckung. Hält viel, erholt sich schnell."
+  desc_en "A ring of light like the one around the brown dwarf in an eclipse. Holds a lot, recovers fast."
   price 45000
   tier 5
   max 52
@@ -160,23 +155,23 @@ shield halo_s
   cost 2.8
   delay 0.7
 
-shield aegis
-  title "Ägis"
-  title_en "Aegis"
-  desc "Das stärkste Feld, das je in einen Jäger passte: ein Schild, an dem ganze Breitseiten zerschellen."
-  desc_en "The strongest field ever fitted into a fighter: a shield that whole broadsides shatter against."
+shield archwall
+  title "Archivmauer"
+  title_en "Archive Wall"
+  desc "Der Schild, der Kalliopes Archiv zweihundert Jahre lang schützte. Kaum zu durchbrechen."
+  desc_en "The shield that protected Kalliope's archive for two hundred years. Hard to break through."
   price 62000
   tier 5
-  max 60
-  regen 7
+  max 62
+  regen 6.8
   cost 3.2
   delay 1
 
-shield mirrorshield
-  title "Spiegelschild"
-  title_en "Mirror Shield"
-  desc "Ein Feld aus lebendem Kristall, gewachsen in Sylvaras Tiefe. Es hält weniger aus als die großen Schilde, schließt sich aber fast im selben Augenblick wieder."
-  desc_en "A field of living crystal, grown in Sylvara's depths. It takes less than the big shields, but closes again almost in the same instant."
+shield blackmirror
+  title "Schwarzspiegel"
+  title_en "Black Mirror"
+  desc "Ein Spiegel aus Schwarzglas, der Treffer schluckt und sich in Sekunden erholt."
+  desc_en "A mirror of black glass that swallows hits and recovers in seconds."
   price 24000
   tier 9
   hidden 1
@@ -185,101 +180,99 @@ shield mirrorshield
   cost 2.2
   delay 0.5
 
-# ---------------------------------------------------------------------------------------------------- specials
-
-special nova_s
-  title "Nova"
-  title_en "Nova"
-  desc "Eine Druckwelle um das Schiff: löscht feindliche Kugeln in der Nähe und trifft alles in Reichweite."
-  desc_en "A shockwave around the ship: wipes out enemy bullets nearby and hits everything in range."
+special flarebomb
+  title "Leuchtbombe"
+  title_en "Flare Bomb"
+  desc "Eine Leuchtbombe der Bergleute: Ein Lichtblitz um dein Schiff fegt Geschosse und kleine Gegner weg."
+  desc_en "A miners' flare bomb: a flash of light round your ship sweeps away bullets and small enemies."
   price 800
   tier 1
   kind nova
   charges 2
   radius 260
   power 80
-  color #8ad8ff
+  color #ffcf6a
 
-special barrier
-  title "Barriere"
-  title_en "Barrier"
-  desc "Vier Sekunden lang prallt alles am Schiff ab."
-  desc_en "For four seconds, everything bounces off the ship."
+special glassdome
+  title "Glaskuppel"
+  title_en "Glass Dome"
+  desc "Für ein paar Sekunden schließt sich eine Kuppel aus Klarglas um dein Schiff."
+  desc_en "For a few seconds a dome of clear glass closes around your ship."
   price 900
   tier 1
   kind barrier
   charges 2
   time 4
-  color #a0e8ff
+  color #d6c2ff
 
-special magnet
-  title "Magnet"
-  title_en "Magnet"
-  desc "Zehn Sekunden lang fliegt dir jede Kiste, jeder Kristall und jeder Kredit im Feld von selbst zu. Quill liebt dieses Ding."
-  desc_en "For ten seconds every crate, every crystal and every credit on the field flies to you by itself. Quill loves this thing."
+special lodestone
+  title "Magnetstein"
+  title_en "Lodestone"
+  desc "Ein Stein aus den Erzgängen von Hesperos. Zieht alles an, was glänzt."
+  desc_en "A stone from the ore veins of Hesperos. Pulls in everything that shines."
   price 600
   tier 1
   kind magnet
   charges 3
   time 10
-  color #ffd060
+  color #ffb347
 
-special repair
-  title "Notreparatur"
-  title_en "Emergency Repair"
-  desc "Ein Schwarm Wartungsnaniten, der in Sekunden Risse schweißt und Platten flickt. Bringt einen guten Teil der Panzerung zurück."
-  desc_en "A swarm of maintenance nanites that welds cracks and patches plates in seconds. Brings back a good share of your armour."
+special patchwork
+  title "Flickwerk"
+  title_en "Patchwork"
+  desc "Naniten der Kolonisten, die den Rumpf flicken, wie man auf Hesperos alles flickt: schnell und gut genug."
+  desc_en "Colonist nanites that patch the hull the way everything is patched on Hesperos: quickly and well enough."
   price 4000
   tier 2
   kind repair
   charges 2
-  color #70ff90
+  color #90ffb0
 
-special drones
-  title "Drohnenschwarm"
-  title_en "Drone Swarm"
-  desc "Vier Kampfdrohnen lösen sich vom Rumpf, umkreisen dich acht Sekunden lang und feuern selbst auf alles in Sicht."
-  desc_en "Four combat drones detach from the hull, circle you for eight seconds and fire at anything in sight on their own."
+special fireflies
+  title "Glühwürmchen"
+  title_en "Fireflies"
+  desc "Ein Schwarm kleiner Leuchtdrohnen, die eine Weile um dich kreisen und auf alles schießen."
+  desc_en "A swarm of little glowing drones that circle you for a while and shoot at everything."
   price 6500
   tier 2
   kind drones
   charges 2
   time 8
-  color #a0ffc8
+  color #ffe08a
 
-special timeslow
-  title "Zeitlupe"
-  title_en "Slow Motion"
-  desc "Ein Feld, das die Zeit um dich herum dehnt: Sechs Sekunden lang kriechen Gegner und Kugeln, nur du nicht."
-  desc_en "A field that stretches time around you: for six seconds enemies and bullets crawl – everything but you."
+special standstill
+  title "Stillstand"
+  title_en "Standstill"
+  desc "Ein Stück von MERIDIANs Geduld: Für ein paar Sekunden läuft für alle anderen die Zeit langsamer."
+  desc_en "A piece of MERIDIAN's patience: for a few seconds time runs slower for everyone else."
   price 12000
   tier 3
   kind timeslow
   charges 2
   time 6
-  color #c0a0ff
+  color #b48cff
 
-special supernova
-  title "Supernova"
-  title_en "Supernova"
-  desc "Die große Schwester der Nova: eine Lichtwelle, die fast das ganze Feld erfasst, alle Kugeln löscht und selbst schwere Ziele zerreißt."
-  desc_en "The Nova's big sister: a wave of light that sweeps almost the whole field, wipes out every bullet and tears apart even heavy targets."
+special dwarfstorm
+  title "Zwergensturm"
+  title_en "Dwarf Storm"
+  desc "Ein Sturm aus dem Braunen Zwerg, in einer Kapsel gefangen und freigelassen."
+  desc_en "A storm out of the brown dwarf, caught in a capsule and set loose."
   price 26000
   tier 4
   kind nova
   charges 2
   radius 520
   power 300
-  color #fff0c0
+  color #ff8a5a
 
-special lance
-  title "Sonnenlanze"
-  title_en "Sun Lance"
-  desc "Fünf Sekunden lang bricht ein breiter Strahl aus Sonnenlicht aus dem Bug und verbrennt alles, was vor dir liegt."
-  desc_en "For five seconds a broad beam of sunlight bursts from the nose and burns everything in front of you."
+special nadirlance
+  title "Nadirlanze"
+  title_en "Nadir Lance"
+  desc "Fünf Sekunden lang bricht ein breiter, tiefroter Strahl aus dem Bug und verbrennt alles vor dir."
+  desc_en "For five seconds a broad, deep red ray bursts from the nose and burns everything in front of you."
   price 48000
   tier 5
   kind lance
   charges 2
   time 5
-  color #ffe6a0
+  color #ff6a50

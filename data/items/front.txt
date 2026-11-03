@@ -1,364 +1,377 @@
-# Front guns. Each shot line fires at the levels lv=a-b; a..b values grow over that span (docs/DATA.md).
-# Balance (work/calc.py, --weapons): tier 1 ~28 dmg/s at level 1 and ~240 at 11, tier 5 ~75 and ~530; homing and
-# beams a little less, wide fans a little more. Energy a second at level 11: tier 1 ~55, tier 5 ~150.
+# Front guns of part two's workshop (tools/gen_workshop2.py; balance: tools/workshop_kit.py against part one's).
+# New ways to fire: well (a ball of black glass that swallows the enemies' bullets near it and passes through), seed (a
+# seed of Prime glass that ripens and bursts into a ring of splinters).
 
-# ---------------------------------------------------------------------------------------------------- tier 1
-
-front pulse
-  title "Pulslanze"
-  title_en "Pulse Lance"
-  desc "Der Standard des Lancer-Programms: helle Bolzen, die mit jeder Stufe dichter und schneller werden. Verlässlich, sparsam, nie verkehrt."
-  desc_en "The Lancer programme's standard issue: bright bolts that come denser and faster with every level. Reliable, thrifty, never a bad choice."
+front dusk
+  title "Dämmerbolzen"
+  title_en "Dusk Bolt"
+  desc "Die Standardwaffe der Kolonisten von Hesperos: bernsteinfarbene Bolzen, die ab der sechsten Stufe am Ende ihres Wegs in Funken zerfallen."
+  desc_en "The Hesperos colonists' standard issue: amber bolts that, from the sixth level on, break into sparks at the end of their flight."
   price 400
   tier 1
   rate 6..8.5
   energy 2.7..6.5
   sound pulse
-  shot row lv=1-2 n=1 speed=900 dmg=4.7..6 size=4..4.8 color=#78d0ff sprite=pulse
-  shot row lv=3-5 n=2 dx=12 speed=920..960 dmg=3.8..5 size=4 color=#78d0ff sprite=pulse
-  shot row lv=6-8 n=3 dx=12 speed=960..1000 dmg=3.6..5 size=4.2 color=#8ad8ff sprite=pulse
-  shot row lv=9-11 n=4 dx=11 speed=1000..1050 dmg=4.2..5.2 size=4.5 color=#a0e0ff sprite=pulse
-  shot fan lv=6-11 n=2 spread=14..26 speed=900 dmg=3..4.5 size=3.5 color=#78d0ff sprite=pulse every=2
-  shot side lv=10-11 n=1 angle=32 speed=880 dmg=3..3.5 size=3.5 color=#c0ecff sprite=pulse every=2
+  shot row lv=1-2 n=1 dx=12 speed=950 dmg=4.7..6 size=4.4 life=0.9 color=#ffb347 sprite=bolt
+  shot row lv=3-5 n=2 dx=12 speed=950 dmg=3.8..5 size=4.4 life=0.9 color=#ffb347 sprite=bolt
+  shot row lv=6-8 n=2 dx=12 speed=1000 dmg=5.34..6.95 size=4.8 life=0.8 split=2 color=#ffb347 sprite=bolt
+  shot row lv=9-11 n=3 dx=12 speed=1000 dmg=5.02..6.67 size=4.8 life=0.8 split=2 color=#ffb347 sprite=bolt
+  shot fan lv=8-11 n=2 spread=20..30 speed=900 dmg=0.63..3.22 size=3.5 color=#ffd27a sprite=bolt every=2
 
-front needle
-  title "Nadelwerfer"
-  title_en "Needler"
-  desc "Schleudert haarfeine Nadeln mit irrwitzigem Tempo. Jede bohrt sich durch das erste Ziel und sucht sich dahinter ein zweites."
-  desc_en "Flings hair-thin needles at a ridiculous speed. Each one punches through its first target and goes looking for a second one behind it."
+front shard
+  title "Glassplitter"
+  title_en "Glass Splinters"
+  desc "Splitter aus schwarzem Glas, in einer engen Garbe verschossen. Jeder durchschlägt sein erstes Ziel; ab Stufe sechs folgt ein langer Dorn."
+  desc_en "Slivers of black glass fired in a tight sheaf. Each one punches through its first target; from level six a long thorn follows."
   price 900
   tier 1
   rate 5..8
   energy 3..7
   sound laser
-  shot row lv=1-4 n=1 speed=1300 dmg=5.2..7.4 size=2.6 pierce=1 color=#ff70d0 sprite=laser
-  shot row lv=5-8 n=2 dx=8 speed=1350 dmg=4.6..6.4 size=2.6 pierce=1 color=#ff70d0 sprite=laser
-  shot row lv=9-11 n=3 dx=8 speed=1400 dmg=5.4..6.4 size=2.8 pierce=2 color=#ff88dc sprite=laser
-  shot side lv=3-11 n=1 angle=6..14 speed=1250 dmg=2.4..5 size=2.2 pierce=1 color=#ffa8ec sprite=laser every=2
-  shot fan lv=10-11 n=3 spread=30..36 speed=1200 dmg=3..3.6 size=2.2 color=#ffc8f4 sprite=laser every=2
+  shot burst lv=1-2 n=2 spread=5..5.7 speed=1300..1310 dmg=2.6..2.97 size=2.4 pierce=1 color=#b48cff sprite=needle_p
+  shot burst lv=3-5 n=3 spread=6.4..7.8 speed=1320..1340 dmg=2.97..4.02 size=2.4 pierce=1 color=#b48cff sprite=needle_p
+  shot burst lv=6-9 n=4 spread=8.5..10.6 speed=1350..1380 dmg=2.9..4.17 size=2.4 pierce=1 color=#b48cff sprite=needle_p
+  shot burst lv=10-11 n=5 spread=11.3..12 speed=1390..1400 dmg=4.65..5.11 size=2.4 pierce=1 color=#b48cff sprite=needle_p
+  shot row lv=6-11 n=1 speed=1500 dmg=3.61..8.11 size=3 pierce=2..3 color=#d6c2ff sprite=laser every=2
 
-front scatter
-  title "Streukanone"
-  title_en "Scattergun"
-  desc "Ein Fächer aus kurzen, glühenden Bolzen. Deckt den halben Himmel ab, verliert aber auf Distanz an Biss."
-  desc_en "A fan of short, glowing bolts. Covers half the sky, but loses its bite at range."
+front cinderburst
+  title "Glutschrot"
+  title_en "Cinder Shot"
+  desc "Die Schrotflinte der Bergleute von der Glutseite: eine Ladung glühender Brocken, die schnell an Fahrt verliert. Ganz nah ist sie verheerend."
+  desc_en "The day-side miners' shotgun: a load of glowing chunks that soon lose their speed. Up close it is devastating."
   price 1200
   tier 1
   rate 4.5..6
   energy 3.6..9.5
   sound spread
-  shot fan lv=1-11 n=3..9 spread=26..72 speed=760 dmg=2.1..3.6 size=4 life=0.8 color=#ffd070 sprite=bolt
-  shot row lv=5-11 n=1 speed=900 dmg=4..7 size=4.5 color=#fff0b0 sprite=pulse every=2
-  shot fan lv=8-11 n=4..6 spread=110..150 speed=700 dmg=2.5..3 size=3.5 life=0.55 color=#ffb050 sprite=bolt every=2
+  shot burst lv=1-1 n=4 spread=30 speed=760 drag=2 life=0.6 dmg=1.58 size=4 color=#ff8a3a sprite=bolt
+  shot burst lv=2-3 n=5 spread=34..38 speed=770..780 drag=2 life=0.6 dmg=1.8..1.92 size=4 color=#ff8a3a sprite=bolt
+  shot burst lv=4-5 n=6 spread=42..46 speed=790..800 drag=2 life=0.6 dmg=2.12..2.58 size=4 color=#ff8a3a sprite=bolt
+  shot burst lv=6-6 n=7 spread=50 speed=810 drag=2 life=0.6 dmg=2.4 size=4 color=#ff8a3a sprite=bolt
+  shot burst lv=7-8 n=8 spread=54..58 speed=820..830 drag=2 life=0.6 dmg=2.53..3.24 size=4 color=#ff8a3a sprite=bolt
+  shot burst lv=9-10 n=9 spread=62..66 speed=840..850 drag=2 life=0.6 dmg=3.5..3.63 size=4 color=#ff8a3a sprite=bolt
+  shot burst lv=11-11 n=10 spread=70 speed=860 drag=2 life=0.6 dmg=3.89 size=4 color=#ff8a3a sprite=bolt
+  shot row lv=6-11 n=1 speed=900 dmg=5.09..12 size=5 color=#ffd27a sprite=plasma every=2
 
-front vulcan
-  title "Drehkanone"
-  title_en "Rotary Cannon"
-  desc "Ein rotierender Lauf, der kleine Geschosse in einem dichten Strom ausspuckt. Später kommen zwei Läufe dazu. Hungrig nach Energie."
-  desc_en "A spinning barrel that spits small rounds in a dense stream. Later two more barrels join in. Hungry for energy."
+front rivet
+  title "Nietkanone"
+  title_en "Riveter"
+  desc "Eine Nietkanone aus den Werften der Unterschmiede, kaum umgebaut. Der Strom tanzt ein wenig, und das ist Absicht, sagt Quill."
+  desc_en "A rivet gun from the Underforge yards, barely converted. The stream dances a little, and that is on purpose, says Quill."
   price 1800
   tier 1
   rate 12..20
   energy 1.5..3.2
   sound pulse
-  shot burst lv=1-11 n=1 spread=2..5 speed=1100 dmg=2.5..4.6 size=3 color=#fff4c0 sprite=needle_p
-  shot burst lv=3-11 n=1 x=5 spread=5..9 speed=1080 dmg=1.2..3 size=3 color=#ffe8a0 sprite=needle_p
-  shot burst lv=5-11 n=1 x=-5 spread=5..9 speed=1080 dmg=1.2..2.6 size=3 color=#ffe8a0 sprite=needle_p
-  shot side lv=8-11 n=1 angle=8..12 speed=1000 dmg=1..1.6 size=2.6 color=#ffd080 sprite=needle_p every=2
+  shot wave lv=1-11 n=1 amp=5..8 freq=7 speed=1100 dmg=2.36..9.59 size=3 color=#ffa060 sprite=needle_p
+  shot wave lv=4-11 n=1 x=6 amp=-5..-8 freq=7 speed=1080 dmg=0.32..2.06 size=3 color=#ffa060 sprite=needle_p
+  shot wave lv=7-11 n=1 x=-6 amp=6 freq=5 speed=1050 dmg=0.18..0.7 size=3 color=#ffc080 sprite=needle_p every=2
 
-# ---------------------------------------------------------------------------------------------------- tier 2
-
-front ember
-  title "Glutwerfer"
-  title_en "Ember Thrower"
-  desc "Eine Zunge aus Gießereifeuer, abgezweigt aus Pyras Schmelzöfen. Reicht nur über das halbe Feld, aber was hineinfliegt, kommt nicht wieder heraus."
-  desc_en "A tongue of foundry fire, tapped from Pyra's smelting furnaces. Reaches only halfway up the field, but whatever flies into it never comes out again."
+front forgebreath
+  title "Essenatem"
+  title_en "Forge Breath"
+  desc "Ein Schlund aus einer Esse der Unterschmiede. Ab der siebten Stufe spuckt er zwischendurch einen glühenden Klumpen aus, der kurz vor dir platzt."
+  desc_en "A maw taken from an Underforge furnace. From the seventh level it spits a glowing lump now and then that bursts just ahead of you."
   price 3500
   tier 2
   rate 10..14
   energy 1.4..5
   sound flame
-  shot flame lv=1-11 n=1 spread=8..14 speed=1000..1200 dmg=2.6..7 size=3..4 life=0.8..1 color=#ff5a10
-  shot flame lv=4-11 n=1 spread=30..46 speed=650..760 dmg=1..3.6 size=3 life=0.5..0.6 color=#ff3008
-  shot flame lv=8-11 n=1 spread=56..70 speed=560 dmg=1.5..3 size=2.6 life=0.45 color=#ff9020
+  shot flame lv=1-11 n=1 spread=10..16 speed=950..1150 dmg=2.45..9.45 size=3..4 life=0.75..0.95 color=#ff5a3c
+  shot flame lv=5-11 n=1 spread=36..50 speed=600..700 dmg=0.43..1.74 size=3 life=0.5 color=#ff9a50
+  shot bomb lv=7-11 n=1 speed=500 drag=1.5 life=0.6 radius=34..44 dmg=1.16..15.8 size=5 color=#ffc070 sprite=bomb every=4
 
-front frost
-  title "Frostnadel"
-  title_en "Frost Needle"
-  desc "Kristallnadeln aus unterkühltem Plasma, kalt genug, um Panzerplatten springen zu lassen. Auf hohen Stufen splittert Eis wie Hagel."
-  desc_en "Crystal needles of supercooled plasma, cold enough to crack armour plating. At high levels the ice splinters like hail."
+front nightwell
+  title "Nachtbrunnen"
+  title_en "Night Well"
+  desc "Eine Kugel aus schwarzem Glas, die Licht trinkt – und alles, was auf dich zufliegt, wenn es ihr zu nahe kommt. Langsam, aber sie geht durch alles hindurch."
+  desc_en "A ball of black glass that drinks light – and anything flying at you that comes too close to it. Slow, but it passes through everything."
   price 4200
   tier 2
-  rate 5..7.5
-  energy 2.8..9.3
-  sound laser
-  shot row lv=1-5 n=1 speed=1150 dmg=7.6..9.4 size=3 color=#c8f0ff sprite=needle_p
-  shot row lv=6-11 n=2 dx=10 speed=1200 dmg=6..10 size=3 pierce=1 color=#d8f6ff sprite=needle_p
-  shot side lv=4-11 n=1 angle=10..18 speed=1100 dmg=1.4..4.6 size=2.6 color=#e8faff sprite=needle_p
-  shot fan lv=7-11 n=3..5 spread=50..80 speed=700 dmg=2.4..3.2 size=5 life=0.7 color=#9ad8ff sprite=petal every=2
+  rate 2.2..3.2
+  energy 6.36..21.8
+  sound plasma
+  shot well lv=1-11 n=1 speed=320..380 life=1.5 absorb=24..40 size=6..8 dmg=17.1..29.6 color=#8a5cff sprite=orb
+  shot row lv=4-11 n=2 dx=16 speed=1000 dmg=1.59..29.1 size=3 color=#c8b0ff sprite=pulse
 
-front ripple
-  title "Wellenbrecher"
-  title_en "Wavebreaker"
-  desc "Feuert Ringe aus verdichtetem Raum, die sich beim Fliegen weiten und durch Reihen von Gegnern rollen wie eine Brandung."
-  desc_en "Fires rings of compressed space that widen in flight and roll through rows of enemies like surf."
+front terminator
+  title "Terminatorwelle"
+  title_en "Terminator Wave"
+  desc "Breite, träge Wellen, die über das Feld schwingen wie das Dämmerlicht über Hesperos. Sie gehen durch die ersten Ziele hindurch."
+  desc_en "Broad, lazy waves that swing across the field like the twilight over Hesperos. They pass through their first targets."
   price 5000
   tier 2
   rate 3.5..5.5
   energy 4..12.7
   sound plasma
-  shot fan lv=1-2 n=1 speed=520 dmg=10.9..12 size=8 pierce=1 life=1.1 color=#40e0d0 sprite=ripple
-  shot fan lv=3-5 n=2 spread=14..20 speed=540 dmg=6.8..8.2 size=8.5 pierce=1..2 life=1.1 color=#40e0d0 sprite=ripple
-  shot fan lv=6-8 n=3 spread=24..30 speed=560 dmg=6..7.2 size=9 pierce=2 life=1.1 color=#48e8d8 sprite=ripple
-  shot fan lv=9-11 n=4 spread=30..36 speed=600 dmg=7..9.5 size=9.5..10 pierce=2..3 life=1.1 color=#50f0e0 sprite=ripple
-  shot wave lv=6-11 n=2 dx=24 amp=26..34 freq=2.5 speed=560 dmg=3..6 size=6 pierce=1 life=1.2 color=#80fff0 sprite=ripple
+  shot wave lv=1-3 n=2 dx=20 amp=40..44.8 freq=1.4 speed=560 dmg=5.41..6.76 size=7..7.2 pierce=1..1.2 life=1.2 color=#ffcf6a sprite=ripple
+  shot wave lv=4-8 n=3 dx=20 amp=47.2..56.8 freq=1.4 speed=560 dmg=4.87..7.9 size=7.3..7.7 pierce=1.3..1.7 life=1.2 color=#ffcf6a sprite=ripple
+  shot wave lv=9-11 n=4 dx=20 amp=59.2..64 freq=1.4 speed=560 dmg=7.76..10.6 size=7.8..8 pierce=1.8..2 life=1.2 color=#ffcf6a sprite=ripple
+  shot row lv=6-11 n=1 speed=700 dmg=10..15.2 size=6 pierce=1 life=1.1 color=#ffe6a0 sprite=ripple every=2
 
-front hornet
-  title "Hornissenschwarm"
-  title_en "Hornet Swarm"
-  desc "Ein Bienenstock aus Mini-Raketen: Sie schwärmen aus, suchen sich ihre Ziele selbst und stechen dort zu, wo du nicht hinsiehst."
-  desc_en "A hive of mini-missiles: they swarm out, pick their own targets and sting where you aren't looking."
+front moth
+  title "Motten"
+  title_en "Moths"
+  desc "Kleine Suchköpfe, die wie Motten flattern, bevor sie ein Ziel finden. Sie verirren sich selten, aber nie auf dem kürzesten Weg."
+  desc_en "Little seekers that flutter like moths before they settle on a target. They rarely get lost, but they never take the shortest way."
   price 6500
   tier 2
   rate 4..6
   energy 3.3..11.5
   sound missile
-  shot homing lv=1-11 n=2..6 spread=30..70 dx=8 speed=520 accel=600 home=260..330 dmg=3.75..6.67 size=3.5 life=1.6 color=#ffb030 sprite=rocket
+  shot homing lv=1-2 n=2 spread=50..56 speed=360 accel=320 home=170..177 jitter=14 dmg=3.75..4.04 size=3 life=2.2 color=#ffe08a sprite=spark
+  shot homing lv=3-4 n=3 spread=62..68 speed=360 accel=320 home=184..191 jitter=14 dmg=4.33..4.63 size=3 life=2.2 color=#ffe08a sprite=spark
+  shot homing lv=5-7 n=4 spread=74..86 speed=360 accel=320 home=198..212 jitter=14 dmg=4.92..5.5 size=3 life=2.2 color=#ffe08a sprite=spark
+  shot homing lv=8-9 n=5 spread=92..98 speed=360 accel=320 home=219..226 jitter=14 dmg=5.79..6.09 size=3 life=2.2 color=#ffe08a sprite=spark
+  shot homing lv=10-11 n=6 spread=104..110 speed=360 accel=320 home=233..240 jitter=14 dmg=6.38..6.67 size=3 life=2.2 color=#ffe08a sprite=spark
 
-front lancebeam
-  title "Lichtlanze"
-  title_en "Light Lance"
-  desc "Ein ununterbrochener Strahl, so hell wie ein Schweißbogen. Trifft sofort, was vor dir steht; ab Stufe 9 geht er durch alles hindurch."
-  desc_en "An unbroken beam as bright as a welding arc. Instantly hits whatever is in front of you; from level 9 it goes through everything."
+front glassray
+  title "Glasstrahl"
+  title_en "Glass Ray"
+  desc "Ein Strahl, durch ein Prisma aus Primglas geschickt. Ab der sechsten Stufe teilt er sich in zwei, ganz oben kommt ein dritter dazu, der alles durchbohrt."
+  desc_en "A ray sent through a prism of Prime glass. From the sixth level it splits in two; at the top a third joins in that pierces everything."
   price 8000
   tier 2
   rate 60
   energy 0.24..1.15
   sound beam
-  shot beam lv=1-5 width=5..9 dmg=0.57..1.5 color=#40ffc8
-  shot beam lv=6-8 width=11..14 dmg=1.9..2.8 color=#48ffd0
-  shot beam lv=9-11 width=16..20 dmg=3.3..4 pierce=1 color=#60ffd8
-  shot fan lv=7-11 n=2 spread=16..24 speed=1100 dmg=2..3 size=2.5 color=#d0fff4 sprite=laser every=12
+  shot beam lv=1-5 width=5..8 dmg=0.57..1.5 color=#c8a8ff
+  shot beam lv=6-11 x=-9 width=6..10 dmg=1.02..2.31 color=#c8a8ff
+  shot beam lv=6-11 x=9 width=6..10 dmg=1.02..2.31 color=#c8a8ff
+  shot beam lv=10-11 width=8 dmg=0.03..0.01 pierce=1 color=#ffffff
 
-# ---------------------------------------------------------------------------------------------------- tier 3
-
-front arc
-  title "Bogenblitz"
-  title_en "Arc Bolt"
-  desc "Ein Kondensator, der Blitze auf den nächsten Gegner wirft – und von dort weiter auf den nächsten. Zielt selbst, reicht aber nicht weit."
-  desc_en "A capacitor that throws lightning at the nearest enemy – and from there on to the next. Aims by itself, but doesn't reach far."
+front frostseed
+  title "Frostsaat"
+  title_en "Frost Seed"
+  desc "Samenkörner aus gefrorenem Primglas: Sie fliegen ein Stück, schwellen an und zerspringen in einen Ring aus Eissplittern."
+  desc_en "Seeds of frozen Prime glass: they fly a little way, swell and shatter into a ring of ice splinters."
   price 9000
   tier 3
   rate 4..6
   energy 4..15
-  sound chain
-  shot chain lv=1-11 range=230..330 chain=1..4 dmg=6.2..12 color=#c8a0ff
-  shot row lv=5-11 n=1..2 dx=14 speed=900 dmg=3..4 size=3.5 color=#e0d0ff sprite=spark
+  sound plasma
+  shot seed lv=1-5 n=1 dx=18 speed=520 life=0.7 ripen=0.42..0.4 split=6..7.6 dmg=5.46..11 size=6 color=#8ad8ff sprite=star
+  shot seed lv=6-11 n=2 dx=18 speed=520 life=0.7 ripen=0.39..0.36 split=8..10 dmg=5.54..11.5 size=6 color=#8ad8ff sprite=star
+  shot row lv=5-11 n=2 dx=10 speed=1000 dmg=3.63..3.47 size=3 color=#c0f0ff sprite=needle_p every=2
 
-front prism
-  title "Prismenfächer"
-  title_en "Prism Fan"
-  desc "Ein weißer Strahl, durch ein Kristallprisma gejagt: Er fächert sich in alle Farben auf, und jede Stufe fügt eine weitere hinzu."
-  desc_en "A white beam forced through a crystal prism: it fans out into every colour, and each level adds one more."
+front kaleido
+  title "Kaleidoskop"
+  title_en "Kaleidoscope"
+  desc "Eine Optik aus den Archiven von Kalliope. Die Fächer wechseln von Salve zu Salve ihr Muster, sodass kein Fleck vor dir lange sicher bleibt."
+  desc_en "Optics from Kalliope's archives. The fans change their pattern from volley to volley, so no spot in front of you stays safe for long."
   price 11000
   tier 3
   rate 4.5..6.5
   energy 3.6..14
   sound laser
-  shot row lv=1-11 n=1 speed=1250 dmg=5.5..12 size=3.2 color=#ffffff sprite=laser
-  shot fan lv=1-11 n=2 spread=12..30 speed=1200 dmg=3..6 size=3 color=#ff4890 sprite=laser
-  shot fan lv=4-11 n=2 spread=24..46 speed=1150 dmg=1.5..6 size=3 color=#40c8ff sprite=laser
-  shot fan lv=7-11 n=2 spread=36..60 speed=1100 dmg=2..6 size=3 color=#ffd040 sprite=laser
-  shot fan lv=10-11 n=2 spread=50..72 speed=1050 dmg=3..6 size=3 color=#70ff80 sprite=laser
+  shot fan lv=1-3 n=3 spread=14..19.2 angle=-5 speed=1200 dmg=4.22..4.57 size=3 color=#f2eeff sprite=laser every=2
+  shot fan lv=4-8 n=4 spread=21.8..32.2 angle=-5 speed=1200 dmg=4.09..8.31 size=3 color=#f2eeff sprite=laser every=2
+  shot fan lv=9-11 n=5 spread=34.8..40 angle=-5 speed=1200 dmg=7.72..12.8 size=3 color=#f2eeff sprite=laser every=2
+  shot fan lv=1-3 n=2 spread=24..30.4 angle=5 speed=1150 dmg=4.22..4.57 size=3 color=#b48cff sprite=laser every=3
+  shot fan lv=4-8 n=3 spread=33.6..46.4 angle=5 speed=1150 dmg=4.09..8.31 size=3 color=#b48cff sprite=laser every=3
+  shot fan lv=9-11 n=4 spread=49.6..56 angle=5 speed=1150 dmg=7.72..12.8 size=3 color=#b48cff sprite=laser every=3
+  shot row lv=1-11 n=1 speed=1300 dmg=2.35..11.1 size=3 color=#ffffff sprite=laser
 
-front bloom
-  title "Sternblüte"
-  title_en "Starbloom"
-  desc "Schießt Sternsamen, die nach kurzer Strecke in einer Blüte aus Licht aufbrechen – umgeben von einem Kranz glühender Blätter."
-  desc_en "Fires star seeds that burst into a blossom of light after a short flight – ringed by a wreath of glowing petals."
+front ashfall
+  title "Aschenregen"
+  title_en "Ashfall"
+  desc "Schwere Aschenbomben, die kurz vor dir abbremsen und platzen, dazu ein Schauer heißer Funken."
+  desc_en "Heavy ash bombs that brake just ahead of you and burst, with a shower of hot sparks."
   price 13000
   tier 3
   rate 2.5..4
   energy 6.4..22
   sound plasma
-  shot bomb lv=1-5 n=1 speed=520 life=0.75..0.85 radius=40..52 dmg=14..22 size=6 color=#ff90e0 sprite=star
-  shot bomb lv=6-11 n=2 dx=18 speed=540 life=0.85..0.95 radius=50..62 dmg=16..30 size=6.5 color=#ffa8e8 sprite=star
-  shot fan lv=1-11 n=4..8 spread=60..120 speed=420 dmg=0.75..2.75 size=3.5 life=0.5 color=#ffc0f0 sprite=petal
+  shot bomb lv=1-3 n=1 dx=22 speed=620 drag=2.4 life=0.8 radius=40..44 dmg=14.2..17.3 size=6 color=#ff7a50 sprite=bomb
+  shot bomb lv=4-8 n=2 dx=22 speed=620 drag=2.4 life=0.8 radius=46..54 dmg=11..23.7 size=6 color=#ff7a50 sprite=bomb
+  shot bomb lv=9-11 n=3 dx=22 speed=620 drag=2.4 life=0.8 radius=56..60 dmg=17.8..22.8 size=6 color=#ff7a50 sprite=bomb
+  shot burst lv=1-2 n=3 spread=40..44 speed=500 life=0.5 dmg=0.93..1.35 size=3 color=#ffb080 sprite=spark
+  shot burst lv=3-5 n=4 spread=48..56 speed=500 life=0.5 dmg=1.61..0.73 size=3 color=#ffb080 sprite=spark
+  shot burst lv=6-9 n=5 spread=60..72 speed=500 life=0.5 dmg=1.49..2.4 size=3 color=#ffb080 sprite=spark
+  shot burst lv=10-11 n=6 spread=76..80 speed=500 life=0.5 dmg=2.32..2.25 size=3 color=#ffb080 sprite=spark
 
-front rail
-  title "Schienenkanone"
-  title_en "Railgun"
-  desc "Magnetisch beschleunigte Bolzen aus Wolfram. Langsam im Takt, aber jeder Schuss reißt eine Gasse durch alles, was im Weg steht."
-  desc_en "Magnetically accelerated tungsten slugs. A slow beat, but every shot tears a lane through everything in its way."
+front gavel
+  title "Richterhammer"
+  title_en "Gavel"
+  desc "Die Bordkanone der Schwarzen Flotte: ein Bolzen, der mehrere Ziele durchschlägt und auf den höheren Stufen am Ende zersplittert. Langsam geladen, endgültig."
+  desc_en "The Black Fleet's ship gun: a bolt that goes through several targets and at the higher levels shatters at the end. Slow to load, final."
   price 16000
   tier 3
   rate 1.6..2.6
   energy 10..34
   sound rail
-  shot row lv=1-11 n=1 speed=1900 dmg=30..70 size=4..6 pierce=2..6 life=1 color=#9a8cff sprite=rail
-  shot side lv=5-11 n=1 angle=3..6 speed=1850 dmg=4..22 size=3.5 pierce=2..4 life=1 color=#beb4ff sprite=rail
-  shot row lv=9-11 n=2 dx=20 speed=1800 dmg=4..14 size=3 pierce=2 life=1 color=#d8d0ff sprite=rail
+  shot row lv=1-11 n=1 speed=2000 dmg=19.8..57.6 size=4..6 pierce=2..6 life=1 split=0..3 color=#d6c2ff sprite=rail
+  shot row lv=6-11 n=2 dx=24 speed=1900 dmg=1.7..26.6 size=3 pierce=2 life=1 color=#8a5cff sprite=rail
 
-# ---------------------------------------------------------------------------------------------------- tier 4
-
-front thorn
-  title "Dornenwerfer"
-  title_en "Thorn Thrower"
-  desc "Gehärtete Dornen, die schräg davonfliegen und von den Rändern des Feldes zurückprallen. Wer sich in den Ecken versteckt, hat Pech."
-  desc_en "Hardened thorns that fly off at an angle and bounce back off the edges of the field. Bad luck for anyone hiding in the corners."
+front orrery
+  title "Orrery"
+  title_en "Orrery"
+  desc "Ein Uhrwerk aus Kalliope, das Planeten nachbaut: Kugeln kreisen um dein Schiff und mahlen, was zu nahe kommt, während der Bug geradeaus feuert."
+  desc_en "Clockwork from Kalliope that models planets: balls circle your ship and grind whatever comes too close while the nose fires ahead."
   price 17000
   tier 4
   rate 4..6
   energy 4.5..19
-  sound spread
-  shot bounce lv=1-11 n=1 angle=16..20 bounce=1..3 speed=760 dmg=7.5..18 size=5 pierce=1 life=1.6 color=#70e030 sprite=petal
-  shot bounce lv=1-11 n=1 angle=-16..-20 bounce=1..3 speed=760 dmg=7.5..18 size=5 pierce=1 life=1.6 color=#70e030 sprite=petal
-  shot bounce lv=6-11 n=1 x=6 angle=28..32 bounce=2..3 speed=720 dmg=4..12 size=4.5 pierce=1 life=1.8 color=#a0f050 sprite=petal
-  shot bounce lv=6-11 n=1 x=-6 angle=-28..-32 bounce=2..3 speed=720 dmg=4..12 size=4.5 pierce=1 life=1.8 color=#a0f050 sprite=petal
-  shot row lv=9-11 n=1 speed=950 dmg=10..12 size=3.5 pierce=2 color=#d8ff90 sprite=needle_p
+  sound plasma
+  shot orbit lv=1-3 n=2 range=34..36.8 spin=320..336 life=1.4 dmg=3.8..6.23 size=5 pierce=1..1.4 color=#ffcf6a sprite=orbit
+  shot orbit lv=4-8 n=3 range=38.2..43.8 spin=344..376 life=1.4 dmg=4.95..8.28 size=5 pierce=1.6..2.4 color=#ffcf6a sprite=orbit
+  shot orbit lv=9-11 n=4 range=45.2..48 spin=384..400 life=1.4 dmg=9.35..11.1 size=5 pierce=2.6..3 color=#ffcf6a sprite=orbit
+  shot fan lv=1-5 n=2 spread=10..15.6 speed=900 dmg=3.7..3.04 size=4 color=#ffe6a0 sprite=pulse
+  shot fan lv=6-11 n=3 spread=17..24 speed=900 dmg=4.56..9.19 size=4 color=#ffe6a0 sprite=pulse
 
-front helix
-  title "Doppelhelix"
-  title_en "Double Helix"
-  desc "Zwei Plasmaströme, die sich umeinander winden wie ein Erbgut aus Licht. Später schlingt sich ein zweites, weiteres Paar darum."
-  desc_en "Two plasma streams winding around each other like DNA made of light. Later a second, wider pair coils around them."
+front braid
+  title "Zopf"
+  title_en "Braid"
+  desc "Drei Plasmafäden, die sich wie ein Zopf umeinander winden. Ab der vierten Stufe ist der dritte Strang dabei."
+  desc_en "Three threads of plasma that wind round each other like a braid. From the fourth level the third strand joins."
   price 21000
   tier 4
   rate 5..7
   energy 4.5..16.5
   sound plasma
-  shot wave lv=1-11 n=2 dx=0 amp=18..26 freq=3 speed=760 dmg=6..14 size=5..6 pierce=0..1 life=1.4 color=#ff50c0 sprite=plasma
-  shot wave lv=4-11 n=2 dx=0 amp=40..56 freq=2 speed=740 dmg=1.5..10 size=4.5..5 life=1.4 color=#50e0ff sprite=plasma
-  shot wave lv=8-11 n=2 dx=40 amp=20 freq=4 speed=800 dmg=2.5..7 size=4 life=1.2 color=#ffffff sprite=plasma
+  shot wave lv=1-11 n=1 amp=22..30 freq=2.5 speed=760 dmg=5.99..14.3 size=5 pierce=0..1 life=1.4 color=#ff8a3a sprite=plasma
+  shot wave lv=1-11 n=1 amp=22..30 freq=2.5 phase=120 speed=760 dmg=5.99..14.3 size=5 pierce=0..1 life=1.4 color=#ffcf6a sprite=plasma
+  shot wave lv=4-11 n=1 amp=22..30 freq=2.5 phase=240 speed=760 dmg=0.63..31.1 size=5 life=1.4 color=#ffe6a0 sprite=plasma
 
-front swarm
-  title "Schwarmwerfer"
-  title_en "Swarm Launcher"
-  desc "Eine Trommel voller Pfeildrohnen. Jede sucht sich ein eigenes Ziel; ab Stufe 7 fliegen größere Leitdrohnen mit."
-  desc_en "A drum full of dart drones. Each one picks a target of its own; from level 7 bigger lead drones fly along."
+front seedswarm
+  title "Schwarmsaat"
+  title_en "Swarm Seed"
+  desc "Suchende Splitter aus der Brut des Urgitters, gezähmt. Ab der siebten Stufe fliegt ein Saatkorn mit, das in einen Ring zerspringt."
+  desc_en "Seeking splinters from the Prime's brood, tamed. From the seventh level a seed flies with them that bursts into a ring."
   price 25000
   tier 4
   rate 3..4.5
   energy 6..25.5
   sound missile
-  shot homing lv=1-11 n=3..8 spread=60..160 speed=380 accel=500 home=380..460 dmg=5.3..8 size=3 life=2 color=#c0ff60 sprite=spark
-  shot homing lv=7-11 n=2 spread=40 speed=420 accel=400 home=300 dmg=10..14 size=4 life=2.2 color=#80ff40 sprite=rocket every=2
+  shot homing lv=1-2 n=3 spread=60..69 speed=380 accel=480 home=360..368 dmg=5.15..7.21 size=3 life=2 split=0..0.2 color=#b48cff sprite=spark
+  shot homing lv=3-4 n=4 spread=78..87 speed=380 accel=480 home=376..384 dmg=5.36..7.01 size=3 life=2 split=0.4..0.6 color=#b48cff sprite=spark
+  shot homing lv=5-7 n=5 spread=96..114 speed=380 accel=480 home=392..408 dmg=5.42..8.05 size=3 life=2 split=0.8..1.2 color=#b48cff sprite=spark
+  shot homing lv=8-9 n=6 spread=123..132 speed=380 accel=480 home=416..424 dmg=7.52..7.73 size=3 life=2 split=1.4..1.6 color=#b48cff sprite=spark
+  shot homing lv=10-11 n=7 spread=141..150 speed=380 accel=480 home=432..440 dmg=7.35..7.55 size=3 life=2 split=1.8..2 color=#b48cff sprite=spark
+  shot seed lv=7-11 n=1 speed=420 life=0.9 ripen=0.55 split=8 dmg=4.2..9.45 size=5 color=#d6c2ff sprite=star every=2
 
-front comet
-  title "Kometenwerfer"
-  title_en "Comet Launcher"
-  desc "Schwere Plasmakugeln, die langsam starten und dann immer schneller werden. Sie schlagen durch und zerplatzen in einer Glutwolke."
-  desc_en "Heavy plasma balls that start slow and keep getting faster. They punch through and burst in a cloud of embers."
+front graviton
+  title "Schwerkern"
+  title_en "Heavy Core"
+  desc "Ein Kern aus verdichtetem Schwarzglas: Er schluckt jedes Geschoss in seiner Nähe, mahlt sich durch die Reihen und platzt am Ende seines Wegs."
+  desc_en "A core of compressed black glass: it swallows every bullet near it, grinds through the ranks and bursts at the end of its way."
   price 29000
   tier 4
   rate 2..3.2
   energy 9..36
   sound plasma
-  shot row lv=1-11 n=1 speed=300 accel=1400 dmg=28..80 size=7..10 pierce=1..3 radius=30..50 life=1.4 color=#ff9040 sprite=plasma
-  shot side lv=5-11 n=1 angle=10..16 speed=280 accel=1200 dmg=4..24 size=5 radius=24 life=1.4 color=#ffc070 sprite=plasma
+  shot well lv=1-11 n=1 speed=240..280 accel=200 life=1.7 absorb=36..56 radius=40..66 dmg=26.7..92.9 size=8..11 color=#8a5cff sprite=big
+  shot side lv=6-11 n=1 angle=10..14 speed=700 dmg=4.4..17.5 size=4 color=#c8b0ff sprite=plasma
 
-front nova
-  title "Novasplitter"
-  title_en "Nova Shards"
-  desc "Eine Schrotladung aus Sternensplittern, dazwischen ab Stufe 5 eine Sprenggranate. Je näher am Ziel, desto schlimmer für das Ziel."
-  desc_en "A shotgun load of star shards, with an explosive shell among them from level 5. The closer to the target, the worse for the target."
+front dwarfflare
+  title "Zwergenfackel"
+  title_en "Dwarf Flare"
+  desc "Ein Stück vom Zorn des Braunen Zwergs: ein Kranz aus Sternen in fast alle Richtungen und ein Feuerball geradeaus."
+  desc_en "A piece of the brown dwarf's temper: a wreath of stars in nearly every direction and a fireball straight ahead."
   price 34000
   tier 4
   rate 3..4.5
   energy 6.5..25
   sound spread
-  shot burst lv=1-11 n=5..12 spread=40..70 speed=700..800 dmg=4.4..7.8 size=4 life=0.7 color=#fff080 sprite=star
-  shot bomb lv=5-11 n=1 speed=600 life=0.5 radius=50..80 dmg=20..30 size=6 color=#ff8040 sprite=bomb every=3
+  shot fan lv=1-1 n=8 spread=200 speed=640 dmg=2.42 size=4 life=0.6 color=#ff6a50 sprite=star
+  shot fan lv=2-2 n=9 spread=212 speed=640 dmg=2.76 size=4 life=0.6 color=#ff6a50 sprite=star
+  shot fan lv=3-4 n=10 spread=224..236 speed=640 dmg=2.59..3.24 size=4 life=0.6 color=#ff6a50 sprite=star
+  shot fan lv=5-5 n=11 spread=248 speed=640 dmg=4.2 size=4 life=0.6 color=#ff6a50 sprite=star
+  shot fan lv=6-6 n=12 spread=260 speed=640 dmg=3.86 size=4 life=0.6 color=#ff6a50 sprite=star
+  shot fan lv=7-7 n=13 spread=272 speed=640 dmg=3.71 size=4 life=0.6 color=#ff6a50 sprite=star
+  shot fan lv=8-9 n=14 spread=284..296 speed=640 dmg=4.07..4.74 size=4 life=0.6 color=#ff6a50 sprite=star
+  shot fan lv=10-10 n=15 spread=308 speed=640 dmg=4.6 size=4 life=0.6 color=#ff6a50 sprite=star
+  shot fan lv=11-11 n=16 spread=320 speed=640 dmg=4.96 size=4 life=0.6 color=#ff6a50 sprite=star
+  shot row lv=1-5 n=1 dx=14 speed=900 dmg=2.65..6.57 size=5 color=#ffb080 sprite=plasma
+  shot row lv=6-11 n=2 dx=14 speed=900 dmg=5.46..7.78 size=5 color=#ffb080 sprite=plasma
+  shot bomb lv=6-11 n=1 speed=600 life=0.45 radius=60..80 dmg=14.6..25.9 size=6 color=#ffd0a0 sprite=bomb every=3
 
-# ---------------------------------------------------------------------------------------------------- tier 5
-
-front tempest
-  title "Sturmgitter"
-  title_en "Storm Lattice"
-  desc "Ein Gitter aus Laserbahnen, durch das in jedem zweiten Takt ein Blitz springt. Was zwischen die Linien gerät, wird zerlegt."
-  desc_en "A lattice of laser lanes with lightning leaping through it on every second beat. Whatever gets caught between the lines is taken apart."
+front tribunal
+  title "Tribunal"
+  title_en "Tribunal"
+  desc "Blitze springen von Ziel zu Ziel, und dazwischen eine Reihe Laserbolzen: ein Gericht, das keine Berufung kennt."
+  desc_en "Lightning leaps from target to target, with a row of laser bolts in between: a court that knows no appeal."
   price 38000
   tier 5
   rate 6..8
   energy 4..20
-  sound laser
-  shot row lv=1-3 n=2 dx=14 speed=1150 dmg=5..6 size=3 color=#80c0ff sprite=laser
-  shot row lv=4-7 n=3 dx=15 speed=1150 dmg=4.6..6 size=3 color=#80c0ff sprite=laser
-  shot row lv=8-11 n=4 dx=16 speed=1200 dmg=5.5..9.5 size=3.2 color=#90c8ff sprite=laser
-  shot chain lv=1-11 range=200..300 chain=1..3 dmg=3.9..12 color=#e0f0ff every=2
-  shot side lv=5-11 n=1 angle=20..28 speed=1100 dmg=2..5 size=3 color=#a0d8ff sprite=laser
+  sound chain
+  shot chain lv=1-11 range=220..320 chain=2..5 dmg=2.63..8.15 color=#b48cff
+  shot row lv=1-3 n=2 dx=14 speed=1200 dmg=3.52..3.48 size=3 color=#d6c2ff sprite=laser
+  shot row lv=4-8 n=3 dx=14 speed=1200 dmg=2.75..5.48 size=3 color=#d6c2ff sprite=laser
+  shot row lv=9-11 n=4 dx=14 speed=1200 dmg=5.31..7.49 size=3 color=#d6c2ff sprite=laser
 
-front starfall
-  title "Sternenregen"
-  title_en "Starfall"
-  desc "Ein Schauer aus Sternen, der den Himmel vor dir füllt. Dazwischen suchen sich leuchtende Irrsterne ihren eigenen Weg."
-  desc_en "A shower of stars that fills the sky ahead of you. Among them, glowing stray stars seek out their own way."
+front glassstorm
+  title "Glassturm"
+  title_en "Glass Storm"
+  desc "Ein Sturm aus Glas: Saatkörner zerspringen über dem Feld in Ringe, dazwischen prasseln Splitter geradeaus."
+  desc_en "A storm of glass: seeds shatter into rings over the field while splinters rattle straight ahead."
   price 48000
   tier 5
   rate 5..7
   energy 5..23
   sound spread
-  shot burst lv=1-11 n=3..8 spread=20..46 speed=800..900 dmg=5.5..6.8 size=4 life=1 color=#fff4d0 sprite=star
-  shot homing lv=4-11 n=1..2 spread=60 speed=600 home=300 dmg=4..14 size=4.5 life=1.8 color=#ffb0f0 sprite=star every=2
-  shot fan lv=8-11 n=6 spread=150 speed=600 dmg=2.5..5 size=3 life=0.6 color=#ffe0a0 sprite=spark every=3
+  shot seed lv=1-5 n=2 dx=24 speed=560 life=0.8 ripen=0.45 split=6..7.6 dmg=2.66..4.42 size=6 color=#b48cff sprite=star
+  shot seed lv=6-11 n=3 dx=24 speed=560 life=0.8 ripen=0.45 split=8..10 dmg=3.97..6.47 size=6 color=#b48cff sprite=star
+  shot burst lv=1-2 n=3 spread=20..22 speed=900 dmg=2.11..3.56 size=3 color=#d6c2ff sprite=needle_p
+  shot burst lv=3-4 n=4 spread=24..26 speed=900 dmg=2.38..4.06 size=3 color=#d6c2ff sprite=needle_p
+  shot burst lv=5-7 n=5 spread=28..32 speed=900 dmg=3.18..2.46 size=3 color=#d6c2ff sprite=needle_p
+  shot burst lv=8-9 n=6 spread=34..36 speed=900 dmg=4.46..4.58 size=3 color=#d6c2ff sprite=needle_p
+  shot burst lv=10-11 n=7 spread=38..40 speed=900 dmg=4.98..5.1 size=3 color=#d6c2ff sprite=needle_p
 
-front sunspear
-  title "Sonnenspeer"
-  title_en "Sunspear"
-  desc "Ein Strahl aus gebündeltem Sonnenlicht, so breit wie ein Gleiter. Ab Stufe 7 durchschlägt er alles bis an den Horizont."
-  desc_en "A beam of concentrated sunlight as wide as a glider. From level 7 it pierces everything all the way to the horizon."
+front nadirray
+  title "Nadirstrahl"
+  title_en "Nadir Ray"
+  desc "Das dunkle Rot von Nadir, gebündelt: ein breiter Strahl, und dann und wann löst sich ein Tropfen, der Geschosse trinkt."
+  desc_en "The deep red of Nadir, focused: a broad ray, and now and then a drop comes loose that drinks bullets."
   price 58000
   tier 5
   rate 60
   energy 0.4..2.5
   sound beam
-  shot beam lv=1-6 width=10..16 dmg=1.13..3.6 color=#ffc040
-  shot beam lv=7-11 width=18..26 dmg=4.2..6.6 pierce=1 color=#ffb028
-  shot side lv=4-11 n=1 angle=8..14 speed=1300 dmg=2..7 size=3 color=#ffe8a0 sprite=laser every=10
+  shot beam lv=1-6 width=12..18 dmg=1.08..4.04 color=#ff5a3c
+  shot beam lv=7-11 width=20..28 dmg=4.7..7.37 pierce=1 color=#ff7a50
+  shot well lv=5-11 n=1 speed=300 life=1.2 absorb=28 dmg=3.57..12.7 size=6 color=#ff9070 sprite=orb every=20
 
-# ---------------------------------------------------------------------------------------------------- plans
-
-front quill
-  title "Federkiel"
-  title_en "White Quill"
-  desc "Ein Prototyp aus Okonjos Werkstatt, in einer Gießerei vergessen: ein weißer Kiel, der alles durchsticht, umweht von goldenen Federn."
-  desc_en "A prototype from Okonjo's workshop, forgotten in a foundry: a white quill that pierces everything, wreathed in golden feathers."
+front mirowstylus
+  title "Mirows Griffel"
+  title_en "Mirow's Stylus"
+  desc "Halden Mirows Werkzeug, mit dem er Saatlinien in Glas schrieb. Okonjo hat es aus seinem Grab geholt und Quill gezeigt, wie man damit schießt."
+  desc_en "Halden Mirow's tool, the one he wrote seed lines into glass with. Okonjo brought it out of his grave and showed Quill how to shoot with it."
   price 2600
   tier 9
   hidden 1
   rate 5..7
   energy 3..8.5
   sound laser
-  shot row lv=1-11 n=1 speed=1250 dmg=5..14 size=3 pierce=1..3 color=#fff8e8 sprite=rail
-  shot wave lv=1-11 n=2 dx=14 amp=14..22 freq=3.5 speed=820 dmg=1.5..10 size=5..6 life=1.2 color=#ffd080 sprite=petal
-  shot fan lv=6-11 n=2 spread=30..50 speed=800 dmg=4..10 size=4.5 color=#ffb060 sprite=petal every=2
+  shot row lv=1-11 n=1 speed=1250 dmg=8.11..32.3 size=3 pierce=1..3 color=#a0ffd0 sprite=rail
+  shot seed lv=4-11 n=1 speed=500 life=0.6 ripen=0.35 split=6 dmg=0.43..14.2 size=5 color=#c0ffe0 sprite=star every=2
 
-front fang
-  title "Reißzahn"
-  title_en "Fang"
-  desc "Zwei karminrote Schienenbolzen, die sich vor dem Bug kreuzen wie die Kiefer eines Raubtiers. Auf hohen Stufen schnappen weitere Zähne zu."
-  desc_en "Two crimson rail bolts that cross before the nose like a predator's jaws. At high levels more teeth snap shut."
+front penance
+  title "Buße"
+  title_en "Penance"
+  desc "Kommodore Karrs eigene Waffe: zwei Schienen, die sich vor dem Bug kreuzen, und ein Blitz für das, was sie verfehlen. Sie hat sie Nadia geschenkt, ohne ein Wort."
+  desc_en "Commodore Karr's own weapon: two rails that cross in front of the nose, and lightning for whatever they miss. She gave it to Nadia without a word."
   price 18000
   tier 9
   hidden 1
   rate 2.5..4
   energy 8..26
   sound rail
-  shot side lv=1-11 n=1 angle=-3..-5 speed=1700 dmg=11.6..30 size=4 pierce=2..4 life=1 color=#ff3040 sprite=rail
-  shot fan lv=5-11 n=2 spread=50..30 speed=1500 dmg=3..16 size=3.5 pierce=1..2 color=#ff7080 sprite=rail
-  shot bomb lv=8-11 n=1 speed=700 life=0.6 radius=40 dmg=16..40 size=6 color=#ff2030 sprite=plasma every=2
+  shot side lv=1-11 n=1 angle=-3..-5 speed=1700 dmg=11.6..30.1 size=4 pierce=2..4 life=1 color=#8a5cff sprite=rail
+  shot chain lv=5-11 range=200..240 chain=1..2 dmg=5.52..43.8 color=#d6c2ff every=2
 
-front zenith
-  title "Zenitlanze"
-  title_en "Zenith Lance"
-  desc "Die Waffe, für die der Lancer gebaut wurde: ein weißglühender Strahl, der alles durchschlägt, begleitet von Sternlanzen, die selbst jagen."
-  desc_en "The weapon the Lancer was built for: a white-hot beam that pierces everything, escorted by star lances that hunt on their own."
+front meridianray
+  title "Meridianstrahl"
+  title_en "Meridian Ray"
+  desc "MERIDIANs eigene Abwehr, aus dem Kern von Kalliope geborgen: ein weißer Strahl, von dem Blitze auf alles in der Nähe überspringen."
+  desc_en "MERIDIAN's own defence, salvaged from Kalliope's core: a white ray from which lightning jumps to everything nearby."
   price 68000
   tier 9
   hidden 1
   rate 60
   energy 0.45..2.9
   sound beam
-  shot beam lv=1-11 width=12..30 dmg=0.95..7 pierce=1 color=#fff6dc
-  shot homing lv=1-11 n=2..4 spread=40..80 speed=700 home=360 dmg=3.5..7 size=4 life=1.6 color=#ffe080 sprite=star every=12
-  shot side lv=6-11 n=1 angle=4..8 speed=2000 dmg=10..14 size=4 pierce=3 life=0.8 color=#ffffff sprite=rail every=20
+  shot beam lv=1-11 width=14..30 dmg=1.55..7.93 pierce=0..1 color=#f2eeff
+  shot chain lv=4-11 range=260 chain=1..3 dmg=1.87..5.04 color=#d6c2ff every=8
+  shot side lv=6-11 n=1 angle=10 speed=1300 dmg=3.85..4.71 size=3 color=#ffffff sprite=laser every=10

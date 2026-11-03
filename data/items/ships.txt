@@ -1,139 +1,132 @@
-# Hulls: armor, speed (field units a second), accel, radius (the hit circle), gen (generator bonus, 0.1 = +10 %).
+# Hulls of part two's workshop (tools/gen_workshop2.py); their models are in data/models/player.txt.
 
-ship lancer
-  title "Lancer"
-  title_en "Lancer"
-  desc "Der Prototyp von Zenith-Station: ausgewogen, robust, mit Platz für alles, was Quill verkauft."
-  desc_en "The prototype from Zenith Station: balanced, tough, with room for everything Quill sells."
+ship lancer2
+  title "Lancer (zweiter Rumpf)"
+  title_en "Lancer (Second Hull)"
+  desc "Nadias Prototyp nach dem ersten Umbau: derselbe Bug, neue Flügel aus Hesperos-Legierung und ein Paar Entenflügel vorn."
+  desc_en "Nadia's prototype after its first rebuild: the same nose, new wings of Hesperos alloy and a pair of canards up front."
   price 2000
   tier 1
-  model lancer
+  model lancer2
   armor 24
   speed 340
   accel 2800
   radius 8
 
-ship kestrel
-  title "Turmfalke"
-  title_en "Kestrel"
-  desc "Leicht und schnell. Weniger Panzerung, dafür weicht er allem aus, was langsamer ist als ein Gedanke."
-  desc_en "Light and fast. Less armour, but it dodges anything slower than a thought."
+ship swift
+  title "Segler"
+  title_en "Swift"
+  desc "Ein Kurierboot der Randrelais, wie Lio es fliegt: dünn wie eine Nadel, schnell wie ein Gerücht, mit kaum mehr Panzerung als Lack."
+  desc_en "A courier boat from the rim relays, the kind Lio flies: thin as a needle, quick as a rumour, with barely more armour than paint."
   price 3500
   tier 1
-  model kestrel
-  armor 18
-  speed 410
+  model swift
+  armor 17
+  speed 420
   accel 3400
   radius 7
 
-ship bastion
-  title "Bastion"
-  title_en "Bastion"
-  desc "Ein fliegender Bunker aus Pyras Gießereien: dicke Platten, zwei schwere Triebwerke, behäbig in den Kurven. Was ihn trifft, prallt meistens ab."
-  desc_en "A flying bunker from Pyra's foundries: thick plates, two heavy engines, sluggish in the turns. Most of what hits it bounces off."
+ship anvil
+  title "Amboss"
+  title_en "Anvil"
+  desc "Ein Schlepper aus der Unterschmiede, gebaut, um glühende Barren durch den Sturm zu ziehen. Er weicht nichts aus, er schiebt es weg."
+  desc_en "An Underforge tug built to haul glowing ingots through the storm. It dodges nothing; it pushes it aside."
   price 6500
   tier 2
-  model bastion
-  armor 40
-  speed 300
+  model anvil
+  armor 42
+  speed 290
   accel 2200
   radius 10
 
-ship wisp
-  title "Irrlicht"
-  title_en "Wisp"
-  desc "Kaum mehr als ein Cockpit mit Flügeln und einem Triebwerk, das heller brennt, als es sollte. Winzig, flink und mit einem Energieüberschuss."
-  desc_en "Little more than a cockpit with wings and an engine that burns brighter than it should. Tiny, nimble and with energy to spare."
+ship lumen
+  title "Lumen"
+  title_en "Lumen"
+  desc "Ein Gleiter der Kolonisten aus Klarglas und Bernstein, für die Winde über dem Terminator gebaut. Leicht, wendig, fast unsichtbar bei Dämmerung."
+  desc_en "A colonists' glider of clear glass and amber, built for the winds over the terminator. Light, nimble, almost invisible at dusk."
   price 8000
   tier 2
-  model wisp
+  model lumen
   armor 20
-  speed 430
+  speed 435
   accel 3800
   radius 6
-  gen 0.1
 
-ship corsair
-  title "Korsar"
-  title_en "Corsair"
-  desc "Ein Schmugglerjäger aus Quills altem Bestand, schwarz lackiert und mit roten Streifen. Schnell genug zum Fliehen, stark genug zum Bleiben."
-  desc_en "A smuggler's fighter from Quill's old stock, painted black with red stripes. Fast enough to run, strong enough to stay."
+ship cutter
+  title "Schwarzer Kutter"
+  title_en "Black Cutter"
+  desc "Ein Vorpostenboot der Schwarzen Flotte, von Lio bei einer Wette gewonnen – sagt Lio. Schwarzes Glas über violetten Lichtern."
+  desc_en "A Black Fleet picket boat, won by Lio in a bet – says Lio. Black glass over violet lights."
   price 14000
   tier 3
-  model corsair
-  armor 34
-  speed 370
+  model cutter
+  armor 35
+  speed 365
   accel 3000
   radius 8
-  gen 0.05
 
-ship halcyon
-  title "Eisvogel"
-  title_en "Halcyon"
-  desc "Ein Aufklärer aus Thalassas Sturmgeschwadern, blau und orange wie der Vogel, nach dem er heißt. Schlank, wendig und mit sparsamen Leitungen."
-  desc_en "A scout from Thalassa's storm squadrons, blue and orange like the kingfisher it is named after. Slim, agile and with thrifty power lines."
+ship terminus
+  title "Terminus"
+  title_en "Terminus"
+  desc "Das Streifenboot der Dämmerstädte: Es folgt dem Licht um den Planeten, ohne je anzuhalten. Breite Flügel, ruhige Hand."
+  desc_en "The twilight cities' patrol boat: it follows the light around the planet without ever stopping. Broad wings, a steady hand."
   price 18000
   tier 3
-  model halcyon
-  armor 30
-  speed 395
+  model terminus
+  armor 32
+  speed 390
   accel 3400
   radius 7
-  gen 0.15
 
-ship warhawk
-  title "Kriegsfalke"
-  title_en "Warhawk"
-  desc "Ein schwerer Jagdbomber des Direktorats, von Salgados Leuten erbeutet. Drei Triebwerke, breite Schwingen und Panzerung für einen Frontflug."
-  desc_en "A heavy Directorate fighter-bomber, captured by Salgado's people. Three engines, broad wings and armour for a run at the front line."
+ship vigil
+  title "Wache"
+  title_en "Vigil"
+  desc "Major Krenns Abfangjäger, der letzte Entwurf des ehrlichen Direktorats: schwer, schnell genug und mit einem schlechten Gewissen gebaut."
+  desc_en "Major Krenn's interceptor, the honest Directorate's last design: heavy, fast enough and built with a bad conscience."
   price 28000
   tier 4
-  model warhawk
-  armor 46
-  speed 350
+  model vigil
+  armor 44
+  speed 360
   accel 2800
   radius 9
-  gen 0.1
 
-ship seraphim
-  title "Seraphim"
-  title_en "Seraphim"
-  desc "Ein Kunstwerk aus weißem Stahl und goldenem Glas mit drei Flügelpaaren. Schnell, kaum zu treffen, mit einem Generatorkreis wie ein Herzschlag."
-  desc_en "A work of art in white steel and golden glass with three pairs of wings. Fast, hard to hit, with a generator circuit like a heartbeat."
+ship sibyl
+  title "Sibylle"
+  title_en "Sibyl"
+  desc "Eine Jacht aus Kalliopes Archiv, in der MERIDIAN früher Besucher empfing. Weißer Stein, violettes Glas und ein Bordrechner, der höflich schweigt."
+  desc_en "A yacht from Kalliope's archive in which MERIDIAN once received visitors. White stone, violet glass and an onboard mind that politely keeps quiet."
   price 36000
   tier 4
-  model seraphim
-  armor 38
-  speed 410
+  model sibyl
+  armor 40
+  speed 405
   accel 3600
   radius 7
-  gen 0.2
 
-ship zenithmk2
-  title "Zenit Mk II"
-  title_en "Zenith Mk II"
-  desc "Okonjos letzter Entwurf: der Lancer, wie er hätte sein sollen. Schwere Panzerung, ein Ring um das Haupttriebwerk und Leistung im Überfluss."
-  desc_en "Okonjo's last design: the Lancer as it should have been. Heavy armour, a ring around the main engine and power to spare."
+ship nadirmk
+  title "Nadir-Lancer"
+  title_en "Nadir Lancer"
+  desc "Der Lancer, wie Okonjo und Quill ihn bauen würden, wenn Geld keine Rolle spielte: Hesperos-Legierung, Schwarzglas und ein Kern aus der Unterschmiede."
+  desc_en "The Lancer as Okonjo and Quill would build it if money were no object: Hesperos alloy, black glass and a core from the Underforge."
   price 62000
   tier 5
-  model zenithmk2
+  model nadirmk
   armor 55
   speed 400
   accel 3500
   radius 8
-  gen 0.2
 
-ship relic
-  title "Relikt"
-  title_en "Relic"
-  desc "Ein Jäger aus der Zeit der ersten Kolonieschiffe, vom Chor in den Wurzeln Sylvaras bewahrt. Grünspan auf Bronze, Kristalle, die von innen glühen – und eine Kraft, die niemand mehr bauen kann."
-  desc_en "A fighter from the age of the first colony ships, kept safe by the Choir in Sylvara's roots. Verdigris on bronze, crystals glowing from within – and a power no one can build any more."
+ship mirowglider
+  title "Mirows Gleiter"
+  title_en "Mirow's Glider"
+  desc "Das Schiff, mit dem Halden Mirow vor hundert Jahren in die Stürme flog und nicht zurückkam. Okonjo fand es in seinem Garten, startbereit."
+  desc_en "The ship Halden Mirow flew into the storms a hundred years ago and never came back from. Okonjo found it in his garden, ready to fly."
   price 40000
   tier 9
   hidden 1
-  model relic
+  model mirowglider
   armor 60
   speed 360
   accel 2600
   radius 9
-  gen 0.3
