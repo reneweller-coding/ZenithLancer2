@@ -22,6 +22,8 @@ theme rim_ice
   crystals 0.4 #60e8ff #b080ff
   mist #8aa0c8 0.2
   groundlight 0.32
+  fore snow 0.5 #e0ecff 600
+  fore cloud 0.3 #b8c8e0 520
 
 theme comet_field
   sky #02040a
@@ -37,6 +39,8 @@ theme comet_field
   planet #2a3448 90 0.08 0.25 0
   groundlight 0.6
   bloom 0.95
+  fore rock 0.4 #8a9aaa
+  fore dust 0.5 #c8d8e8 550
 
 theme relay
   structures every=71 group=3 ri_warehouse ri_watchtower ri_watertank ri_turbine ri_radar ri_helipad ri_conveyor ri_silos3 ri_habitat ri_antennas ri_domes3 ri_lattice_tower ri_shuttle ri_minehead ri_oreheap ri_greenhouse ri_weather ri_gastanks ri_obelisk ri_spinarms
@@ -56,6 +60,8 @@ theme relay
   crystals 0.2 #60e8ff #b080ff
   props #4a5468
   groundlight 0.48
+  fore girder 0.55 #3e4a5c
+  fore dust 0.2 #a8c8e0 450
 
 theme gate
   sky #06030c
@@ -71,6 +77,8 @@ theme gate
   planet #1a1418 160 0.75 0.2 1
   groundlight 0.6
   bloom 1.1
+  fore mist 0.35 #3a1a5a 350
+  fore dust 0.3 #9a8aaa 650
 
 theme hesper_day
   structures every=79 group=3 hd_silos3 hd_conveyor hd_minehead hd_oreheap hd_pumpjack hd_warehouse hd_radar hd_antennas hd_lattice_tower hd_watchtower hd_domes3 hd_habitat hd_helipad hd_train hd_weather hd_gastanks hd_obelisk hd_turbine hd_shuttle hd_watertank
@@ -93,6 +101,8 @@ theme hesper_day
   craters 0.1
   clouds #4a2010 0.3
   groundlight 0.55
+  fore smoke 0.55 #4a2010 420
+  fore dust 0.35 #6a3a22 650
 
 theme hesper_dusk
   structures every=68 group=3 hc_warehouse hc_greenhouse hc_watchtower hc_watertank hc_turbine hc_radar hc_helipad hc_conveyor hc_silos3 hc_habitat hc_antennas hc_domes3 hc_obelisk hc_lattice_tower hc_shuttle hc_train hc_stalls hc_pumpjack hc_oreheap hc_minehead
@@ -117,6 +127,8 @@ theme hesper_dusk
   props #6a5a48
   glow #ffb060 0.2
   groundlight 0.45
+  fore mist 0.35 #a06a5a 320
+  fore girder 0.25 #3a2c2c 820
 
 theme hesper_night
   structures every=79 group=3 hn_warehouse hn_greenhouse hn_watchtower hn_watertank hn_turbine hn_radar hn_helipad hn_conveyor hn_silos3 hn_habitat hn_antennas hn_domes3 hn_obelisk hn_lattice_tower hn_shuttle hn_train hn_stalls hn_minehead hn_weather hn_gastanks
@@ -138,6 +150,8 @@ theme hesper_night
   glow #ffb060 0.2
   craters 0.05
   groundlight 0.3
+  fore snow 0.35 #c8d4e8 600
+  fore mist 0.25 #6a7c96 300
 
 theme dwarf_bands
   structures every=90 group=3 dw_weather dw_gastanks dw_turbine dw_helipad dw_radar dw_habitat dw_trawler dw_floatcrane dw_antennas dw_shuttle dw_spinarms dw_orbs dw_obelisk dw_domes3 dw_lattice_tower dw_silos3 dw_conveyor dw_watertank dw_membrane dw_stalks
@@ -159,6 +173,8 @@ theme dwarf_bands
   exposure 0.95
   bloom 1.0
   groundlight 0.4
+  fore cloud 0.6 #c0603a 500
+  fore mist 0.35 #8a3a20 300
 
 theme forge_city
   structures every=68 group=3 fg_warehouse fg_conveyor fg_silos3 fg_minehead fg_oreheap fg_watertank fg_train fg_lattice_tower fg_radar fg_antennas fg_domes3 fg_habitat fg_shuttle fg_pumpjack fg_obelisk fg_spinarms fg_orbs fg_weather fg_gastanks fg_helipad
@@ -182,6 +198,9 @@ theme forge_city
   props #3a2a24
   clouds #2a0c08 0.35
   groundlight 0.5
+  fore smoke 0.65 #2a0c08 420
+  fore girder 0.35 #44281c 800
+  fore dust 0.3 #5a3a30 600
 
 theme blackglass
   structures every=75 group=3 bg_spinarms bg_orbs bg_obelisk bg_lattice_tower bg_membrane bg_domes3 bg_radar bg_stalks bg_antennas bg_shell bg_tendrils bg_pustules bg_rootknot bg_silos3 bg_conveyor bg_watertank bg_warehouse bg_habitat bg_minehead bg_oreheap
@@ -200,6 +219,8 @@ theme blackglass
   crystals 0.6 #ff4a30 #40e0ff
   props #1a1418
   groundlight 0.5
+  fore rock 0.4 #2a2230
+  fore dust 0.3 #403448 550
 
 theme archive
   structures every=71 group=3 ar_obelisk ar_lattice_tower ar_domes3 ar_habitat ar_antennas ar_radar ar_orbs ar_spinarms ar_warehouse ar_silos3 ar_greenhouse ar_watertank ar_helipad ar_shuttle ar_conveyor ar_stalls ar_weather ar_membrane ar_shell ar_watchtower
@@ -219,6 +240,8 @@ theme archive
   paint 0.3
   props #c8c4bc
   groundlight 0.36
+  fore girder 0.4 #8a8680
+  fore dust 0.3 #d8d0c0 450
 
 theme garden
   structures every=79 group=3 ga_greenhouse ga_domes3 ga_membrane ga_stalks ga_orbs ga_tendrils ga_pustules ga_rootknot ga_shell ga_spinarms ga_obelisk ga_watertank ga_weather ga_turbine ga_habitat ga_antennas ga_radar ga_watchtower ga_lattice_tower ga_helipad
@@ -241,6 +264,8 @@ theme garden
   mist #8a88aa 0.4 -0.15
   crystals 0.3 #c070ff #ffd060
   groundlight 0.45
+  fore mist 0.45 #8a88aa 300
+  fore cloud 0.25 #c8c8e0 540
 
 theme nadir_core
   structures every=86 group=3 nc_spinarms nc_orbs nc_obelisk nc_lattice_tower nc_membrane nc_domes3 nc_radar nc_stalks nc_antennas nc_shell nc_rootknot nc_tendrils nc_silos3 nc_conveyor nc_habitat nc_watertank nc_weather nc_gastanks nc_helipad nc_shuttle
@@ -259,6 +284,8 @@ theme nadir_core
   glow #f0e0ff 0.5
   exposure 0.85
   bloom 1.0
+  fore smoke 0.35 #1a0830 420
+  fore dust 0.3 #5a3a8a 650
 
 # The afterword (docs/STORY.md "The afterword"): the Reserve's dust ring, Hesperos' poles, Nadir's cinder moons,
 # Kalliope's night side, the gate harbour and the Auditor's court.
@@ -281,6 +308,8 @@ theme ash_ring
   props #5a5e64
   mist #6a5a4a 0.3
   groundlight 0.42
+  fore dust 0.55 #6a6a70 600
+  fore rock 0.35 #3a3a40
 
 theme hesper_pole
   structures every=79 group=3 po_auroramast po_heatvent po_icebunker po_watchtower po_watertank po_turbine po_radar po_helipad po_habitat po_antennas po_domes3 po_lattice_tower po_weather po_greenhouse po_silos3 po_minehead po_pumpjack po_oreheap po_obelisk po_shuttle
@@ -302,6 +331,8 @@ theme hesper_pole
   crystals 0.3 #70ffb0 #60e8ff
   mist #70ffb0 0.35
   groundlight 0.34
+  fore snow 0.45 #d8f0ff 600
+  fore mist 0.3 #4a9a7a 320
 
 theme cinder_moons
   structures every=82 group=3 cm_seedsilo cm_lander cm_frostcrown cm_icebunker cm_heatvent cm_spinarms cm_orbs cm_obelisk cm_membrane cm_shell cm_stalks cm_rootknot cm_domes3 cm_radar cm_antennas cm_lattice_tower cm_minehead cm_oreheap cm_silos3 cm_watertank
@@ -320,6 +351,8 @@ theme cinder_moons
   craters 0.9
   crystals 0.55 #a8c8ff #c070ff
   groundlight 0.38
+  fore rock 0.45 #3e3a48
+  fore dust 0.4 #6a6678 550
 
 theme kalliope_night
   structures every=71 group=3 kv_ledgervault kv_filestacks kv_lampcolumn kv_obelisk kv_lattice_tower kv_domes3 kv_habitat kv_antennas kv_radar kv_orbs kv_spinarms kv_warehouse kv_silos3 kv_watertank kv_helipad kv_weather kv_membrane kv_shell kv_watchtower kv_conveyor
@@ -340,6 +373,8 @@ theme kalliope_night
   props #3a3842
   mist #5a4a8a 0.25
   groundlight 0.4
+  fore snow 0.3 #c8c0e8 600
+  fore mist 0.25 #5a4a8a 300
 
 theme gate_harbour
   structures every=68 group=3 gh_scaffoldtower gh_cargostack gh_shopfront gh_gantry gh_fuelfarm gh_warehouse gh_watchtower gh_radar gh_helipad gh_habitat gh_antennas gh_lattice_tower gh_silos3 gh_conveyor gh_shuttle gh_domes3 gh_watertank gh_gastanks gh_train gh_stalls
@@ -358,6 +393,8 @@ theme gate_harbour
   glow #ffb040 0.45
   props #7a6a4a
   groundlight 0.5
+  fore girder 0.65 #6a5c48
+  fore dust 0.25 #c8b898 450
 
 theme audit_hall
   structures every=71 group=3 au_sealpillar au_scalemonument au_benchhall au_ledgervault au_lampcolumn au_obelisk au_lattice_tower au_domes3 au_habitat au_antennas au_radar au_orbs au_spinarms au_silos3 au_watertank au_helipad au_weather au_membrane au_shell au_warehouse
@@ -376,3 +413,5 @@ theme audit_hall
   glow #ff4040 0.35
   props #d8d4cc
   groundlight 0.55
+  fore girder 0.5 #c8c4bc
+  fore mist 0.2 #e8e4dc 300
