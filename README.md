@@ -20,9 +20,9 @@ effects are made by the program itself, from plain-text data anybody can change.
 
 ## Download
 
-**[ZenithLancer2-1.1.0-windows-x64.zip](https://github.com/reneweller-coding/ZenithLancer2/releases/download/v1.1.0/ZenithLancer2-1.1.0-windows-x64.zip)**
+**[ZenithLancer2-1.2.0-windows-x64.zip](https://github.com/reneweller-coding/ZenithLancer2/releases/download/v1.2.0/ZenithLancer2-1.2.0-windows-x64.zip)**
 for Windows 10 and 11: unpack it anywhere and start `ZenithLancer2.exe`, nothing to install. The
-**[Linux archive](https://github.com/reneweller-coding/ZenithLancer2/releases/download/v1.1.0/ZenithLancer2-1.1.0-linux-x86_64.tar.gz)**
+**[Linux archive](https://github.com/reneweller-coding/ZenithLancer2/releases/download/v1.2.0/ZenithLancer2-1.2.0-linux-x86_64.tar.gz)**
 runs on any x86-64 distribution with glibc 2.35 or newer, SteamOS included. Both carry the player's readme
 (`README.txt`), the credits and the licence. The same packages are on
 **[itch.io](https://reneweller-coding.itch.io/zenith-lancer-2)**, where the itch app installs and updates them.
@@ -223,10 +223,10 @@ Geräuscheffekte erzeugt das Programm selbst, aus Textdateien, die jeder ändern
 
 ### Herunterladen und starten
 
-- **Windows 10 und 11:** [ZenithLancer2-1.1.0-windows-x64.zip](https://github.com/reneweller-coding/ZenithLancer2/releases/download/v1.1.0/ZenithLancer2-1.1.0-windows-x64.zip)
+- **Windows 10 und 11:** [ZenithLancer2-1.2.0-windows-x64.zip](https://github.com/reneweller-coding/ZenithLancer2/releases/download/v1.2.0/ZenithLancer2-1.2.0-windows-x64.zip)
   irgendwohin entpacken und `ZenithLancer2.exe` starten, ohne Installation. Das Programm ist nicht signiert:
   SmartScreen warnt unter Umständen einmal ("Weitere Informationen", "Trotzdem ausführen").
-- **Linux** (x86-64, glibc 2.35 oder neuer): [ZenithLancer2-1.1.0-linux-x86_64.tar.gz](https://github.com/reneweller-coding/ZenithLancer2/releases/download/v1.1.0/ZenithLancer2-1.1.0-linux-x86_64.tar.gz)
+- **Linux** (x86-64, glibc 2.35 oder neuer): [ZenithLancer2-1.2.0-linux-x86_64.tar.gz](https://github.com/reneweller-coding/ZenithLancer2/releases/download/v1.2.0/ZenithLancer2-1.2.0-linux-x86_64.tar.gz)
   entpacken und `./ZenithLancer2` starten.
 - **Steam Deck:** das Linux-Archiv im Desktop-Modus entpacken, in Steam "Ein Nicht-Steam-Spiel hinzufügen" und
   `ZenithLancer2` auswählen. Das Spiel erkennt das Deck, startet im Vollbild (1280 x 800) und spielt sich mit den
