@@ -28,19 +28,21 @@ FPS = 60
 # ("still", name, game arguments, seconds).
 SHOTS = [
     ("card", "ZENITH LANCER II", "Nadir", 3.0),
-    ("clip", "rim", ["--level", "e1_01", "--from", "18"], 5.0),
+    ("clip", "rim", ["--level", "e1_01", "--from", "18"], 4.5),
     ("clip", "gatekeeper", ["--level", "e1_10", "--boss"], 5.0),
     ("card", "Through the gate, to the mind that built the swarm", "", 2.4),
     ("clip", "hesperos", ["--level", "e2_03", "--from", "40"], 4.0),
-    ("clip", "terminator", ["--level", "e2_10", "--boss"], 5.0),
     ("clip", "forge", ["--level", "e3_02", "--from", "40"], 4.0),
-    ("card", "Build your ship between the missions", "", 2.2),
+    ("clip", "garden", ["--level", "e4_02", "--from", "35"], 4.0),
+    ("clip", "meridian", ["--level", "e4_10", "--boss"], 5.0),
+    ("card", "Build your ship in Quill’s workshop", "", 2.2),
     ("still", "workshop", ["--screen", "shop"], 3.0),
-    ("clip", "verdict", ["--level", "e3_10", "--boss"], 5.0),
+    ("card", "After the credits: the Audit", "Two more episodes", 2.4),
+    ("clip", "polar", ["--level", "e5_03", "--from", "30"], 4.0),
+    ("clip", "harbour", ["--level", "e6_02", "--from", "30"], 4.0),
+    ("clip", "auditor", ["--level", "e6_10", "--boss"], 5.5),
     ("card", "Arcade for one or two", "", 2.0),
-    ("clip", "coop", ["--level", "e2_06", "--arcade", "--pilots", "2", "--from", "30"], 5.0),
-    ("clip", "kalliope", ["--level", "e4_01", "--from", "30"], 4.0),
-    ("clip", "meridian", ["--level", "e4_10", "--boss"], 6.0),
+    ("clip", "coop", ["--level", "e2_06", "--arcade", "--pilots", "2", "--from", "30"], 4.5),
     ("card", "ZENITH LANCER II: NADIR", "Free and open source  ·  Windows  ·  Linux  ·  Steam Deck", 4.0),
 ]
 GIFS = [("motion_curator", "gatekeeper", 3.5), ("motion_vael", "hesperos", 3.5), ("motion_coop", "coop", 3.5)]
@@ -104,7 +106,8 @@ def main():
     silent = os.path.join(WORK, "silent.mp4")
     run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", listing, "-c", "copy", silent])
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", silent, "-stream_loop", "-1", "-i", MUSIC, "-map", "0:v", "-map", "1:a",
-         "-af", "afade=t=in:d=0.6,afade=t=out:st=%.2f:d=2.5" % (total - 2.5), "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+         "-af", "afade=t=in:d=0.6,afade=t=out:st=%.2f:d=2.5,loudnorm=I=-14:TP=-1.5:LRA=11" % (total - 2.5), "-c:v", "copy",
+         "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
          "-t", "%.2f" % total, OUT])
     print("trailer: %s (%.0f s, %.1f MB)" % (OUT, total, os.path.getsize(OUT) / 1e6), flush=True)
     # The README's GIFs: the field's middle of three clips, small and short.
