@@ -75,8 +75,9 @@ def main():
         fade = "fade=t=in:st=0:d=0.3,fade=t=out:st=%.2f:d=0.35" % (secs - 0.35)
         if kind == "card":
             title, sub = name, extra
-            vf = "drawtext=fontfile=Barlow-Regular.ttf:text='%s':fontcolor=white:fontsize=120:x=(w-text_w)/2:y=(h-text_h)/2-%d" % (
-                esc(title), 50 if sub else 0)
+            size = min(120, int(1760 / (0.5 * len(title))))   # long lines smaller, so they fit the width
+            vf = "drawtext=fontfile=Barlow-Regular.ttf:text='%s':fontcolor=white:fontsize=%d:x=(w-text_w)/2:y=(h-text_h)/2-%d" % (
+                esc(title), size, 50 if sub else 0)
             if sub:
                 vf += ",drawtext=fontfile=Barlow-Regular.ttf:text='%s':fontcolor=0x8ad0ff:fontsize=46:x=(w-text_w)/2:y=(h/2)+60" % esc(sub)
             run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "color=c=0x05080f:s=1920x1080:d=%.2f:r=%d" % (secs, FPS),
