@@ -3,9 +3,13 @@
 level e4_03
   title "Aktenzeichen"
   title_en "File Number"
-  theme archive
+  theme moving_cells
+  journey turning_rings at=0.36
+  journey page_scales at=0.7
+  landmark lm_orrery
+  mood violet
   episode 4
-  music e4_a
+  music e4_c
   scroll 75
   length 205
   next e4_05
@@ -17,57 +21,56 @@ level e4_03
   at 3     wave e4_violetray n=4 form=v x=403 spacing=57 path=dive turn=59
   at 8     wave e4_quill n=8 form=grid cols=4 x=360 spacing=64 dy=50 path=straight speed=157
   at 10    wave e4_quill n=2 form=column x=129 gap=0.3 path=arc side=1 turn=67 mirror=1 diff=3
-  at 14.3  wave e4_quill n=7 form=column gap=0.3 path=spline pts="549,-40;107,200;578,426;164,610;360,900" dur=6
+  at 15.9  wave e4_copyist x=360
   at 23.2  wave e4_stylus n=8 form=sides x=60 gap=0.35 path=arc side=1 turn=84
   at 25    text e4_03_r5
+  at 26.7  ground e4_topiary x=230
   at 29    pickup credits x=238 value=340
   at 30.3  wave e4_gunboat x=227 path=hover stop=168 wait=7
   at 36.4  wave e4_quill n=4 form=grid cols=4 x=360 spacing=63 dy=50 path=straight speed=141 diff=3
   at 38.8  wave e4_shard n=10 form=grid cols=5 x=360 spacing=69 dy=50 path=straight speed=150
+  at 43.7  wave e4_fileserpent x=360
   at 44    text e4_03_r6
   at 45.7  wave e4_stylus n=4 form=column gap=0.6 path=strafe side=-1 y=107 amp=60 freq=0.4 speed=150
-  at 53.3  wave e4_quill n=12 form=grid cols=6 x=360 spacing=65 dy=50 path=straight speed=145
+  at 54.3  wave e4_sblot n=10 form=sides x=130 gap=0.22
   at 55    pickup cube x=421 item=e4_c05
+  at 55.9  wave e4_mirrorfile x=360
   at 59.3  wave e4_violetray n=8 form=sides x=60 gap=0.4 path=arc side=1 turn=83
   at 65.5  wave e4_seal x=360 path=hover stop=146 wait=9
   at 65.8  wave e4_ledger x=360 path=hover stop=142 wait=9 diff=3
-  at 67.5  wave e4_jet n=6 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=274 dur=4 mirror=1
-  at 67.8  wave e4_jet n=2 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=252 dur=4 mirror=1 diff=3
+  at 69.2  wave e4_mirrorfile x=160
   at 70    text e4_03_r2
-  at 75.6  wave e4_quill n=14 form=random range=620 gap=0.25 path=dive turn=46 speed=200
   at 77    pickup credits x=373 value=380
-  at 80.1  wave e4_shard n=8 form=grid cols=4 x=360 spacing=60 dy=50 path=straight speed=151
+  at 81.9  wave e4_copyist x=240
+  at 82.3  wave e4_copyist x=160 diff=3
   at 85    wave e4_vault x=181 path=hover stop=148 wait=9
-  at 93    wave e4_shard n=10 form=grid cols=5 x=360 spacing=68 dy=50 path=straight speed=149
+  at 97.6  ground e4_topiary x=450
   at 97.8  wave e4_ledger x=274 path=hover stop=175 wait=8
   at 100   text e4_03_r7
-  at 104.3 wave e4_quill n=10 form=grid cols=5 x=360 spacing=66 dy=50 path=straight speed=157
   at 106.7 wave e4_shard n=6 form=grid cols=6 x=360 spacing=72 dy=50 path=straight speed=137 diff=3
   at 109.2 wave e4_ledger x=343 path=hover stop=196 wait=9
+  at 110.7 wave e4_fileserpent x=360 phase=3.14
   at 112   scroll 130
-  at 116.2 wave e4_quill n=8 form=grid cols=4 x=360 spacing=61 dy=50 path=straight speed=151
   at 117   pickup credits x=265 value=455
   at 119   wave e4_quill n=12 form=sides x=40 gap=0.22 path=arc side=1 turn=110 speed=290 drop=plan item=mirowbee
   at 121.1 wave e4_stylus n=3 form=line x=360 spacing=200 path=chase turn=64 dur=3
+  at 124.6 wave e4_mirrorfile x=500
   at 126   pickup cube x=208 item=e4_c06
-  at 126.5 wave e4_quill n=8 form=column x=107 gap=0.3 path=arc side=1 turn=66 mirror=1
-  at 128.6 wave e4_violetray n=2 form=sides x=60 gap=0.3 path=arc side=1 turn=71 diff=3
   at 130   text e4_03_r3
   at 131.7 wave e4_gunboat x=360 path=hover stop=159 wait=9
   at 132   scroll 75
-  at 133.7 wave e4_jet n=6 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=294 dur=4 mirror=1
-  at 139   wave e4_quill n=8 form=grid cols=4 x=360 spacing=60 dy=50 path=straight speed=150
+  at 135.8 wave e4_copyist x=550
   at 143.9 wave e4_violetray n=4 form=column gap=0.6 path=strafe side=1 y=109 amp=60 freq=0.4 speed=150
-  at 147.3 wave e4_violetray n=2 form=line x=360 spacing=120 path=uturn stop=237 r=80 diff=3
-  at 149.4 wave e4_quill n=6 form=column x=600 gap=0.3 path=orbit cx=381 cy=262 r=107 dur=4 side=-1
-  at 155.1 wave e4_jet n=7 form=column x=108 gap=0.3 path=arc side=1 turn=63 mirror=1
+  at 149   wave e4_sblot n=9 form=random range=540 gap=0.2
+  at 150.8 ground e4_topiary n=2 form=line x=360 spacing=290
   at 159   wave e4_ledger x=213 path=hover stop=159 wait=7
   at 160   text e4_03_r8
+  at 160.4 wave e4_copyist x=170 diff=3
+  at 163.2 wave e4_fileserpent x=200 amp=130 freq=0.14
   at 165   pickup credits x=271 value=610
-  at 165.1 wave e4_shard n=8 form=column gap=0.3 path=spline pts="100,-40;559,167;183,435;584,633;360,900" dur=7
-  at 168.3 wave e4_violetray n=2 form=column gap=0.6 path=strafe side=-1 y=142 amp=60 freq=0.4 speed=150 diff=3
   at 170.9 wave e4_gunboat x=510 path=hover stop=171 wait=6
   at 175.5 wave e4_jet n=12 form=grid cols=6 x=360 spacing=72 dy=50 path=straight speed=133 drop=shield
+  at 177.6 wave e4_mirrorfile n=2 form=line x=360 spacing=330
   at 179.8 wave e4_violetray n=5 form=column gap=0.6 path=strafe side=-1 y=140 amp=60 freq=0.4 speed=150
   at 188   text e4_03_r4
   at 198   end

@@ -3,9 +3,10 @@
 level e5_09
   title "Nordlicht"
   title_en "Northern Light"
-  theme hesper_pole
+  theme aurora_clouds
+  journey mast_field at=0.42
   episode 5
-  music e5_b
+  music e5_d
   scroll 70
   length 180
   next e5_10
@@ -14,51 +15,45 @@ level e5_09
   briefing e5_09_brief
 
   at 1     text e5_09_r1
-  at 3     wave e5_icicle n=7 form=column x=103 gap=0.3 path=arc side=1 turn=68 mirror=1
   at 8     obstacle e5_mothhulk n=1 form=random range=600 gap=1.2 path=drift speed=80
   at 10    wave e5_icicle n=3 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=277 dur=4.5 diff=3
   at 10.7  wave e5_polarveil n=5 form=column gap=0.6 path=strafe side=-1 y=138 amp=60 freq=0.4 speed=150
   at 12    pickup credits x=185 value=545
-  at 13    wave e5_aurorawisp n=3 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=277 dur=4.5 diff=3
-  at 19.2  wave e5_glassdart n=10 form=random range=620 gap=0.2 path=dive turn=52 speed=219
-  at 24.8  wave e5_aurorette n=8 form=column x=85 gap=0.3 path=arc side=1 turn=69 mirror=1
+  at 16.5  wave e5_assessor x=360
   at 27    text e5_09_r5
+  at 27.2  wave e5_polarlens n=2 form=line x=360 spacing=330
   at 31.5  wave e5_aurorawisp n=9 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=264 dur=4.5
-  at 34.5  wave e5_aurorette n=9 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=264 dur=4.5
   at 38    pickup cube x=303 item=e5_c17
-  at 38.5  wave e5_rimefleck n=8 form=column x=600 gap=0.3 path=orbit cx=372 cy=281 r=104 dur=4 side=-1
   at 39    pickup credits x=529 value=590
+  at 39.8  wave e5_distrainer n=2 form=sides x=120 gap=0.4
+  at 40.3  wave e5_sseal n=5 form=line x=360 spacing=130 mirror=1
   at 44.8  wave e5_aurorette n=6 form=grid cols=6 x=360 spacing=70 dy=50 path=straight speed=130 diff=3
-  at 44.9  wave e5_icicle n=6 form=column x=109 gap=0.3 path=arc side=1 turn=63 mirror=1
   at 51    text e5_09_r2
   at 51.4  wave e5_aurorawisp n=6 form=column x=120 gap=0.3 path=orbit cx=333 cy=255 r=136 dur=4 side=1 drop=shield
-  at 57.8  wave e5_aurorette n=8 form=grid cols=4 x=360 spacing=61 dy=50 path=straight speed=130
-  at 63.3  wave e5_icicle n=12 form=random range=620 gap=0.25 path=dive turn=44 speed=200
-  at 68.6  wave e5_icicle n=8 form=column x=600 gap=0.3 path=orbit cx=337 cy=284 r=127 dur=4 side=-1
+  at 56.1  wave e5_polarlens x=540 diff=3
+  at 56.6  wave e5_mortarscow x=510
+  at 67.5  wave e5_mortarscow x=360
   at 69    pickup credits x=398 value=630
-  at 70.6  wave e5_aurorawisp n=3 form=column x=600 gap=0.3 path=orbit cx=340 cy=262 r=127 dur=4 side=-1 diff=3
   at 74    text e5_09_r6
-  at 75.2  wave e5_icicle n=10 form=grid cols=5 x=360 spacing=65 dy=50 path=straight speed=131
   at 77.2  obstacle e5_mothhulk n=2 form=random range=600 gap=0.8 path=drift speed=64
-  at 81.1  wave e5_frostspark n=8 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=320 dur=3.5
-  at 84.1  wave e5_rimefleck n=8 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=320 dur=3.5
+  at 81    ground e5_outrider x=520
+  at 83.4  ground e5_sealedwagon n=2 form=column gap=2.6 x=520
   at 86.7  wave e5_glassdart n=6 form=column x=120 gap=0.3 path=orbit cx=366 cy=270 r=126 dur=4 side=1
   at 91    pickup cube x=381 item=e5_c18
-  at 92.3  wave e5_rimefleck n=9 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=310 dur=4.5
-  at 94.8  wave e5_aurorette n=9 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=310 dur=4.5
   at 95    pickup credits x=487 value=630
+  at 95.1  wave e5_polarlens x=360
   at 97    text e5_09_r3
   at 97.9  wave e5_icicle n=2 form=column x=98 gap=0.3 path=arc side=1 turn=71 mirror=1 diff=3
   at 98.6  wave e5_frostspark n=7 form=column x=600 gap=0.3 path=orbit cx=375 cy=272 r=133 dur=4 side=-1
-  at 104.6 wave e5_frostspark n=12 form=random range=620 gap=0.25 path=dive turn=40 speed=207
-  at 108.6 wave e5_polarveil n=2 form=line x=360 spacing=200 path=chase turn=64 dur=3
-  at 114.1 wave e5_frostspark n=7 form=column x=95 gap=0.3 path=arc side=1 turn=72 mirror=1
+  at 105   wave e5_sseal n=7 form=line x=360 spacing=92
+  at 107.1 ground e5_outrider x=360
+  at 109.5 ground e5_sealedwagon n=3 form=column gap=2.6 x=360
+  at 117.3 ground e5_outrider x=360
+  at 117.8 wave e5_polarlens x=530 diff=3
   at 118.3 wave e5_flareboat n=8 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=298 dur=4
-  at 120.7 wave e5_reservelance n=2 form=line x=360 spacing=111 path=uturn stop=233 r=80 diff=3
-  at 121.3 wave e5_aurorette n=8 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=298 dur=4
   at 124   wave e5_runner n=8 form=column x=87 gap=0.3 path=arc side=1 turn=68 mirror=1 drop=credits value=925
   at 126   pickup credits x=261 value=630
-  at 128.3 wave e5_glassdart n=13 form=random range=620 gap=0.25 path=dive turn=55 speed=211
+  at 126.8 wave e5_distrainer x=240
   at 131.5 wave e5_flareboat n=6 form=column x=600 gap=0.3 path=orbit cx=343 cy=290 r=109 dur=4 side=-1
   at 135.6 wave e5_rimefleck n=8 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=242 dur=3.5
   at 136   pickup shield x=360

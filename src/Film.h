@@ -1,6 +1,6 @@
 /**
  * @file Film.h
- * @brief The films of part two (assets/film/<name>.ivf and .ogg, tools/make_films.py): AV1 frames in an IVF file,
+ * @brief The films of a part (assets/film/<name>.ivf and .ogg, tools/make_films.py): AV1 frames in an IVF file,
  *        decoded with dav1d (cmake/dav1d.cmake), the picture kept in step with the sound beside it.
  * @author Rene Weller
  */
@@ -8,7 +8,9 @@
 
 #include "raylib.h"
 
+#if ZENITH_FILM
 #include <dav1d/dav1d.h>
+#endif
 
 #include <string>
 #include <vector>
@@ -69,8 +71,12 @@ public:
 private:
     bool nextPicture();
 
+#if ZENITH_FILM
     Dav1dContext              *m_ctx = nullptr;
     Dav1dData                  m_pending = {};    ///< a frame the decoder had no room for yet
+#else
+    void                      *m_ctx = nullptr;   ///< no decoder in this part: no film opens
+#endif
     std::vector<unsigned char> m_file;            ///< the IVF file
     size_t                     m_pos = 32;        ///< the next frame's header in it
     int                        m_w = 0, m_h = 0;

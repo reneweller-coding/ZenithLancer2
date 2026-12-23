@@ -3,9 +3,11 @@
 level e5_07
   title "Kalte Saat"
   title_en "Cold Seed"
-  theme cinder_moons
+  theme frost_craters
+  journey frost_columns at=0.38
+  journey frost_quarry at=0.72
   episode 5
-  music e5_b
+  music e5_e
   scroll 75
   length 220
   next e5_08
@@ -14,61 +16,54 @@ level e5_07
   briefing e5_07_brief
 
   at 1     text e5_07_r1
-  at 3     wave e5_seedstore x=360 path=hover stop=149 wait=7
   at 5     wave e5_glassdart n=7 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=256 dur=4 mirror=1
-  at 8     obstacle e5_mothhulk n=2 form=random range=600 gap=1.2 path=drift speed=74
-  at 10    wave e5_glassdart n=3 form=column gap=0.3 path=spline pts="573,-40;90,164;537,418;125,609;360,900" dur=7 diff=3
   at 14    pickup credits x=375 value=460
-  at 16.4  wave e5_glassdart n=9 form=column gap=0.3 path=spline pts="150,-40;526,188;101,428;521,643;360,900" dur=7
+  at 15.4  wave e5_assessor x=260
   at 27    text e5_07_r5
-  at 27.2  wave e5_frostspark n=8 form=grid cols=4 x=360 spacing=64 dy=50 path=straight speed=152
+  at 28.4  wave e5_polarlens x=360
   at 34.7  wave e5_lightsail n=5 form=v x=452 spacing=59 path=dive turn=79
-  at 42.1  wave e5_wrapped n=8 form=sides x=60 gap=0.3 path=arc side=1 turn=75
+  at 42.2  ground e5_outrider x=360
+  at 44.6  ground e5_sealedwagon n=3 form=column gap=2.6 x=360
   at 47    text e5_07_r6
   at 48    pickup credits x=529 value=630
+  at 48.8  wave e5_distrainer x=510
   at 49.8  wave e5_flareboat n=8 form=column gap=0.3 path=spline pts="597,-40;115,182;555,449;193,617;360,900" dur=7 drop=shield
-  at 54.8  obstacle e5_mothhulk n=2 form=random range=600 gap=0.8 path=drift speed=77
+  at 52.4  ground e5_outrider x=360
+  at 58.9  wave e5_sseal n=5 form=line x=360 spacing=130 mirror=1
   at 59    pickup cube x=578 item=e5_c13
   at 62.3  wave e5_lightsail n=4 form=line x=360 spacing=111 path=uturn stop=236 r=80
-  at 69.1  wave e5_notary x=360 path=hover stop=178 wait=10 diff=3
-  at 70.1  wave e5_aurorette n=8 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=284 dur=4
+  at 69.5  wave e5_mortarscow x=480
   at 71.1  wave e5_frostspark n=2 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=261 dur=4 mirror=1 diff=3
-  at 73.6  wave e5_frostspark n=8 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=284 dur=4
   at 74    text e5_07_r2
-  at 79    wave e5_frostspark n=9 form=column gap=0.3 path=spline pts="130,-40;597,224;95,439;590,615;360,900" dur=7
   at 81    pickup credits x=309 value=545
+  at 81.6  wave e5_assessor x=460
+  at 81.8  wave e5_distrainer n=2 form=sides x=120 gap=0.4 diff=3
   at 89.7  wave e5_seedstore x=360 path=hover stop=177 wait=7
-  at 91.7  wave e5_frostspark n=6 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=277 dur=4 mirror=1
-  at 99.8  obstacle e5_mothhulk n=1 form=random range=600 gap=1.2 path=drift speed=62
-  at 100.7 wave e5_polemoth n=7 form=sides x=60 gap=0.3 path=arc side=1 turn=82
+  at 95.1  wave e5_polarlens x=220
   at 106   text e5_07_r7
   at 106.5 wave e5_polarveil n=3 form=line x=360 spacing=200 path=chase turn=54 dur=3 drop=credits value=670
   at 113   pickup credits x=427 value=545
-  at 114.2 wave e5_icicle n=8 form=grid cols=4 x=360 spacing=67 dy=50 path=straight speed=136
-  at 120   wave e5_monitor x=360 path=hover stop=145 wait=10
-  at 122   wave e5_glassdart n=5 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=299 dur=4 mirror=1
+  at 113.8 wave e5_distrainer n=2 form=sides x=120 gap=0.4
+  at 122.2 wave e5_mortarscow x=360
   at 128   wave e5_frostspark n=6 form=grid cols=6 x=360 spacing=61 dy=50 path=straight speed=154 diff=3
-  at 131.1 wave e5_glassdart n=9 form=column gap=0.3 path=spline pts="197,-40;633,197;129,387;601,608;360,900" dur=8
   at 133   pickup cube x=510 item=e5_c14
   at 134.7 obstacle e5_mothhulk n=2 form=random range=600 gap=1 path=drift speed=72
   at 138   text e5_07_r3
-  at 140.2 wave e5_polarveil n=4 form=column gap=0.6 path=strafe side=-1 y=110 amp=60 freq=0.4 speed=150
-  at 146.1 wave e5_wrapped n=4 form=v x=403 spacing=52 path=dive turn=56
-  at 150.3 wave e5_notary x=360 path=hover stop=142 wait=9
+  at 139.5 wave e5_mortarscow x=260
   at 151   pickup credits x=408 value=630
-  at 152.3 wave e5_flareboat n=5 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=271 dur=4 mirror=1
-  at 154.7 wave e5_rimefleck n=3 form=column gap=0.3 path=spline pts="616,-40;125,205;581,449;147,652;360,900" dur=7 diff=3
-  at 159   wave e5_reservelance n=5 form=column gap=0.6 path=strafe side=1 y=149 amp=60 freq=0.4 speed=150
-  at 165.9 wave e5_icicle n=9 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=279 dur=4
+  at 152.4 wave e5_assessor x=360
+  at 158.3 wave e5_sseal n=7 form=line x=360 spacing=92
+  at 164.1 ground e5_outrider x=520
+  at 166.5 ground e5_sealedwagon n=2 form=column gap=2.6 x=520
   at 166.9 obstacle e5_mothhulk n=2 form=random range=600 gap=0.8 path=drift speed=65
   at 169   text e5_07_r8
-  at 169.4 wave e5_frostspark n=9 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=279 dur=4
-  at 171.7 wave e5_aurorette n=7 form=column gap=0.3 path=spline pts="94,-40;591,162;165,419;632,663;360,900" dur=6
+  at 173.4 wave e5_distrainer x=220 diff=3
   at 179.7 wave e5_notary x=201 path=hover stop=193 wait=8
-  at 186   wave e5_polarveil n=4 form=column gap=0.6 path=strafe side=-1 y=128 amp=60 freq=0.4 speed=150 drop=credits value=840
-  at 188.7 wave e5_wrapped n=2 form=column gap=0.6 path=strafe side=-1 y=135 amp=60 freq=0.4 speed=150 diff=3
+  at 180.4 ground e5_outrider x=520
+  at 182.8 ground e5_sealedwagon n=2 form=column gap=2.6 x=520
+  at 188   ground e5_outrider x=520
   at 189   pickup credits x=403 value=630
-  at 191.3 wave e5_monitor x=390 path=hover stop=150 wait=7
+  at 189.8 wave e5_distrainer x=190
   at 197.8 wave e5_polemoth n=2 form=line x=360 spacing=200 path=chase turn=64 dur=3
   at 199   text e5_07_r4
   at 209   end

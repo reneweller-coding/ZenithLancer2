@@ -3,7 +3,8 @@
 level e2_s1
   title "Sonnenbunker"
   title_en "Sun Bunker"
-  theme hesper_day
+  theme flow_glass
+  journey bunker_lids at=0.48
   episode 2
   music secret
   scroll 55
@@ -14,49 +15,37 @@ level e2_s1
   briefing e2_s1_brief
 
   at 1     text e2_s1_r1
-  at 3     wave e2_swift n=13 form=random range=620 gap=0.25 path=dive turn=47 speed=209
   at 6     ground e2_buggy form=random range=520 gap=0.8
   at 10    wave e2_reaper x=172 path=hover stop=164 wait=6 diff=3
-  at 10.9  wave e2_dustray n=5 form=line x=360 spacing=143 path=sine amp=69 freq=0.3 speed=143
   at 14    ground e2_pylon form=line x=248 spacing=220 diff=3
+  at 14.1  wave e2_blackburner n=2 form=column gap=4.5 side=-1 y=125
   at 20.1  ground e2_buggy form=line x=382 spacing=220
-  at 22.4  wave e2_ember n=6 form=column x=102 gap=0.3 path=arc side=1 turn=66 mirror=1
   at 25    text e2_s1_r5
   at 28    pickup credits x=354 value=220
+  at 28.4  ground e2_dusktrain x=490
   at 31.5  wave e2_dustray n=6 form=v x=352 spacing=66 path=dive turn=61
-  at 32.2  ground e2_pylon form=random range=520 gap=0.8
   at 36    pickup cube x=512 item=e2_c21
-  at 36.6  ground e2_pylon form=random range=520 gap=0.8 diff=3
   at 37.6  wave e2_slagmine n=4 form=random range=560 gap=0.8 path=drift speed=66 drop=shield
-  at 43.9  ground e2_pylon form=line x=537 spacing=220
-  at 45.7  wave e2_dustray n=4 form=v x=390 spacing=66 path=dive turn=58
+  at 37.7  wave e2_sricochet n=9 form=column x=360 gap=0.2 dir=-40
+  at 42.7  wave e2_kite n=2 form=line x=360 spacing=300
   at 47    text e2_s1_r2
   at 51.7  wave e2_lantern x=251 path=hover stop=151 wait=9
-  at 53.8  ground e2_bastion form=column x=557 gap=1.5 path=ground dir=180 speed=25
+  at 53.5  wave e2_kite x=200 diff=3
+  at 55.7  wave e2_headsman x=480
   at 62.2  wave e2_swift n=6 form=column x=120 gap=0.3 path=orbit cx=398 cy=285 r=113 dur=4 side=1
   at 66    pickup credits x=394 value=255
-  at 66.2  ground e2_buggy form=line x=410 spacing=220 diff=3
   at 67    text e2_s1_r6
-  at 69.1  ground e2_pylon form=random range=520 gap=0.8
-  at 71.2  wave e2_lantern x=295 path=hover stop=144 wait=7
-  at 78.7  wave e2_lantern x=360 path=hover stop=160 wait=7
-  at 80.6  ground e2_buggy form=line x=508 spacing=220
-  at 80.7  wave e2_lancer_b n=7 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=269 dur=4 mirror=1
-  at 87.6  ground e2_buggy form=column x=264 gap=1.5 path=ground dir=180 speed=21
+  at 69.6  wave e2_baggage x=550
+  at 80.4  wave e2_blackburner mirror=1 side=1 y=150
   at 87.9  wave e2_dustray n=6 form=sides x=60 gap=0.35 path=arc side=1 turn=80
   at 88    pickup cube x=329 item=e2_c22
   at 88    text e2_s1_r3
   at 89    ground e2_pylon form=random range=520 gap=0.8 diff=3
-  at 94.8  wave e2_reaper x=501 path=hover stop=165 wait=9
-  at 97.5  ground e2_pylon form=random range=520 gap=0.8
+  at 94.2  wave e2_sricochet n=8 form=sides x=60 gap=0.25
+  at 97.1  ground e2_dusktrain x=260
   at 102.8 wave e2_reaper x=360 path=hover stop=147 wait=9
-  at 104.8 wave e2_ember n=7 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=246 dur=4 mirror=1
-  at 104.9 ground e2_pylon form=column x=276 gap=1.5 path=ground dir=180 speed=19
   at 106   pickup credits x=530 value=220
-  at 109.1 ground e2_pylon form=line x=332 spacing=220 diff=3
-  at 111   wave e2_dustray n=6 form=v x=254 spacing=69 path=dive turn=51
-  at 114.4 ground e2_buggy form=line x=352 spacing=220
-  at 115   wave e2_slagmine n=4 form=random range=560 gap=0.8 path=drift speed=57
+  at 109.9 wave e2_kite x=200
   at 120.2 wave e2_lancer_b n=8 form=column x=85 gap=0.3 path=arc side=1 turn=69 mirror=1
   at 126   music boss
   at 127   warn

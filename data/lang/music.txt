@@ -7,22 +7,52 @@ plan Lagekarte | Situation Map
 shop Quills Elster | Quill's Magpie
 e1_a Saumfrost | Rimfrost
 e1_b Frostbrücke | Frost Bridge
+e1_c Randeis | Rim Ice
+e1_d Zwischenruf | Intercept
+e1_e Kometenschweif | Comet Tail
+e1_f Schwellenlicht | Threshold
 e1_boss Der Torhüter | The Gatekeeper
+e1_boss2 Torwächter | Gatekeeper
 e2_a Dämmerland | Twilight Land
 e2_b Schlackenmeer | Slag Sea
+e2_c Dämmerviertel | Dusk Quarter
+e2_d Mittagsseite | Noon Side
+e2_e Nachtfrost | Night Frost
+e2_f Über den Dächern | Over the Roofs
 e2_boss Die Terminatormaschine | The Terminator Engine
+e2_boss2 Sonnenstich | Sunstroke
 e3_a Unterschmiede | Underforge
 e3_b Schmiedestadt | Forge City
+e3_c Hochofenherz | Furnace Heart
+e3_d Schwarzglas | Black Glass
+e3_e Wolkenbänder | Bands of Cloud
+e3_f Schwarze Flotte | Black Fleet
 e3_boss Das Urteil | The Verdict
+e3_boss2 Schlagwerk | Trip Hammer
 e4_a Weiße Terrassen | White Terraces
 e4_b Violettes Licht | Violet Light
+e4_c Aktenzeichen | File Number
+e4_d Der gepflegte Garten | The Tended Garden
+e4_e Fallbeschleunigung | Free Fall
+e4_f Vor dem Kern | Before the Core
 e4_boss Der Archivar | The Archivist
+e4_boss2 Der Archivar | The Archivist
 e5_a Aschering | Ash Ring
 e5_b Polarlicht | Pole Light
+e5_c Eingemottet | Mothballed
+e5_d Polarbogen | Polar Arc
+e5_e Mondsprünge | Moon Hops
+e5_f Reserve hat Ruh | Reserve at Ease
 e5_boss Die Vorladung | The Summons
+e5_boss2 Breitseite | Broadside
 e6_a Kalliopes Nachtseite | Kalliope's Night Side
 e6_b Torhafen | Gate Harbour
+e6_c Mitternachtsarchiv | Midnight Stacks
+e6_d Gerüstbau | Scaffolders
+e6_e Ordnungsgemäß | In Due Order
+e6_f Widerspruch | Objection
 e6_boss Letzte Instanz | Last Instance
+e6_boss2 Aktenvermerk | Stamped and Filed
 e6_final Der Revisor | The Auditor
 boss Gefecht | Engagement
 secret Verborgene Orte | Hidden Places

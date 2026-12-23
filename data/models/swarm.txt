@@ -1,128 +1,144 @@
-# The swarm fliers, four kinds for every episode. Written by tools/gen_fliers.py.
+# The swarm fliers, four kinds for every episode, each a build of its own. First written by tools/gen_fliers.py, since
+# then by hand: do not let it write over them.
 
-# Reifpfeil (Rime Dart): a swarm flier of episode 1.
+# Reifpfeil (Rime Dart): a sprig of frost: one long needle, barbs along it.
 model e1_sdart
-  part hull len=20 wid=7 hgt=4 shape=dart color=#14161e
-  part wing span=10 root=10 tip=3 sweep=7 z=3 thick=1 color=#26304a stripe=#60e8ff
-  part engine r=1.6 len=4 z=9 glow=#b080ff color=#14161e
-  part light r=0.9 y=2 z=-4 color=#60e8ff
+  part crystal r=2 len=24 seg=4 color=#26304a
+  part spike r=1 len=10 x=4 z=-3 rot=142 color=#26304a mirror=1
+  part spike r=1 len=12 x=5 z=3 rot=136 color=#26304a mirror=1
+  part spike r=0.7 len=8 x=3 y=1 z=-7 rot=145 color=#60e8ff emit=0.55 mirror=1
+  part engine r=1.4 len=4 z=9 glow=#b080ff color=#14161e
+  part light r=1 y=2 z=-3 color=#60e8ff
 
-# Frostring (Frost Ring): a swarm flier of episode 1.
+# Frostring (Frost Ring): a six-sided ring, ice grown out at three of its corners.
 model e1_sring
-  part ring r=8 thick=1.6 seg=14 color=#26304a group=spin spin=260
-  part sphere r=4 color=#14161e
-  part light r=1.6 y=2 color=#60e8ff
-  part light r=0.8 x=8 z=0 color=#b080ff group=spin
-  part light r=0.8 x=-8 z=0 color=#b080ff group=spin
-  part light r=0.8 x=0 z=8 color=#b080ff group=spin
-  part light r=0.8 x=0 z=-8 color=#b080ff group=spin
+  part ring r=7.6 thick=1.5 seg=6 color=#26304a group=spin spin=200
+  part crystal x=0 z=-10 rot=0 r=2 len=8 seg=4 color=#3a486c group=spin
+  part crystal x=8.66 z=5 rot=120 r=2 len=8 seg=4 color=#3a486c group=spin
+  part crystal x=-8.66 z=5 rot=240 r=2 len=8 seg=4 color=#3a486c group=spin
+  part light x=6.58 z=-3.8 rot=60 r=1 y=1 color=#b080ff group=spin
+  part light x=0 z=7.6 rot=180 r=1 y=1 color=#b080ff group=spin
+  part light x=-6.58 z=-3.8 rot=300 r=1 y=1 color=#b080ff group=spin
+  part crystal r=2.6 len=7 pitch=90 seg=6 color=#60e8ff emit=0.7
 
-# Kometennadel (Comet Needle): a swarm flier of episode 1.
+# Kometennadel (Comet Needle): a ball of ice and its tail.
 model e1_sneedle
-  part hull len=26 wid=4 hgt=3.5 shape=needle color=#14161e
-  part fin h=4 root=8 tip=2 sweep=4 z=6 thick=0.8 color=#26304a
-  part wing span=6 root=8 tip=1 sweep=6 z=6 thick=0.8 color=#26304a
+  part sphere rx=3.6 ry=3 rz=3.8 z=-9 color=#3a486c noise=0.2
+  part spike r=2.6 len=21 z=4 rot=180 color=#26304a
+  part spike r=0.9 len=15 x=3 z=2 rot=172 color=#60e8ff emit=0.45 mirror=1
+  part light r=1.2 y=2.4 z=-10 color=#60e8ff
   part engine r=1.2 len=3 z=12 glow=#60e8ff color=#14161e
 
-# Schneemotte (Snow Moth): a swarm flier of episode 1.
+# Schneemotte (Snow Moth): four blades of a snowflake about a round body.
 model e1_smoth
-  part hull len=12 wid=8 hgt=5 shape=blob color=#14161e
-  part wing span=14 root=12 tip=8 sweep=-2 z=0 thick=0.8 color=#26304a stripe=#b080ff
-  part light r=1.2 y=3 color=#60e8ff
-  part light r=0.7 x=10 z=2 y=1 color=#b080ff
+  part sphere rx=3 ry=2.6 rz=4.4 color=#14161e
+  part crystal r=2.8 len=15 x=6.4 z=-4.4 rot=56 seg=4 color=#26304a mirror=1
+  part crystal r=2.4 len=11 x=5 z=4.4 rot=130 seg=4 color=#3a486c mirror=1
+  part spike r=0.6 len=5 x=1.4 z=-6 rot=20 color=#26304a mirror=1
+  part crystal r=0.9 len=12 x=6.4 y=2 z=-4.4 rot=56 seg=4 color=#60e8ff emit=0.6 mirror=1
+  part light r=1.1 x=8 y=0.6 z=6.6 color=#b080ff mirror=1
+  part light r=1.2 y=2.4 color=#60e8ff
 
-# Dämmerpfeil (Dusk Dart): a swarm flier of episode 2.
+# Dämmerpfeil (Dusk Dart): an arrowhead split lengthwise, one half in the light, one in the dark.
 model e2_sdart
-  part hull len=20 wid=7 hgt=4 shape=dart color=#16141a
-  part wing span=10 root=10 tip=3 sweep=7 z=3 thick=1 color=#2e2a30 stripe=#ffb040
-  part engine r=1.6 len=4 z=9 glow=#ff60d0 color=#16141a
-  part light r=0.9 y=2 z=-4 color=#ffb040
+  part plate pts="0.7,-14;9,4;4,2.4;0.7,6" thick=2.6 color=#5a4a40
+  part plate pts="-0.7,-8;-0.7,11;-4,7.4;-9,9" thick=2.6 color=#1e1b24
+  part box w=0.9 h=0.8 d=14 x=2.6 y=1.4 z=-3 rot=-16 color=#ffb040 emit=0.6
+  part light r=1 x=-3 y=1.4 z=3 color=#ff60d0
+  part engine r=1.5 len=4 z=9 glow=#ff60d0 color=#16141a
 
-# Glutring (Glow Ring): a swarm flier of episode 2.
+# Glutring (Glow Ring): two half rings slid apart, the glow between them.
 model e2_sring
-  part ring r=8 thick=1.6 seg=14 color=#2e2a30 group=spin spin=260
-  part sphere r=4 color=#16141a
-  part light r=1.6 y=2 color=#ffb040
-  part light r=0.8 x=8 z=0 color=#ff60d0 group=spin
-  part light r=0.8 x=-8 z=0 color=#ff60d0 group=spin
-  part light r=0.8 x=0 z=8 color=#ff60d0 group=spin
-  part light r=0.8 x=0 z=-8 color=#ff60d0 group=spin
+  part plate pts="1,-10;6,-8.6;9.6,-4;10,1;8,6;5.6,3;6,-1;4,-5;1,-6" thick=2.6 color=#2e2a30 group=spin spin=230
+  part plate pts="-1,10;-6,8.6;-9.6,4;-10,-1;-8,-6;-5.6,-3;-6,1;-4,5;-1,6" thick=2.6 color=#2e2a30 group=spin
+  part light r=1.1 x=8 y=1.4 z=4 color=#ff60d0 group=spin
+  part light r=1.1 x=-8 y=1.4 z=-4 color=#ff60d0 group=spin
+  part sphere r=2.8 color=#ffb040 emit=0.6
 
-# Staubnadel (Dust Needle): a swarm flier of episode 2.
+# Staubnadel (Dust Needle): three needles held side by side by one bar.
 model e2_sneedle
-  part hull len=26 wid=4 hgt=3.5 shape=needle color=#16141a
-  part fin h=4 root=8 tip=2 sweep=4 z=6 thick=0.8 color=#2e2a30
-  part wing span=6 root=8 tip=1 sweep=6 z=6 thick=0.8 color=#2e2a30
-  part engine r=1.2 len=3 z=12 glow=#ffb040 color=#16141a
+  part hull len=25 wid=3 hgt=3 shape=needle z=-1 color=#2e2a30
+  part hull len=17 wid=2.4 hgt=2.4 shape=needle x=4.6 z=3 color=#16141a mirror=1
+  part box w=12 h=1.4 d=2.2 z=4 color=#5a4a40
+  part box w=0.8 h=0.7 d=11 y=1.6 z=-1 color=#ffb040 emit=0.6
+  part engine r=1 len=3 z=11 glow=#ffb040 color=#16141a
+  part light r=0.9 x=4.6 y=1.2 z=2 color=#ff60d0 mirror=1
 
-# Lichtmotte (Light Moth): a swarm flier of episode 2.
+# Lichtmotte (Light Moth): a lantern between two three-cornered sails.
 model e2_smoth
-  part hull len=12 wid=8 hgt=5 shape=blob color=#16141a
-  part wing span=14 root=12 tip=8 sweep=-2 z=0 thick=0.8 color=#2e2a30 stripe=#ff60d0
-  part light r=1.2 y=3 color=#ffb040
-  part light r=0.7 x=10 z=2 y=1 color=#ff60d0
+  part plate pts="2,-4;13,-9;11,3;4,8" thick=1.2 color=#2e2a30 mirror=1
+  part box w=1 h=0.8 d=10 x=7.6 y=1 z=-3 rot=62 color=#ff60d0 emit=0.45 mirror=1
+  part disc r=3.6 h=4 seg=6 color=#16141a
+  part dome r=2.4 y=2 color=#ffb040 emit=0.6
+  part spike r=1 len=6 z=8 rot=180 color=#16141a
 
-# Schlackenpfeil (Slag Dart): a swarm flier of episode 3.
+# Schlackenpfeil (Slag Dart): a hammer's head on a tapering haft.
 model e3_sdart
-  part hull len=20 wid=7 hgt=4 shape=dart color=#181214
-  part wing span=10 root=10 tip=3 sweep=7 z=3 thick=1 color=#33222a stripe=#ff4a30
-  part engine r=1.6 len=4 z=9 glow=#ffd060 color=#181214
-  part light r=0.9 y=2 z=-4 color=#ff4a30
+  part box w=15 h=4 d=5 z=-7 taper=0.15 color=#33222a
+  part hull len=19 wid=6 hgt=4.4 shape=tear z=2 color=#181214
+  part box w=11 h=0.8 d=1 y=2.2 z=-7 color=#ff4a30 emit=0.55
+  part spike r=1.2 len=5 x=6 z=-2.4 rot=172 color=#33222a mirror=1
+  part engine r=1.5 len=4 z=10 glow=#ffd060 color=#181214
 
-# Essenring (Forge Ring): a swarm flier of episode 3.
+# Essenring (Forge Ring): a cogwheel, eight teeth, the fire in its hub.
 model e3_sring
-  part ring r=8 thick=1.6 seg=14 color=#33222a group=spin spin=260
-  part sphere r=4 color=#181214
-  part light r=1.6 y=2 color=#ff4a30
-  part light r=0.8 x=8 z=0 color=#ffd060 group=spin
-  part light r=0.8 x=-8 z=0 color=#ffd060 group=spin
-  part light r=0.8 x=0 z=8 color=#ffd060 group=spin
-  part light r=0.8 x=0 z=-8 color=#ffd060 group=spin
+  part ring r=7 thick=1.9 color=#33222a group=spin spin=220
+  part box w=3 h=2.6 d=23 color=#4a3038 group=spin
+  part box w=3 h=2.6 d=23 rot=45 color=#4a3038 group=spin
+  part box w=3 h=2.6 d=23 rot=90 color=#4a3038 group=spin
+  part box w=3 h=2.6 d=23 rot=135 color=#4a3038 group=spin
+  part disc r=5 h=3.4 seg=8 color=#181214
+  part light r=2 y=1.6 color=#ff4a30
 
-# Funkennadel (Spark Needle): a swarm flier of episode 3.
+# Funkennadel (Spark Needle): a bolt of lightning in three strokes.
 model e3_sneedle
-  part hull len=26 wid=4 hgt=3.5 shape=needle color=#181214
-  part fin h=4 root=8 tip=2 sweep=4 z=6 thick=0.8 color=#33222a
-  part wing span=6 root=8 tip=1 sweep=6 z=6 thick=0.8 color=#33222a
-  part engine r=1.2 len=3 z=12 glow=#ff4a30 color=#181214
+  part crystal r=2.6 len=14 x=-1.4 z=-8 rot=20 seg=4 color=#4a3038
+  part crystal r=2.4 len=13 z=0 rot=-58 seg=4 color=#33222a
+  part crystal r=2.6 len=14 x=1.4 z=8 rot=20 seg=4 color=#4a3038
+  part box w=1 h=0.8 d=10 y=2.2 rot=-58 color=#ff4a30 emit=0.7
+  part crystal r=0.9 len=11 x=-1.4 y=2.2 z=-8 rot=20 seg=4 color=#ff4a30 emit=0.6
+  part crystal r=0.9 len=11 x=1.4 y=2.2 z=8 rot=20 seg=4 color=#ff4a30 emit=0.6
+  part engine r=1.2 len=3 x=-1 z=14 rot=20 mirror=0 glow=#ffd060 color=#181214
 
-# Aschemotte (Ash Moth): a swarm flier of episode 3.
+# Aschemotte (Ash Moth): wings burnt ragged at their hems.
 model e3_smoth
-  part hull len=12 wid=8 hgt=5 shape=blob color=#181214
-  part wing span=14 root=12 tip=8 sweep=-2 z=0 thick=0.8 color=#33222a stripe=#ffd060
-  part light r=1.2 y=3 color=#ff4a30
-  part light r=0.7 x=10 z=2 y=1 color=#ffd060
+  part plate pts="1,-3;6,-8;13,-7;11,-3;13,0;9,1;9,5;5,4;3,7;1,4" thick=1.1 color=#33222a mirror=1
+  part hull len=13 wid=4 hgt=4 shape=cigar color=#181214
+  part box w=0.9 h=0.6 d=8 x=6.4 y=0.8 z=-3.4 rot=64 color=#ff4a30 emit=0.5 mirror=1
+  part light r=1.1 y=2 z=-3 color=#ff4a30
 
-# Glyphenpfeil (Glyph Dart): a swarm flier of episode 4.
+# Glyphenpfeil (Glyph Dart): an open chevron and the point it left behind.
 model e4_sdart
-  part hull len=20 wid=7 hgt=4 shape=dart color=#141220
-  part wing span=10 root=10 tip=3 sweep=7 z=3 thick=1 color=#2a2440 stripe=#c070ff
-  part engine r=1.6 len=4 z=9 glow=#ffd060 color=#141220
-  part light r=0.9 y=2 z=-4 color=#c070ff
+  part box w=3 h=2.6 d=14 x=4.6 z=-3 rot=-40 color=#2a2440 mirror=1
+  part box w=0.9 h=0.8 d=12 x=4.6 y=1.5 z=-3 rot=-40 color=#c070ff emit=0.65 mirror=1
+  part crystal r=2.4 len=9 z=5 seg=4 color=#3a3060
+  part light r=1 y=2 z=4 color=#ffd060
+  part engine r=1.2 len=3 z=10 glow=#c070ff color=#141220
 
-# Siegelring (Seal Ring): a swarm flier of episode 4.
+# Siegelring (Seal Ring): a signet ring, its square stone foremost.
 model e4_sring
-  part ring r=8 thick=1.6 seg=14 color=#2a2440 group=spin spin=260
-  part sphere r=4 color=#141220
-  part light r=1.6 y=2 color=#c070ff
-  part light r=0.8 x=8 z=0 color=#ffd060 group=spin
-  part light r=0.8 x=-8 z=0 color=#ffd060 group=spin
-  part light r=0.8 x=0 z=8 color=#ffd060 group=spin
-  part light r=0.8 x=0 z=-8 color=#ffd060 group=spin
+  part ring r=6.6 thick=1.5 z=1.6 color=#3a3060 group=spin spin=180
+  part box w=8 h=4 d=6 z=-7 taper=0.25 color=#2a2440 group=spin
+  part box w=3.4 h=1 d=3.4 y=2 z=-7 rot=45 color=#ffd060 emit=0.6 group=spin
+  part spike r=1 len=4 x=6.6 z=-3 rot=38 color=#2a2440 mirror=1 group=spin
+  part light r=1 z=8.4 y=1.4 color=#c070ff group=spin
 
-# Tintennadel (Ink Needle): a swarm flier of episode 4.
+# Tintennadel (Ink Needle): a pipette: the long glass tip, the collar, the bulb full of ink.
 model e4_sneedle
-  part hull len=26 wid=4 hgt=3.5 shape=needle color=#141220
-  part fin h=4 root=8 tip=2 sweep=4 z=6 thick=0.8 color=#2a2440
-  part wing span=6 root=8 tip=1 sweep=6 z=6 thick=0.8 color=#2a2440
-  part engine r=1.2 len=3 z=12 glow=#c070ff color=#141220
+  part cone r=2.2 len=17 z=-6 color=#a49cc8
+  part disc r=2.8 h=1.8 z=2.4 pitch=90 color=#2a2440
+  part hull len=11 wid=6.4 hgt=5 shape=blob z=7.4 color=#2a2440
+  part crystal r=1.5 len=8 y=2.2 z=7 seg=4 color=#c070ff emit=0.7
+  part light r=0.9 x=2.8 y=0.6 z=2.4 color=#ffd060 mirror=1
+  part engine r=1.2 len=3 z=13 glow=#c070ff color=#141220
 
-# Archivmotte (Archive Moth): a swarm flier of episode 4.
+# Archivmotte (Archive Moth): a moth folded from one sheet of paper.
 model e4_smoth
-  part hull len=12 wid=8 hgt=5 shape=blob color=#141220
-  part wing span=14 root=12 tip=8 sweep=-2 z=0 thick=0.8 color=#2a2440 stripe=#ffd060
-  part light r=1.2 y=3 color=#c070ff
-  part light r=0.7 x=10 z=2 y=1 color=#ffd060
+  part plate pts="0,-6;12,-9;8,1" thick=1 roll=-14 y=0.6 color=#5a5078 mirror=1
+  part plate pts="0,-1;8,2;6,9" thick=1 roll=-14 color=#2a2440 mirror=1
+  part plate pts="0,-9;1.8,0;0,10;-1.8,0" thick=2 y=1.4 color=#3a3060
+  part box w=0.7 h=0.6 d=11 x=6 y=2.4 z=-7 rot=76 color=#ffd060 emit=0.45 mirror=1
+  part light r=1 y=2.8 z=-3 color=#c070ff
 
 # Reservepfeil (Reserve Dart): a swarm flier of episode 5.
 model e5_sdart

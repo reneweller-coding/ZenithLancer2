@@ -1,4 +1,5 @@
-# Episode 1 of part two: the models of its enemies (tools/gen_enemies2.py).
+# Episode 1 of part two: the models of its enemies (first written by tools/gen_enemies2.py, since then by
+# hand: do not let it write over them).
 
 # Glitzer (Glint): prime_ice, mote.
 model e1_glint
@@ -29,17 +30,19 @@ model e1_spinner
   part crystal r=2.86 len=11.44 x=-28.6 y=3.432 rot=90 color=#60e8ff emit=0.8 group=spin
   part crystal r=2.86 len=11.44 x=28.6 y=3.432 rot=90 color=#60e8ff emit=0.8 group=spin
 
-# Brutschale (Brood Shell): prime_ice, carrier.
+# Brutschale (Brood Shell): an open shell of black glass, its three eggs in the gap between the halves.
 model e1_broodshell
-  part hull len=75.24 wid=55.44 hgt=15.84 shape=hex round=2 color=#14161e
-  part greeble n=12 w=39.6 d=55.44 y=7.92 size=3.168 seed=394 color=#26304a
-  part box w=19.8 h=7.92 d=23.76 y=7.92 z=15.84 color=#26304a
-  part engine r=4.752 len=11.88 x=14.256 z=39.6 glow=#60e8ff color=#14161e
-  part box w=23.76 h=1.584 d=31.68 y=16.632 z=-3.96 color=#101216
-  part ring r=23.76 thick=2.376 y=17.424 color=#60e8ff emit=0.6
-  part crystal r=5.2272 len=23.76 x=14.899 y=11.88 z=22.6203 pitch=60 rot=160.628 color=#60e8ff emit=0.85
-  part crystal r=5.2272 len=23.76 x=-4.66557 y=11.88 z=-5.33514 pitch=60 rot=12.4113 color=#60e8ff emit=0.85
-  part crystal r=5.2272 len=23.76 x=23.2899 y=11.88 z=-16.5088 pitch=60 rot=97.0601 color=#60e8ff emit=0.85
+  part hull len=66 wid=15 hgt=12 shape=tear z=4 color=#14161e
+  part plate pts="4,-40;17,-37;28,-22;32,0;28,20;17,35;11,24;13,2;9,-20" thick=5 y=2 roll=8 color=#26304a mirror=1
+  part plate pts="9,-28;18,-26;25,-12;26,4;20,20;15,12;16,-4" thick=2 y=5.5 roll=8 color=#14161e mirror=1
+  part spike r=1.5 len=20 x=24 y=6 z=-14 rot=68 color=#60e8ff emit=0.45 mirror=1
+  part spike r=1.5 len=18 x=26 y=6 z=1 rot=90 color=#60e8ff emit=0.45 mirror=1
+  part spike r=1.5 len=16 x=22 y=6 z=16 rot=118 color=#60e8ff emit=0.45 mirror=1
+  part crystal r=4.6 len=14 y=8 z=-15 seg=6 color=#60e8ff emit=0.8
+  part crystal r=5.4 len=16 y=8 z=2 seg=6 color=#60e8ff emit=0.8
+  part crystal r=4.6 len=14 y=8 z=19 seg=6 color=#60e8ff emit=0.8
+  part spike r=2.2 len=15 x=4 z=-37 rot=-12 color=#26304a mirror=1
+  part engine r=4.2 len=11 x=7 z=38 glow=#60e8ff color=#14161e
 
 # Eisläufer (Ice Skater): prime_ice, skater.
 model e1_skater
@@ -48,14 +51,22 @@ model e1_skater
   part engine r=1.584 len=3.96 x=3.96 z=11.88 glow=#60e8ff color=#14161e
   part crystal r=1.7424 len=7.92 x=0 y=3.168 z=-2.64 pitch=0 rot=0 color=#60e8ff emit=0.85
 
-# Relaiswrack (Relay Hulk): relay, hulk.
+# Relaiswrack (Relay Hulk): a relay torn in two, held together by its spars, one sail left, the dish askew.
 model e1_relayhulk
-  part hull len=66.88 wid=49.28 hgt=14.08 shape=hex round=2 color=#c8ccd4
-  part greeble n=28 w=35.2 d=49.28 y=7.04 size=2.816 seed=372 color=#7a8494
-  part box w=17.6 h=7.04 d=21.12 y=7.04 z=14.08 color=#7a8494
-  part engine r=4.224 len=10.56 x=12.672 z=35.2 glow=#ff8030 color=#c8ccd4
-  part gun r=2.112 len=21.12 x=19.712 y=8.448 z=-17.6 color=#7a8494
-  part light r=2.112 x=21.12 y=8.448 z=-21.12 color=#ff8030
+  part hull len=34 wid=30 hgt=13 shape=hex round=3 x=-2 z=-17 rot=-7 color=#c8ccd4
+  part hull len=26 wid=25 hgt=12 shape=box round=3 x=4 z=23 rot=10 color=#7a8494
+  part box w=3 h=3 d=24 x=-7 z=6 rot=5 color=#4a5260
+  part box w=3 h=3 d=22 x=7 z=4 rot=-11 color=#4a5260
+  part box w=2 h=2 d=17 x=1 y=2 z=5 rot=38 color=#4a5260
+  part box w=17 h=2.4 d=2.4 x=-22 z=-13 rot=-12 color=#7a8494
+  part box w=17 h=1.4 d=24 x=-32 z=-11 rot=-12 color=#26304a
+  part box w=11 h=1.4 d=13 x=21 z=-22 rot=26 color=#26304a
+  part disc r=9.5 h=2 r2=11 x=3 y=9 z=-20 pitch=24 roll=14 color=#9aa4b2
+  part gun r=0.9 len=11 x=4 y=13 z=-24 rot=18 color=#4a5260
+  part greeble n=14 w=20 d=20 x=4 z=23 y=5 size=2.6 seed=372 color=#5a6472
+  part engine r=4.4 len=10 x=9 z=37 rot=8 mirror=0 glow=#ff8030 color=#4a5260
+  part light r=2 x=-12 y=7 z=-31 color=#ff8030
+  part light r=1.5 x=-3 y=7 z=33 color=#ff8030
 
 # Relaiswächter (Relay Picket): relay, picket.
 model e1_picket
@@ -92,11 +103,20 @@ model e1_beacontower
   part box w=12.1 h=43.56 d=12.1 taper=0.5 color=#c8ccd4
   part light r=4.84 y=45.98 color=#ff8030
 
-# Lastschlitten (Sledge): relay, sledge.
+# Lastschlitten (Sledge): a sled on two upturned runners, its freight lashed down, the cab in front.
 model e1_sledge
-  part box w=24.2 h=12.1 d=38.72 y=2.42 color=#c8ccd4
-  part box w=21.78 h=9.68 d=12.1 y=14.52 z=-14.52 color=#7a8494
-  part light r=1.936 y=9.68 z=-20.328 x=7.26 color=#ff8030 mirror=1
+  part hull len=44 wid=4 hgt=5 shape=box round=3 x=13 y=-3 z=0 color=#4a5260 mirror=1
+  part spike r=2 len=7 x=12.4 y=-1 z=-24 rot=-16 pitch=18 color=#4a5260 mirror=1
+  part box w=28 h=2 d=3 z=-9 color=#7a8494
+  part box w=28 h=2 d=3 z=14 color=#7a8494
+  part box w=17 h=7 d=10 y=3 z=-14 taper=0.25 color=#c8ccd4
+  part box w=11 h=2 d=2 y=7 z=-17 color=#2a3444
+  part hull len=22 wid=9 hgt=9 shape=box round=2 x=-5 y=4 z=6 color=#c8ccd4
+  part hull len=22 wid=9 hgt=9 shape=box round=2 x=5 y=4 z=6 color=#9aa4b2
+  part box w=21 h=1.4 d=1.8 y=9 z=0 color=#ff8030
+  part box w=21 h=1.4 d=1.8 y=9 z=11 color=#ff8030
+  part engine r=2.6 len=6 z=20 y=3 glow=#ff8030 color=#4a5260
+  part light r=1.7 x=6 y=5 z=-19.6 color=#ff8030 mirror=1
 
 # Eisfrachter (Ice Hauler): relay, hauler.
 model e1_icehauler
@@ -112,237 +132,3 @@ model e1_cometrock
   part crystal r=3.7268 len=16.94 x=10.9465 y=9.68 z=-11.9863 pitch=40 rot=6.76327 color=#60e8ff emit=0.85
   part crystal r=3.7268 len=16.94 x=-7.56326 y=9.68 z=6.52338 pitch=40 rot=218.547 color=#60e8ff emit=0.85
 
-# Relaiswächter Eins (Relay Warden): relay, boss_station.
-model e1_relaywarden
-  part hull len=114.4 wid=108.68 hgt=20.592 shape=hex round=3 color=#c8ccd4
-  part greeble n=50 w=80.08 d=91.52 y=10.296 size=4.004 seed=279 color=#7a8494
-  part box w=102.96 h=6.864 d=17.16 y=5.72 z=-22.88 color=#7a8494
-  part disc r=22.88 h=9.152 y=11.44 seg=14 color=#7a8494
-  part dome r=17.16 ry=10.296 y=16.016 seg=16 color=#ff8030 emit=0.85
-  part light r=4.004 y=27.456 color=#ffffff
-  part engine r=6.864 len=13.728 x=20.592 z=57.2 glow=#ff8030 color=#c8ccd4
-  part ring r=36.608 thick=1.3728 y=25.168 seg=24 color=#ff8030 emit=0.7 group=spin spin=58
-  part disc r=8.008 h=36.608 x=-41.184 z=-36.608 seg=8 color=#7a8494
-  part disc r=8.008 h=36.608 x=-41.184 z=36.608 seg=8 color=#7a8494
-  part disc r=8.008 h=36.608 x=41.184 z=-36.608 seg=8 color=#7a8494
-  part disc r=8.008 h=36.608 x=41.184 z=36.608 seg=8 color=#7a8494
-  part light r=3.432 x=-41.184 y=38.896 z=-36.608 color=#ff8030
-  part light r=3.432 x=-41.184 y=38.896 z=36.608 color=#ff8030
-  part light r=3.432 x=41.184 y=38.896 z=-36.608 color=#ff8030
-  part light r=3.432 x=41.184 y=38.896 z=36.608 color=#ff8030
-  part disc r=18.304 h=2.288 y=34.32 z=25.168 pitch=40 seg=16 color=#7a8494 group=spin spin=25
-
-# Relaisgeschütz (Relay Gun): relay, part_gun.
-model e1_relay_gun
-  part disc r=13.86 h=5.94 seg=10 color=#7a8494
-  part box w=11.88 h=7.92 d=13.86 y=5.94 color=#c8ccd4
-  part gun r=1.98 len=19.8 x=3.168 y=9.9 z=-11.88 color=#7a8494
-  part light r=2.376 y=14.256 color=#ff8030
-
-# Frostschlund (Frost Maw): prime_ice, boss_maw.
-model e1_frostmaw
-  part hull len=101.2 wid=96.14 hgt=18.216 shape=blob round=3 color=#14161e
-  part greeble n=50 w=70.84 d=80.96 y=9.108 size=3.542 seed=231 color=#26304a
-  part box w=91.08 h=6.072 d=15.18 y=5.06 z=-20.24 color=#26304a
-  part disc r=20.24 h=8.096 y=10.12 seg=14 color=#26304a
-  part dome r=15.18 ry=9.108 y=14.168 seg=16 color=#60e8ff emit=0.85
-  part light r=3.542 y=24.288 color=#ffffff
-  part engine r=6.072 len=12.144 x=18.216 z=50.6 glow=#60e8ff color=#14161e
-  part ring r=32.384 thick=1.2144 y=22.264 seg=24 color=#60e8ff emit=0.7 group=spin spin=63
-  part crystal r=4.97239 len=22.6018 x=-30.2027 y=18.216 z=-13.9847 pitch=55 rot=2.87799 color=#60e8ff emit=0.85
-  part crystal r=4.34418 len=19.7463 x=11.4716 y=18.216 z=15.181 pitch=55 rot=93.5345 color=#60e8ff emit=0.85
-  part crystal r=5.44415 len=24.7461 x=28.1286 y=18.216 z=-1.47598 pitch=55 rot=241.751 color=#60e8ff emit=0.85
-  part crystal r=5.6006 len=25.4573 x=-1.03708 y=18.216 z=27.6897 pitch=55 rot=29.967 color=#60e8ff emit=0.85
-  part crystal r=4.02888 len=18.3131 x=-5.1854 y=18.216 z=31.838 pitch=55 rot=178.183 color=#60e8ff emit=0.85
-  part disc r=14.168 h=2.024 y=19.228 z=-25.3 seg=14 color=#08080a
-  part spike r=3.036 len=30.36 x=0 z=-47.564 y=8.096 pitch=10 rot=0 color=#26304a mirror=0
-  part spike r=3.036 len=30.36 x=15.743 z=-41.043 y=8.096 pitch=10 rot=45 color=#26304a mirror=0
-  part spike r=3.036 len=30.36 x=22.264 z=-25.3 y=8.096 pitch=10 rot=90 color=#26304a mirror=0
-  part spike r=3.036 len=30.36 x=15.743 z=-9.55697 y=8.096 pitch=10 rot=135 color=#26304a mirror=0
-  part spike r=3.036 len=30.36 x=2.72655e-15 z=-3.036 y=8.096 pitch=10 rot=180 color=#26304a mirror=0
-  part spike r=3.036 len=30.36 x=-15.743 z=-9.55697 y=8.096 pitch=10 rot=225 color=#26304a mirror=0
-  part spike r=3.036 len=30.36 x=-22.264 z=-25.3 y=8.096 pitch=10 rot=270 color=#26304a mirror=0
-  part spike r=3.036 len=30.36 x=-15.743 z=-41.043 y=8.096 pitch=10 rot=315 color=#26304a mirror=0
-
-# Schneeschnitter (Snow Reaper): prime_ice, boss_reaper.
-model e1_snowreaper
-  part hull len=105.6 wid=63.36 hgt=19.008 shape=arrow round=3 color=#14161e
-  part greeble n=50 w=73.92 d=84.48 y=9.504 size=3.696 seed=339 color=#26304a
-  part box w=95.04 h=6.336 d=15.84 y=5.28 z=-21.12 color=#26304a
-  part disc r=21.12 h=8.448 y=10.56 seg=14 color=#26304a
-  part dome r=15.84 ry=9.504 y=14.784 seg=16 color=#60e8ff emit=0.85
-  part light r=3.696 y=25.344 color=#ffffff
-  part engine r=6.336 len=12.672 x=19.008 z=52.8 glow=#60e8ff color=#14161e
-  part ring r=33.792 thick=1.2672 y=23.232 seg=24 color=#60e8ff emit=0.7 group=spin spin=61
-  part crystal r=6.17089 len=28.0495 x=-36.8861 y=19.008 z=20.1106 pitch=55 rot=23.9952 color=#60e8ff emit=0.85
-  part crystal r=5.0231 len=22.8323 x=-6.4524 y=19.008 z=-10.3231 pitch=55 rot=353.74 color=#60e8ff emit=0.85
-  part crystal r=6.66315 len=30.2871 x=23.9813 y=19.008 z=33.1632 pitch=55 rot=205.524 color=#60e8ff emit=0.85
-  part crystal r=5.51537 len=25.0698 x=-19.5049 y=19.008 z=2.72943 pitch=55 rot=57.3079 color=#60e8ff emit=0.85
-  part crystal r=4.36758 len=19.8526 x=-10.7811 y=19.008 z=-27.7043 pitch=55 rot=269.092 color=#60e8ff emit=0.85
-  part wing span=63.36 root=47.52 tip=5.28 sweep=58.08 z=10.56 thick=2.64 color=#26304a stripe=#60e8ff
-
-# Kometenegel (Comet Leech): prime_ice, boss_leech.
-model e1_leech
-  part hull len=123.2 wid=117.04 hgt=22.176 shape=blob round=3 color=#14161e
-  part greeble n=50 w=86.24 d=98.56 y=11.088 size=4.312 seed=891 color=#26304a
-  part box w=110.88 h=7.392 d=18.48 y=6.16 z=-24.64 color=#26304a
-  part disc r=24.64 h=9.856 y=12.32 seg=14 color=#26304a
-  part dome r=18.48 ry=11.088 y=17.248 seg=16 color=#60e8ff emit=0.85
-  part light r=4.312 y=29.568 color=#ffffff
-  part engine r=7.392 len=14.784 x=22.176 z=61.6 glow=#60e8ff color=#14161e
-  part ring r=39.424 thick=1.4784 y=27.104 seg=24 color=#60e8ff emit=0.7 group=spin spin=53
-  part crystal r=5.87621 len=26.71 x=-41.4654 y=22.176 z=-21.7216 pitch=55 rot=131.812 color=#60e8ff emit=0.85
-  part crystal r=5.11143 len=23.2338 x=9.26862 y=22.176 z=13.7844 pitch=55 rot=5.21635 color=#60e8ff emit=0.85
-  part crystal r=6.45052 len=29.3205 x=29.5467 y=22.176 z=-6.49364 pitch=55 rot=153.433 color=#60e8ff emit=0.85
-  part crystal r=7.98299 len=36.2863 x=-5.95932 y=22.176 z=29.0124 pitch=55 rot=301.649 color=#60e8ff emit=0.85
-  part crystal r=6.0696 len=27.5891 x=-11.0095 y=22.176 z=34.0625 pitch=55 rot=89.8651 color=#60e8ff emit=0.85
-  part spike r=3.696 len=67.76 x=0 z=-27.104 y=9.856 pitch=10 rot=0 color=#26304a mirror=0
-  part spike r=3.696 len=67.76 x=15.9313 z=-21.9276 y=9.856 pitch=10 rot=36 color=#26304a mirror=0
-  part spike r=3.696 len=67.76 x=25.7774 z=-8.3756 y=9.856 pitch=10 rot=72 color=#26304a mirror=0
-  part spike r=3.696 len=67.76 x=25.7774 z=8.3756 y=9.856 pitch=10 rot=108 color=#26304a mirror=0
-  part spike r=3.696 len=67.76 x=15.9313 z=21.9276 y=9.856 pitch=10 rot=144 color=#26304a mirror=0
-  part spike r=3.696 len=67.76 x=3.31928e-15 z=27.104 y=9.856 pitch=10 rot=180 color=#26304a mirror=0
-  part spike r=3.696 len=67.76 x=-15.9313 z=21.9276 y=9.856 pitch=10 rot=216 color=#26304a mirror=0
-  part spike r=3.696 len=67.76 x=-25.7774 z=8.3756 y=9.856 pitch=10 rot=252 color=#26304a mirror=0
-  part spike r=3.696 len=67.76 x=-25.7774 z=-8.3756 y=9.856 pitch=10 rot=288 color=#26304a mirror=0
-  part spike r=3.696 len=67.76 x=-15.9313 z=-21.9276 y=9.856 pitch=10 rot=324 color=#26304a mirror=0
-
-# Saugarm (Leech Tendril): prime_ice, part_tendril.
-model e1_leech_tendril
-  part hull len=47.52 wid=23.76 hgt=13.2 shape=blob color=#14161e
-  part box w=15.84 h=7.92 d=21.12 y=7.92 z=-10.56 color=#26304a
-  part light r=3.168 y=13.2 z=-18.48 color=#60e8ff
-  part crystal r=4.6464 len=21.12 x=0 y=13.2 z=0 pitch=70 rot=309.959 color=#60e8ff emit=0.85
-
-# Horchfregatte (Listening Frigate): relay, boss_frigate.
-model e1_listener
-  part hull len=127.6 wid=76.56 hgt=22.968 shape=box round=3 color=#c8ccd4
-  part greeble n=50 w=89.32 d=102.08 y=11.484 size=4.466 seed=567 color=#7a8494
-  part box w=114.84 h=7.656 d=19.14 y=6.38 z=-25.52 color=#7a8494
-  part disc r=25.52 h=10.208 y=12.76 seg=14 color=#7a8494
-  part dome r=19.14 ry=11.484 y=17.864 seg=16 color=#ff8030 emit=0.85
-  part light r=4.466 y=30.624 color=#ffffff
-  part engine r=7.656 len=15.312 x=22.968 z=63.8 glow=#ff8030 color=#c8ccd4
-  part ring r=40.832 thick=1.5312 y=28.072 seg=24 color=#ff8030 emit=0.7 group=spin spin=31
-  part light r=2.552 x=31.9 y=15.312 z=-38.28 color=#ff8030 mirror=1
-  part light r=2.552 x=31.9 y=15.312 z=0 color=#ff8030 mirror=1
-  part light r=2.552 x=31.9 y=15.312 z=38.28 color=#ff8030 mirror=1
-  part box w=63.8 h=8.932 d=89.32 y=15.312 z=12.76 color=#c8ccd4
-  part box w=51.04 h=8.932 d=70.18 y=24.244 z=12.76 color=#7a8494
-  part box w=17.864 h=15.312 d=15.312 y=33.176 z=35.728 color=#7a8494
-  part light r=2.552 y=49.764 z=35.728 color=#ffffff
-  part gun r=2.552 len=28.072 x=28.072 y=17.864 z=-31.9 color=#7a8494
-  part gun r=2.552 len=28.072 x=28.072 y=17.864 z=-6.38 color=#7a8494
-  part gun r=2.552 len=28.072 x=28.072 y=17.864 z=19.14 color=#7a8494
-
-# Horchgeschütz (Listener Gun): relay, part_gun.
-model e1_listener_gun
-  part disc r=13.86 h=5.94 seg=10 color=#7a8494
-  part box w=11.88 h=7.92 d=13.86 y=5.94 color=#c8ccd4
-  part gun r=1.98 len=19.8 x=3.168 y=9.9 z=-11.88 color=#7a8494
-  part light r=2.376 y=14.256 color=#ff8030
-
-# Eiswurm (Ice Wyrm): prime_ice, boss_wyrm.
-model e1_icewyrm
-  part hull len=105.6 wid=63.36 hgt=19.008 shape=cigar round=3 color=#14161e
-  part greeble n=50 w=73.92 d=84.48 y=9.504 size=3.696 seed=650 color=#26304a
-  part box w=95.04 h=6.336 d=15.84 y=5.28 z=-21.12 color=#26304a
-  part disc r=21.12 h=8.448 y=10.56 seg=14 color=#26304a
-  part dome r=15.84 ry=9.504 y=14.784 seg=16 color=#60e8ff emit=0.85
-  part light r=3.696 y=25.344 color=#ffffff
-  part engine r=6.336 len=12.672 x=19.008 z=52.8 glow=#60e8ff color=#14161e
-  part ring r=33.792 thick=1.2672 y=23.232 seg=24 color=#60e8ff emit=0.7 group=spin spin=35
-  part crystal r=4.21185 len=19.1448 x=-36.6202 y=19.008 z=20.3766 pitch=55 rot=25.2903 color=#60e8ff emit=0.85
-  part crystal r=4.86737 len=22.1244 x=-6.18647 y=19.008 z=-10.0572 pitch=55 rot=286.18 color=#60e8ff emit=0.85
-  part crystal r=6.50742 len=29.5792 x=-23.5677 y=19.008 z=7.32404 pitch=55 rot=137.963 color=#60e8ff emit=0.85
-  part crystal r=5.52539 len=25.1154 x=6.86606 y=19.008 z=-23.1097 pitch=55 rot=222.612 color=#60e8ff emit=0.85
-  part crystal r=4.37761 len=19.8982 x=-10.5152 y=19.008 z=-5.72849 pitch=55 rot=74.3959 color=#60e8ff emit=0.85
-  part ring r=21.12 thick=2.64 z=-36.96 y=5.28 pitch=90 color=#60e8ff emit=0.5
-  part ring r=21.12 thick=2.64 z=-15.84 y=5.28 pitch=90 color=#60e8ff emit=0.5
-  part ring r=21.12 thick=2.64 z=5.28 y=5.28 pitch=90 color=#60e8ff emit=0.5
-  part ring r=21.12 thick=2.64 z=26.4 y=5.28 pitch=90 color=#60e8ff emit=0.5
-
-# Eiswurmglied (Ice Wyrm Segment): prime_ice, part_segment.
-model e1_icewyrm_segment
-  part hull len=51.48 wid=25.74 hgt=14.3 shape=blob color=#14161e
-  part box w=17.16 h=8.58 d=22.88 y=8.58 z=-11.44 color=#26304a
-  part light r=3.432 y=14.3 z=-20.02 color=#60e8ff
-  part crystal r=5.0336 len=22.88 x=0 y=14.3 z=0 pitch=70 rot=53.1708 color=#60e8ff emit=0.85
-
-# Der Torhüter (The Gatekeeper): prime_ice, boss_gate.
-model e1_gatekeeper
-  part hull len=140.8 wid=133.76 hgt=25.344 shape=hex round=3 color=#14161e
-  part greeble n=50 w=98.56 d=112.64 y=12.672 size=4.928 seed=523 color=#26304a
-  part box w=126.72 h=8.448 d=21.12 y=7.04 z=-28.16 color=#26304a
-  part disc r=28.16 h=11.264 y=14.08 seg=14 color=#26304a
-  part dome r=21.12 ry=12.672 y=19.712 seg=16 color=#60e8ff emit=0.85
-  part light r=4.928 y=33.792 color=#ffffff
-  part engine r=8.448 len=16.896 x=25.344 z=70.4 glow=#60e8ff color=#14161e
-  part ring r=45.056 thick=1.6896 y=30.976 seg=24 color=#60e8ff emit=0.7 group=spin spin=36
-  part crystal r=5.64626 len=25.6648 x=21.9586 y=25.344 z=45.3798 pitch=55 rot=28.2402 color=#60e8ff emit=0.85
-  part crystal r=8.48935 len=38.588 x=-18.6197 y=25.344 z=-12.6019 pitch=55 rot=185.126 color=#60e8ff emit=0.85
-  part crystal r=6.30261 len=28.6482 x=4.55521 y=25.344 z=-35.7769 pitch=55 rot=333.343 color=#60e8ff emit=0.85
-  part crystal r=8.05401 len=36.6091 x=-36.0231 y=25.344 z=4.80144 pitch=55 rot=121.559 color=#60e8ff emit=0.85
-  part crystal r=5.86727 len=26.6694 x=-41.7947 y=25.344 z=10.573 pitch=55 rot=269.775 color=#60e8ff emit=0.85
-  part ring r=87.296 thick=7.04 y=7.04 seg=32 color=#26304a
-  part ring r=77.44 thick=1.6896 y=11.264 seg=32 color=#60e8ff emit=0.8 group=spin spin=15
-  part box w=16.896 h=14.08 d=16.896 x=61.7276 z=-61.7276 y=7.04 color=#14161e
-  part box w=16.896 h=14.08 d=16.896 x=61.7276 z=61.7276 y=7.04 color=#14161e
-  part box w=16.896 h=14.08 d=16.896 x=-61.7276 z=61.7276 y=7.04 color=#14161e
-  part box w=16.896 h=14.08 d=16.896 x=-61.7276 z=-61.7276 y=7.04 color=#14161e
-
-# Torschloss (Gate Lock): prime_ice, part_core.
-model e1_gate_lock
-  part sphere r=22.44 color=#14161e
-  part dome r=16.456 ry=13.464 y=7.48 color=#60e8ff emit=0.85
-  part ring r=28.424 thick=2.992 y=7.48 color=#60e8ff emit=0.6 group=spin spin=90
-
-# Torklammer (Gate Clamp): prime_ice, part_clamp.
-model e1_gate_clamp
-  part hull len=51.48 wid=25.74 hgt=14.3 shape=blob color=#14161e
-  part box w=17.16 h=8.58 d=22.88 y=8.58 z=-11.44 color=#26304a
-  part light r=3.432 y=14.3 z=-20.02 color=#60e8ff
-  part crystal r=5.0336 len=22.88 x=0 y=14.3 z=0 pitch=70 rot=140.23 color=#60e8ff emit=0.85
-
-# Der Kellerwächter (The Cellar Keeper): relay, boss_station.
-model e1_cellarkeeper
-  part hull len=118.8 wid=112.86 hgt=21.384 shape=hex round=3 color=#c8ccd4
-  part greeble n=50 w=83.16 d=95.04 y=10.692 size=4.158 seed=208 color=#7a8494
-  part box w=106.92 h=7.128 d=17.82 y=5.94 z=-23.76 color=#7a8494
-  part disc r=23.76 h=9.504 y=11.88 seg=14 color=#7a8494
-  part dome r=17.82 ry=10.692 y=16.632 seg=16 color=#ff8030 emit=0.85
-  part light r=4.158 y=28.512 color=#ffffff
-  part engine r=7.128 len=14.256 x=21.384 z=59.4 glow=#ff8030 color=#c8ccd4
-  part ring r=38.016 thick=1.4256 y=26.136 seg=24 color=#ff8030 emit=0.7 group=spin spin=62
-  part disc r=8.316 h=38.016 x=-42.768 z=-38.016 seg=8 color=#7a8494
-  part disc r=8.316 h=38.016 x=-42.768 z=38.016 seg=8 color=#7a8494
-  part disc r=8.316 h=38.016 x=42.768 z=-38.016 seg=8 color=#7a8494
-  part disc r=8.316 h=38.016 x=42.768 z=38.016 seg=8 color=#7a8494
-  part light r=3.564 x=-42.768 y=40.392 z=-38.016 color=#ff8030
-  part light r=3.564 x=-42.768 y=40.392 z=38.016 color=#ff8030
-  part light r=3.564 x=42.768 y=40.392 z=-38.016 color=#ff8030
-  part light r=3.564 x=42.768 y=40.392 z=38.016 color=#ff8030
-  part disc r=19.008 h=2.376 y=35.64 z=26.136 pitch=40 seg=16 color=#7a8494 group=spin spin=25
-
-# Signalgeist (Signal Ghost): prime_ice, boss_ghost.
-model e1_signalghost
-  part hull len=110 wid=104.5 hgt=19.8 shape=blob round=3 color=#14161e
-  part greeble n=50 w=77 d=88 y=9.9 size=3.85 seed=848 color=#26304a
-  part box w=99 h=6.6 d=16.5 y=5.5 z=-22 color=#26304a
-  part disc r=22 h=8.8 y=11 seg=14 color=#26304a
-  part dome r=16.5 ry=9.9 y=15.4 seg=16 color=#60e8ff emit=0.85
-  part light r=3.85 y=26.4 color=#ffffff
-  part engine r=6.6 len=13.2 x=19.8 z=55 glow=#60e8ff color=#14161e
-  part ring r=35.2 thick=1.32 y=24.2 seg=24 color=#60e8ff emit=0.7 group=spin spin=51
-  part crystal r=5.97443 len=27.1565 x=4.2205 y=19.8 z=22.5183 pitch=55 rot=179.227 color=#60e8ff emit=0.85
-  part crystal r=7.17004 len=32.5911 x=-27.4813 y=19.8 z=-22.7799 pitch=55 rot=230.85 color=#60e8ff emit=0.85
-  part crystal r=5.46165 len=24.8257 x=17.8169 y=19.8 z=8.9219 pitch=55 rot=19.0667 color=#60e8ff emit=0.85
-  part crystal r=4.60615 len=20.937 x=-13.8849 y=19.8 z=-36.3763 pitch=55 rot=294.418 color=#60e8ff emit=0.85
-  part crystal r=5.80176 len=26.3716 x=31.4133 y=19.8 z=-27.2889 pitch=55 rot=82.6342 color=#60e8ff emit=0.85
-  part spike r=3.3 len=38.5 x=0 z=-24.2 y=8.8 pitch=10 rot=0 color=#60e8ff mirror=0
-  part spike r=3.3 len=38.5 x=20.9578 z=-12.1 y=8.8 pitch=10 rot=60 color=#60e8ff mirror=0
-  part spike r=3.3 len=38.5 x=20.9578 z=12.1 y=8.8 pitch=10 rot=120 color=#60e8ff mirror=0
-  part spike r=3.3 len=38.5 x=2.96365e-15 z=24.2 y=8.8 pitch=10 rot=180 color=#60e8ff mirror=0
-  part spike r=3.3 len=38.5 x=-20.9578 z=12.1 y=8.8 pitch=10 rot=240 color=#60e8ff mirror=0
-  part spike r=3.3 len=38.5 x=-20.9578 z=-12.1 y=8.8 pitch=10 rot=300 color=#60e8ff mirror=0
-  part dome r=38.5 y=8.8 glass=1 color=#60e8ff emit=0.3

@@ -3,9 +3,11 @@
 level e4_07
   title "Letzte Akte"
   title_en "Last File"
-  theme archive
+  theme file_gorge
+  journey file_pillars at=0.38
+  journey last_shelf at=0.72
   episode 4
-  music e4_b
+  music e4_c
   scroll 55
   length 210
   next e4_09
@@ -16,54 +18,49 @@ level e4_07
   at 1     text e4_07_r1
   at 3     wave e4_stylus n=5 form=line x=360 spacing=119 path=uturn stop=285 r=80
   at 10    wave e4_blackdart form=line x=360 spacing=200 path=chase turn=66 dur=3 diff=3
-  at 10.7  wave e4_blackdart n=5 form=column gap=0.6 path=strafe side=1 y=162 amp=60 freq=0.4 speed=150
+  at 14.7  wave e4_domekeeper x=450
   at 19.3  wave e4_glyph n=10 form=column x=80 gap=0.3 path=arc side=1 turn=73 mirror=1
   at 23    pickup credits x=524 value=340
   at 26    text e4_07_r5
-  at 26.2  wave e4_blackdart n=8 form=v x=225 spacing=59 path=dive turn=51
   at 32.3  wave e4_mote n=10 form=grid cols=5 x=360 spacing=61 dy=50 path=straight speed=153
+  at 34.1  wave e4_copyist x=150
   at 38.1  wave e4_seal x=399 path=hover stop=195 wait=7
   at 45    text e4_07_r6
-  at 47    wave e4_mote n=10 form=grid cols=5 x=360 spacing=69 dy=50 path=straight speed=139
+  at 50    ground e4_topiary x=250
   at 51    pickup cube x=485 item=e4_c13
-  at 52.6  wave e4_warden x=360 path=hover stop=176 wait=10
-  at 54.6  wave e4_shard n=9 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=258 dur=4 mirror=1
-  at 63    wave e4_glyph n=10 form=column gap=0.3 path=spline pts="618,-40;199,225;606,409;142,606;360,900" dur=7
+  at 57    wave e4_sblot n=9 form=random range=540 gap=0.2
+  at 65.2  wave e4_fileserpent x=460 amp=130 freq=0.14 phase=3.14
   at 70    pickup credits x=503 value=380
-  at 70.3  wave e4_ledger x=360 path=hover stop=162 wait=8 diff=3
   at 71    text e4_07_r2
   at 71.5  wave e4_mote n=15 form=random range=620 gap=0.2 path=dive turn=48 speed=210
-  at 72.3  wave e4_shard n=2 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=256 dur=4 mirror=1 diff=3
-  at 77    wave e4_shard n=8 form=grid cols=4 x=360 spacing=61 dy=50 path=straight speed=154
-  at 83.1  wave e4_glyph n=10 form=column gap=0.3 path=spline pts="560,-40;129,163;556,454;197,664;360,900" dur=8
+  at 80.6  wave e4_mirrorfile n=2 form=line x=360 spacing=330 diff=3
+  at 84    wave e4_mirrorfile x=360
   at 91.1  wave e4_warden x=360 path=hover stop=177 wait=7
-  at 93.1  wave e4_glyph n=8 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=264 dur=4 mirror=1
-  at 99.2  wave e4_seal x=440 path=hover stop=157 wait=8
+  at 94    music boss
+  at 95    warn
+  at 98    boss e4_shredder
+  at 99    music e4_b
   at 101   text e4_07_r7
   at 102   wave e4_stylus n=5 form=column x=40 gap=0.28 path=sine amp=18 freq=0.5 speed=300 drop=key item=e4_key_heart
-  at 107.1 wave e4_blackdart n=5 form=column gap=0.6 path=strafe side=-1 y=132 amp=60 freq=0.4 speed=150
   at 114   wave e4_ledger x=206 path=hover stop=183 wait=7
+  at 114.3 wave e4_domekeeper n=2 form=line x=360 spacing=330
   at 120   pickup credits x=559 value=455
   at 122   wave e4_glyph n=8 form=grid cols=4 x=360 spacing=62 dy=50 path=straight speed=134
-  at 127   wave e4_glyph n=8 form=column x=120 gap=0.3 path=orbit cx=382 cy=255 r=111 dur=4 side=1
   at 127   pickup cube x=389 item=e4_c14
+  at 130.1 wave e4_copyist x=570
   at 132   text e4_07_r3
   at 132.5 wave e4_shard n=18 form=random range=620 gap=0.2 path=dive turn=49 speed=217 drop=shield
-  at 134   wave e4_mote n=3 form=column x=600 gap=0.3 path=orbit cx=333 cy=263 r=135 dur=4 side=-1 diff=3
   at 136.6 wave e4_glyph n=10 form=column x=600 gap=0.3 path=orbit cx=368 cy=264 r=128 dur=4 side=-1
   at 142.1 wave e4_glyph n=14 form=random range=620 gap=0.25 path=dive turn=60 speed=208
-  at 146.3 wave e4_blackdart n=5 form=line x=360 spacing=105 path=uturn stop=233 r=80
-  at 150.6 wave e4_glyph n=8 form=grid cols=4 x=360 spacing=70 dy=50 path=straight speed=148
-  at 155.3 wave e4_blackdart n=9 form=sides x=60 gap=0.35 path=arc side=1 turn=76
+  at 148.3 ground e4_topiary x=480
+  at 151.4 wave e4_sblot n=8 form=v x=360 spacing=58
   at 159.8 wave e4_ledger x=308 path=hover stop=196 wait=6
   at 162   text e4_07_r8
   at 163   pickup credits x=214 value=610
-  at 164.9 wave e4_glyph n=10 form=grid cols=5 x=360 spacing=71 dy=50 path=straight speed=150
-  at 169.1 wave e4_mote n=9 form=column gap=0.3 path=spline pts="170,-40;620,168;158,414;575,646;360,900" dur=7
+  at 165.7 wave e4_fileserpent x=360
   at 169.7 wave e4_blackdart n=2 form=sides x=60 gap=0.4 path=arc side=1 turn=90 diff=3
   at 174.9 wave e4_warden x=360 path=hover stop=147 wait=10
-  at 176.9 wave e4_glyph n=8 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=268 dur=4 mirror=1
-  at 182.2 wave e4_stylus n=5 form=column gap=0.6 path=strafe side=1 y=169 amp=60 freq=0.4 speed=150
+  at 179.1 wave e4_mirrorfile x=250
   at 186.1 wave e4_warden x=360 path=hover stop=156 wait=8
   at 188.1 wave e4_mote n=8 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=299 dur=4 mirror=1
   at 190   text e4_07_r4

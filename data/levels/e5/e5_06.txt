@@ -3,9 +3,13 @@
 level e5_06
   title "Karrs Rückkehr"
   title_en "Karr's Return"
-  theme hesper_pole
+  theme aurora_needles
+  journey aurora_mirror at=0.36
+  journey aurora_moor at=0.7
+  fleet battle 0.7 krenn reserve
+  fleet patrol 0.3 krenn
   episode 5
-  music e5_a
+  music e5_f
   scroll 70
   length 220
   next e5_08
@@ -15,53 +19,55 @@ level e5_06
 
   at 1     text e5_06_r1
   at 3     wave e5_lighter n=7 form=line x=360 spacing=126 path=uturn stop=250 r=80
-  at 10    wave e5_tug n=2 form=line x=360 spacing=122 path=uturn stop=240 r=80 diff=3
   at 12.8  wave e5_rimefleck n=7 form=column x=600 gap=0.3 path=orbit cx=398 cy=265 r=121 dur=4 side=-1
+  at 17    wave e5_assessor x=200
   at 23.2  wave e5_polemoth n=2 form=line x=360 spacing=200 path=chase turn=51 dur=3
   at 27    text e5_06_r5
   at 33    pickup credits x=271 value=460
-  at 33.6  wave e5_rimefleck n=7 form=column x=120 gap=0.3 path=orbit cx=371 cy=280 r=129 dur=4 side=1
+  at 33.4  wave e5_polarlens x=490
   at 44    wave e5_tug n=8 form=sides x=60 gap=0.3 path=arc side=1 turn=75
   at 46    text e5_06_r6
+  at 47.8  wave e5_distrainer n=2 form=sides x=120 gap=0.4
   at 51.8  wave e5_tug n=6 form=line x=360 spacing=119 path=uturn stop=284 r=80
-  at 52.5  wave e5_polemoth form=line x=360 spacing=200 path=chase turn=52 dur=3 diff=3
-  at 59    wave e5_lighter n=4 form=line x=360 spacing=200 path=chase turn=64 dur=3
   at 60    pickup cube x=157 item=e5_c11
-  at 68.6  wave e5_lighter n=7 form=sides x=60 gap=0.35 path=arc side=1 turn=84
+  at 61.1  wave e5_sseal n=7 form=line x=360 spacing=92
+  at 63.3  wave e5_mortarscow x=360
   at 73    pickup credits x=211 value=545
   at 74    text e5_06_r2
   at 76.3  wave e5_polemoth n=4 form=line x=360 spacing=200 path=chase turn=56 dur=3
+  at 80.8  ground e5_outrider x=200
+  at 83.2  ground e5_sealedwagon n=3 form=column gap=2.6 x=200
+  at 83.7  wave e5_mortarscow x=360 diff=3
   at 86.3  wave e5_icicle n=12 form=random range=620 gap=0.25 path=dive turn=57 speed=216 drop=shield
-  at 87.3  wave e5_polarveil n=2 form=line x=360 spacing=101 path=uturn stop=255 r=80 diff=3
   at 91.5  wave e5_polarveil n=5 form=line x=360 spacing=112 path=uturn stop=263 r=80
-  at 98.4  wave e5_aurorette n=8 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=281 dur=4
-  at 101.4 wave e5_aurorette n=8 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=281 dur=4
+  at 98    music boss
+  at 99    warn
+  at 102   boss e5_drydock
+  at 103   music e5_a
   at 104   ground e5_dockgun n=4 form=line x=360 spacing=150 drop=key item=e5_key_vault
   at 105   scroll 80
   at 105   text e5_06_r7
-  at 107.2 wave e5_tug n=6 form=line x=360 spacing=189 path=sine amp=86 freq=0.3 speed=138
-  at 116.1 wave e5_lighter n=8 form=sides x=60 gap=0.4 path=arc side=1 turn=80
-  at 118.2 wave e5_polarveil n=2 form=sides x=60 gap=0.4 path=arc side=1 turn=83 diff=3
+  at 112.5 wave e5_assessor x=510
   at 121   pickup credits x=224 value=545
   at 123.7 wave e5_aurorawisp n=10 form=column x=600 gap=0.3 path=orbit cx=360 cy=230 r=102 dur=4 side=-1
   at 127   scroll 70
-  at 132.4 wave e5_lighter n=7 form=line x=360 spacing=130 path=uturn stop=262 r=80
+  at 127.5 wave e5_polarlens n=2 form=line x=360 spacing=330
   at 136   pickup cube x=558 item=e5_c12
   at 137   text e5_06_r3
   at 138   wave e5_polemoth n=8 form=sides x=60 gap=0.35 path=arc side=1 turn=81
+  at 141.3 ground e5_outrider x=360
   at 143.7 wave e5_seedstore x=403 path=hover stop=194 wait=8 diff=3
-  at 144.3 wave e5_lighter n=7 form=v x=387 spacing=52 path=dive turn=54
-  at 149.9 wave e5_polemoth n=6 form=line x=360 spacing=186 path=sine amp=76 freq=0.3 speed=138
-  at 156.7 wave e5_tug n=2 form=line x=360 spacing=200 path=chase turn=54 dur=3
-  at 163.3 wave e5_wrapped n=7 form=column x=89 gap=0.3 path=arc side=1 turn=61 mirror=1
+  at 143.7 ground e5_sealedwagon n=2 form=column gap=2.6 x=360
+  at 148.9 ground e5_outrider x=360
+  at 157.7 wave e5_distrainer x=200
+  at 158.1 wave e5_sseal n=8 form=column x=360 gap=0.24
   at 168   text e5_06_r8
   at 168.4 wave e5_gaveldrone x=507 path=hover stop=173 wait=6
-  at 175.9 wave e5_polemoth n=2 form=line x=360 spacing=200 path=chase turn=59 dur=3
+  at 174.3 wave e5_mortarscow x=360 diff=3
+  at 176.4 wave e5_mortarscow x=360
   at 176.7 wave e5_lighter n=2 form=sides x=60 gap=0.4 path=arc side=1 turn=88 diff=3
   at 181   pickup credits x=490 value=630
-  at 182.9 wave e5_frostspark n=7 form=column x=600 gap=0.3 path=orbit cx=371 cy=287 r=127 dur=4 side=-1 drop=credits value=840
-  at 189.7 wave e5_polarveil n=7 form=line x=360 spacing=104 path=uturn stop=232 r=80
-  at 195.2 wave e5_reservelance n=10 form=column gap=0.3 path=spline pts="569,-40;89,205;599,452;159,637;360,900" dur=7
+  at 189.3 wave e5_assessor x=360
   at 198   text e5_06_r4
   at 200   wave e5_tug n=7 form=sides x=60 gap=0.3 path=arc side=1 turn=75
   at 208   end

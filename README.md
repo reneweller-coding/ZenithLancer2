@@ -11,20 +11,20 @@
 The second part of Zenith Lancer: a vertical scrolling shooter in the tradition of the great 1990s PC shooters,
 with a workshop between the missions. A year after the Crown, the Fold Gate at the rim of the Solenne system opens
 onto Nadir, a brown dwarf five light years away, and onto the mind that built the swarm. Six new episodes – the last
-two an afterword after the credits – and 72 missions on new worlds, 178 new enemies and bosses, grounds of 26–30
-kinds of things to wreck on every world, launch pads, swarms, two films, new music and voices; Quill's own workshop
+two an afterword after the credits – and 72 missions on new worlds, over 210 new enemies and bosses, two hundred
+grounds with 26–30 kinds of things to wreck on each, launch pads, swarms, two films, new music and voices; Quill's own workshop
 with 94 new goods, arcade for one or two, the boss rush, seven difficulties, German and English.
 
 **Windows, Linux and the Steam Deck**, free and open source under the AGPL-3.0. Ships, enemies, landscapes and sound
 effects are made by the program itself, from plain-text data anybody can change.
 
-![A mission at the rim of the Solenne system](docs/shots/hero.png)
+![A mission over the tanks of the Underforge](docs/shots/hero.png)
 
 ## Download
 
-**[ZenithLancer2-1.2.0-windows-x64.zip](https://github.com/reneweller-coding/ZenithLancer2/releases/download/v1.2.0/ZenithLancer2-1.2.0-windows-x64.zip)**
+**[ZenithLancer2-2.0.0-windows-x64.zip](https://github.com/reneweller-coding/ZenithLancer2/releases/download/v2.0.0/ZenithLancer2-2.0.0-windows-x64.zip)**
 for Windows 10 and 11: unpack it anywhere and start `ZenithLancer2.exe`, nothing to install. The
-**[Linux archive](https://github.com/reneweller-coding/ZenithLancer2/releases/download/v1.2.0/ZenithLancer2-1.2.0-linux-x86_64.tar.gz)**
+**[Linux archive](https://github.com/reneweller-coding/ZenithLancer2/releases/download/v2.0.0/ZenithLancer2-2.0.0-linux-x86_64.tar.gz)**
 runs on any x86-64 distribution with glibc 2.35 or newer, SteamOS included. Both carry the player's readme
 (`README.txt`), the credits and the licence. The same packages are on
 **[itch.io](https://reneweller-coding.itch.io/zenith-lancer-2)**, where the itch app installs and updates them.
@@ -47,10 +47,14 @@ Windows' SmartScreen may warn once ("More info", "Run anyway").
 | Quill's workshop, through the gate | The mission plan, where the path forks |
 | ![A boss fight](docs/shots/boss.png) | ![The twilight city of Kallos](docs/shots/thalassa.png) |
 | A boss, part by part | The twilight cities of Hesperos |
-| ![The comet fields](docs/shots/shatter.png) | ![The Underforge](docs/shots/sylvara.png) |
-| The comet fields of the Rim | The forge cities in the brown dwarf's storms |
+| ![The Last Relay](docs/shots/land.png) | ![Strand's reserve](docs/shots/fleet.png) |
+| One ground gives way to the next | Great ships below the fight |
+| ![The comet fields](docs/shots/shatter.png) | ![The brown dwarf's storms](docs/shots/sylvara.png) |
+| The comet fields of the Rim | In the brown dwarf's storms |
 | ![The archive moon Kalliope](docs/shots/corona.png) | ![Two pilots](docs/shots/coop.png) |
 | Kalliope, MERIDIAN's archive moon | The campaign for two |
+| ![The map of an expedition](docs/shots/route.png) | ![Three cards](docs/shots/cards.png) |
+| An expedition's map | After every flight one of three cards |
 | ![A radio call](docs/shots/radio.png) | ![The log book](docs/shots/logbook.png) |
 | A radio call and its speaker | The log book and its crystals |
 
@@ -74,7 +78,7 @@ honest frigates and Bastian Quill's flying bazaar go through ([docs/STORY.md](do
   the archive moon Kalliope – and after the credits an afterword of two more, the Audit and Clear Glass: 72 missions
   with forks in the path and secret missions, bosses in several parts, three save slots. A film opens the campaign
   and one closes it.
-- **A ground to wreck:** 26–30 kinds of things on every world, guns that shoot back and launch pads from which fliers
+- **A ground to wreck:** 26–30 kinds of things on every ground, guns that shoot back and launch pads from which fliers
   rise; swarms of fliers between the waves.
 - **The workshop:** between the missions Quill sells 94 goods of Nadir's own – hulls, front and rear guns with
   eleven power levels, two sidekicks, generators, shields and specials, among them guns of black glass that swallow
@@ -85,9 +89,25 @@ honest frigates and Bastian Quill's flying bazaar go through ([docs/STORY.md](do
   flight**, **medals**, **challenge codes**, a **photo mode** and a **wave editor**.
 - **Seven difficulties,** from Cadet to Suicide, and the hidden Zenith beyond. **German and English.**
 
+### New in 2.0.0
+
+- **About two hundred grounds:** every mission crosses two or three of them, and one gives way to the next in flight.
+  Dusk, storms, snow and northern lights pass over them.
+- **Every world builds its own way:** 1461 buildings in streets, yards and harbours, no two of the same build, 25 landmarks,
+  and below the fight great ships go their way: Karr's fleet, colony freighters, the Court's ships.
+- **Forty-one new enemies, each with a trick of its own:** comet riders that leave a burning track, headsmen whose sight you can outrun, copyists that
+  throw your own shots back, distrainers that carry your pickups off, krakens that silence your sidekicks.
+- **Ships with substance:** plates, seams and wear on every hull, your guns on your ship, damage that shows; explosions
+  and shots with shapes of their own.
+- **Expedition,** a new mode: a run across a map of fourteen stations, a card after every flight, one ship, different
+  every time; an expedition of the day for everyone.
+- **Thirty new pieces of music:** six for the missions of each episode, one for the bosses on the way.
+- **A free field:** radio calls and instruments live beside it. **Smooth motion** on screens above 60 Hz.
+- **The parts know each other:** a campaign finished in another part brings a paint and a little start money.
+
 ### New in part two
 
-- Six episodes, the last two an afterword after the credits: 72 missions, 19 new worlds, 178 new enemies and parts
+- Six episodes, the last two an afterword after the credits: 72 missions, 19 new worlds, over 210 new enemies and parts
   (and 15 variants), among them 38 bosses.
 - New figures: Lio Tarrant, Commodore Ysolde Karr, Mayor Ilse Varga, MERIDIAN, the Auditor, Vice-Commodore Aurel
   Strand; 804 story texts in each language, eight radio calls in every mission, 660 texts spoken by their figures.
@@ -211,16 +231,32 @@ Der zweite Teil von Zenith Lancer: ein senkrecht scrollender Shooter in der Trad
 Neunziger, mit einer Werkstatt zwischen den Einsätzen. Ein Jahr nach der Krone öffnet sich am Rand des Solenne-Systems
 das Faltentor nach Nadir, zu einem Braunen Zwerg fünf Lichtjahre entfernt – und zu dem Geist, der den Schwarm gebaut
 hat. Sechs neue Episoden – die letzten beiden ein Nachspiel nach dem Abspann – und 72 Missionen auf neuen Welten,
-178 neue Gegner und Bosse, Böden mit 26–30 Arten zerstörbarer Dinge je Welt, Startrampen, Schwärme, zwei Filme, neue
-Musik und Stimmen; dazu Quills eigene Werkstatt mit 94 neuen Waren, Arcade für einen oder zwei, Bossjagd, sieben
+über 210 neue Gegner und Bosse, zweihundert Böden mit je 26–30 Arten zerstörbarer Dinge, Startrampen, Schwärme, zwei
+Filme, neue Musik und Stimmen; dazu Quills eigene Werkstatt mit 94 neuen Waren, Arcade für einen oder zwei, Bossjagd, sieben
 Schwierigkeitsgrade, Deutsch und Englisch.
 
 **Windows, Linux und das Steam Deck**, frei und quelloffen unter der AGPL-3.0. Schiffe, Gegner, Landschaften und
 Geräuscheffekte erzeugt das Programm selbst, aus Textdateien, die jeder ändern kann.
 
+### Neu in 2.0.0
+
+- **Rund zweihundert Böden:** jeder Einsatz führt über zwei oder drei davon, und im Flug geht einer in den nächsten
+  über. Dämmerung, Stürme, Schnee und Polarlichter ziehen darüber hin.
+- **Jede Welt baut auf ihre Art:** 1461 Bauwerke in Straßen, Höfen und Häfen, keine zwei gleich gebaut, 25 Wahrzeichen,
+  und unter dem Kampf ziehen große Schiffe ihre Bahn: Karrs Flotte, Frachter der Kolonien, die Schiffe des Gerichts.
+- **Einundvierzig neue Gegner, jeder mit seiner eigenen List:** Kometenreiter mit brennender Spur, Henker, deren Visier man entkommt,
+  Kopisten, die eigene Schüsse zurückwerfen, Pfänder, die Beute davontragen, Kraken, die Begleiter lähmen.
+- **Schiffe mit Substanz:** Platten, Fugen und Gebrauchsspuren, die eigenen Kanonen am Rumpf, sichtbarer Schaden;
+  Explosionen und Geschosse mit eigenen Formen.
+- **Expedition,** ein neuer Modus: ein Lauf über eine Karte mit vierzehn Stationen, nach jedem Flug eine Karte, ein
+  einziges Schiff, jedes Mal anders; dazu eine Expedition des Tages für alle.
+- **Dreißig neue Musikstücke:** sechs für die Einsätze jeder Episode, eins für die Bosse unterwegs.
+- **Ein freies Feld:** Funk und Anzeigen stehen daneben. **Flüssige Bewegung** auf Bildschirmen über 60 Hz.
+- **Die Teile kennen sich:** eine beendete Kampagne in einem anderen Teil bringt eine Lackierung und etwas Startgeld.
+
 ### Neu im zweiten Teil
 
-- Sechs Episoden, die letzten beiden ein Nachspiel nach dem Abspann: 72 Missionen, 19 neue Welten, 178 neue Gegner
+- Sechs Episoden, die letzten beiden ein Nachspiel nach dem Abspann: 72 Missionen, 19 neue Welten, über 210 neue Gegner
   und Teile (und 15 Abwandlungen), darunter 38 Bosse.
 - Neue Figuren: Lio Tarrant, Kommodore Ysolde Karr, Bürgermeisterin Ilse Varga, MERIDIAN, der Revisor,
   Vizekommodore Aurel Strand; 804 Texte je Sprache, acht Funksprüche in jedem Einsatz, 660 davon gesprochen von
@@ -232,10 +268,10 @@ Geräuscheffekte erzeugt das Programm selbst, aus Textdateien, die jeder ändern
 
 ### Herunterladen und starten
 
-- **Windows 10 und 11:** [ZenithLancer2-1.2.0-windows-x64.zip](https://github.com/reneweller-coding/ZenithLancer2/releases/download/v1.2.0/ZenithLancer2-1.2.0-windows-x64.zip)
+- **Windows 10 und 11:** [ZenithLancer2-2.0.0-windows-x64.zip](https://github.com/reneweller-coding/ZenithLancer2/releases/download/v2.0.0/ZenithLancer2-2.0.0-windows-x64.zip)
   irgendwohin entpacken und `ZenithLancer2.exe` starten, ohne Installation. Das Programm ist nicht signiert:
   SmartScreen warnt unter Umständen einmal ("Weitere Informationen", "Trotzdem ausführen").
-- **Linux** (x86-64, glibc 2.35 oder neuer): [ZenithLancer2-1.2.0-linux-x86_64.tar.gz](https://github.com/reneweller-coding/ZenithLancer2/releases/download/v1.2.0/ZenithLancer2-1.2.0-linux-x86_64.tar.gz)
+- **Linux** (x86-64, glibc 2.35 oder neuer): [ZenithLancer2-2.0.0-linux-x86_64.tar.gz](https://github.com/reneweller-coding/ZenithLancer2/releases/download/v2.0.0/ZenithLancer2-2.0.0-linux-x86_64.tar.gz)
   entpacken und `./ZenithLancer2` starten.
 - **Steam Deck:** das Linux-Archiv im Desktop-Modus entpacken, in Steam "Ein Nicht-Steam-Spiel hinzufügen" und
   `ZenithLancer2` auswählen. Das Spiel erkennt das Deck, startet im Vollbild (1280 x 800) und spielt sich mit den

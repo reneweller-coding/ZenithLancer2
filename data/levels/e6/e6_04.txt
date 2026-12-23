@@ -3,9 +3,11 @@
 level e6_04
   title "Gerüstbau"
   title_en "Scaffolding"
-  theme gate_harbour
+  theme wall_footings
+  journey wall_slips at=0.36
+  journey wall_plating at=0.7
   episode  6
-  music    e6_b
+  music    e6_d
   scroll   75
   length   198
   next     e6_05
@@ -18,69 +20,62 @@ level e6_04
   at 8     obstacle e6_vaultstone n=2 form=random range=600 gap=0.8 path=drift speed=71
   at 9.8   wave e6_rivetdrone n=2 form=sides x=60 gap=0.3 path=arc side=1 turn=78
   at 10    wave e6_writship n=3 form=v x=433 spacing=57 path=dive turn=56 diff=3
+  at 14.2  wave e6_blankcheque x=360
   at 16.9  wave e6_indexcard n=3 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=292 dur=4
   at 19    pickup credits x=389 value=700
-  at 19.9  wave e6_holdout n=3 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=292 dur=4
   at 21.1  obstacle e6_vaultstone n=2 form=random range=600 gap=1.2 path=drift speed=70
   at 24    text e6_04_r5
   at 25    wave e6_cargoring x=520 path=hover stop=192 wait=9
-  at 32.2  obstacle e6_vaultstone n=1 form=random range=600 gap=1.2 path=drift speed=68
+  at 27.7  wave e6_patcher x=220
   at 32.7  wave e6_rivetdrone form=line x=360 spacing=200 path=chase turn=64 dur=3
-  at 40.4  wave e6_filemote n=4 form=grid cols=4 x=360 spacing=67 dy=50 path=straight speed=130
   at 42    text e6_04_r6
-  at 44.2  obstacle e6_vaultstone n=2 form=random range=600 gap=1.2 path=drift speed=62
+  at 44.2  wave e6_vaultkraken x=480
   at 46    wave e6_nightlamp x=360 path=hover stop=142 wait=10
   at 48    wave e6_indexcard n=2 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=242 dur=4 mirror=1
   at 50    pickup cube x=223 item=e6_c07
   at 51    wave e6_rivetdrone n=5 form=v x=360 spacing=70 path=hover stop=170 wait=5 drop=key item=e6_k1
-  at 55.8  obstacle e6_vaultstone n=1 form=random range=600 gap=1 path=drift speed=60
+  at 54.1  wave e6_swax n=6 form=line x=360 spacing=105
   at 56    pickup credits x=171 value=720
+  at 56.9  wave e6_cellarghost n=2 form=line x=360 spacing=330
   at 57.4  wave e6_nightlamp x=376 path=hover stop=185 wait=8
   at 64.6  wave e6_clip n=4 form=random range=620 gap=0.25 path=dive turn=58 speed=204
   at 67    text e6_04_r2
-  at 67.1  obstacle e6_vaultstone n=1 form=random range=600 gap=1.2 path=drift speed=83
   at 69.6  wave e6_vaultlamp x=360 path=hover stop=148 wait=8
-  at 71.6  wave e6_indexcard n=2 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=282 dur=4 mirror=1
-  at 77.6  obstacle e6_vaultstone n=2 form=random range=600 gap=1 path=drift speed=76
+  at 72.7  wave e6_blankcheque x=170
+  at 77.2  wave e6_blankcheque x=360 diff=3
   at 80.5  wave e6_welder n=2 form=sides x=60 gap=0.3 path=arc side=1 turn=83
-  at 85.4  wave e6_welder n=2 form=column gap=0.6 path=strafe side=-1 y=127 amp=60 freq=0.4 speed=150
+  at 84.6  wave e6_patcher x=570
   at 88    pickup credits x=384 value=760
-  at 88.1  obstacle e6_vaultstone n=2 form=random range=600 gap=1 path=drift speed=85
   at 92.8  wave e6_rivetdrone n=2 form=sides x=60 gap=0.4 path=arc side=1 turn=84
   at 95    text e6_04_r7
-  at 98    wave e6_rivetdrone n=2 form=line x=360 spacing=119 path=uturn stop=281 r=80
-  at 98.9  obstacle e6_vaultstone n=2 form=random range=600 gap=1 path=drift speed=74
-  at 103.9 wave e6_indexcard n=2 form=column x=88 gap=0.3 path=arc side=1 turn=66 mirror=1
+  at 100.9 wave e6_vaultkraken x=360
   at 107.5 obstacle e6_vaultstone n=2 form=random range=600 gap=1 path=drift speed=82
-  at 109.7 wave e6_rivetdrone form=line x=360 spacing=200 path=chase turn=69 dur=3
+  at 113.1 wave e6_cellarghost x=360
   at 115.3 wave e6_vaultlamp x=320 path=hover stop=163 wait=9
-  at 115.8 obstacle e6_vaultstone n=2 form=random range=600 gap=0.8 path=drift speed=79
   at 122.5 wave e6_nightlamp x=360 path=hover stop=167 wait=9
   at 123   text e6_04_r3
-  at 124.5 wave e6_filemote n=2 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=273 dur=4 mirror=1
   at 126   pickup cube x=540 item=e6_c08
-  at 126.1 obstacle e6_vaultstone n=2 form=random range=600 gap=1 path=drift speed=84
+  at 127.5 wave e6_blankcheque x=470
   at 128   pickup credits x=255 value=740
   at 130.3 wave e6_cargoring x=345 path=hover stop=157 wait=8
   at 135   obstacle e6_vaultstone n=1 form=random range=600 gap=1 path=drift speed=75
   at 136.1 wave e6_rivetdrone n=3 form=v x=420 spacing=51 path=dive turn=50 drop=credits value=950
-  at 139.8 wave e6_rivetdrone n=2 form=line x=360 spacing=179 path=sine amp=80 freq=0.3 speed=126
-  at 143.6 obstacle e6_vaultstone n=1 form=random range=600 gap=0.8 path=drift speed=76
+  at 140.5 wave e6_patcher x=360
+  at 141.8 wave e6_swax n=8 form=random range=560 gap=0.35
   at 144.4 wave e6_nightlamp x=360 path=hover stop=149 wait=9
   at 146.4 wave e6_filemote n=2 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=269 dur=4 mirror=1
   at 150.7 obstacle e6_vaultstone n=2 form=random range=600 gap=1 path=drift speed=81
   at 151   wave e6_welder n=2 form=sides x=60 gap=0.4 path=arc side=1 turn=78
   at 152   text e6_04_r8
-  at 155.5 wave e6_indexcard n=3 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=229 dur=3.5
+  at 157   wave e6_vaultkraken x=240
   at 158.5 wave e6_clip n=3 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=229 dur=3.5
-  at 159.2 obstacle e6_vaultstone n=1 form=random range=600 gap=1 path=drift speed=73
-  at 161   wave e6_welder n=2 form=sides x=60 gap=0.35 path=arc side=1 turn=70
+  at 159.1 wave e6_blankcheque x=360 diff=3
   at 164.5 wave e6_staple n=3 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=297 dur=3.5
   at 165   pickup credits x=559 value=900
   at 167   wave e6_holdout n=3 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=297 dur=3.5
   at 167.1 obstacle e6_vaultstone n=1 form=random range=600 gap=0.8 path=drift speed=83
   at 168.7 wave e6_welder n=2 form=sides x=60 gap=0.35 path=arc side=1 turn=78
+  at 171.7 wave e6_cellarghost x=220
   at 172   wave e6_cargoring x=360 path=hover stop=172 wait=8
-  at 174   wave e6_holdout n=2 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=244 dur=4 mirror=1
   at 178   text e6_04_r4
   at 188   end

@@ -3,9 +3,11 @@
 level e4_08
   title "Violettes Licht"
   title_en "Violet Light"
-  theme nadir_core
+  theme violet_corona
+  journey core_needles at=0.36
+  journey core_lines at=0.7
   episode 4
-  music e4_a
+  music e4_e
   scroll 85
   length 220
   next e4_09
@@ -15,36 +17,39 @@ level e4_08
   at 1     text e4_08_r1
   at 3     wave e4_shard n=6 form=column x=120 gap=0.3 path=orbit cx=370 cy=271 r=136 dur=4 side=1
   at 8     obstacle rock n=2 form=random range=600 gap=1.2 path=drift speed=65
-  at 10    wave e4_shard n=4 form=random range=620 gap=0.25 path=dive turn=51 speed=209 diff=3
-  at 11.4  wave e4_jet n=12 form=random range=620 gap=0.2 path=dive turn=60 speed=222
-  at 16    wave e4_jet n=7 form=column x=116 gap=0.3 path=arc side=1 turn=71 mirror=1
+  at 14.4  wave e4_domekeeper x=360
   at 21.8  wave e4_prism n=4 form=line x=360 spacing=114 path=uturn stop=256 r=80
   at 27    text e4_08_r5
-  at 27.4  wave e4_jet n=8 form=column gap=0.3 path=spline pts="148,-40;591,160;157,425;603,654;360,900" dur=7
   at 28.4  obstacle rock n=2 form=random range=600 gap=1 path=drift speed=74
   at 29    pickup credits x=394 value=340
+  at 29.6  wave e4_copyist x=360
   at 31.9  wave e4_prism n=2 form=line x=360 spacing=124 path=uturn stop=234 r=80 diff=3
   at 35.4  wave e4_frigate x=360 path=hover stop=166 wait=8
   at 37.4  wave e4_jet n=5 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=243 dur=4 mirror=1
+  at 43.3  wave e4_fileserpent x=360 phase=3.14
   at 44.3  wave e4_inkmine n=4 form=random range=560 gap=0.8 path=drift speed=52
   at 45.9  obstacle rock n=1 form=random range=600 gap=0.8 path=drift speed=73
   at 47    text e4_08_r6
   at 49.8  wave e4_jet n=8 form=column gap=0.3 path=spline pts="186,-40;631,236;81,451;555,662;360,900" dur=6
+  at 54    wave e4_mirrorfile x=460
   at 55.7  wave e4_prism n=2 form=column gap=0.6 path=strafe side=1 y=159 amp=60 freq=0.4 speed=150 diff=3
   at 58.7  wave e4_prism n=5 form=column x=213 gap=0.35 path=loop stop=235 r=70 mirror=1
+  at 60.4  wave e4_sblot n=10 form=sides x=130 gap=0.22
   at 64    pickup cube x=169 item=e4_c15
   at 64.1  obstacle rock n=2 form=random range=600 gap=1 path=drift speed=63
   at 65.9  wave e4_vault x=243 path=hover stop=184 wait=6
   at 66    pickup credits x=247 value=380
+  at 68.8  wave e4_mirrorfile n=2 form=line x=360 spacing=330
   at 73.5  wave e4_jet n=8 form=column x=600 gap=0.3 path=orbit cx=343 cy=281 r=119 dur=4 side=-1
   at 75    text e4_08_r2
   at 79.4  wave e4_prism n=3 form=v x=386 spacing=53 path=dive turn=63 diff=3
   at 79.6  obstacle rock n=1 form=random range=600 gap=1.2 path=drift speed=70
-  at 80.8  wave e4_shard n=7 form=column x=123 gap=0.3 path=arc side=1 turn=68 mirror=1
+  at 82.9  wave e4_domekeeper x=190
+  at 83.9  wave e4_fileserpent x=360 phase=3.14 diff=3
   at 86.2  wave e4_prism n=5 form=line x=360 spacing=112 path=uturn stop=240 r=80
   at 91.1  wave e4_inkmine n=6 form=random range=560 gap=0.8 path=drift speed=56
   at 94.5  obstacle rock n=1 form=random range=600 gap=1.2 path=drift speed=72
-  at 96.1  wave e4_shard n=11 form=random range=620 gap=0.25 path=dive turn=53 speed=195
+  at 95.1  wave e4_copyist x=260
   at 97    wave e4_blackdart n=8 form=sides x=40 gap=0.25 path=arc side=1 turn=120 speed=320 drop=plan item=blackmirror
   at 97.9  wave e4_blackdart n=3 form=column x=600 gap=0.3 path=orbit cx=355 cy=277 r=100 dur=4 side=-1 diff=3
   at 100.3 wave e4_warden x=518 path=hover stop=147 wait=9
@@ -52,40 +57,41 @@ level e4_08
   at 108   text e4_08_r7
   at 108.1 wave e4_prism n=5 form=line x=360 spacing=162 path=sine amp=74 freq=0.3 speed=133
   at 109.9 obstacle rock n=2 form=random range=600 gap=0.8 path=drift speed=88
+  at 112.1 ground e4_topiary n=2 form=line x=360 spacing=290
   at 114.1 wave e4_prism n=5 form=line x=360 spacing=129 path=uturn stop=246 r=80
   at 119.4 wave e4_blackdart n=7 form=column x=134 gap=0.3 path=arc side=1 turn=76 mirror=1
-  at 120.7 wave e4_shard n=4 form=random range=620 gap=0.25 path=dive turn=43 speed=203 diff=3
+  at 123   wave e4_fileserpent x=170 amp=130 freq=0.14
   at 123.4 obstacle rock n=1 form=random range=600 gap=1 path=drift speed=75
   at 125   wave e4_prism n=5 form=v x=438 spacing=51 path=dive turn=87
   at 129.5 wave e4_shard n=10 form=random range=620 gap=0.25 path=dive turn=59 speed=222
   at 133.8 wave e4_blackdart n=6 form=column x=120 gap=0.3 path=orbit cx=378 cy=258 r=121 dur=4 side=1
   at 135.4 obstacle rock n=2 form=random range=600 gap=1 path=drift speed=90
   at 136.9 wave e4_vault x=360 path=hover stop=173 wait=7 diff=3
-  at 138.9 wave e4_blackdart n=2 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=261 dur=4 mirror=1 diff=3
-  at 139.6 wave e4_jet n=9 form=column gap=0.3 path=spline pts="612,-40;96,199;549,446;160,655;360,900" dur=7
+  at 139.4 ground e4_topiary x=200
   at 140   text e4_08_r3
   at 143   pickup cube x=223 item=e4_c16
-  at 145.8 wave e4_shard n=7 form=column x=120 gap=0.3 path=orbit cx=366 cy=261 r=107 dur=4 side=1
   at 146   pickup credits x=410 value=455
   at 146.8 obstacle rock n=2 form=random range=600 gap=0.8 path=drift speed=84
   at 150.8 wave e4_warden x=360 path=hover stop=150 wait=8
-  at 152.8 wave e4_jet n=7 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=294 dur=4 mirror=1
+  at 153.1 wave e4_domekeeper x=490
   at 157.8 wave e4_blackdart n=14 form=random range=620 gap=0.25 path=dive turn=58 speed=219
+  at 158.2 wave e4_sblot n=9 form=random range=540 gap=0.2
   at 160   obstacle rock n=1 form=random range=600 gap=0.8 path=drift speed=74
   at 161   wave e4_shard n=8 form=column x=120 gap=0.3 path=orbit cx=385 cy=230 r=118 dur=4 side=1 drop=shield
-  at 165.3 wave e4_jet n=12 form=random range=620 gap=0.2 path=dive turn=49 speed=201
+  at 164.1 wave e4_copyist x=460
   at 167.7 wave e4_prism n=2 form=column x=196 gap=0.35 path=loop stop=255 r=70 mirror=1 diff=3
   at 168.6 wave e4_vault x=555 path=hover stop=195 wait=8
   at 172   text e4_08_r8
   at 172.6 obstacle rock n=2 form=random range=600 gap=1.2 path=drift speed=71
   at 173.5 wave e4_blackdart n=6 form=column x=82 gap=0.3 path=arc side=1 turn=69 mirror=1
+  at 173.7 ground e4_topiary x=220 diff=3
   at 177.6 wave e4_inkmine n=6 form=random range=560 gap=0.8 path=drift speed=53
   at 179   pickup credits x=380 value=610
-  at 180.9 wave e4_shard n=6 form=column x=128 gap=0.3 path=arc side=1 turn=80 mirror=1
+  at 179.6 ground e4_topiary x=570
   at 182.7 obstacle rock n=2 form=random range=600 gap=1 path=drift speed=77
   at 185   wave e4_blackdart n=6 form=column x=600 gap=0.3 path=orbit cx=394 cy=281 r=107 dur=4 side=-1
-  at 188.9 wave e4_blackdart n=2 form=column x=94 gap=0.3 path=arc side=1 turn=69 mirror=1 diff=3
   at 189.1 wave e4_blackdart n=6 form=column x=120 gap=0.3 path=arc side=1 turn=68 mirror=1
+  at 190.6 wave e4_fileserpent x=570 amp=130 freq=0.14 phase=3.14
   at 192.7 wave e4_warden x=363 path=hover stop=156 wait=6
   at 202   text e4_08_r4
   at 212   end

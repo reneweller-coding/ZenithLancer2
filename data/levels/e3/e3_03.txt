@@ -3,9 +3,11 @@
 level e3_03
   title "Glasfluss"
   title_en "Glass River"
-  theme blackglass
+  theme glass_river
+  journey glass_basin at=0.36
+  journey seed_lines at=0.72
   episode 3
-  music e3_a
+  music e3_d
   scroll 55
   length 200
   next e3_05
@@ -15,49 +17,47 @@ level e3_03
 
   at 1     text e3_03_r1
   at 3     wave e3_glasswing n=2 form=line x=360 spacing=200 path=chase turn=50 dur=3
-  at 10    wave e3_glasswing n=2 form=line x=360 spacing=125 path=uturn stop=240 r=80 diff=3
   at 13.4  wave e3_glasswing n=5 form=column x=208 gap=0.35 path=loop stop=245 r=70 mirror=1
   at 16    pickup credits x=424 value=350
-  at 22.2  wave e3_glasswing n=6 form=v x=350 spacing=58 path=dive turn=62
+  at 17    wave e3_drophammer x=360
+  at 27.8  wave e3_smithy x=360
   at 29.5  wave e3_ram n=3 form=line x=360 spacing=243 path=straight speed=107
   at 33    text e3_03_r5
   at 37.4  wave e3_forgemite n=8 form=column gap=0.3 path=spline pts="603,-40;157,165;565,409;181,604;360,900" dur=7
   at 42.1  wave e3_cinder n=2 form=column x=95 gap=0.3 path=arc side=1 turn=65 mirror=1 diff=3
+  at 45.2  wave e3_chainlink n=2 form=column x=360 gap=3.7 path=orbit cx=360 cy=250 r=130 dur=9 speed=110
   at 46    pickup cube x=571 item=e3_c05
-  at 49.5  wave e3_glasswing n=8 form=sides x=60 gap=0.35 path=arc side=1 turn=87 drop=credits value=435
+  at 50.9  wave e3_sember n=6 form=column x=360 gap=0.25
+  at 56.1  wave e3_urchin n=2 form=line x=360 spacing=270
   at 56.9  wave e3_slagbomb n=5 form=random range=560 gap=0.8 path=drift speed=54
   at 58    pickup credits x=282 value=435
   at 63    text e3_03_r2
   at 65    wave e3_glasswing n=5 form=line x=360 spacing=120 path=uturn stop=230 r=80
+  at 70.4  wave e3_chainlink n=2 form=line x=360 spacing=250 diff=3
   at 71.6  wave e3_hunter n=3 form=column gap=0.3 path=spline pts="601,-40;182,180;613,451;148,621;360,900" dur=6 diff=3
   at 72.3  wave e3_hunter n=8 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=265 dur=3.5
-  at 74.8  wave e3_cinder n=8 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=265 dur=3.5
-  at 79.8  wave e3_glasswing n=6 form=v x=364 spacing=67 path=dive turn=61
+  at 73.2  wave e3_urchin n=3 form=random range=520 gap=1.2
+  at 83.6  wave e3_drophammer n=2 form=line x=360 spacing=300
   at 86.3  wave e3_destroyer x=360 path=hover stop=162 wait=7
-  at 88.3  wave e3_cinder n=5 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=284 dur=4 mirror=1
   at 92    text e3_03_r6
   at 93    pickup credits x=259 value=350
   at 96.8  wave e3_glasswing n=6 form=sides x=60 gap=0.4 path=arc side=1 turn=78
+  at 100.1 wave e3_smithy x=230
   at 102.4 wave e3_glasswing n=2 form=line x=360 spacing=200 path=chase turn=56 dur=3
-  at 110   wave e3_glasswing n=3 form=v x=298 spacing=65 path=dive turn=89 diff=3
-  at 110.4 wave e3_cinder n=9 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=282 dur=4
-  at 113.9 wave e3_hunter n=9 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=282 dur=4
-  at 117.9 wave e3_glasswing n=4 form=v x=233 spacing=60 path=dive turn=56
+  at 114.1 wave e3_chainlink n=4 form=line x=360 spacing=150
   at 119   pickup cube x=185 item=e3_c06
   at 121   pickup credits x=548 value=435
   at 121   text e3_03_r3
   at 123.1 wave e3_slagbomb n=5 form=random range=560 gap=0.8 path=drift speed=50
-  at 129   wave e3_cinder n=7 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=266 dur=4
+  at 127.5 wave e3_urchin x=360
   at 130.1 wave e3_hunter n=3 form=column gap=0.3 path=spline pts="538,-40;115,200;583,409;192,654;360,900" dur=8 diff=3
-  at 131.5 wave e3_hunter n=7 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=266 dur=4
+  at 131.2 wave e3_sember n=10 form=random range=560 gap=0.2
   at 135.9 wave e3_destroyer x=360 path=hover stop=157 wait=7
-  at 137.9 wave e3_cinder n=6 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=270 dur=4 mirror=1
-  at 145.7 wave e3_glasswing n=5 form=line x=360 spacing=165 path=sine amp=76 freq=0.3 speed=147
-  at 151.9 wave e3_hunter n=9 form=column gap=0.3 path=spline pts="612,-40;93,227;540,448;192,626;360,900" dur=8
-  at 156.7 wave e3_glasswing n=2 form=line x=360 spacing=174 path=sine amp=71 freq=0.3 speed=130 diff=3
+  at 142.5 wave e3_drophammer x=150
+  at 143.8 wave e3_chainlink n=2 form=line x=360 spacing=250 diff=3
+  at 154.2 wave e3_smithy x=560
   at 158.9 wave e3_cinder n=8 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=320 dur=3.5
   at 162.4 wave e3_hunter n=8 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=320 dur=3.5
-  at 164.2 wave e3_glasswing n=4 form=v x=332 spacing=52 path=dive turn=87
   at 168.4 wave e3_hunter n=14 form=random range=620 gap=0.25 path=dive turn=53 speed=214
   at 174   warn
   at 174   music boss

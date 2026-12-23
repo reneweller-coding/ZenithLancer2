@@ -3,9 +3,13 @@
 level e2_08
   title "Eiswerke"
   title_en "Ice Works"
-  theme hesper_night
+  theme ice_works
+  journey collectors at=0.36
+  journey light_cables at=0.7
+  landmark lm_seedvault
+  mood blizzard
   episode 2
-  music e2_b
+  music e2_e
   scroll 60
   length 196
   next e2_09
@@ -18,62 +22,57 @@ level e2_08
   at 6     ground e2_pylon form=line x=499 spacing=220
   at 10    wave e2_ember n=3 form=column x=600 gap=0.3 path=orbit cx=380 cy=248 r=116 dur=4 side=-1 diff=3
   at 11.9  wave e2_slagmine n=6 form=random range=560 gap=0.8 path=drift speed=52
+  at 15.7  wave e2_blackburner side=-1 y=165
   at 18.8  wave e2_lantern x=374 path=hover stop=142 wait=8
   at 24    text e2_08_r5
-  at 26.6  wave e2_dustray n=6 form=column gap=0.6 path=strafe side=-1 y=142 amp=60 freq=0.4 speed=150
   at 26.7  ground e2_buggy form=random range=520 gap=0.8
+  at 28.8  wave e2_kite n=2 form=line x=360 spacing=300
   at 30    pickup credits x=457 value=145
   at 33.8  wave e2_lancer_b n=10 form=column gap=0.3 path=spline pts="591,-40;94,224;558,416;153,623;360,900" dur=6
-  at 41.9  wave e2_dustray n=5 form=line x=360 spacing=155 path=sine amp=66 freq=0.3 speed=137
   at 42    text e2_08_r6
-  at 43.4  wave e2_slagmine n=2 form=random range=560 gap=0.8 path=drift speed=70 diff=3
+  at 44.3  wave e2_baggage x=230
   at 49.4  wave e2_interceptor n=12 form=random range=620 gap=0.25 path=dive turn=60 speed=217
   at 52.4  ground e2_pylon form=line x=540 spacing=220
   at 54    pickup cube x=159 item=e2_c15
   at 54.3  wave e2_reaper x=331 path=hover stop=155 wait=7
-  at 61.9  wave e2_interceptor n=10 form=column gap=0.3 path=spline pts="523,-40;175,240;623,456;117,659;360,900" dur=6
+  at 56.1  wave e2_headsman x=160
+  at 57.3  wave e2_sricochet n=5 form=column x=300 gap=0.22 dir=58 mirror=1
   at 67    text e2_08_r2
+  at 68.8  wave e2_headsman x=510
   at 69.8  wave e2_slagmine n=6 form=random range=560 gap=0.8 path=drift speed=50
-  at 69.9  ground e2_pylon form=random range=520 gap=0.8
   at 70.3  wave e2_dustray n=3 form=v x=299 spacing=56 path=dive turn=63 diff=3
+  at 74.5  ground e2_dusktrain x=360 diff=3
   at 75    wave e2_corvette x=360 path=hover stop=168 wait=9
   at 75    pickup credits x=324 value=255
-  at 77    wave e2_ember n=6 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=264 dur=4 mirror=1
-  at 84.4  wave e2_slagmine n=6 form=random range=560 gap=0.8 path=drift speed=60
+  at 83.9  ground e2_dusktrain x=230
   at 90.1  wave e2_bomber n=4 form=line x=360 spacing=191 path=straight speed=110
   at 92.5  ground e2_bastion x=235
   at 92.5  wave e2_dustray n=2 form=column x=144 gap=0.35 path=loop stop=252 r=70 mirror=1 diff=3
   at 96    text e2_08_r7
+  at 97    ground e2_dusktrain x=460
   at 97.2  wave e2_slagmine n=7 form=random range=560 gap=0.8 path=drift speed=52 drop=shield
   at 99    scroll 90
-  at 102.2 wave e2_dustray n=5 form=column x=220 gap=0.35 path=loop stop=261 r=70 mirror=1
   at 107.6 ground e2_pylon form=random range=520 gap=0.8
-  at 107.9 wave e2_dustray n=5 form=column gap=0.6 path=strafe side=-1 y=148 amp=60 freq=0.4 speed=150
   at 110   pickup credits x=378 value=220
+  at 111.2 wave e2_kite x=510
   at 113.5 wave e2_corvette x=224 path=hover stop=200 wait=6
-  at 118.3 wave e2_swift n=2 form=column x=134 gap=0.3 path=arc side=1 turn=64 mirror=1 diff=3
-  at 119.8 wave e2_ember n=10 form=grid cols=5 x=360 spacing=69 dy=50 path=straight speed=144
   at 121   scroll 60
+  at 124.4 wave e2_baggage x=490
   at 125   text e2_08_r3
   at 125.1 wave e2_lantern x=455 path=hover stop=158 wait=6
-  at 126.3 ground e2_pylon form=line x=293 spacing=220
   at 130   pickup cube x=155 item=e2_c16
   at 132.1 wave e2_slagmine n=5 form=random range=560 gap=0.8 path=drift speed=67
-  at 137.4 wave e2_dustray n=4 form=line x=360 spacing=171 path=sine amp=68 freq=0.3 speed=140
   at 138.9 ground e2_pylon form=random range=520 gap=0.8
-  at 139.6 wave e2_dustray n=2 form=line x=360 spacing=169 path=sine amp=89 freq=0.3 speed=132 diff=3
-  at 142.2 wave e2_ember n=10 form=column x=91 gap=0.3 path=arc side=1 turn=61 mirror=1
+  at 141.2 wave e2_blackburner side=1 y=205
+  at 142.4 wave e2_sricochet n=9 form=column x=360 gap=0.2 dir=-40
   at 146.4 wave e2_reaper x=280 path=hover stop=151 wait=8
-  at 151.9 wave e2_ember n=8 form=column x=120 gap=0.3 path=orbit cx=397 cy=237 r=127 dur=4 side=1
   at 153   text e2_08_r8
+  at 153.2 wave e2_blackburner n=2 form=column gap=4.5 side=-1 y=125
+  at 153.8 wave e2_blackburner side=1 y=130 diff=3
   at 155.3 ground e2_buggy form=line x=528 spacing=220
-  at 156.3 wave e2_lancer_b n=17 form=random range=620 gap=0.25 path=dive turn=45 speed=212
   at 159.3 wave e2_reaper x=342 path=hover stop=153 wait=8
-  at 159.3 wave e2_corvette x=437 path=hover stop=171 wait=7 diff=3
   at 160   pickup credits x=240 value=220
-  at 163.8 wave e2_sentry n=8 form=column x=120 gap=0.3 path=orbit cx=350 cy=267 r=126 dur=4 side=1 drop=credits value=220
-  at 168   ground e2_pylon form=column x=275 gap=1.5 path=ground dir=180 speed=21
-  at 168.4 wave e2_dustray n=7 form=line x=360 spacing=123 path=uturn stop=275 r=80
+  at 166.5 wave e2_kite n=3 form=line x=360 spacing=215
   at 171.9 wave e2_lantern x=360 path=hover stop=172 wait=9
   at 173.9 wave e2_ember n=8 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=248 dur=4 mirror=1
   at 180   text e2_08_r4

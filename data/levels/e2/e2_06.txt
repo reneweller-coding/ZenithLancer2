@@ -3,9 +3,14 @@
 level e2_06
   title "Lichtlinie"
   title_en "Line of Light"
-  theme hesper_dusk
+  theme theron_road
+  journey theron_hills at=0.4
+  journey secret_city at=0.74
+  fleet convoy 0.9 hesper krenn
+  landmark lm_sunmill
+  mood sandstorm
   episode 2
-  music e2_b
+  music e2_f
   scroll 70
   length 170
   next e2_07 e2_08
@@ -16,46 +21,40 @@ level e2_06
 
   at 1     text e2_06_r1
   at 3     wave e2_swift n=12 form=grid cols=6 x=360 spacing=66 dy=50 path=straight speed=152
-  at 10    wave e2_dustray n=2 form=column gap=0.6 path=strafe side=1 y=161 amp=60 freq=0.4 speed=150 diff=3
-  at 13.2  wave e2_dustray n=4 form=column gap=0.6 path=strafe side=1 y=119 amp=60 freq=0.4 speed=150
+  at 14.8  wave e2_blackburner side=1 y=205
   at 23.7  wave e2_ore_barge n=3 form=line x=360 spacing=257 path=straight speed=97 drop=shield
-  at 24.6  wave e2_dustray n=2 form=line x=360 spacing=102 path=uturn stop=290 r=80 diff=3
   at 25    pickup credits x=356 value=145
+  at 27.9  ground e2_dusktrain x=530
   at 30    text e2_06_r5
   at 33.9  wave e2_dustray n=5 form=column gap=0.6 path=strafe side=-1 y=162 amp=60 freq=0.4 speed=150
-  at 39.1  wave e2_ember n=3 form=column x=600 gap=0.3 path=orbit cx=375 cy=267 r=121 dur=4 side=-1 diff=3
-  at 42    wave e2_ore_barge n=3 form=line x=360 spacing=186 path=straight speed=100
   at 43    pickup cube x=348 item=e2_c11
-  at 50    wave e2_dustray n=5 form=column gap=0.6 path=strafe side=-1 y=147 amp=60 freq=0.4 speed=150
-  at 54.9  wave e2_ore_barge form=line x=360 spacing=232 path=straight speed=115 diff=3
+  at 44    wave e2_kite n=2 form=line x=360 spacing=300
+  at 48.1  wave e2_sricochet n=8 form=sides x=60 gap=0.25
+  at 54.8  wave e2_headsman x=170
   at 57    text e2_06_r2
   at 60    wave e2_ore_barge n=2 form=line x=360 spacing=235 path=straight speed=107
+  at 62.3  wave e2_baggage x=360 diff=3
   at 64    pickup credits x=494 value=220
-  at 68.6  wave e2_sentry n=12 form=grid cols=6 x=360 spacing=72 dy=50 path=straight speed=149
-  at 69.1  wave e2_swift n=3 form=column gap=0.3 path=spline pts="137,-40;598,178;105,408;625,645;360,900" dur=8 diff=3
+  at 69.7  wave e2_baggage x=160
   at 76.9  wave e2_bomber n=3 form=line x=360 spacing=226 path=straight speed=117
   at 83    text e2_06_r6
-  at 84.5  wave e2_dustray n=5 form=column gap=0.6 path=strafe side=1 y=167 amp=60 freq=0.4 speed=150
   at 85    wave e2_sentry n=4 form=random range=620 gap=0.25 path=dive turn=50 speed=195 diff=3
+  at 85.2  wave e2_blackburner n=2 form=column gap=4.5 side=-1 y=125
   at 93.1  wave e2_dustray n=4 form=line x=360 spacing=126 path=uturn stop=232 r=80
   at 94    pickup credits x=368 value=255
   at 94.8  wave e2_dustray n=2 form=column gap=0.6 path=strafe side=-1 y=130 amp=60 freq=0.4 speed=150 diff=3
+  at 98.6  ground e2_dusktrain x=170
   at 100.1 wave e2_swift n=10 form=random range=620 gap=0.2 path=dive turn=45 speed=198
   at 105   pickup cube x=203 item=e2_c12
-  at 105.7 wave e2_dustray n=5 form=line x=360 spacing=146 path=sine amp=79 freq=0.3 speed=138
-  at 106   wave e2_dustray n=2 form=column x=235 gap=0.35 path=loop stop=247 r=70 mirror=1 diff=3
   at 109   text e2_06_r3
-  at 113   wave e2_reaper x=360 path=hover stop=156 wait=8
-  at 115   wave e2_sentry n=5 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=296 dur=4 mirror=1
+  at 112   wave e2_kite x=500
   at 116.3 wave e2_lancer_b n=3 form=column gap=0.3 path=spline pts="104,-40;563,235;143,380;636,623;360,900" dur=6 diff=3
   at 118   pickup key x=660 item=e2_key_storm
-  at 121.9 wave e2_ore_barge n=3 form=line x=360 spacing=215 path=straight speed=95
-  at 128.5 wave e2_dustray n=2 form=line x=360 spacing=200 path=chase turn=61 dur=3
-  at 129.6 wave e2_dustray n=2 form=column gap=0.6 path=strafe side=1 y=114 amp=60 freq=0.4 speed=150 diff=3
+  at 119.4 wave e2_sricochet n=5 form=column x=300 gap=0.22 dir=58 mirror=1
+  at 124.4 wave e2_headsman x=230
+  at 130.5 wave e2_headsman n=2 form=line x=360 spacing=430 diff=3
   at 134   pickup credits x=171 value=220
   at 134.4 wave e2_dustray n=5 form=line x=360 spacing=184 path=sine amp=86 freq=0.3 speed=142
-  at 138.9 wave e2_swift n=2 form=column x=100 gap=0.3 path=arc side=1 turn=66 mirror=1 diff=3
-  at 141.1 wave e2_ore_barge n=2 form=line x=360 spacing=197 path=straight speed=102
   at 146.2 wave e2_lantern x=360 path=hover stop=180 wait=9
   at 146.8 wave e2_interceptor n=4 form=random range=620 gap=0.25 path=dive turn=44 speed=208 diff=3
   at 148.2 wave e2_ember n=7 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=269 dur=4 mirror=1

@@ -3,9 +3,14 @@
 level e5_08
   title "Strands Reserve"
   title_en "Strand's Reserve"
-  theme ash_ring
+  theme ring_barracks
+  journey ring_court at=0.38
+  journey ring_pipes at=0.72
+  fleet patrol 0.9 reserve
+  fleet battle 0.7 krenn reserve
+  mood eclipse
   episode 5
-  music e5_a
+  music e5_f
   scroll 75
   length 175
   next e5_09
@@ -14,44 +19,43 @@ level e5_08
 
   at 1     text e5_08_r1
   at 3     wave e5_monitor x=299 path=hover stop=170 wait=7
-  at 10    wave e5_tug n=2 form=column x=184 gap=0.35 path=loop stop=243 r=70 mirror=1 diff=3
   at 12.7  wave e5_seedstore x=360 path=hover stop=150 wait=8
+  at 13.8  wave e5_assessor x=160
   at 14.7  wave e5_reservelance n=7 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=240 dur=4 mirror=1
   at 15    pickup credits x=546 value=505
-  at 25.1  wave e5_tug n=6 form=v x=261 spacing=58 path=dive turn=72
   at 27    text e5_08_r5
-  at 31.1  wave e5_rimefleck n=7 form=column x=600 gap=0.3 path=orbit cx=348 cy=286 r=126 dur=4 side=-1
+  at 27.5  wave e5_polarlens x=550
   at 37    pickup cube x=401 item=e5_c15
-  at 37.5  wave e5_lighter n=5 form=column gap=0.6 path=strafe side=1 y=160 amp=60 freq=0.4 speed=150
+  at 39.5  wave e5_sseal n=8 form=column x=360 gap=0.24
   at 42    pickup credits x=202 value=545
-  at 44.3  wave e5_seedstore x=366 path=hover stop=163 wait=8
+  at 42.4  ground e5_outrider x=520
+  at 44.8  ground e5_sealedwagon n=2 form=column gap=2.6 x=520
   at 50    wave e5_runner n=8 form=random range=600 gap=0.4 path=straight speed=430 drop=plan item=meridianray
+  at 50    ground e5_outrider x=520
   at 51    text e5_08_r2
-  at 51.6  wave e5_tug n=2 form=line x=360 spacing=200 path=chase turn=66 dur=3
-  at 58.4  wave e5_lighter n=4 form=column x=221 gap=0.35 path=loop stop=241 r=70 mirror=1
+  at 52.8  wave e5_distrainer x=470
+  at 56.5  wave e5_polarlens x=260 diff=3
   at 63    pickup credits x=271 value=840
   at 65.2  wave e5_gaveldrone x=360 path=hover stop=180 wait=9
-  at 67.2  wave e5_wrapped n=7 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=283 dur=4 mirror=1
-  at 67.6  wave e5_frostspark n=4 form=random range=620 gap=0.25 path=dive turn=53 speed=199 diff=3
+  at 67.5  wave e5_mortarscow x=570
   at 73    text e5_08_r6
   at 73.3  wave e5_lighter n=3 form=line x=360 spacing=154 path=sine amp=60 freq=0.3 speed=128
   at 76    pickup credits x=387 value=590
   at 79.6  wave e5_lighter n=4 form=column x=181 gap=0.35 path=loop stop=286 r=70 mirror=1 drop=shield
+  at 80.2  wave e5_assessor x=480
   at 85.1  wave e5_tug n=5 form=line x=360 spacing=140 path=sine amp=81 freq=0.3 speed=131
-  at 90.5  wave e5_icicle n=8 form=column x=89 gap=0.3 path=arc side=1 turn=60 mirror=1
   at 95    pickup cube x=204 item=e5_c16
   at 95    text e5_08_r3
-  at 95.8  wave e5_glassdart n=8 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=303 dur=3.5
-  at 99.3  wave e5_wrapped n=8 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=303 dur=3.5
-  at 100.8 wave e5_glassdart n=7 form=column x=600 gap=0.3 path=orbit cx=355 cy=248 r=120 dur=4 side=-1
+  at 95.9  wave e5_polarlens n=2 form=line x=360 spacing=330
   at 101.5 wave e5_gaveldrone x=431 path=hover stop=185 wait=8 diff=3
+  at 103.1 wave e5_sseal n=5 form=line x=360 spacing=130 mirror=1
   at 105   pickup credits x=549 value=630
-  at 106.7 wave e5_icicle n=10 form=random range=620 gap=0.2 path=dive turn=49 speed=203
-  at 109.9 wave e5_lighter n=3 form=line x=360 spacing=176 path=sine amp=77 freq=0.3 speed=141
+  at 107.7 ground e5_outrider x=520
+  at 110.1 ground e5_sealedwagon n=3 form=column gap=2.6 x=520
+  at 113.5 wave e5_polarlens x=250 diff=3
   at 114.8 wave e5_monitor x=360 path=hover stop=160 wait=9
-  at 116.8 wave e5_rimefleck n=6 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=292 dur=4 mirror=1
   at 118   pickup credits x=358 value=630
-  at 121.7 wave e5_lighter n=5 form=column gap=0.6 path=strafe side=1 y=127 amp=60 freq=0.4 speed=150 drop=credits value=840
+  at 118.8 wave e5_distrainer n=2 form=sides x=120 gap=0.4
   at 125.8 wave e5_glassdart n=7 form=column x=117 gap=0.3 path=arc side=1 turn=69 mirror=1
   at 129.7 wave e5_seedstore x=360 path=hover stop=143 wait=9
   at 131.7 wave e5_icicle n=5 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=298 dur=4 mirror=1

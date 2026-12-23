@@ -1,0 +1,605 @@
+# The enemies that came with the behaviours of docs/DATA.md, "What an enemy can do": each a silhouette of its own.
+# Their entries are in data/enemies/foes.txt.
+
+# ================================================================================================ 1 Saumfrost
+
+# Ice flurry: a splinter of black glass with a crown of frost (swarm, flows round the shots).
+model e1_sflurry
+  part plate pts="0,-10;2,-3;7,-5;4,1;9,7;2,4;0,11;-2,4;-9,7;-4,1;-7,-5;-2,-3" thick=1.4 color=#26304a
+  part plate pts="0,-7;1.2,-1;4,-2.6;2,1;0,7;-2,1;-4,-2.6;-1.2,-1" y=1.4 thick=0.8 color=#60e8ff emit=0.55
+  part light r=1.2 z=-3 y=2 color=#ffffff
+
+# Comet rider: a sled of black glass that carries a lump of comet before it and draws the tail behind.
+model e1_cometrider
+  part sphere rx=9 ry=8 rz=10 z=-18 seg=7 color=#8fb4c8 noise=0.2
+  part crystal r=4 len=14 x=5 z=-24 rot=24 y=3 color=#bfefff emit=0.35 mirror=1
+  part hull len=40 wid=9 hgt=8 shape=needle z=6 color=#14161e
+  part plate pts="4,-14;13,-20;16,6;10,30;8,6" thick=2 color=#26304a mirror=1
+  part plate pts="9,-10;12,-13;13,5;10,20" y=1.6 thick=0.8 color=#60e8ff emit=0.5 mirror=1
+  part box w=22 h=2 d=3 z=2 color=#14161e
+  part light r=1.6 y=5 z=4 color=#60e8ff
+  part engine r=2.4 len=6 z=26 glow=#60e8ff color=#14161e
+
+# Ground: an auger. From above a wheel of four curved blades; it winds itself into the ice and out again.
+model e1_auger
+  part disc r=20 h=5 seg=12 color=#26304a
+  part ring r=20 thick=2.4 y=2 seg=12 color=#7a8494
+  part plate pts="0,-4;7,-11;8,-19;4,-23;-1,-17;-4,-7" y=5 thick=4 color=#c8ccd4 group=spin spin=220
+  part plate pts="0,-4;7,-11;8,-19;4,-23;-1,-17;-4,-7" rot=90 y=5 thick=4 color=#c8ccd4 group=spin
+  part plate pts="0,-4;7,-11;8,-19;4,-23;-1,-17;-4,-7" rot=180 y=5 thick=4 color=#c8ccd4 group=spin
+  part plate pts="0,-4;7,-11;8,-19;4,-23;-1,-17;-4,-7" rot=270 y=5 thick=4 color=#c8ccd4 group=spin
+  part cone r=7 len=11 y=9 pitch=90 seg=8 color=#14161e
+  part light r=2.6 y=13 color=#60e8ff
+  part box w=8 h=6 d=8 x=17 z=15 y=3 color=#14161e mirror=1
+  part box w=8 h=6 d=8 x=17 z=-15 y=3 color=#14161e mirror=1
+  part light r=1.2 x=17 z=15 y=7 color=#ff8030 mirror=1
+
+# Ground: a search mast of the relays that no longer asks who is there. A tripod and a lamp house that turns.
+model e1_searchmast
+  part box w=6 h=5 d=34 z=-13 color=#7a8494
+  part box w=6 h=5 d=34 x=11 z=8 rot=120 color=#7a8494
+  part box w=6 h=5 d=34 x=-11 z=8 rot=-120 color=#7a8494
+  part disc r=6 h=3 z=-28 seg=8 color=#26304a
+  part disc r=6 h=3 x=24 z=15 seg=8 color=#26304a mirror=1
+  part disc r=10 h=14 y=9 seg=10 color=#c8ccd4
+  part box w=15 h=9 d=17 y=20 z=-2 color=#26304a
+  part disc r=6 h=3 y=22 z=-12 pitch=90 seg=12 color=#fff4d0 emit=0.9
+  part ring r=12 thick=1.4 y=15 seg=12 color=#ff8030 emit=0.4
+  part spike r=1.2 len=16 y=26 z=6 pitch=90 color=#7a8494
+  part light r=1.6 y=26 z=4 color=#ff4030
+
+# Clingglass: three hooked fingers of black glass. It wants your hull.
+model e1_clingglass
+  part sphere r=5 ry=4 seg=6 color=#14161e
+  part plate pts="-2,-3;-4,-11;0,-18;5,-15;1,-12;2,-3" thick=2 color=#26304a
+  part plate pts="-2,-3;-4,-11;0,-18;5,-15;1,-12;2,-3" rot=120 thick=2 color=#26304a
+  part plate pts="-2,-3;-4,-11;0,-18;5,-15;1,-12;2,-3" rot=240 thick=2 color=#26304a
+  part crystal r=1.6 len=8 z=-9 y=1.6 color=#60e8ff emit=0.7
+  part crystal r=1.6 len=8 x=7.8 z=4.5 y=1.6 rot=120 color=#60e8ff emit=0.7
+  part crystal r=1.6 len=8 x=-7.8 z=4.5 y=1.6 rot=-120 color=#60e8ff emit=0.7
+  part light r=1.8 y=4 color=#ff4a60
+
+# Mini-boss: the shard king. A splintered crown round an eye; its court of shards locks into it.
+model e1_shardking
+  part sphere rx=24 ry=15 rz=24 seg=8 color=#14161e
+  part plate pts="-10,-20;-13,-44;-3,-34;0,-54;3,-34;13,-44;10,-20" thick=7 color=#26304a
+  part plate pts="-8,20;-9,36;0,29;9,36;8,20" thick=7 color=#26304a
+  part plate pts="20,-10;44,-16;34,-3;46,5;32,8;36,20;18,12" thick=7 color=#26304a mirror=1
+  part crystal r=4 len=26 z=-34 y=5 color=#60e8ff emit=0.7
+  part crystal r=3.4 len=20 x=32 z=-4 y=5 rot=80 color=#60e8ff emit=0.7 mirror=1
+  part ring r=16 thick=2 y=12 seg=8 color=#60e8ff emit=0.6
+  part sphere r=9 y=13 seg=10 color=#dff8ff emit=0.8
+  part light r=2.4 y=22 color=#ff4a60
+  part crystal r=3 len=12 x=21 y=13 rot=90 color=#bfefff emit=0.7 group=spin spin=-60 mirror=1
+  part crystal r=3 len=12 z=21 y=13 color=#bfefff emit=0.7 group=spin
+
+# One of its court: a long blade of glass, broken off at one side.
+model e1_kingshard
+  part plate pts="0,-22;7,-9;8,6;3,17;-4,13;-8,2;-5,-10" thick=7 color=#26304a
+  part plate pts="0,-16;4,-7;4,4;0,10;-4,1;-2,-8" y=4.4 thick=1 color=#60e8ff emit=0.45
+  part crystal r=2 len=9 x=7 z=10 rot=50 color=#bfefff emit=0.6
+  part gun r=1.4 len=8 z=-22 color=#14161e
+
+# ================================================================================================ 2 Dämmerland
+
+# Ricochet: a flat iron that will not leave the field (swarm, off the walls).
+model e2_sricochet
+  part plate pts="0,-11;8,2;5,9;-5,9;-8,2" thick=4 color=#5a4630
+  part plate pts="0,-8;5,1;-5,1" y=2.6 thick=0.8 color=#ffc060 emit=0.55
+  part box w=18 h=2 d=2.4 z=5 color=#2e2a30
+  part light r=1.2 x=9 z=5 color=#ffb040 mirror=1
+
+# The twilight train, on the road along the terminator: a wedge-nosed engine with a red eye.
+model e2_dusktrain
+  part hull len=46 wid=22 hgt=17 shape=wedge color=#3c424c
+  part box w=22 h=13 d=18 z=16 y=2 color=#262a30
+  part box w=14 h=3 d=20 y=10 z=6 color=#5a4630
+  part box w=4 h=4 d=36 x=11 z=6 y=-3 color=#16141a mirror=1
+  part light r=2.8 z=-19 y=5 color=#ff3a40
+  part disc r=4 h=5 y=12 z=16 seg=8 color=#16141a
+  part light r=2 y=15 z=16 color=#ffb040
+  part box w=16 h=2 d=2 y=9 z=-6 color=#ff3a40 emit=0.6
+  part greeble n=6 w=16 d=12 y=8 z=18 size=2.6 seed=8 color=#4a505a
+
+# One of its cars: covered, with a hatch and a lamp at each end.
+model e2_duskcar
+  part box w=20 h=12 d=28 color=#5a4630
+  part hull len=28 wid=20 hgt=10 shape=box round=2 y=6 color=#8a6a40
+  part box w=21 h=2 d=3 y=9 z=-8 color=#262a30
+  part box w=21 h=2 d=3 y=9 z=8 color=#262a30
+  part box w=8 h=2 d=7 y=11 color=#3c424c
+  part box w=4 h=4 d=6 z=-17 color=#16141a
+  part light r=1.4 x=7 z=13 y=7 color=#ffb040 mirror=1
+
+# A kite of the Black Fleet: a canopy of sail on a frame; its line runs down to the car that tows it.
+model e2_kite
+  part plate pts="0,-34;30,-4;0,38;-30,-4" thick=1.2 color=#3c424c
+  part plate pts="0,-34;30,-4;0,-4" y=1.2 thick=1 color=#a02a30
+  part plate pts="0,38;-30,-4;0,-4" y=1.2 thick=1 color=#a02a30
+  part box w=2.4 h=3 d=74 z=2 y=2 color=#262a30
+  part box w=62 h=3 d=2.4 z=-4 y=2 color=#262a30
+  part plate pts="0,0;6,-4;6,4;0,0;-6,4;-6,-4" z=46 thick=1 color=#ffb040
+  part plate pts="0,0;5,-3;5,3;0,0;-5,3;-5,-3" z=57 thick=1 color=#a02a30
+  part gun r=1.8 len=14 z=-32 y=-2 color=#16141a
+  part light r=1.8 x=28 z=-4 y=3 color=#ff3a40 mirror=1
+  part light r=2 y=4 z=-4 color=#ff3a40
+
+# The car: a flat bed with a drum and a driver's cab to one side.
+model e2_kitecar
+  part box w=24 h=7 d=38 color=#262a30
+  part box w=6 h=8 d=10 x=13 z=-12 color=#16141a mirror=1
+  part box w=6 h=8 d=10 x=13 z=12 color=#16141a mirror=1
+  part hull len=18 wid=13 hgt=13 shape=box round=2 rot=90 y=8 z=6 color=#8a6a40
+  part hull len=3 wid=17 hgt=17 shape=box round=2 rot=90 x=8 y=8 z=6 color=#3c424c mirror=1
+  part box w=12 h=8 d=9 x=-5 y=6 z=-14 color=#3c424c
+  part light r=1.4 x=6 z=-19 y=4 color=#ffc060 mirror=1
+
+# Black burner: a flying anvil with a furnace mouth on either side. Under it the ground catches fire.
+model e2_blackburner
+  part plate pts="0,-30;12,-22;14,-8;44,-2;50,10;18,14;12,28;-12,28;-18,14;-50,10;-44,-2;-14,-8;-12,-22" thick=10 color=#262a30
+  part hull len=46 wid=16 hgt=15 shape=box round=3 y=3 color=#3c424c
+  part box w=18 h=3 d=8 x=30 y=5 z=5 color=#ff6020 emit=0.65 mirror=1
+  part box w=20 h=2 d=2 x=30 y=7 z=2 color=#16141a mirror=1
+  part box w=20 h=2 d=2 x=30 y=7 z=8 color=#16141a mirror=1
+  part dome rx=5 ry=4 rz=7 y=10 z=-10 color=#ff3a40 emit=0.5
+  part cone r=6 len=10 z=-33 color=#3c424c
+  part engine r=4 len=9 x=7 z=31 glow=#ff3a40 color=#16141a
+  part light r=1.6 x=48 z=6 y=3 color=#ff3a40 mirror=1
+
+# What it leaves: a pyre of tar.
+model e2_pyre
+  part plate pts="-14,-6;-4,-15;10,-12;16,0;9,13;-5,15;-15,6" thick=1.4 color=#16120e
+  part plate pts="-8,-4;-1,-9;7,-6;9,3;2,9;-7,6" y=1 thick=1 color=#ff6a20 emit=0.75
+  part box w=16 h=3 d=2.4 y=2 rot=30 color=#2a1e14
+  part box w=14 h=3 d=2.4 y=3 rot=-50 color=#2a1e14
+
+# Headsman: a long blade of a ship with one eye at its tip. It takes its time, and then it does not miss.
+model e2_headsman
+  part plate pts="-3,-58;3,-58;7,-10;4,34;-4,34;-7,-10" thick=6 color=#3c424c
+  part plate pts="7,-16;26,-6;30,14;22,18;18,4;6,2" thick=4 color=#262a30 mirror=1
+  part plate pts="20,-6;27,-3;29,12;25,13" y=2.6 thick=0.8 color=#ff3a40 emit=0.5 mirror=1
+  part hull len=26 wid=13 hgt=13 shape=hex z=18 y=3 color=#262a30
+  part gun r=2 len=20 z=-60 color=#16141a
+  part sphere r=4 z=-46 y=4 seg=8 color=#ff3a40 emit=0.85
+  part ring r=6 thick=1.2 z=-46 y=4 seg=10 color=#8a94a0
+  part engine r=3 len=9 x=4 z=36 glow=#ff3a40 color=#16141a
+  part box w=3 h=7 d=22 y=7 z=6 color=#3c424c
+
+# Baggage tug: three crates on a line behind a nervous little engine.
+model e2_baggage
+  part hull len=22 wid=14 hgt=11 shape=tear z=-26 color=#c8a060
+  part wing span=11 root=8 tip=4 sweep=5 z=-24 thick=1.4 color=#5a4630 stripe=#ffb040
+  part box w=2.4 h=2.4 d=54 z=8 color=#262a30
+  part box w=20 h=11 d=13 z=-6 color=#8a6a40
+  part box w=22 h=10 d=13 z=11 rot=5 color=#6a5a40
+  part box w=18 h=12 d=13 z=28 rot=-6 color=#8a6a40
+  part box w=21 h=2 d=2.4 z=-6 y=6 color=#ffb040
+  part box w=23 h=2 d=2.4 z=11 y=6 rot=5 color=#ff3a40
+  part box w=19 h=2 d=2.4 z=28 y=7 rot=-6 color=#ffb040
+  part light r=1.6 z=-34 y=3 color=#fff0c0
+  part engine r=2.4 len=6 x=8 z=-16 glow=#ffb040 color=#262a30
+
+# Mini-boss: the mine cruiser. A shield for a bow and an open stern full of horns.
+model e2_minecruiser
+  part plate pts="-52,-30;-34,-56;0,-66;34,-56;52,-30;40,-34;26,-46;0,-52;-26,-46;-40,-34" y=3 thick=18 color=#5a626e
+  part plate pts="-40,-40;0,-60;40,-40;0,-54" y=13 thick=1.6 color=#ff3a40 emit=0.55
+  part hull len=116 wid=38 hgt=24 shape=hex round=3 z=14 color=#3c424c
+  part box w=88 h=10 d=26 z=6 color=#262a30
+  part hull len=54 wid=16 hgt=14 shape=box round=3 x=44 z=16 color=#3c424c mirror=1
+  part box w=20 h=4 d=52 z=44 y=11 color=#16141a
+  part sphere r=6 z=26 y=14 seg=8 color=#4a4040
+  part sphere r=6 z=42 y=14 seg=8 color=#4a4040
+  part sphere r=6 z=58 y=14 seg=8 color=#4a4040
+  part light r=2 z=26 y=20 color=#ff3a40
+  part light r=2 z=42 y=20 color=#ff3a40
+  part light r=2 z=58 y=20 color=#ff3a40
+  part box w=22 h=14 d=18 z=-4 y=14 taper=0.3 color=#5a626e
+  part box w=16 h=2 d=4 z=-9 y=20 color=#ffc060 emit=0.6
+  part gun r=2.6 len=22 x=44 z=-18 y=4 color=#16141a mirror=1
+  part engine r=6 len=12 x=44 z=50 glow=#ff3a40 color=#16141a
+  part greeble n=20 w=80 d=20 y=6 z=6 size=4 seed=52 color=#4a505a
+
+# A link of its band: a drum with a red lid.
+model e2_bandmine
+  part disc r=9 h=9 seg=8 color=#262a30
+  part disc r=6.5 h=2 y=5.4 seg=8 color=#a02a30
+  part box w=24 h=3 d=4 color=#5a4630
+  part light r=2 y=7.4 color=#ffb040
+
+# ================================================================================================ 3 Unterschmiede
+
+# Ember flicker: a broken ring of hot glass round nothing (swarm, blinks).
+model e3_sember
+  part plate pts="-9,2;-8,-5;-3,-9;-2,-6;-5,-3;-6,3" thick=2.4 color=#ff6020 emit=0.5
+  part plate pts="-9,2;-8,-5;-3,-9;-2,-6;-5,-3;-6,3" rot=120 thick=2.4 color=#ff6020 emit=0.5
+  part plate pts="-9,2;-8,-5;-3,-9;-2,-6;-5,-3;-6,3" rot=240 thick=2.4 color=#ff6020 emit=0.5
+  part crystal r=2.4 len=7 color=#ffd0a0 emit=0.8
+
+# Chain link: an oval ring as thick as a hull; two of them and the red hot chain between.
+model e3_chainlink
+  part hull len=40 wid=8 hgt=9 shape=box round=2 x=11 color=#5a3a2c mirror=1
+  part hull len=22 wid=8 hgt=9 shape=box round=2 rot=90 z=-19 color=#5a3a2c
+  part hull len=22 wid=8 hgt=9 shape=box round=2 rot=90 z=19 color=#5a3a2c
+  part box w=4 h=2 d=28 x=11 y=5 color=#ff4a30 emit=0.55 mirror=1
+  part sphere r=5 seg=8 color=#33222a
+  part light r=2 y=5 color=#ffb080
+  part box w=16 h=3 d=3 color=#3a2a24
+  part engine r=2.4 len=6 x=11 z=22 glow=#ff6020 color=#181214
+
+# Smithy carrier: a bell furnace upside down between two chimneys; blooms of iron roll out of it.
+model e3_smithy
+  part hull len=62 wid=44 hgt=22 shape=blob color=#5a3a2c
+  part disc r=15 h=5 y=11 z=6 seg=10 color=#181214
+  part disc r=12 h=2 y=14 z=6 seg=10 color=#ff6020 emit=0.7
+  part ring r=15 thick=2.4 y=13 z=6 seg=10 color=#8a5a40
+  part disc r=7 h=22 x=26 y=8 z=20 seg=8 color=#33222a mirror=1
+  part disc r=5 h=2 x=26 y=20 z=20 seg=8 color=#ff4a30 emit=0.7 mirror=1
+  part plate pts="-30,-6;-38,-22;-20,-34;0,-26;20,-34;38,-22;30,-6;0,-14" thick=6 color=#33222a
+  part gun r=2.6 len=18 x=26 z=-32 color=#181214
+  part box w=30 h=3 d=5 y=8 z=-20 color=#ff4a30 emit=0.5
+  part engine r=5 len=10 x=12 z=34 glow=#ff6020 color=#181214
+  part greeble n=16 w=34 d=22 y=10 z=22 size=3.4 seed=77 color=#3a2a24
+
+# An iron bloom: a lump with a bright crack.
+model e3_bloom
+  part sphere rx=7 ry=6 rz=9 seg=7 color=#33222a noise=0.2
+  part plate pts="-1,-8;2,-3;-1,1;2,6;0,9;-3,4;0,0;-3,-4" y=5 thick=1.4 color=#ff6020 emit=0.8
+  part spike r=1.6 len=8 x=5 z=7 rot=150 color=#181214 mirror=1
+
+# Glass urchin: a ball of blades. Break it and they come out.
+model e3_urchin
+  part sphere r=11 seg=8 color=#181214
+  part crystal r=2.8 len=26 z=-15 color=#33222a
+  part crystal r=2.8 len=26 z=15 color=#33222a
+  part crystal r=2.8 len=26 x=15 rot=90 color=#33222a mirror=1
+  part crystal r=2.4 len=22 x=10 z=-10 rot=45 color=#5a2a30 mirror=1
+  part crystal r=2.4 len=22 x=10 z=10 rot=135 color=#5a2a30 mirror=1
+  part crystal r=2.4 len=16 y=9 pitch=90 color=#ff4a30 emit=0.7
+  part light r=1.6 z=-26 color=#ff4a30
+  part light r=1.6 z=26 color=#ff4a30
+  part light r=1.6 x=26 color=#ff4a30 mirror=1
+
+# One of its blades, set free.
+model e3_quillshard
+  part crystal r=3 len=22 color=#5a2a30
+  part crystal r=1.6 len=14 y=2 color=#ff4a30 emit=0.75
+  part plate pts="0,4;5,10;0,8;-5,10" thick=1 color=#181214
+
+# Drop hammer: a block of iron on a haft. Where the ring is, it will be.
+model e3_drophammer
+  part box w=46 h=20 d=24 z=-16 taper=0.12 color=#4a444a
+  part box w=48 h=5 d=5 z=-27 y=2 color=#ff4a30 emit=0.6
+  part box w=9 h=22 d=26 x=19 z=-16 color=#5a3a2c mirror=1
+  part hull len=48 wid=11 hgt=11 shape=box round=2 z=18 color=#5a3a2c
+  part hull len=4 wid=14 hgt=14 shape=box round=2 z=8 color=#8a5a40
+  part hull len=4 wid=14 hgt=14 shape=box round=2 z=26 color=#8a5a40
+  part engine r=5 len=10 z=44 glow=#ff6020 color=#181214
+  part engine r=3 len=8 x=16 z=0 glow=#ff4a30 color=#181214
+  part light r=2 y=11 z=-16 color=#ffb080
+
+# Magnet crane: an arm, a cable drum, and a plate that wants everything made of iron. You are.
+model e3_magcrane
+  part disc r=22 h=8 z=-14 seg=12 color=#4a444a
+  part ring r=22 thick=3 z=-14 seg=12 color=#8a2a2a
+  part ring r=13 thick=2 z=-14 y=4 seg=12 color=#ff4a30 emit=0.55
+  part disc r=6 h=7 z=-14 y=6 seg=8 color=#ff80e0 emit=0.5
+  part box w=9 h=7 d=46 z=18 y=5 color=#5a3a2c
+  part box w=2 h=9 d=44 x=6 z=18 y=5 color=#8a5a40 mirror=1
+  part box w=26 h=11 d=16 z=38 color=#33222a
+  part hull len=18 wid=11 hgt=11 shape=box round=2 rot=90 y=9 z=38 color=#8a5a40
+  part engine r=3.4 len=8 x=9 z=49 glow=#ff6020 color=#181214
+  part light r=1.6 x=12 z=32 y=7 color=#ffb080 mirror=1
+
+# Mini-boss: the wire drawer. Spools at both ends of a bench, and it strings the sky with hot wire.
+model e3_wiredrawer
+  part box w=168 h=12 d=20 z=8 color=#33222a
+  part hull len=30 wid=44 hgt=40 shape=box round=2 seg=12 rot=90 x=70 z=8 y=4 color=#8a5a40 mirror=1
+  part hull len=4 wid=52 hgt=48 shape=box round=2 seg=12 rot=90 x=54 z=8 y=4 color=#4a444a mirror=1
+  part hull len=4 wid=52 hgt=48 shape=box round=2 seg=12 rot=90 x=86 z=8 y=4 color=#4a444a mirror=1
+  part hull len=74 wid=40 hgt=26 shape=hex z=2 color=#5a3a2c
+  part disc r=13 h=6 y=14 z=-6 seg=10 color=#181214
+  part disc r=9 h=2 y=18 z=-6 seg=10 color=#ff6020 emit=0.75
+  part cone r=9 len=24 z=-46 color=#4a444a
+  part light r=3 z=-58 color=#ffb080
+  part box w=32 h=2 d=3 x=34 y=8 z=2 color=#ff4a30 emit=0.7 mirror=1
+  part box w=32 h=2 d=3 x=34 y=8 z=14 color=#ff4a30 emit=0.7 mirror=1
+  part gun r=2.4 len=20 x=16 z=-34 color=#181214
+  part engine r=6 len=12 x=12 z=42 glow=#ff6020 color=#181214
+  part greeble n=18 w=30 d=30 y=12 z=20 size=3.4 seed=39 color=#3a2a24
+
+# A pin its wire runs over.
+model e3_wirepin
+  part disc r=5 h=12 seg=8 color=#4a444a
+  part ring r=8 thick=2 y=3 seg=8 color=#8a5a40
+  part disc r=3.4 h=2 y=7 seg=6 color=#ff4a30 emit=0.8
+  part box w=20 h=2 d=2 y=3 color=#ff6020 emit=0.4
+
+# ================================================================================================ 4 Herz von Nadir
+
+# Ink blot: a drop with splashes that is not always there (swarm, fades).
+model e4_sblot
+  part sphere rx=6 ry=4 rz=7 seg=8 color=#2a2440
+  part sphere r=2.4 x=7 z=-5 seg=6 color=#2a2440
+  part sphere r=1.8 x=-7 z=3 seg=6 color=#2a2440
+  part sphere r=2 x=4 z=9 seg=6 color=#2a2440
+  part sphere r=1.3 x=-4 z=-9 seg=6 color=#2a2440
+  part light r=1.8 y=3 z=-2 color=#c070ff
+
+# File serpent: a reading head with a quill on each side; drawer after drawer behind it.
+model e4_fileserpent
+  part box w=20 h=10 d=20 taper=0.1 color=#d8d4cc
+  part cone r=8 len=13 z=-15 seg=4 color=#9a948a
+  part plate pts="8,-6;22,-18;30,-34;24,-20;14,-4;9,2" thick=1.4 color=#f0ece4 mirror=1
+  part box w=1 h=2 d=24 x=20 z=-16 rot=30 color=#ffd060 emit=0.4 mirror=1
+  part disc r=5 h=3 y=6 z=-2 seg=10 color=#c070ff emit=0.7
+  part box w=14 h=2 d=3 y=6 z=7 color=#ffd060
+  part light r=1.4 x=5 z=-14 y=3 color=#c070ff mirror=1
+
+# One of its drawers: pull it out and the rest goes its own way.
+model e4_drawer
+  part box w=22 h=10 d=17 color=#7a746a
+  part box w=18 h=1.4 d=12.5 y=5.2 color=#2a2440
+  part box w=16 h=2.4 d=1.6 y=6.6 z=-4 color=#fffaf0
+  part box w=16 h=2.4 d=1.6 y=6.6 z=0 color=#c070ff
+  part box w=16 h=2.4 d=1.6 y=6.6 z=4 color=#fffaf0
+  part box w=7 h=3 d=2 z=9.6 color=#ffd060
+  part light r=1.2 x=9 z=-7 y=6 color=#c070ff
+
+# Mirror file: a great book standing open; its covers are polished and read you back.
+model e4_mirrorfile
+  part plate pts="-2,-20;-30,-28;-34,-16;-30,0;-2,6" y=2 thick=6 color=#f0ece4 emit=0.08
+  part plate pts="2,-20;30,-28;34,-16;30,0;2,6" y=2 thick=6 color=#f0ece4 emit=0.08
+  part plate pts="-5,-17;-27,-23;-29,-15;-26,-4;-5,1" y=6 thick=1 color=#d8c8ff emit=0.5
+  part plate pts="5,-17;27,-23;29,-15;26,-4;5,1" y=6 thick=1 color=#d8c8ff emit=0.5
+  part hull len=40 wid=8 hgt=12 shape=box round=3 z=-2 color=#ffd060
+  part plate pts="-26,4;26,4;20,24;-20,24" thick=5 color=#2a2440
+  part box w=20 h=3 d=12 y=4 z=15 color=#9a948a
+  part sphere r=5 y=7 z=15 seg=8 color=#c070ff emit=0.8
+  part light r=1.4 x=21 z=8 y=4 color=#ffd060 mirror=1
+
+# Copyist: two arms, two pens and an ear. Whatever you fire it writes down and sends back.
+model e4_copyist
+  part disc r=15 h=9 seg=10 color=#d8d4cc
+  part disc r=10 h=4 y=6 seg=10 color=#2a2440
+  part ring r=10 thick=1.4 y=8 seg=12 color=#c070ff emit=0.6
+  part sphere r=4 y=9 seg=8 color=#ffd060 emit=0.8
+  part box w=4 h=4 d=22 x=19 z=-7 rot=52 color=#9a948a mirror=1
+  part box w=3.4 h=4 d=20 x=26 z=-23 rot=-14 color=#d8d4cc mirror=1
+  part cone r=2.4 len=9 x=23 z=-36 rot=-14 color=#2a2440 mirror=1
+  part disc r=3.4 h=5 x=28 z=-13 seg=8 color=#ffd060 mirror=1
+  part plate pts="-10,10;10,10;14,26;-14,26" thick=3 color=#fffaf0
+  part box w=18 h=1 d=1.4 y=2 z=15 color=#9a948a
+  part box w=20 h=1 d=1.4 y=2 z=19 color=#9a948a
+  part box w=22 h=1 d=1.4 y=2 z=23 color=#9a948a
+
+# Ground: false topiary. Asleep it is a building among buildings; awake a hedge with thorns and a gun in it.
+model e4_topiary
+  part ring r=20 thick=7 seg=10 color=#3a5a34
+  part sphere r=8 x=18 z=-18 seg=7 color=#4a6e40 mirror=1
+  part sphere r=8 x=18 z=18 seg=7 color=#4a6e40 mirror=1
+  part spike r=1.8 len=14 z=-30 color=#c8ccb0
+  part spike r=1.8 len=14 z=30 rot=180 color=#c8ccb0
+  part spike r=1.8 len=14 x=30 rot=90 color=#c8ccb0 mirror=1
+  part disc r=11 h=6 y=5 seg=8 color=#d8d4cc group=head pivot=0,0
+  part gun r=2.4 len=26 y=9 z=-17 color=#2a2440 group=head pivot=0,0
+  part box w=14 h=4 d=6 y=9 z=5 color=#9a948a group=head pivot=0,0
+  part light r=2.6 y=11 z=-2 color=#c070ff group=head pivot=0,0
+
+# Dome keeper: a gardener under its own glasshouse; the ribs show how far it reaches.
+model e4_domekeeper
+  part ring r=30 thick=2 seg=12 color=#d8d4cc
+  part box w=2 h=3 d=60 color=#d8d4cc
+  part box w=2 h=3 d=60 rot=60 color=#d8d4cc
+  part box w=2 h=3 d=60 rot=120 color=#d8d4cc
+  part disc r=28 h=0.8 seg=12 y=-2 color=#3a5a44 emit=0.1
+  part ring r=16 thick=1.2 y=4 seg=12 color=#ffd060 emit=0.45
+  part hull len=24 wid=16 hgt=13 shape=hex y=4 color=#9a948a
+  part sphere r=6 y=12 seg=10 color=#a0ffc0 emit=0.75
+  part spike r=1.6 len=14 x=30 rot=90 color=#ffd060 mirror=1
+  part spike r=1.6 len=14 z=-35 color=#ffd060
+  part spike r=1.6 len=14 z=35 rot=180 color=#ffd060
+
+# Mini-boss: the shredder. Two rollers of teeth in a white frame, and a bay for the strips.
+model e4_shredder
+  part box w=130 h=22 d=22 z=-44 color=#d8d4cc
+  part hull len=112 wid=20 hgt=20 shape=box round=2 rot=90 z=-26 y=6 color=#2a2440
+  part hull len=112 wid=20 hgt=20 shape=box round=2 rot=90 z=-4 y=6 color=#3a3450
+  part greeble n=60 w=108 d=16 y=15 z=-26 size=3.4 seed=11 color=#9a948a
+  part greeble n=60 w=108 d=16 y=15 z=-4 size=3.4 seed=12 color=#9a948a
+  part box w=18 h=30 d=88 x=66 z=-8 color=#d8d4cc mirror=1
+  part box w=10 h=3 d=66 x=66 y=16 z=-8 color=#ffd060 mirror=1
+  part hull len=60 wid=88 hgt=26 shape=hex z=34 color=#9a948a
+  part disc r=17 h=4 y=14 z=34 seg=10 color=#c070ff emit=0.7
+  part ring r=19 thick=3 y=14 z=34 seg=10 color=#ffd060
+  part gun r=3 len=20 x=66 z=-60 color=#2a2440 mirror=1
+  part engine r=7 len=14 x=34 z=66 glow=#c070ff color=#2a2440
+  part light r=2.6 x=66 z=30 y=17 color=#ff3a40 mirror=1
+
+# A strip of a file nobody needs any more, folded into a dart.
+model e4_strip
+  part plate pts="0,-12;4,9;1,7;0,10;-1,7;-4,9" thick=1.2 color=#fffaf0
+  part plate pts="0,-9;1.4,6;-1.4,6" y=1.4 thick=1 color=#d8d4cc
+  part light r=1 z=4 y=2 color=#c070ff
+
+# ================================================================================================ 5 Revision
+
+# Swinging seal: red wax on a gold cord (swarm, pendulum).
+model e5_sseal
+  part disc r=7 h=4 seg=9 color=#b02a2a
+  part disc r=4.4 h=2 y=2.6 seg=9 color=#d84a40
+  part box w=5 h=1 d=1.4 y=4 color=#ffd060 emit=0.5
+  part box w=1.4 h=1 d=5 y=4 color=#ffd060 emit=0.5
+  part plate pts="-3,6;-5,17;-2,14;0,17;2,14;5,17;3,6" thick=1 color=#ffd060
+
+# Assessor: a judge's bench that flies, a tall back and two armrests with guns; the jurors go round it.
+model e5_assessor
+  part box w=34 h=12 d=16 z=4 color=#ece8e0
+  part plate pts="-20,12;-24,34;-10,30;0,40;10,30;24,34;20,12" y=3 thick=8 color=#ece8e0
+  part plate pts="-13,14;-15,27;0,32;15,27;13,14" y=8 thick=1 color=#b02a2a
+  part box w=9 h=9 d=40 x=20 z=-6 color=#d0ccc4 mirror=1
+  part gun r=2 len=14 x=20 z=-32 color=#4a4e54 mirror=1
+  part box w=24 h=3 d=5 y=7 z=-3 color=#ffd060
+  part sphere r=5 y=9 z=3 seg=10 color=#ffd060 emit=0.8
+  part engine r=3 len=9 x=9 z=38 glow=#ffd060 color=#4a4e54
+  part light r=1.6 x=20 z=14 y=5 color=#ff4040 mirror=1
+
+# A juror: an open hand of white enamel held up against your shots.
+model e5_juror
+  part plate pts="-12,-4;-8,-12;0,-15;8,-12;12,-4;10,6;0,11;-10,6" thick=4 color=#ece8e0
+  part plate pts="-7,-3;0,-10;7,-3;0,5" y=2.6 thick=1 color=#b02a2a
+  part box w=3 h=3 d=10 z=14 color=#ffd060
+  part light r=1.8 y=4 z=-3 color=#ffd060
+
+# Mortar scow of the Reserve: an open barge under a tarpaulin, two fat tubes amidships.
+model e5_mortarscow
+  part plate pts="-20,-36;20,-36;28,-24;28,34;20,42;-20,42;-28,34;-28,-24" thick=11 color=#7a7e84
+  part plate pts="-16,-31;16,-31;22,-21;22,30;15,36;-15,36;-22,30;-22,-21" y=5.4 thick=1.6 color=#4a4e54
+  part disc r=10 h=14 z=-12 y=9 seg=10 color=#3a3e44
+  part disc r=10 h=14 z=14 y=9 seg=10 color=#3a3e44
+  part disc r=7 h=1.6 z=-12 y=16.4 seg=10 color=#ff8a20 emit=0.75
+  part disc r=7 h=1.6 z=14 y=16.4 seg=10 color=#ff8a20 emit=0.75
+  part box w=58 h=2 d=3 z=1 y=7 color=#ff8a20
+  part plate pts="-20,26;20,26;17,36;-17,36" y=9 thick=5 color=#c8c0b0
+  part engine r=4 len=9 x=14 z=46 glow=#ff8a20 color=#4a4e54
+  part light r=1.6 x=25 z=-26 y=7 color=#ff4040 mirror=1
+
+# Distrainer: a clerk with a net. What it takes it has already entered in the books.
+model e5_distrainer
+  part hull len=26 wid=13 hgt=10 shape=box round=3 color=#ece8e0
+  part box w=14 h=2 d=4 y=5.6 z=-4 color=#b02a2a
+  part plate pts="-5,-13;-22,-26;-16,-34;0,-26;16,-34;22,-26;5,-13" thick=2 color=#b02a2a
+  part ring r=9 thick=1.2 z=-29 seg=10 color=#ffd060
+  part box w=17 h=0.8 d=0.8 z=-29 color=#ffd060
+  part box w=0.8 h=0.8 d=17 z=-29 color=#ffd060
+  part box w=12 h=7 d=8 z=15 y=1 color=#9a948a
+  part light r=1.6 x=4 z=-9 y=5 color=#70ffb0 mirror=1
+  part engine r=2.2 len=7 x=8 z=10 glow=#ffd060 color=#4a4e54
+
+# Polar lens: a lens of aurora held between two horns; light bends round it, and so do shots.
+model e5_polarlens
+  part plate pts="-10,-32;-30,-22;-40,0;-30,22;-10,32;-24,16;-30,0;-24,-16" thick=5 color=#2a5a4a
+  part plate pts="10,-32;30,-22;40,0;30,22;10,32;24,16;30,0;24,-16" thick=5 color=#2a5a4a
+  part disc r=20 h=1 seg=20 color=#1e4a3a emit=0.15
+  part ring r=20 thick=1.4 seg=24 y=1 color=#70ffb0 emit=0.55
+  part ring r=11 thick=1 seg=20 y=2 color=#a8ffe0 emit=0.5
+  part crystal r=4 len=16 y=4 color=#dfffee emit=0.8
+  part light r=2 z=-32 x=10 color=#70ffb0 mirror=1
+  part light r=2 z=32 x=10 color=#70ffb0 mirror=1
+
+# Ground: a sealed wagon: white, windowless, red bands across every door. Whatever is in it, somebody wants it badly.
+model e5_sealedwagon
+  part box w=26 h=14 d=52 z=4 color=#ece8e0
+  part box w=27.5 h=3 d=4 z=-8 y=6 color=#b02a2a
+  part box w=27.5 h=3 d=4 z=10 y=6 color=#b02a2a
+  part box w=4 h=3 d=53 z=4 y=7 color=#b02a2a
+  part disc r=6 h=3 y=9 z=1 seg=10 color=#d84a40
+  part box w=3 h=1 d=8 y=11 z=1 color=#ffd060 emit=0.5
+  part box w=22 h=10 d=12 z=-28 y=-1 taper=0.2 color=#4a4e54
+  part box w=17 h=2 d=4 z=-31 y=5 color=#a8c8ff emit=0.4
+  part box w=5 h=8 d=11 x=14 z=-14 y=-3 color=#1a1c20 mirror=1
+  part box w=5 h=8 d=11 x=14 z=6 y=-3 color=#1a1c20 mirror=1
+  part box w=5 h=8 d=11 x=14 z=22 y=-3 color=#1a1c20 mirror=1
+  part light r=1.5 x=8 z=-35 color=#fff4d0 mirror=1
+
+# Ground: an outrider on three wheels.
+model e5_outrider
+  part hull len=32 wid=9 hgt=8 shape=arrow color=#7a7e84
+  part box w=5 h=8 d=11 z=-13 color=#1a1c20
+  part box w=5 h=8 d=11 x=9 z=11 color=#1a1c20 mirror=1
+  part box w=20 h=3 d=4 z=10 color=#4a4e54
+  part disc r=5.4 h=4 y=6 z=4 seg=8 color=#ff8a20 group=head pivot=0,4
+  part gun r=1.4 len=15 y=7.5 z=-6 color=#2a2c30 group=head pivot=0,4
+  part light r=1.4 y=9 z=5 color=#ff4040 group=head pivot=0,4
+
+# Mini-boss: the floating dock. A U of cranes round a slip; the Reserve comes out of it wrapped as it was.
+model e5_drydock
+  part box w=26 h=26 d=128 x=58 color=#7a7e84 mirror=1
+  part box w=142 h=22 d=26 z=56 color=#7a7e84
+  part box w=90 h=6 d=86 z=2 y=-6 color=#3a3e44
+  part box w=70 h=2 d=4 z=-34 y=-2 color=#ff8a20 emit=0.6
+  part box w=70 h=2 d=4 z=-8 y=-2 color=#ff8a20 emit=0.45
+  part box w=70 h=2 d=4 z=18 y=-2 color=#ff8a20 emit=0.3
+  part box w=138 h=6 d=8 z=-20 y=16 color=#ff8a20
+  part box w=14 h=10 d=14 x=20 z=-20 y=17 color=#4a4e54
+  part box w=16 h=6 d=104 x=58 y=15 color=#4a4e54 mirror=1
+  part box w=20 h=14 d=20 x=58 z=48 y=18 taper=0.3 color=#c8c0b0 mirror=1
+  part disc r=7 h=6 x=58 z=-50 y=16 seg=8 color=#3a3e44 mirror=1
+  part gun r=2.6 len=22 x=58 z=-68 y=16 color=#2a2c30 mirror=1
+  part disc r=14 h=3 z=26 y=-1 seg=12 color=#ffb060 emit=0.6
+  part engine r=7 len=12 x=40 z=74 glow=#ff8a20 color=#4a4e54
+  part greeble n=30 w=120 d=18 y=12 z=56 size=4 seed=93 color=#5a5e64
+  part light r=2.4 x=70 z=-60 y=14 color=#ff4040 mirror=1
+
+# ================================================================================================ 6 Klarglas
+
+# Sealing wax: a red drop on its way to a place that needs a seal (swarm, plunges).
+model e6_swax
+  part hull len=22 wid=10 hgt=9 shape=tear rot=180 color=#c03030
+  part crystal r=2 len=9 z=-7 y=3 color=#ff8070 emit=0.7
+  part ring r=5.4 thick=1.2 z=3 y=1 seg=9 color=#ffd060
+
+# Vault kraken: a safe door with eight arms. Within its reach everything electrical forgets what it is for.
+model e6_vaultkraken
+  part disc r=17 h=11 seg=12 color=#4a4656
+  part ring r=17 thick=2.4 y=4 seg=12 color=#6a6478
+  part disc r=9 h=3 y=7 seg=8 color=#2a2830
+  part box w=16 h=2.4 d=2.4 y=9 color=#ffd060
+  part box w=2.4 h=2.4 d=16 y=9 color=#ffd060
+  part light r=2.4 y=11 color=#b080ff
+  part plate pts="-3,-14;-6,-26;-2,-38;4,-44;1,-36;0,-27;4,-14" rot=22 thick=3.4 color=#4a4656
+  part plate pts="-3,-14;-6,-26;-2,-38;4,-44;1,-36;0,-27;4,-14" rot=67 thick=3.4 color=#3a3644
+  part plate pts="-3,-14;-6,-26;-2,-38;4,-44;1,-36;0,-27;4,-14" rot=112 thick=3.4 color=#4a4656
+  part plate pts="-3,-14;-6,-26;-2,-38;4,-44;1,-36;0,-27;4,-14" rot=157 thick=3.4 color=#3a3644
+  part plate pts="-3,-14;-6,-26;-2,-38;4,-44;1,-36;0,-27;4,-14" rot=202 thick=3.4 color=#4a4656
+  part plate pts="-3,-14;-6,-26;-2,-38;4,-44;1,-36;0,-27;4,-14" rot=247 thick=3.4 color=#3a3644
+  part plate pts="-3,-14;-6,-26;-2,-38;4,-44;1,-36;0,-27;4,-14" rot=292 thick=3.4 color=#4a4656
+  part plate pts="-3,-14;-6,-26;-2,-38;4,-44;1,-36;0,-27;4,-14" rot=337 thick=3.4 color=#3a3644
+  part ring r=13 thick=1 y=6 seg=16 color=#b080ff emit=0.6
+
+# Cellar ghost: a lamp in a cowl that walks under the floor.
+model e6_cellarghost
+  part plate pts="0,-26;14,-18;20,0;17,16;24,34;12,26;6,36;0,27;-6,36;-12,26;-24,34;-17,16;-20,0;-14,-18" thick=6 color=#4a4656
+  part plate pts="0,-20;9,-14;13,0;10,14;0,20;-10,14;-13,0;-9,-14" y=4 thick=3 color=#6a6478
+  part disc r=7 h=3 y=7 z=-6 seg=10 color=#1a1820
+  part light r=2.4 x=3.4 z=-7 y=9 color=#d0b0ff mirror=1
+  part box w=2 h=2 d=16 x=19 z=-8 rot=-16 color=#ffd060 mirror=1
+  part sphere r=4 x=22 z=-18 y=1 seg=8 color=#b080ff emit=0.8
+
+# Blank cheque, unfolded: a paper trap with a stamp for a tongue.
+model e6_blankcheque
+  part plate pts="-24,-20;-6,-14;0,-22;6,-14;24,-20;20,-2;-20,-2" y=1 thick=2.4 color=#fffaf0
+  part plate pts="-20,2;20,2;24,20;8,14;0,24;-8,14;-24,20" y=1 thick=2.4 color=#ece8e0
+  part spike r=1.6 len=8 x=5 z=-3 rot=180 y=2 color=#b02a2a mirror=1
+  part spike r=1.6 len=8 x=13 z=-3 rot=180 y=2 color=#b02a2a mirror=1
+  part spike r=1.6 len=8 x=9 z=3 y=2 color=#b02a2a mirror=1
+  part disc r=6 h=4 y=1 seg=10 color=#b02a2a
+  part box w=7 h=1.4 d=2 y=4 color=#ffd060 emit=0.6
+  part box w=14 h=1 d=1.4 y=3 z=-10 color=#9a948a
+  part box w=14 h=1 d=1.4 y=3 z=10 color=#9a948a
+
+# Patcher: a harbour tender with a welding arm and a reel of plate; it makes good what you broke.
+model e6_patcher
+  part hull len=40 wid=18 hgt=12 shape=blob color=#9a8a6a
+  part box w=12 h=7 d=13 y=6 z=-4 taper=0.25 color=#ece8e0
+  part hull len=20 wid=13 hgt=13 shape=box round=2 rot=90 y=6 z=15 color=#c8ccd4
+  part box w=3 h=4 d=26 x=14 z=-17 rot=16 color=#5a5040 mirror=1
+  part box w=9 h=5 d=5 x=17 z=-30 color=#5a5040 mirror=1
+  part light r=2.6 x=17 z=-34 color=#70ffb0 mirror=1
+  part box w=20 h=2 d=3 y=6 z=4 color=#ffb040
+  part box w=7 h=2 d=2.4 y=10 z=-4 color=#70ffb0 emit=0.8
+  part box w=2.4 h=2 d=7 y=10 z=-4 color=#70ffb0 emit=0.8
+  part engine r=3 len=8 x=7 z=22 glow=#ffb040 color=#5a5040
+
+# Mini-boss: the paragraph. Two hooks grown into each other round a red seal, turning. It quotes you.
+model e6_paragraph
+  part plate pts="-6,-66;20,-64;38,-46;36,-34;24,-32;22,-42;10,-50;-4,-50;-14,-42;-12,-30;4,-18;-10,-6;-32,-24;-36,-44;-24,-60" y=2 thick=12 color=#ece8e0
+  part plate pts="6,66;-20,64;-38,46;-36,34;-24,32;-22,42;-10,50;4,50;14,42;12,30;-4,18;10,6;32,24;36,44;24,60" y=2 thick=12 color=#ece8e0
+  part plate pts="-4,-60;16,-58;30,-44;24,-40;12,-54;-6,-55;-20,-44;-18,-28;-26,-30;-28,-46;-18,-56" y=9 thick=1.6 color=#ffd060 emit=0.45
+  part plate pts="4,60;-16,58;-30,44;-24,40;-12,54;6,55;20,44;18,28;26,30;28,46;18,56" y=9 thick=1.6 color=#ffd060 emit=0.45
+  part disc r=22 h=16 seg=12 color=#b02a2a
+  part ring r=22 thick=3 y=8 seg=12 color=#d84a40
+  part sphere r=9 y=11 seg=10 color=#ffd060 emit=0.8
+  part sphere r=7 x=30 z=-34 y=3 seg=8 color=#b02a2a
+  part sphere r=7 x=-30 z=34 y=3 seg=8 color=#b02a2a
+  part light r=2.6 x=30 z=-34 y=11 color=#ff4040
+  part light r=2.6 x=-30 z=34 y=11 color=#ff4040

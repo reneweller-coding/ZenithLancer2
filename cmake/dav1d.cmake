@@ -51,6 +51,11 @@ endif()
 
 set( _dav1d_inc ${DAV1D_GEN} ${DAV1D_SRC} ${DAV1D_SRC}/include ${DAV1D_SRC}/include/dav1d )
 if( MSVC )
+    # MSVC 14.52's preprocessor stops at __has_include_next even behind a false defined(__clang__): the header goes
+    # into the generated folder, first on the path, without that line's question.
+    file( READ ${DAV1D_SRC}/include/compat/msvc/stdatomic.h _atomic )
+    string( REPLACE "defined(__clang__) && __has_include_next(<stdatomic.h>)" "0" _atomic "${_atomic}" )
+    file( WRITE ${DAV1D_GEN}/stdatomic.h "${_atomic}" )
     list( APPEND _dav1d_inc ${DAV1D_SRC}/include/compat/msvc )
 endif()
 

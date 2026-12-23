@@ -8,7 +8,7 @@ set( CMAKE_POLICY_VERSION_MINIMUM 3.5 )
 set( CMAKE_POLICY_DEFAULT_CMP0091 NEW )
 set( CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>" )
 
-project( ZenithLancer2 VERSION 1.2.0 LANGUAGES C CXX )
+project( ZenithLancer2 VERSION 2.0.0 LANGUAGES C CXX )
 
 set( CMAKE_CXX_STANDARD 20 )
 set( CMAKE_CXX_STANDARD_REQUIRED ON )
@@ -31,18 +31,21 @@ FetchContent_Declare( raylib
 FetchContent_MakeAvailable( raylib )
 include( ${CMAKE_SOURCE_DIR}/cmake/dav1d.cmake )
 
-file( GLOB ZENITH_SOURCES CONFIGURE_DEPENDS ${CMAKE_SOURCE_DIR}/src/*.cpp ${CMAKE_SOURCE_DIR}/src/*.h )
+file( GLOB ZENITH_SOURCES CONFIGURE_DEPENDS ${CMAKE_SOURCE_DIR}/src/*.cpp ${CMAKE_SOURCE_DIR}/src/*.h
+                                             ${CMAKE_SOURCE_DIR}/part/*.h )
 add_executable( ZenithLancer2 WIN32 ${ZENITH_SOURCES} )
 target_link_libraries( ZenithLancer2 PRIVATE raylib dav1d )
+# src/ is the same in every part (tools/sync_core.py), part/Part.h names this one.
+target_include_directories( ZenithLancer2 PRIVATE ${CMAKE_SOURCE_DIR}/part )
 # The data (models, enemies, weapons, missions, texts) and the assets are read from beside the program, else from
 # the source tree; --data DIR points elsewhere.
 target_compile_definitions( ZenithLancer2 PRIVATE ZENITH_ROOT="${CMAKE_SOURCE_DIR}"
-                                                 ZENITH_VERSION="${PROJECT_VERSION}" )
+                                                 ZENITH_VERSION="${PROJECT_VERSION}" ZENITH_FILM=1 )
 if( MSVC )
     if( EXISTS ${CMAKE_SOURCE_DIR}/res/zenithlancer.rc )
         target_sources( ZenithLancer2 PRIVATE ${CMAKE_SOURCE_DIR}/res/zenithlancer.rc )
     endif()
-    target_compile_options( ZenithLancer2 PRIVATE /W4 /permissive- /utf-8 /wd4244 /wd4267 /wd4305 /wd4100 )
+    target_compile_options( ZenithLancer2 PRIVATE /MP6 /W4 /permissive- /utf-8 /wd4244 /wd4267 /wd4305 /wd4100 )
     target_compile_definitions( ZenithLancer2 PRIVATE _CRT_SECURE_NO_WARNINGS )
     # A window program without a console that still starts in main().
     target_link_options( ZenithLancer2 PRIVATE /ENTRY:mainCRTStartup )
@@ -74,11 +77,13 @@ add_test( NAME achievements COMMAND ZenithLancer2 --achievements )
 add_test( NAME missions COMMAND ZenithLancer2 --simall --difficulty 2 )
 # A mission recorded and played back from its file ends the same to the bit (episode 1 and the boss rush).
 add_test( NAME replays COMMAND ZenithLancer2 --replaytest )
+# What is drawn between two steps (90, 120, 144 pictures a second): on its way, evenly, the World untouched.
+add_test( NAME motion COMMAND ZenithLancer2 --motiontest )
 # The golden replays (tests/golden): flights recorded once must end the same to the bit, so any change to the
 # simulation shows (a wanted one: ZenithLancer2 --goldenmake tests/golden records them anew).
 add_test( NAME golden COMMAND ZenithLancer2 --goldentest ${CMAKE_SOURCE_DIR}/tests/golden )
 # The screens played through by scripts (a hidden window; the saves go to a test folder in the build).
-foreach( flow campaign arcade boss modes )
+foreach( flow campaign arcade boss modes expedition )
     add_test( NAME app_${flow} COMMAND ZenithLancer2 --apptest ${CMAKE_SOURCE_DIR}/tools/apptest_${flow}.txt )
     set_tests_properties( app_${flow} PROPERTIES ENVIRONMENT "ZENITH_HOME=${CMAKE_BINARY_DIR}/testhome_${flow}" )
 endforeach()

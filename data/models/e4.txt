@@ -1,10 +1,16 @@
-# Episode 4 of part two: the models of its enemies (tools/gen_enemies2.py).
+# Episode 4 of part two: the models of its enemies (first written by tools/gen_enemies2.py, since then by
+# hand: do not let it write over them).
 
-# Archivmotte (Archive Moth): archive, mote.
+# Archivmotte (Archive Moth): an open book on the wing, gold lines on its pages.
 model e4_mote
-  part sphere r=7.392 color=#d8d4cc
-  part ring r=11.088 thick=1.584 color=#ffd060 emit=0.7 group=spin spin=210
-  part light r=2.64 y=5.28 color=#ffd060
+  part plate pts="0,-9;6,-11;13,-10;14,8;7,8;0,10" thick=1.4 y=1.4 roll=-10 color=#d8d4cc mirror=1
+  part plate pts="0,-10;15,-12;16,10;0,11" thick=1.2 roll=-10 color=#8a6a30 mirror=1
+  part box w=2.6 h=3 d=22 y=0.6 color=#9a948a
+  part box w=8 h=0.6 d=1.1 x=7.4 y=3.4 z=-5.4 roll=-10 color=#ffd060 emit=0.45 mirror=1
+  part box w=8 h=0.6 d=1.1 x=7.4 y=3.4 z=-1.4 roll=-10 color=#ffd060 emit=0.45 mirror=1
+  part box w=5 h=0.6 d=1.1 x=6 y=3.2 z=2.6 roll=-10 color=#ffd060 emit=0.45 mirror=1
+  part spike r=0.7 len=6 x=2 z=-13 rot=18 color=#9a948a mirror=1
+  part light r=1.3 y=2.4 z=-10 color=#ffd060
 
 # Federkiel (Quill Wing): archive, wing.
 model e4_quill
@@ -12,59 +18,91 @@ model e4_quill
   part wing span=20.02 root=15.4 tip=6.16 sweep=7.7 z=0 thick=1.232 color=#9a948a stripe=#ffd060
   part light r=1.848 y=3.696 color=#ffd060
 
-# Griffel (Stylus): archive, dart.
+# Griffel (Stylus): a pen, its golden nib slit and pierced, two vanes at the cap.
 model e4_stylus
-  part hull len=33 wid=10.56 hgt=5.94 shape=dart color=#d8d4cc
-  part wing span=13.86 root=14.85 tip=3.96 sweep=9.9 z=3.96 thick=1.32 color=#9a948a stripe=#ffd060
-  part engine r=2.31 len=5.94 z=14.85 glow=#ffd060 color=#d8d4cc
+  part plate pts="0,-20;3,-13;6,-6;4.6,1;-4.6,1;-6,-6;-3,-13" thick=3 color=#c8a040
+  part box w=0.9 h=0.8 d=11 y=1.5 z=-12.4 color=#1a1c20
+  part disc r=1.5 h=0.8 y=1.5 z=-6 color=#1a1c20
+  part hull len=24 wid=9 hgt=8 shape=cigar z=9 color=#d8d4cc
+  part disc r=4.8 h=3 z=1.6 pitch=90 color=#c8a040
+  part disc r=5 h=2 z=12 pitch=90 color=#c8a040
+  part wing x=2 span=9 root=8 tip=3 sweep=7 z=12 thick=1.2 color=#9a948a stripe=#ffd060
+  part engine r=2.6 len=5 z=20 glow=#ffd060 color=#9a948a
 
-# Siegel (Seal): archive, jelly.
+# Siegel (Seal): a wax seal, its rim run out in lobes, a glyph pressed into it, two ribbons behind.
 model e4_seal
-  part disc r=17.424 h=5.808 seg=12 color=#d8d4cc
-  part dome r=11.616 ry=7.744 y=4.84 color=#ffd060 emit=0.4
-  part spike r=1.936 len=19.36 x=0 z=-14.52 y=-0.968 pitch=-30 rot=0 color=#9a948a mirror=0
-  part spike r=1.936 len=19.36 x=12.5747 z=-7.26 y=-0.968 pitch=-30 rot=60 color=#9a948a mirror=0
-  part spike r=1.936 len=19.36 x=12.5747 z=7.26 y=-0.968 pitch=-30 rot=120 color=#9a948a mirror=0
-  part spike r=1.936 len=19.36 x=1.77819e-15 z=14.52 y=-0.968 pitch=-30 rot=180 color=#9a948a mirror=0
-  part spike r=1.936 len=19.36 x=-12.5747 z=7.26 y=-0.968 pitch=-30 rot=240 color=#9a948a mirror=0
-  part spike r=1.936 len=19.36 x=-12.5747 z=-7.26 y=-0.968 pitch=-30 rot=300 color=#9a948a mirror=0
+  part plate pts="4,12;11,10;17,29;11,27;7,32" thick=1.2 y=-1 color=#b08a38 mirror=1
+  part plate pts="0,-19;5,-17;9,-20;13,-15;18,-14;17,-8;21,-4;18,1;20,6;15,9;14,15;8,15;5,20;0,17;-5,20;-8,15;-14,15;-15,9;-20,6;-18,1;-21,-4;-17,-8;-18,-14;-13,-15;-9,-20;-5,-17" thick=5 color=#d8d4cc
+  part ring r=13 thick=1.3 y=2.6 color=#c8a040
+  part disc r=11.6 h=1.6 y=2.6 color=#9a948a
+  part box w=2.4 h=1.4 d=17 y=4 color=#ffd060 emit=0.5
+  part box w=2.4 h=1.4 d=9 x=3.4 y=4 z=-3 rot=-50 color=#ffd060 emit=0.5 mirror=1
+  part spike r=2 len=7 z=-21 color=#c8a040
 
-# Hauptbuch (Ledger): archive, hulk.
+# Hauptbuch (Ledger): a closed book of accounts, bound, clasped, cornered in brass, and flown.
 model e4_ledger
-  part hull len=58.52 wid=43.12 hgt=12.32 shape=hex round=2 color=#d8d4cc
-  part greeble n=26 w=30.8 d=43.12 y=6.16 size=2.464 seed=133 color=#9a948a
-  part box w=15.4 h=6.16 d=18.48 y=6.16 z=12.32 color=#9a948a
-  part engine r=3.696 len=9.24 x=11.088 z=30.8 glow=#ffd060 color=#d8d4cc
-  part gun r=1.848 len=18.48 x=17.248 y=7.392 z=-15.4 color=#9a948a
-  part light r=1.848 x=18.48 y=7.392 z=-18.48 color=#ffd060
+  part box w=40 h=9 d=52 x=2 y=1 color=#ece6d8
+  part box w=41 h=2.4 d=56 y=7 color=#9a948a
+  part hull len=58 wid=9 hgt=11 shape=box round=3 x=-20 y=3 color=#7a746a
+  part box w=10 h=2 d=3 x=-20 y=8.4 z=-17 color=#c8a040
+  part box w=10 h=2 d=3 x=-20 y=8.4 color=#c8a040
+  part box w=10 h=2 d=3 x=-20 y=8.4 z=17 color=#c8a040
+  part plate pts="21,-29;21,-17;9,-29" thick=2 y=8.4 color=#c8a040
+  part plate pts="21,29;21,17;9,29" thick=2 y=8.4 color=#c8a040
+  part box w=9 h=4 d=6 x=20 y=7 z=-7 color=#c8a040
+  part box w=9 h=4 d=6 x=20 y=7 z=9 color=#c8a040
+  part disc r=9 h=2 y=8.6 color=#c8a040
+  part ring r=6 thick=1 y=9.8 color=#ffd060 emit=0.5
+  part light r=2 y=10 color=#ffd060
+  part gun r=1.6 len=15 x=11 y=2 z=-30 color=#5a564e
+  part engine r=3.8 len=9 x=12 z=31 glow=#ffd060 color=#7a746a
 
-# Tintenmine (Ink Mine): prime_violet, mine.
+# Tintenmine (Ink Mine): a blot of ink flung in all directions and stopped in mid-splash.
 model e4_inkmine
-  part sphere r=8.58 color=#141220
-  part light r=2.86 y=7.15 color=#c070ff
-  part spike r=1.43 len=8.58 x=0 z=-7.15 pitch=0 rot=0 color=#2a2440 mirror=0
-  part spike r=1.43 len=8.58 x=6.19208 z=-3.575 pitch=0 rot=60 color=#2a2440 mirror=0
-  part spike r=1.43 len=8.58 x=6.19208 z=3.575 pitch=0 rot=120 color=#2a2440 mirror=0
-  part spike r=1.43 len=8.58 x=8.75622e-16 z=7.15 pitch=0 rot=180 color=#2a2440 mirror=0
-  part spike r=1.43 len=8.58 x=-6.19208 z=3.575 pitch=0 rot=240 color=#2a2440 mirror=0
-  part spike r=1.43 len=8.58 x=-6.19208 z=-3.575 pitch=0 rot=300 color=#2a2440 mirror=0
+  part sphere rx=7 ry=5 rz=6.4 color=#141220
+  part hull len=12 wid=4.4 hgt=4 shape=tear x=5 z=-7 rot=36 color=#2a2440
+  part hull len=9 wid=3.6 hgt=3.4 shape=tear x=8 z=2 rot=104 color=#2a2440
+  part hull len=12 wid=4.6 hgt=4 shape=tear x=3 z=8 rot=160 color=#2a2440
+  part hull len=9 wid=3.6 hgt=3.4 shape=tear x=-6 z=6 rot=226 color=#2a2440
+  part hull len=12 wid=4.4 hgt=4 shape=tear x=-7 z=-4 rot=300 color=#2a2440
+  part sphere r=1.7 x=12.4 z=6 color=#2a2440
+  part sphere r=1.5 x=-3.4 z=-12 color=#2a2440
+  part light r=1.8 y=4.6 color=#c070ff
+  part light r=0.9 x=3.4 y=3.8 z=-2.4 color=#c070ff
 
-# Skriptorium (Scriptorium): archive, carrier.
+# Skriptorium (Scriptorium): a nave with racks of great scrolls to both sides.
 model e4_scriptorium
-  part hull len=71.06 wid=52.36 hgt=14.96 shape=hex round=2 color=#d8d4cc
-  part greeble n=23 w=37.4 d=52.36 y=7.48 size=2.992 seed=234 color=#9a948a
-  part box w=18.7 h=7.48 d=22.44 y=7.48 z=14.96 color=#9a948a
-  part engine r=4.488 len=11.22 x=13.464 z=37.4 glow=#ffd060 color=#d8d4cc
-  part box w=22.44 h=1.496 d=29.92 y=15.708 z=-3.74 color=#101216
-  part ring r=22.44 thick=2.244 y=16.456 color=#ffd060 emit=0.6
-  part light r=2.244 x=22.44 y=8.976 z=-22.44 color=#ffd060
+  part hull len=76 wid=17 hgt=15 shape=box round=2 color=#d8d4cc
+  part box w=3 h=3 d=58 y=7 z=3 color=#c8a040
+  part hull len=26 wid=10 hgt=9 shape=box round=2 x=21 z=-20 rot=90 color=#ece6d8 mirror=1
+  part hull len=30 wid=10 hgt=9 shape=box round=2 x=23 z=-8 rot=90 color=#ece6d8 mirror=1
+  part hull len=30 wid=10 hgt=9 shape=box round=2 x=23 z=4 rot=90 color=#ece6d8 mirror=1
+  part hull len=26 wid=10 hgt=9 shape=box round=2 x=21 z=16 rot=90 color=#ece6d8 mirror=1
+  part box w=3 h=9 d=48 x=13 y=2 z=-2 color=#7a746a mirror=1
+  part box w=3 h=9 d=46 x=29 y=2 z=-2 color=#7a746a mirror=1
+  part disc r=12 h=9 y=3 z=-30 seg=8 color=#9a948a
+  part dome r=8 ry=6 y=7 z=-30 color=#ffd060 emit=0.4
+  part box w=30 h=8 d=9 z=28 color=#9a948a
+  part engine r=4.6 len=10 x=9 z=37 glow=#ffd060 color=#7a746a
+  part light r=1.8 x=34 y=2 z=-8 color=#ffd060 mirror=1
 
-# Gartenkapsel (Garden Pod): archive, kiln.
+# Gartenkapsel (Garden Pod): six stone petals round a little garden, its glass held by a cross of ribs.
 model e4_gardenpod
-  part box w=35.2 h=11 d=35.2 color=#9a948a
-  part box w=26.4 h=11 d=26.4 y=11 taper=0.4 color=#d8d4cc
-  part disc r=6.6 h=2.2 y=22 seg=10 color=#ffd060 emit=0.7
-  part gun r=1.76 len=15.4 x=8.8 y=15.4 z=-8.8 color=#9a948a group=head
+  part plate x=0 z=-15 rot=0 pts="-7,5;-6,-2;0,-8;6,-2;7,5" thick=5 color=#d8d4cc
+  part plate x=12.99 z=-7.5 rot=60 pts="-7,5;-6,-2;0,-8;6,-2;7,5" thick=5 color=#d8d4cc
+  part plate x=12.99 z=7.5 rot=120 pts="-7,5;-6,-2;0,-8;6,-2;7,5" thick=5 color=#d8d4cc
+  part plate x=0 z=15 rot=180 pts="-7,5;-6,-2;0,-8;6,-2;7,5" thick=5 color=#d8d4cc
+  part plate x=-12.99 z=7.5 rot=240 pts="-7,5;-6,-2;0,-8;6,-2;7,5" thick=5 color=#d8d4cc
+  part plate x=-12.99 z=-7.5 rot=300 pts="-7,5;-6,-2;0,-8;6,-2;7,5" thick=5 color=#d8d4cc
+  part disc r=14 h=8 y=2 color=#4a3e30
+  part ring r=12.6 thick=1.6 y=6 color=#c8a040
+  part sphere rx=5 ry=4 rz=4.6 x=-5 y=6 z=-4.4 color=#3f6a3a surf=grown
+  part sphere rx=4.4 ry=4 rz=5 x=5 y=6 z=-4.6 color=#5a8a40 surf=grown
+  part sphere rx=4.6 ry=4 rz=4.4 x=-4.6 y=6 z=5 color=#4f8040 surf=grown
+  part sphere rx=5 ry=4 rz=5 x=5 y=6 z=5 color=#3a6238 surf=grown
+  part box w=25 h=1.4 d=1.6 y=11 color=#e8e4da
+  part box w=1.6 h=1.4 d=25 y=11 color=#e8e4da
+  part light r=2 y=12 color=#ffd060
 
 # Gartenhecke (Garden Hedge): prime_violet, tower.
 model e4_hedge
@@ -73,252 +111,173 @@ model e4_hedge
   part light r=3.96 y=37.62 color=#c070ff
   part crystal r=4.356 len=19.8 x=0 y=23.76 z=0 pitch=90 rot=0 color=#c070ff emit=0.85
 
-# Gärtner (Gardener): archive, crawler.
+# Gärtner (Gardener): a walking planter, trays of green at its sides, shears before it, the hose on its back.
 model e4_gardener
-  part box w=34.32 h=11.44 d=48.62 y=2.86 color=#d8d4cc
-  part box w=8.008 h=9.152 d=51.48 x=19.448 color=#1a1c20 mirror=1
-  part box w=20.02 h=8.58 d=20.02 y=14.3 color=#9a948a group=head pivot=0,0
-  part gun r=2.288 len=25.74 y=18.304 z=-17.16 color=#9a948a group=head
+  part spike r=1.8 len=16 x=20 y=2 z=-12 rot=58 color=#7a746a mirror=1
+  part spike r=1.8 len=16 x=22 y=2 z=2 rot=90 color=#7a746a mirror=1
+  part spike r=1.8 len=16 x=20 y=2 z=16 rot=122 color=#7a746a mirror=1
+  part hull len=44 wid=22 hgt=14 shape=tear z=2 color=#d8d4cc
+  part box w=7 h=6 d=27 x=13 y=3 z=2 color=#9a948a mirror=1
+  part box w=5 h=5 d=24 x=13 y=5 z=2 color=#4a7a3c surf=grown mirror=1
+  part plate pts="0,4;2,-4;1,-15;-2,-8;-2,3" thick=2 x=4 z=-22 rot=16 color=#b0b6bc mirror=1
+  part disc r=3 h=3 y=2 z=-20 color=#c8a040
+  part disc r=7 h=5 y=9 z=4 color=#9a948a group=head pivot=0,4
+  part gun r=1.8 len=17 y=12 z=-6 color=#5a564e group=head
+  part sphere r=4.4 y=12 z=8 color=#c8a040 group=head
+  part light r=1.5 x=4 y=5 z=-15 color=#ffd060 mirror=1
 
-# Violettrochen (Violet Ray): prime_violet, wing.
+# Violettrochen (Violet Ray): a round stingray, its hem in waves, two stings for a tail.
 model e4_violetray
-  part hull len=33.88 wid=14.52 hgt=7.744 shape=blob color=#141220
-  part wing span=31.46 root=24.2 tip=9.68 sweep=-2.42 z=0 thick=1.936 color=#2a2440 stripe=#c070ff
-  part light r=2.904 y=5.808 color=#c070ff
-  part crystal r=3.1944 len=14.52 x=21.78 y=2.42 z=0 pitch=10 rot=90 color=#c070ff emit=0.85
-  part crystal r=3.1944 len=14.52 x=-21.78 y=2.42 z=0 pitch=10 rot=-90 color=#c070ff emit=0.85
+  part plate pts="0,-19;8,-18;16,-13;19,-9;25,-6;25,0;29,5;24,8;22,14;15,14;11,18;5,16;0,18" thick=3 color=#2a2440 mirror=1
+  part plate pts="0,-13;8,-12;15,-5;17,3;12,10;0,12" thick=3 y=1.8 color=#141220 mirror=1
+  part spike r=1 len=15 x=11 y=3.4 z=-5 rot=62 color=#c070ff emit=0.5 mirror=1
+  part spike r=1 len=16 x=12 y=3.4 z=1 rot=92 color=#c070ff emit=0.5 mirror=1
+  part spike r=1 len=14 x=10 y=3.4 z=7 rot=122 color=#c070ff emit=0.5 mirror=1
+  part crystal r=2.4 len=20 y=4 z=-1 seg=4 color=#c070ff emit=0.75
+  part spike r=1.4 len=19 x=3.4 z=24 rot=172 color=#2a2440 mirror=1
+  part light r=1.3 x=4.4 y=2.6 z=-15 color=#c070ff mirror=1
 
-# Glyphe (Glyph): prime_violet, mote.
+# Glyphe (Glyph): a rune that flies: a stave with two raised arms and a foot.
 model e4_glyph
-  part sphere r=6.776 color=#141220
-  part ring r=10.164 thick=1.452 color=#c070ff emit=0.7 group=spin spin=330
-  part crystal r=3.1944 len=14.52 x=0 y=2.42 z=0 pitch=90 rot=0 color=#c070ff emit=0.85
+  part box w=3.4 h=3.4 d=24 color=#2a2440
+  part box w=3 h=3 d=13 x=5 z=-6 rot=38 color=#2a2440 mirror=1
+  part box w=3 h=3 d=9 x=4 z=8 rot=140 color=#2a2440 mirror=1
+  part crystal r=2.6 len=8 z=-13 seg=4 color=#2a2440
+  part box w=0.9 h=0.8 d=19 y=2 z=1 color=#c070ff emit=0.7
+  part box w=0.9 h=0.8 d=10 x=5 y=1.8 z=-6 rot=38 color=#c070ff emit=0.7 mirror=1
+  part light r=1.4 x=9 z=-11 color=#c070ff mirror=1
 
-# Glasglyphe (Glass Glyph): prime_violet, dart.
+# Glasglyphe (Glass Glyph): a broken pane, its three splinters still flying as a triangle.
 model e4_shard
-  part hull len=26.4 wid=8.448 hgt=4.752 shape=needle color=#141220
-  part wing span=11.088 root=11.88 tip=3.168 sweep=7.92 z=3.168 thick=1.056 color=#2a2440 stripe=#c070ff
-  part engine r=1.848 len=4.752 z=11.88 glow=#c070ff color=#141220
-  part crystal r=2.0328 len=9.24 x=0 y=2.64 z=-1.32 pitch=0 rot=0 color=#c070ff emit=0.85
+  part plate pts="-2,-15;4,-10;13,6;9,8;2,-5;-5,-9" thick=2 color=#2a2440
+  part plate pts="14,9;8,12;-10,12;-9,8;4,8;9,5" thick=2 color=#3a3060
+  part plate pts="-14,8;-13,2;-5,-12;-1,-9;-7,2;-9,10" thick=2 color=#2a2440
+  part crystal r=1 len=16 x=4.4 y=1.4 z=-2.5 rot=152 seg=4 color=#c070ff emit=0.7
+  part crystal r=1 len=16 x=0 y=1.4 z=10 rot=90 seg=4 color=#c070ff emit=0.7
+  part crystal r=1 len=15 x=-7 y=1.4 z=-1.6 rot=25 seg=4 color=#c070ff emit=0.7
+  part crystal r=2.4 len=7 seg=4 color=#c070ff emit=0.8
 
-# Prisma (Prism): prime_violet, spinner.
+# Prisma (Prism): a three-sided prism that breaks its light into a fan behind it.
 model e4_prism
-  part disc r=12.672 h=4.224 seg=6 color=#141220
-  part dome r=8.448 ry=5.632 y=3.52 color=#c070ff emit=0.4
-  part ring r=17.6 thick=1.408 y=2.112 color=#c070ff emit=0.6 group=spin spin=120
-  part crystal r=1.76 len=7.04 x=-17.6 y=2.112 rot=90 color=#c070ff emit=0.8 group=spin
-  part crystal r=1.76 len=7.04 x=17.6 y=2.112 rot=90 color=#c070ff emit=0.8 group=spin
+  part plate pts="0,-21;5,-10;17,9;11,11;-11,11;-17,9;-5,-10" thick=6 color=#141220
+  part plate pts="0,-13;4,-6;10,6;-10,6;-4,-6" thick=4 y=3 color=#3a3060
+  part crystal r=3 len=17 y=5 z=-2 seg=4 color=#c070ff emit=0.75
+  part spike r=1.3 len=13 x=0 z=17 rot=180 color=#c070ff emit=0.5
+  part spike r=1.3 len=13 x=5.4 z=16 rot=162 color=#ff80d0 emit=0.45 mirror=1
+  part spike r=1.3 len=12 x=10.6 z=14 rot=144 color=#7080ff emit=0.45 mirror=1
+  part crystal r=2 len=10 x=16 z=5 rot=-28 seg=4 color=#2a2440 mirror=1
 
-# Gewölbeschiff (Vault Ship): prime_violet, carrier.
+# Gewölbeschiff (Vault Ship): a barrel vault of black glass on buttresses, the round vault door on its back.
 model e4_vault
-  part hull len=62.7 wid=46.2 hgt=13.2 shape=hex round=2 color=#141220
-  part greeble n=18 w=33 d=46.2 y=6.6 size=2.64 seed=819 color=#2a2440
-  part box w=16.5 h=6.6 d=19.8 y=6.6 z=13.2 color=#2a2440
-  part engine r=3.96 len=9.9 x=11.88 z=33 glow=#c070ff color=#141220
-  part box w=19.8 h=1.32 d=26.4 y=13.86 z=-3.3 color=#101216
-  part ring r=19.8 thick=1.98 y=14.52 color=#c070ff emit=0.6
-  part crystal r=4.356 len=19.8 x=15.447 y=9.9 z=-3.17172 pitch=60 rot=233.584 color=#c070ff emit=0.85
-  part crystal r=4.356 len=19.8 x=-7.84917 y=9.9 z=-19.4755 pitch=60 rot=21.8007 color=#c070ff emit=0.85
-  part crystal r=4.356 len=19.8 x=8.45462 y=9.9 z=-10.1641 pitch=60 rot=297.152 color=#c070ff emit=0.85
+  part hull len=62 wid=26 hgt=20 shape=box round=2 color=#141220
+  part ring r=13.6 thick=1.5 z=-23 pitch=90 color=#3a3060
+  part ring r=14.4 thick=1.5 z=20 pitch=90 color=#3a3060
+  part box w=17 h=5 d=4 x=18 z=-19 rot=24 color=#2a2440 mirror=1
+  part box w=19 h=5 d=4 x=19 z=0 color=#2a2440 mirror=1
+  part box w=17 h=5 d=4 x=18 z=19 rot=-24 color=#2a2440 mirror=1
+  part hull len=54 wid=6 hgt=8 shape=hex x=29 color=#2a2440 mirror=1
+  part disc r=12 h=3 y=10.4 color=#2a2440
+  part ring r=10 thick=1.2 y=12 color=#c070ff emit=0.55
+  part box w=17 h=1.6 d=2.4 y=12.4 rot=45 color=#8a80b0
+  part box w=17 h=1.6 d=2.4 y=12.4 rot=-45 color=#8a80b0
+  part crystal r=3.4 len=6 y=13 pitch=90 seg=6 color=#c070ff emit=0.8
+  part crystal r=5 len=17 z=-35 seg=6 color=#3a3060
+  part engine r=4.4 len=10 x=8 z=34 glow=#c070ff color=#141220
 
-# Schwarzer Speer (Black Spear): fleet, dart.
+# Schwarzer Speer (Black Spear): a spear: the leaf of its blade, the shaft, the barbs at its foot.
 model e4_blackdart
-  part hull len=30.8 wid=9.856 hgt=5.544 shape=dart color=#262a30
-  part wing span=12.936 root=13.86 tip=3.696 sweep=9.24 z=3.696 thick=1.232 color=#3c424c stripe=#ff3a40
-  part engine r=2.156 len=5.544 z=13.86 glow=#ff3a40 color=#262a30
+  part plate pts="0,-23;4.6,-13;6.4,-6;3,0;-3,0;-6.4,-6;-4.6,-13" thick=3.4 color=#4a515c
+  part box w=0.9 h=0.8 d=15 y=1.9 z=-10 color=#ff3a40 emit=0.6
+  part hull len=32 wid=4.6 hgt=4.6 shape=cigar z=5 color=#262a30
+  part box w=9 h=2.4 d=2.6 z=1.6 color=#1c2026
+  part wing x=1 span=8 root=5 tip=1.4 sweep=-6 z=12 thick=1.2 color=#3c424c stripe=#ff3a40
+  part wing x=1 span=6 root=5 tip=1.4 sweep=5 z=17 thick=1.2 color=#3c424c
+  part engine r=2.2 len=6 z=20 glow=#ff3a40 color=#262a30
 
-# Archivwache (Archive Warden): archive, gunship.
+# Archivwache (Archive Warden): a flying keep: four round towers, a gate, a dome.
 model e4_warden
-  part hull len=62.7 wid=46.2 hgt=13.2 shape=box round=2 color=#d8d4cc
-  part greeble n=13 w=33 d=46.2 y=6.6 size=2.64 seed=453 color=#9a948a
-  part box w=16.5 h=6.6 d=19.8 y=6.6 z=13.2 color=#9a948a
-  part engine r=3.96 len=9.9 x=11.88 z=33 glow=#ffd060 color=#d8d4cc
-  part gun r=1.98 len=19.8 x=18.48 y=7.92 z=-16.5 color=#9a948a
-  part light r=1.98 x=19.8 y=7.92 z=-19.8 color=#ffd060
+  part hull len=50 wid=42 hgt=13 shape=box round=5 color=#9a948a
+  part disc r=9.4 h=17 x=20 y=2 z=-22 color=#d8d4cc mirror=1
+  part disc r=9.4 h=17 x=20 y=2 z=22 color=#d8d4cc mirror=1
+  part disc r=5.4 h=2 x=20 y=11 z=-22 color=#c8a040 mirror=1
+  part disc r=5.4 h=2 x=20 y=11 z=22 color=#c8a040 mirror=1
+  part box w=5 h=12 d=16 x=6 y=1 z=-28 color=#d8d4cc mirror=1
+  part box w=7 h=8 d=3 z=-29 color=#ffd060 emit=0.4
+  part disc r=13 h=6 y=8 seg=8 color=#d8d4cc
+  part dome r=9.6 ry=7 y=11 color=#c8a040
+  part light r=2 y=18.4 color=#ffd060
+  part gun r=1.6 len=14 x=20 y=9 z=-34 color=#5a564e
+  part engine r=4.6 len=10 x=8 z=31 glow=#ffd060 color=#7a746a
 
-# Flottenjet (Fleet Jet): fleet, picket.
+# Flottenjet (Fleet Jet): a cranked delta with its fins canted and one broad nozzle.
 model e4_jet
-  part hull len=30.8 wid=9.856 hgt=5.544 shape=dart color=#262a30
-  part wing span=12.936 root=13.86 tip=3.696 sweep=9.24 z=3.696 thick=1.232 color=#3c424c stripe=#ff3a40
-  part engine r=2.156 len=5.544 z=13.86 glow=#ff3a40 color=#262a30
-  part gun r=0.924 len=10.78 x=5.544 z=-6.16 color=#3c424c
+  part plate pts="0,-13;3,-11;6,-2;15,9;14,13;7,11;4,14;0,14" thick=2.4 color=#3c424c mirror=1
+  part hull len=32 wid=6.4 hgt=5.6 shape=arrow z=-3 color=#262a30
+  part dome rx=1.7 ry=1.7 rz=4 z=-9 y=1.7 color=#ff5a50 emit=0.35
+  part hull len=15 wid=7 hgt=5 shape=box round=4 z=8 y=1 color=#262a30
+  part fin h=5 root=8 tip=3 sweep=5 x=6 y=1.4 z=8 roll=-24 color=#1c2026 mirror=1
+  part box w=1.2 h=0.8 d=8 x=10 y=1.6 z=6 rot=-42 color=#ff3a40 emit=0.5 mirror=1
+  part engine r=3 len=6 z=16 glow=#ff3a40 color=#262a30
+  part gun r=0.8 len=8 x=4.6 z=-9 color=#1c2026
 
-# Kanonenboot (Gunboat): fleet, gunship.
+# Kanonenboot (Gunboat): a broad slab under three turrets, armour skirts at its flanks.
 model e4_gunboat
-  part hull len=58.52 wid=43.12 hgt=12.32 shape=box round=2 color=#262a30
-  part greeble n=21 w=30.8 d=43.12 y=6.16 size=2.464 seed=69 color=#3c424c
-  part box w=15.4 h=6.16 d=18.48 y=6.16 z=12.32 color=#3c424c
-  part engine r=3.696 len=9.24 x=11.088 z=30.8 glow=#ff3a40 color=#262a30
-  part gun r=1.848 len=18.48 x=17.248 y=7.392 z=-15.4 color=#3c424c
-  part light r=1.848 x=18.48 y=7.392 z=-18.48 color=#ff3a40
+  part plate pts="-10,-30;10,-30;20,-18;22,16;14,28;-14,28;-22,16;-20,-18" thick=9 color=#262a30
+  part box w=6 h=7 d=19 x=22 z=-6 rot=-3 color=#3c424c mirror=1
+  part box w=6 h=7 d=15 x=22 z=13 rot=4 color=#3c424c mirror=1
+  part disc r=8 h=5 y=6 z=-13 seg=8 color=#3c424c
+  part gun r=1.7 len=22 x=2.6 y=8 z=-26 color=#1c2026
+  part disc r=6 h=5 x=12 y=6 z=7 seg=8 color=#3c424c mirror=1
+  part gun r=1.4 len=15 x=12 y=8 z=-3 color=#1c2026
+  part box w=9 h=9 d=13 y=8 z=14 taper=0.3 color=#3c424c
+  part box w=7 h=1.4 d=1.6 y=12 z=8.6 color=#ff3a40 emit=0.6
+  part box w=28 h=1.4 d=2 y=5 z=-22 color=#ff3a40 emit=0.35
+  part engine r=3.6 len=9 x=6 z=31 glow=#ff3a40 color=#262a30
 
-# Archivpanzer (Archive Tank): fleet, crawler.
+# Archivpanzer (Archive Tank): four tracks under a low cross of armour, twin guns in a flat turret.
 model e4_tank
-  part box w=29.04 h=9.68 d=41.14 y=2.42 color=#262a30
-  part box w=6.776 h=7.744 d=43.56 x=16.456 color=#1a1c20 mirror=1
-  part box w=16.94 h=7.26 d=16.94 y=12.1 color=#3c424c group=head pivot=0,0
-  part gun r=1.936 len=21.78 y=15.488 z=-14.52 color=#3c424c group=head
+  part hull len=18 wid=9 hgt=9 shape=box round=5 x=15 z=-13 color=#17191d mirror=1
+  part hull len=18 wid=9 hgt=9 shape=box round=5 x=15 z=13 color=#17191d mirror=1
+  part plate pts="-7,-22;7,-22;10,-9;17,-6;17,6;10,9;8,22;-8,22;-10,9;-17,6;-17,-6;-10,-9" thick=8 y=2 color=#3c424c
+  part box w=12 h=1.4 d=2 y=5 z=-18 color=#ff3a40 emit=0.35
+  part box w=11 h=3 d=7 y=6 z=16 color=#1c2026
+  part hull len=21 wid=19 hgt=8 shape=hex round=4 y=9 z=1 color=#262a30 group=head pivot=0,0
+  part gun r=1.6 len=21 x=4.4 y=10 z=-15 color=#4a515c group=head
+  part box w=4 h=3 d=9 x=10 y=10 z=2 color=#3c424c group=head mirror=1
+  part light r=1.4 y=13.4 z=4 color=#ff3a40 group=head
 
-# Flakturm (Flak Tower): fleet, turret.
+# Flakturm (Flak Tower): a cross of outriggers under a turning mount with four long barrels.
 model e4_flak
-  part disc r=22.88 h=6.864 seg=10 color=#3c424c
-  part box w=22.88 h=8.58 d=22.88 y=6.864 color=#262a30 group=head pivot=0,0
-  part gun r=2.288 len=25.74 x=4.576 y=11.44 z=-17.16 color=#3c424c group=head
-  part light r=2.86 y=17.16 color=#ff3a40 group=head
+  part box x=10.61 z=-10.61 rot=45 w=6 h=5 d=20 color=#262a30
+  part box x=10.61 z=10.61 rot=135 w=6 h=5 d=20 color=#262a30
+  part box x=-10.61 z=10.61 rot=225 w=6 h=5 d=20 color=#262a30
+  part box x=-10.61 z=-10.61 rot=315 w=6 h=5 d=20 color=#262a30
+  part disc x=17.68 z=-17.68 rot=45 r=5 h=3 y=-1 seg=8 color=#3c424c
+  part disc x=17.68 z=17.68 rot=135 r=5 h=3 y=-1 seg=8 color=#3c424c
+  part disc x=-17.68 z=17.68 rot=225 r=5 h=3 y=-1 seg=8 color=#3c424c
+  part disc x=-17.68 z=-17.68 rot=315 r=5 h=3 y=-1 seg=8 color=#3c424c
+  part disc r=12 h=9 y=3 color=#3c424c
+  part disc r=9 h=4 y=9 color=#262a30 group=head pivot=0,0
+  part box w=6 h=9 d=16 x=9 y=12 z=1 color=#3c424c group=head mirror=1
+  part gun r=1.4 len=25 x=7.4 y=14 z=-16 color=#1c2026 group=head
+  part gun r=1.4 len=25 x=11 y=14 z=-16 color=#1c2026 group=head
+  part dome r=5 y=11 z=3 color=#ff5a50 emit=0.35 group=head
+  part box w=9 h=4 d=6 y=11 z=10 color=#1c2026 group=head
 
-# Fregatte der Flotte (Fleet Frigate): fleet, freighter.
+# Fregatte der Flotte (Fleet Frigate): a long keel strung with armoured blocks, radiators out amidships.
 model e4_frigate
-  part hull len=96.8 wid=39.6 hgt=17.6 shape=box round=2 color=#262a30
-  part greeble n=25 w=44 d=61.6 y=8.8 size=3.52 seed=224 color=#3c424c
-  part box w=22 h=8.8 d=26.4 y=8.8 z=17.6 color=#3c424c
-  part engine r=5.28 len=13.2 x=15.84 z=44 glow=#ff3a40 color=#262a30
-  part light r=2.64 x=26.4 y=10.56 z=-26.4 color=#ff3a40
+  part hull len=30 wid=19 hgt=13 shape=wedge z=-36 color=#3c424c
+  part hull len=92 wid=9 hgt=9 shape=box round=3 z=4 color=#1c2026
+  part hull len=20 wid=24 hgt=14 shape=hex round=4 z=-10 color=#262a30
+  part hull len=22 wid=28 hgt=15 shape=hex round=4 z=37 color=#262a30
+  part box w=18 h=1.6 d=16 x=13.6 z=14 roll=8 color=#4a3038 mirror=1
+  part box w=16 h=0.8 d=1.2 x=13.6 y=1.4 z=10 roll=8 color=#ff3a40 emit=0.5 mirror=1
+  part box w=16 h=0.8 d=1.2 x=13.6 y=1.4 z=18 roll=8 color=#ff3a40 emit=0.5 mirror=1
+  part disc r=6 h=4 y=8 z=-10 color=#3c424c
+  part gun r=1.6 len=18 x=2.4 y=10 z=-21 color=#1c2026
+  part box w=11 h=8 d=11 y=9 z=34 taper=0.3 color=#3c424c
+  part box w=8 h=1.4 d=1.6 y=12 z=29 color=#ff3a40 emit=0.6
+  part gun r=1.8 len=16 x=7 z=-50 color=#1c2026
+  part box w=5 h=6 d=13 x=15 z=-10 color=#3c424c mirror=1
+  part engine r=4.4 len=10 x=9 z=50 glow=#ff3a40 color=#262a30
 
-# Der Archivar (The Archivist): archive, boss_station.
-model e4_archivist
-  part hull len=99 wid=94.05 hgt=17.82 shape=hex round=3 color=#d8d4cc
-  part greeble n=50 w=69.3 d=79.2 y=8.91 size=3.465 seed=729 color=#9a948a
-  part box w=89.1 h=5.94 d=14.85 y=4.95 z=-19.8 color=#9a948a
-  part disc r=19.8 h=7.92 y=9.9 seg=14 color=#9a948a
-  part dome r=14.85 ry=8.91 y=13.86 seg=16 color=#ffd060 emit=0.85
-  part light r=3.465 y=23.76 color=#ffffff
-  part engine r=5.94 len=11.88 x=17.82 z=49.5 glow=#ffd060 color=#d8d4cc
-  part ring r=31.68 thick=1.188 y=21.78 seg=24 color=#ffd060 emit=0.7 group=spin spin=38
-  part disc r=6.93 h=31.68 x=-35.64 z=-31.68 seg=8 color=#9a948a
-  part disc r=6.93 h=31.68 x=-35.64 z=31.68 seg=8 color=#9a948a
-  part disc r=6.93 h=31.68 x=35.64 z=-31.68 seg=8 color=#9a948a
-  part disc r=6.93 h=31.68 x=35.64 z=31.68 seg=8 color=#9a948a
-  part light r=2.97 x=-35.64 y=33.66 z=-31.68 color=#ffd060
-  part light r=2.97 x=-35.64 y=33.66 z=31.68 color=#ffd060
-  part light r=2.97 x=35.64 y=33.66 z=-31.68 color=#ffd060
-  part light r=2.97 x=35.64 y=33.66 z=31.68 color=#ffd060
-  part disc r=15.84 h=1.98 y=29.7 z=21.78 pitch=40 seg=16 color=#9a948a group=spin spin=25
-
-# Federhalter (Pen Holder): archive, part_gun.
-model e4_archivist_pen
-  part disc r=13.86 h=5.94 seg=10 color=#9a948a
-  part box w=11.88 h=7.92 d=13.86 y=5.94 color=#d8d4cc
-  part gun r=1.98 len=19.8 x=3.168 y=9.9 z=-11.88 color=#9a948a
-  part light r=2.376 y=14.256 color=#ffd060
-
-# Archivsiegel (Archive Seal): archive, part_core.
-model e4_archivist_seal
-  part sphere r=14.52 color=#d8d4cc
-  part dome r=10.648 ry=8.712 y=4.84 color=#ffd060 emit=0.85
-  part ring r=18.392 thick=1.936 y=4.84 color=#ffd060 emit=0.6 group=spin spin=90
-
-# Das Letzte Wort (The Last Word): fleet, boss_flagship.
-model e4_lastword
-  part hull len=110 wid=66 hgt=19.8 shape=box round=3 color=#262a30
-  part greeble n=50 w=77 d=88 y=9.9 size=3.85 seed=481 color=#3c424c
-  part box w=99 h=6.6 d=16.5 y=5.5 z=-22 color=#3c424c
-  part disc r=22 h=8.8 y=11 seg=14 color=#3c424c
-  part dome r=16.5 ry=9.9 y=15.4 seg=16 color=#ff3a40 emit=0.85
-  part light r=3.85 y=26.4 color=#ffffff
-  part engine r=6.6 len=13.2 x=19.8 z=55 glow=#ff3a40 color=#262a30
-  part ring r=35.2 thick=1.32 y=24.2 seg=24 color=#ff3a40 emit=0.7 group=spin spin=34
-  part light r=2.2 x=27.5 y=13.2 z=-33 color=#ff3a40 mirror=1
-  part light r=2.2 x=27.5 y=13.2 z=0 color=#ff3a40 mirror=1
-  part light r=2.2 x=27.5 y=13.2 z=33 color=#ff3a40 mirror=1
-  part box w=55 h=7.7 d=77 y=13.2 z=11 color=#262a30
-  part box w=44 h=7.7 d=60.5 y=20.9 z=11 color=#3c424c
-  part box w=33 h=7.7 d=44 y=28.6 z=11 color=#262a30
-  part box w=15.4 h=13.2 d=13.2 y=36.3 z=30.8 color=#3c424c
-  part light r=2.2 y=50.6 z=30.8 color=#ffffff
-  part gun r=2.2 len=24.2 x=24.2 y=15.4 z=-27.5 color=#3c424c
-  part gun r=2.2 len=24.2 x=24.2 y=15.4 z=-5.5 color=#3c424c
-  part gun r=2.2 len=24.2 x=24.2 y=15.4 z=16.5 color=#3c424c
-
-# Schwenkbatterie (Swing Battery): fleet, part_clamp.
-model e4_lastword_arm
-  part hull len=39.6 wid=19.8 hgt=11 shape=box color=#262a30
-  part box w=13.2 h=6.6 d=17.6 y=6.6 z=-8.8 color=#3c424c
-  part light r=2.64 y=11 z=-15.4 color=#ff3a40
-
-# Kommandobrücke (Command Bridge): fleet, part_core.
-model e4_lastword_bridge
-  part sphere r=15.84 color=#262a30
-  part dome r=11.616 ry=9.504 y=5.28 color=#ff3a40 emit=0.85
-  part ring r=20.064 thick=2.112 y=5.28 color=#ff3a40 emit=0.6 group=spin spin=90
-
-# Gründerwache (Founders' Guard): archive, boss_heart.
-model e4_foundersguard
-  part hull len=88 wid=83.6 hgt=15.84 shape=hex round=3 color=#d8d4cc
-  part greeble n=50 w=61.6 d=70.4 y=7.92 size=3.08 seed=369 color=#9a948a
-  part box w=79.2 h=5.28 d=13.2 y=4.4 z=-17.6 color=#9a948a
-  part disc r=17.6 h=7.04 y=8.8 seg=14 color=#9a948a
-  part dome r=13.2 ry=7.92 y=12.32 seg=16 color=#ffd060 emit=0.85
-  part light r=3.08 y=21.12 color=#ffffff
-  part engine r=5.28 len=10.56 x=15.84 z=44 glow=#ffd060 color=#d8d4cc
-  part ring r=28.16 thick=1.056 y=19.36 seg=24 color=#ffd060 emit=0.7 group=spin spin=62
-  part crystal r=5.39778 len=24.5354 x=-23.9672 y=15.84 z=23.5301 pitch=55 rot=275.027 color=#ffd060 emit=0.85
-  part crystal r=3.62084 len=16.4584 x=1.39426 y=15.84 z=-1.83132 pitch=55 rot=186.601 color=#ffd060 emit=0.85
-  part crystal r=4.98756 len=22.6707 x=-13.0901 y=15.84 z=12.653 pitch=55 rot=38.3851 color=#ffd060 emit=0.85
-  part crystal r=3.89293 len=17.6951 x=12.2714 y=15.84 z=-12.7084 pitch=55 rot=123.034 color=#ffd060 emit=0.85
-  part crystal r=5.25964 len=23.9075 x=15.8786 y=15.84 z=-16.3157 pitch=55 rot=334.818 color=#ffd060 emit=0.85
-  part disc r=7.04 h=15.84 x=0 z=-30.8 y=4.4 seg=10 color=#9a948a
-  part disc r=7.04 h=15.84 x=26.6736 z=-15.4 y=4.4 seg=10 color=#9a948a
-  part disc r=7.04 h=15.84 x=26.6736 z=15.4 y=4.4 seg=10 color=#9a948a
-  part disc r=7.04 h=15.84 x=3.77191e-15 z=30.8 y=4.4 seg=10 color=#9a948a
-  part disc r=7.04 h=15.84 x=-26.6736 z=15.4 y=4.4 seg=10 color=#9a948a
-  part disc r=7.04 h=15.84 x=-26.6736 z=-15.4 y=4.4 seg=10 color=#9a948a
-  part sphere r=17.6 y=13.2 color=#ffd060 emit=0.9
-
-# Wachknoten (Guard Node): archive, part_core.
-model e4_foundersguard_node
-  part sphere r=11.88 color=#d8d4cc
-  part dome r=8.712 ry=7.128 y=3.96 color=#ffd060 emit=0.85
-  part ring r=15.048 thick=1.584 y=3.96 color=#ffd060 emit=0.6 group=spin spin=90
-
-# MERIDIAN (MERIDIAN): archive, boss_meridian.
-model e4_meridian
-  part hull len=132 wid=125.4 hgt=23.76 shape=hex round=3 color=#d8d4cc
-  part greeble n=50 w=92.4 d=105.6 y=11.88 size=4.62 seed=530 color=#9a948a
-  part box w=118.8 h=7.92 d=19.8 y=6.6 z=-26.4 color=#9a948a
-  part disc r=26.4 h=10.56 y=13.2 seg=14 color=#9a948a
-  part dome r=19.8 ry=11.88 y=18.48 seg=16 color=#ffd060 emit=0.85
-  part light r=4.62 y=31.68 color=#ffffff
-  part engine r=7.92 len=15.84 x=23.76 z=66 glow=#ffd060 color=#d8d4cc
-  part ring r=42.24 thick=1.584 y=29.04 seg=24 color=#ffd060 emit=0.7 group=spin spin=30
-  part crystal r=8.48251 len=38.5569 x=-36.7079 y=23.76 z=18.3886 pitch=55 rot=209.158 color=#ffd060 emit=0.85
-  part crystal r=5.81711 len=26.4414 x=1.33425 y=23.76 z=-19.6536 pitch=55 rot=78.1013 color=#ffd060 emit=0.85
-  part crystal r=7.86718 len=35.7599 x=-20.3923 y=23.76 z=2.07293 pitch=55 rot=289.885 color=#ffd060 emit=0.85
-  part crystal r=8.68658 len=39.4844 x=17.6499 y=23.76 z=-35.9692 pitch=55 rot=14.5338 color=#ffd060 emit=0.85
-  part crystal r=7.25185 len=32.9629 x=-4.07661 y=23.76 z=-14.2427 pitch=55 rot=226.318 color=#ffd060 emit=0.85
-  part box w=18.48 h=66 d=18.48 y=19.8 taper=0.7 color=#d8d4cc
-  part box w=2.64 h=55.44 d=19.14 y=23.76 color=#ffd060 emit=1
-  part ring r=63.36 thick=1.32 y=39.6 seg=32 color=#ffd060 emit=0.8 group=spin spin=-20
-  part box w=47.52 h=10.56 d=47.52 y=13.2 color=#d8d4cc
-  part box w=36.96 h=10.56 d=36.96 y=23.76 color=#d8d4cc
-  part box w=26.4 h=10.56 d=26.4 y=34.32 color=#d8d4cc
-  part box w=15.84 h=10.56 d=15.84 y=44.88 color=#d8d4cc
-  part ring r=79.2 thick=1.584 y=33 seg=40 color=#c070ff emit=0.8 group=spin spin=35
-  part ring r=92.4 thick=1.056 y=26.4 seg=40 color=#ffd060 emit=0.7
-  part light r=3.96 x=0 z=-79.2 y=33 color=#ffd060 group=spin
-  part light r=3.96 x=56.0029 z=-56.0029 y=33 color=#ffd060 group=spin
-  part light r=3.96 x=79.2 z=-4.8496e-15 y=33 color=#ffd060 group=spin
-  part light r=3.96 x=56.0029 z=56.0029 y=33 color=#ffd060 group=spin
-  part light r=3.96 x=9.6992e-15 z=79.2 y=33 color=#ffd060 group=spin
-  part light r=3.96 x=-56.0029 z=56.0029 y=33 color=#ffd060 group=spin
-  part light r=3.96 x=-79.2 z=1.45488e-14 y=33 color=#ffd060 group=spin
-  part light r=3.96 x=-56.0029 z=-56.0029 y=33 color=#ffd060 group=spin
-
-# Ring der Ordnung (Ring of Order): prime_violet, part_clamp.
-model e4_meridian_ring
-  part hull len=43.56 wid=21.78 hgt=12.1 shape=blob color=#141220
-  part box w=14.52 h=7.26 d=19.36 y=7.26 z=-9.68 color=#2a2440
-  part light r=2.904 y=12.1 z=-16.94 color=#c070ff
-  part crystal r=4.2592 len=19.36 x=0 y=12.1 z=0 pitch=70 rot=93.2108 color=#c070ff emit=0.85
-
-# Siegel der Gründer (Founders' Seal): archive, part_gun.
-model e4_meridian_seal
-  part disc r=18.48 h=7.92 seg=10 color=#9a948a
-  part box w=15.84 h=10.56 d=18.48 y=7.92 color=#d8d4cc
-  part gun r=2.64 len=26.4 x=4.224 y=13.2 z=-15.84 color=#9a948a
-  part light r=3.168 y=19.008 color=#ffd060
-
-# Kern (The Core): prime_violet, part_core.
-model e4_meridian_core
-  part sphere r=14.52 color=#141220
-  part dome r=10.648 ry=8.712 y=4.84 color=#c070ff emit=0.85
-  part ring r=18.392 thick=1.936 y=4.84 color=#c070ff emit=0.6 group=spin spin=90

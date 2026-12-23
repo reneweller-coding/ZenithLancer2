@@ -3,9 +3,12 @@
 level e3_08
   title "Schwarze Flotte"
   title_en "Black Fleet"
-  theme dwarf_bands
+  theme red_cloudsea
+  journey battle_hulks at=0.46
+  fleet patrol 1 black
+  mood redstorm
   episode 3
-  music e3_b
+  music e3_f
   scroll 55
   length 205
   next e3_09
@@ -18,80 +21,56 @@ level e3_08
   at 8     obstacle e3_seedrock n=2 form=random range=600 gap=1 path=drift speed=82
   at 10    wave e3_forgemite n=2 form=sides x=60 gap=0.3 path=arc side=1 turn=86 diff=3
   at 12.2  wave e3_furnaceship n=3 form=line x=360 spacing=240 path=straight speed=111
-  at 14    ground e3_forgeturret form=random range=520 gap=0.8 diff=3
-  at 14    obstacle e3_seedrock n=1 form=random range=600 gap=0.8 path=drift speed=73 diff=3
+  at 13.9  wave e3_magcrane x=240
   at 22.5  wave e3_cinder n=5 form=column gap=0.6 path=strafe side=-1 y=145 amp=60 freq=0.4 speed=150
   at 26    text e3_08_r5
-  at 26.7  wave e3_glasswing n=3 form=column gap=0.3 path=spline pts="536,-40;165,235;558,397;167,637;360,900" dur=7 diff=3
-  at 27.2  ground e3_forgeturret form=line x=215 spacing=220
   at 28    pickup credits x=213 value=350
-  at 32.7  wave e3_cinder n=5 form=line x=360 spacing=118 path=uturn stop=232 r=80 drop=credits value=435
+  at 29.9  wave e3_drophammer x=360
   at 35.3  obstacle e3_seedrock n=1 form=random range=600 gap=0.8 path=drift speed=71
-  at 39.3  wave e3_forgemite n=4 form=column gap=0.6 path=strafe side=-1 y=139 amp=60 freq=0.4 speed=150
   at 41.1  ground e3_forgeturret form=random range=520 gap=0.8
+  at 43.8  wave e3_smithy x=520
   at 45    text e3_08_r6
-  at 49.1  wave e3_forgemite n=4 form=column x=211 gap=0.35 path=loop stop=249 r=70 mirror=1
   at 52    pickup cube x=568 item=e3_c15
-  at 52.5  wave e3_forgemite n=2 form=column gap=0.6 path=strafe side=1 y=152 amp=60 freq=0.4 speed=150 diff=3
   at 53.5  ground e3_cutter form=line x=429 spacing=220
   at 57    pickup credits x=236 value=350
-  at 57.3  wave e3_cinder n=4 form=line x=360 spacing=130 path=uturn stop=251 r=80
-  at 59.8  obstacle e3_seedrock n=2 form=random range=600 gap=1 path=drift speed=60
-  at 64.6  wave e3_forgemite n=8 form=column x=105 gap=0.3 path=arc side=1 turn=73 mirror=1
+  at 57    wave e3_chainlink n=2 form=line x=360 spacing=380
+  at 59.1  wave e3_sember n=6 form=column x=360 gap=0.25
   at 66.3  ground e3_forgeturret form=column x=276 gap=1.5 path=ground dir=180 speed=25
-  at 71.8  wave e3_glasswing n=12 form=grid cols=6 x=360 spacing=65 dy=50 path=straight speed=131
+  at 70    wave e3_urchin x=360
   at 72    text e3_08_r2
-  at 72.7  wave e3_cinder n=2 form=line x=360 spacing=127 path=uturn stop=244 r=80 diff=3
-  at 79.2  wave e3_glasswing n=6 form=v x=488 spacing=68 path=dive turn=86
-  at 81.5  ground e3_forgeturret form=random range=520 gap=0.8
-  at 84.8  wave e3_cinder n=5 form=column gap=0.6 path=strafe side=1 y=159 amp=60 freq=0.4 speed=150
+  at 80.4  wave e3_smithy x=530 diff=3
+  at 82    wave e3_magcrane x=490
   at 86.8  obstacle e3_seedrock n=2 form=random range=600 gap=1 path=drift speed=61
-  at 91.3  wave e3_ram form=line x=360 spacing=221 path=straight speed=117 diff=3
-  at 93.2  wave e3_forgemite n=6 form=column x=92 gap=0.3 path=arc side=1 turn=76 mirror=1
   at 94    pickup credits x=350 value=435
-  at 95.5  ground e3_forgeturret form=column x=524 gap=1.5 path=ground dir=180 speed=24
+  at 94.8  wave e3_drophammer n=2 form=line x=360 spacing=300
   at 97    scroll 80
   at 98.9  wave e3_cinder n=7 form=column x=120 gap=0.3 path=orbit cx=400 cy=259 r=128 dur=4 side=1
   at 102   text e3_08_r7
-  at 106.8 wave e3_cinder n=5 form=column gap=0.6 path=strafe side=1 y=109 amp=60 freq=0.4 speed=150
-  at 111.7 wave e3_forgemite n=2 form=column gap=0.6 path=strafe side=1 y=169 amp=60 freq=0.4 speed=150 diff=3
-  at 112.4 ground e3_forgeturret form=line x=298 spacing=220
-  at 112.7 obstacle e3_seedrock n=1 form=random range=600 gap=1 path=drift speed=78
+  at 109.4 wave e3_smithy n=2 form=line x=360 spacing=330
   at 113   scroll 55
-  at 114.3 wave e3_cinder n=8 form=grid cols=4 x=360 spacing=61 dy=50 path=straight speed=135
-  at 120   wave e3_cinder n=5 form=line x=360 spacing=101 path=uturn stop=233 r=80
-  at 122.8 ground e3_forgeturret form=random range=520 gap=0.8
-  at 125.2 wave e3_forgemite n=8 form=column x=120 gap=0.3 path=orbit cx=340 cy=232 r=122 dur=4 side=1
+  at 121.7 wave e3_chainlink n=2 form=line x=360 spacing=250
   at 130.7 wave e3_cinder n=2 form=sides x=60 gap=0.35 path=arc side=1 turn=84 diff=3
   at 133   wave e3_furnaceship n=3 form=line x=360 spacing=236 path=straight speed=95
   at 133   text e3_08_r3
-  at 133.9 ground e3_forgeturret form=line x=546 spacing=220
   at 134   obstacle e3_seedrock n=1 form=random range=600 gap=1.2 path=drift speed=72
   at 134   pickup cube x=219 item=e3_c16
+  at 135.7 wave e3_urchin n=4 form=random range=580 gap=1.0
   at 139   pickup credits x=199 value=350
-  at 139.3 wave e3_cinder n=6 form=sides x=60 gap=0.4 path=arc side=1 turn=86 drop=credits value=520
-  at 144   ground e3_forgeturret form=column x=528 gap=1.5 path=ground dir=180 speed=22
-  at 144.2 wave e3_slagbomb n=2 form=random range=560 gap=0.8 path=drift speed=54 diff=3
   at 144.6 wave e3_slagbomb n=6 form=random range=560 gap=0.8 path=drift speed=64
-  at 150   wave e3_cinder n=4 form=column gap=0.6 path=strafe side=1 y=152 amp=60 freq=0.4 speed=150
+  at 147.6 wave e3_sember n=10 form=random range=560 gap=0.2
+  at 150.5 wave e3_magcrane x=360
   at 155.9 obstacle e3_seedrock n=1 form=random range=600 gap=1 path=drift speed=61
-  at 156.5 wave e3_glasswing n=7 form=sides x=60 gap=0.35 path=arc side=1 turn=80
   at 156.8 ground e3_forgeturret form=line x=236 spacing=220
   at 157.9 wave e3_forgemite n=2 form=sides x=60 gap=0.35 path=arc side=1 turn=72 diff=3
-  at 161.5 wave e3_cinder n=4 form=column gap=0.6 path=strafe side=-1 y=166 amp=60 freq=0.4 speed=150
+  at 162.7 wave e3_drophammer x=150
   at 163   text e3_08_r8
-  at 166.2 ground e3_forgeturret form=random range=520 gap=0.8
-  at 167.3 wave e3_cinder n=10 form=grid cols=5 x=360 spacing=63 dy=50 path=straight speed=133
+  at 165.9 wave e3_drophammer x=510 diff=3
   at 169   pickup credits x=427 value=520
   at 171.7 wave e3_forgemite n=2 form=line x=360 spacing=100 path=uturn stop=274 r=80 diff=3
   at 171.8 wave e3_ram n=3 form=line x=360 spacing=254 path=straight speed=94
   at 173.3 obstacle e3_seedrock n=2 form=random range=600 gap=1.2 path=drift speed=83
-  at 174.9 ground e3_forgeturret form=line x=508 spacing=220
-  at 178.1 wave e3_cinder n=7 form=sides x=60 gap=0.35 path=arc side=1 turn=80
-  at 181.4 wave e3_forgemite n=3 form=column gap=0.3 path=spline pts="83,-40;541,234;93,414;620,633;360,900" dur=6 diff=3
+  at 178.9 wave e3_smithy x=360
   at 182.1 ground e3_forgeturret form=random range=520 gap=0.8
-  at 183.3 wave e3_forgemite n=5 form=column gap=0.6 path=strafe side=-1 y=152 amp=60 freq=0.4 speed=150
-  at 189.2 wave e3_forgemite n=13 form=random range=620 gap=0.2 path=dive turn=44 speed=206
   at 192   text e3_08_r4
   at 192.6 wave e3_glasswing n=9 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=232 dur=3.5
   at 196.1 wave e3_glasswing n=9 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=232 dur=3.5

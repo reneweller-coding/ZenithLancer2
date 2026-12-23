@@ -9,7 +9,10 @@ the enemies the mission may use (those of its part-one counterpart: the episode 
 same order), spread so that the pressure rises towards the boss. The radio calls, log crystals, credits, keys and
 plans get times of their own.
 
-    python tools/compose_missions2.py            (all)    python tools/compose_missions2.py e2_06 e3_09
+    python tools/compose_missions2.py e2_06 e3_09        python tools/compose_missions2.py --all
+
+The missions have grown by hand since 1.3 (journeys over several grounds, fleets, landmarks, moods, enemies with a
+manner of their own): composing one again loses these lines, so they must be named, or all of them asked for.
 """
 import os
 import random
@@ -499,7 +502,9 @@ def compose(ep, key, seed):
 
 
 def main():
-    only = sys.argv[1:]
+    only = [x for x in sys.argv[1:] if x != "--all"]
+    if not only and "--all" not in sys.argv:
+        sys.exit("name the missions, or --all: this writes over what was added to them by hand")
     for ep in PLAN:
         cube_no = 0
         for key in PLAN[ep]:

@@ -3,9 +3,11 @@
 level e4_05
   title "Der Archivar"
   title_en "The Archivist"
-  theme archive
+  theme drawer_wall
+  journey shelf_tracks at=0.38
+  journey sealed_files at=0.72
   episode 4
-  music e4_b
+  music e4_a
   scroll 60
   length 190
   next e4_06
@@ -15,44 +17,44 @@ level e4_05
 
   at 1     text e4_05_r5
   at 3     wave e4_gunboat x=309 path=hover stop=165 wait=6
-  at 10    wave e4_jet n=3 form=column x=600 gap=0.3 path=orbit cx=332 cy=266 r=114 dur=4 side=-1 diff=3
   at 13.9  wave e4_shard n=10 form=grid cols=5 x=360 spacing=71 dy=50 path=straight speed=131
   at 17    pickup credits x=444 value=340
+  at 17    wave e4_domekeeper x=170
   at 22.8  wave e4_prism n=6 form=line x=360 spacing=127 path=uturn stop=267 r=80
+  at 28.1  wave e4_copyist x=560
   at 31.3  wave e4_seal x=490 path=hover stop=187 wait=6
   at 40.8  wave e4_gunboat x=360 path=hover stop=147 wait=10 diff=3
-  at 42.7  wave e4_jet n=10 form=grid cols=5 x=360 spacing=65 dy=50 path=straight speed=140
-  at 42.8  wave e4_mote n=2 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=243 dur=4 mirror=1 diff=3
+  at 42.9  ground e4_topiary x=570
   at 43    pickup cube x=310 item=e4_c09
+  at 46.2  wave e4_sblot n=10 form=sides x=130 gap=0.22
   at 49    text e4_05_r6
   at 51.2  wave e4_gunboat x=432 path=hover stop=159 wait=8
   at 55    pickup credits x=369 value=380
+  at 58.1  wave e4_fileserpent x=220 amp=130 freq=0.14
   at 60    wave e4_stylus n=3 form=line x=360 spacing=200 path=chase turn=59 dur=3
-  at 68.6  wave e4_jet n=8 form=column x=600 gap=0.3 path=orbit cx=364 cy=274 r=129 dur=4 side=-1
-  at 75    wave e4_prism n=3 form=v x=335 spacing=52 path=dive turn=72 diff=3
+  at 62.7  wave e4_mirrorfile n=2 form=line x=360 spacing=330 diff=3
+  at 71.8  wave e4_mirrorfile x=360
   at 76.3  wave e4_gunboat x=360 path=hover stop=148 wait=8
   at 78.3  wave e4_quill n=6 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=292 dur=4 mirror=1
   at 83    pickup credits x=483 value=455
+  at 87.5  wave e4_domekeeper x=520
   at 88.2  wave e4_stylus n=5 form=column x=159 gap=0.35 path=loop stop=267 r=70 mirror=1
   at 91    scroll 90
-  at 93.9  wave e4_shard n=5 form=grid cols=5 x=360 spacing=70 dy=50 path=straight speed=145 diff=3
-  at 95.6  wave e4_jet n=8 form=column x=600 gap=0.3 path=orbit cx=354 cy=258 r=106 dur=4 side=-1
+  at 100.2 wave e4_copyist x=360
   at 102   text e4_05_r7
-  at 103.8 wave e4_jet n=9 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=308 dur=3.5
   at 105   pickup cube x=563 item=e4_c10
   at 106.3 wave e4_jet n=9 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=308 dur=3.5
   at 110   scroll 60
-  at 110.9 wave e4_quill n=3 form=column x=120 gap=0.3 path=orbit cx=378 cy=266 r=102 dur=4 side=1 diff=3
   at 111.6 wave e4_ledger x=535 path=hover stop=167 wait=9
   at 113   pickup credits x=379 value=380
+  at 114.5 ground e4_topiary n=2 form=line x=360 spacing=290
+  at 119.3 wave e4_sblot n=9 form=random range=540 gap=0.2
   at 120.6 wave e4_prism n=2 form=line x=360 spacing=200 path=chase turn=68 dur=3
+  at 125.9 wave e4_fileserpent x=550 amp=130 freq=0.14 phase=3.14
   at 127   wave e4_frigate x=257 path=hover stop=171 wait=7
-  at 130.1 wave e4_stylus n=2 form=column x=240 gap=0.35 path=loop stop=246 r=70 mirror=1 diff=3
   at 134   wave e4_prism n=4 form=column gap=0.6 path=strafe side=-1 y=111 amp=60 freq=0.4 speed=150
-  at 139.8 wave e4_shard n=10 form=grid cols=5 x=360 spacing=69 dy=50 path=straight speed=144
-  at 144.5 wave e4_prism n=4 form=column x=247 gap=0.35 path=loop stop=247 r=70 mirror=1
-  at 149.1 wave e4_prism n=2 form=sides x=60 gap=0.3 path=arc side=1 turn=88 diff=3
-  at 149.9 wave e4_jet n=10 form=grid cols=5 x=360 spacing=69 dy=50 path=straight speed=141
+  at 134.5 wave e4_fileserpent x=360 phase=3.14 diff=3
+  at 143.6 wave e4_mirrorfile x=190
   at 155.4 wave e4_jet n=8 form=column x=120 gap=0.3 path=orbit cx=339 cy=241 r=130 dur=4 side=1
   at 160   warn
   at 161   music boss

@@ -1,0 +1,913 @@
+# Enemies that do something of their own (docs/DATA.md, "What an enemy can do"): each has a tell the pilot can read and
+# an answer to find. Episode by episode; what one of them brings along (cars, mines, shards) stands behind it.
+
+# ================================================================================================ 1 Saumfrost
+
+enemy e1_sflurry
+  title "Eisschauer"
+  title_en "Ice Flurry"
+  model e1_sflurry
+  swarm 1
+  worth 0.2
+  hp 5
+  radius 9
+  score 12
+  speed 155
+  path flow
+  face spin
+  fire aimed every=4.5 delay=2 speed=190 bullet=shard color=#60e8ff cap=1 diff=3
+  drop power 0.01 mode=arcade
+  explode small
+  contact 8
+
+# Draws the comet's tail behind it, and the tail burns with cold.
+enemy e1_cometrider
+  title "Kometenreiter"
+  title_en "Comet Rider"
+  model e1_cometrider
+  hp 45
+  radius 14
+  score 150
+  speed 215
+  path uturn stop=430 r=230
+  face move
+  trail 1.5 6
+  tint #80e8ff
+  fire aimed every=2.4 delay=1.2 speed=210 bullet=orb color=#60e8ff
+  drop credits 0.5 value=60
+  explode medium
+  contact 18
+
+# Winds itself into the ice and comes out of it under your column.
+enemy e1_auger
+  title "Eisbohrer"
+  title_en "Ice Auger"
+  model e1_auger
+  kind ground
+  hp 85
+  radius 20
+  score 245
+  face fixed
+  dive 2.7 2.4 reach=165
+  tint #80e8ff
+  fire ring n=8 rot=20 every=1.9 delay=0.5 speed=150 bullet=shard color=#60e8ff
+  drop credits 0.6 value=60
+  explode medium
+
+# Whoever stands in its light is reported.
+enemy e1_searchmast
+  title "Suchmast"
+  title_en "Search Mast"
+  model e1_searchmast
+  kind ground
+  hp 75
+  radius 19
+  score 220
+  face fixed
+  search e1_glint 4 arc=30 range=430 spot=0.7 sweep=52
+  tint #fff0c0
+  drop credits 0.6 value=70
+  explode medium
+
+# Hangs on to the hull. Left, right, left, and it is off.
+enemy e1_clingglass
+  title "Haftglas"
+  title_en "Clingglass"
+  model e1_clingglass
+  hp 17
+  radius 11
+  score 55
+  speed 195
+  path latch turn=100 dur=4
+  face spin
+  latch 3.8 slow=0.6 shake=4
+  blast 56 7
+  tint #ff5060
+  drop credits 0.2 value=40
+  explode small
+  contact 0
+
+# The mini-boss: a crown that calls its splinters in and sheds them again.
+enemy e1_shardking
+  title "Der Scherbenkönig"
+  title_en "The Shard King"
+  model e1_shardking
+  kind boss
+  hp 760
+  radius 30
+  score 1095
+  speed 80
+  path boss stop=180 amp=140 freq=0.24
+  face down
+  gather e1_kingshard 7 r=54 hold=150 loose=6
+  tint #80e8ff
+  fire ring n=14 rot=11 every=1.9 delay=1 speed=145 bullet=shard color=#60e8ff parts=1
+  fire laser dir=0 aim=0 rot=0 warn=1.2 dur=1.0 width=18 damage=34 every=4.6 delay=2 color=#a0f0ff parts=1
+  fire aimed n=3 spread=13 every=2.0 delay=0.6 speed=190 bullet=big color=#ff8030 parts=0
+  drop credits 1 value=300
+  explode huge
+
+enemy e1_kingshard
+  title "Splitter des Hofes"
+  title_en "Court Splinter"
+  model e1_kingshard
+  hp 29
+  radius 13
+  score 70
+  speed 185
+  face move
+  tint #80e8ff
+  fire aimed every=2.6 delay=1 speed=205 bullet=needle color=#60e8ff
+  explode small
+  contact 15
+
+# ================================================================================================ 2 Dämmerland
+
+enemy e2_sricochet
+  title "Querschläger"
+  title_en "Ricochet"
+  model e2_sricochet
+  swarm 1
+  worth 0.2
+  hp 9
+  radius 10
+  score 15
+  speed 245
+  path bounce dir=48 hops=5
+  face move
+  fire aimed every=4 delay=1.5 speed=200 bullet=needle color=#ffb040 cap=1 diff=3
+  drop power 0.01 mode=arcade
+  explode small
+  contact 9
+
+# On the road along the terminator: only the last car can be hurt, and every car lost makes the rest faster.
+enemy e2_dusktrain
+  title "Dämmerzug"
+  title_en "Twilight Train"
+  model e2_dusktrain
+  kind ground
+  hp 170
+  radius 20
+  score 275
+  speed 24
+  path road speed=24 dir=180
+  face fixed
+  life 80
+  worm e2_duskcar 5 gap=34
+  tint #ff6040
+  fire aimed n=2 spread=8 every=2.2 delay=1 speed=220 bullet=orb color=#ff3a40
+  drop credits 1 value=170
+  explode large
+
+enemy e2_duskcar
+  title "Waggon"
+  title_en "Railcar"
+  model e2_duskcar
+  kind ground
+  hp 62
+  radius 15
+  score 90
+  speed 24
+  path road speed=24 dir=180
+  face fixed
+  life 80
+  tint #ff6040
+  fire aimed every=4.2 delay=2 speed=190 bullet=needle color=#ffb040
+  explode medium
+
+# A line from the sky to a car on the road. Stop the car and the kite is free.
+enemy e2_kite
+  title "Fesseldrachen"
+  title_en "Tether Kite"
+  model e2_kite
+  hp 100
+  radius 20
+  score 145
+  speed 60
+  path hover amp=110 freq=0.7
+  face up
+  life 60
+  moor e2_kitecar 190 damage=9
+  tint #ff5a50
+  fire aimed n=2 spread=12 every=2.6 delay=1.4 speed=215 bullet=needle color=#ff3a40
+  drop credits 0.4 value=60
+  explode medium
+  contact 18
+
+enemy e2_kitecar
+  title "Schleppkarren"
+  title_en "Kite Car"
+  model e2_kitecar
+  kind ground
+  hp 75
+  radius 18
+  score 105
+  speed 14
+  path road speed=14 dir=180
+  face fixed
+  tint #ff5a50
+  explode medium
+
+# What it drops goes on burning, and what burns there shoots.
+enemy e2_blackburner
+  title "Schwarzbrenner"
+  title_en "Black Burner"
+  model e2_blackburner
+  hp 210
+  radius 30
+  score 300
+  speed 90
+  path strafe side=1 amp=70 freq=0.2
+  face move
+  tint #ff6a20
+  fire bomb spawn=e2_pyre every=1.25 delay=0.6 warn=0.95 color=#ff6a20
+  drop credits 0.9 value=110
+  explode large
+  contact 28
+
+enemy e2_pyre
+  title "Teerfeuer"
+  title_en "Pyre"
+  model e2_pyre
+  kind ground
+  invulnerable 1
+  solid 0
+  hp 100
+  radius 17
+  score 0
+  life 7
+  burns 1
+  tint #ff6a20
+  face fixed
+  fire aimed every=2.0 delay=0.8 speed=120 bullet=orb color=#ff7a30
+  explode small
+
+# One eye, one line, one shot. Cross the line quickly.
+enemy e2_headsman
+  title "Scharfrichter"
+  title_en "Headsman"
+  model e2_headsman
+  hp 230
+  radius 20
+  score 320
+  speed 110
+  path hover stop=115 wait=12 amp=40 freq=0.1 exit=180
+  face player
+  tint #ff3a40
+  fire snipe every=3.6 delay=0.8 warn=1.8 turn=28 width=15 damage=24 z=66 color=#ff3a40
+  drop credits 0.9 value=110
+  explode medium
+  contact 22
+
+# Runs from your guns and feeds everybody else's.
+enemy e2_baggage
+  title "Trossschlepper"
+  title_en "Baggage Tug"
+  model e2_baggage
+  hp 180
+  radius 20
+  score 255
+  speed 155
+  path shy stop=140 wait=14
+  face down
+  rally 1.6 220
+  tint #ffb040
+  drop credits 1 value=280
+  drop shield 0.3
+  explode large
+  contact 18
+
+# The mini-boss: nothing gets through its bow, and what falls out of its stern hangs together.
+enemy e2_minecruiser
+  title "Der Minenkreuzer"
+  title_en "The Mine Cruiser"
+  model e2_minecruiser
+  kind boss
+  hp 1500
+  radius 50
+  score 1240
+  speed 90
+  path boss stop=170 amp=250 freq=0.2
+  face spin
+  guard 120
+  lay e2_bandmine 900 step=60 skip=6
+  tint #ff5a50
+  fire aimed n=5 spread=10 every=2.2 delay=1.5 speed=210 bullet=orb color=#ff3a40
+  fire missile every=4 delay=3 speed=150 turn=75 bullet=missile color=#ffb040 x=44 mirror=1 from=0.6
+  drop credits 1 value=480
+  explode huge
+
+enemy e2_bandmine
+  title "Bandmine"
+  title_en "Band Mine"
+  model e2_bandmine
+  hp 10
+  radius 11
+  score 12
+  speed 70
+  path drift
+  face fixed
+  fuse 0.12 100
+  blast 60 10
+  tint #ff5a50
+  explode small
+  contact 14
+
+# ================================================================================================ 3 Unterschmiede
+
+enemy e3_sember
+  title "Glutflimmer"
+  title_en "Ember Flicker"
+  model e3_sember
+  swarm 1
+  worth 0.2
+  hp 13
+  radius 10
+  score 34
+  speed 220
+  path blink stop=200 wait=0.9 hops=5
+  face spin
+  fire aimed every=1.9 delay=1.4 speed=200 bullet=orb color=#ff6020 cap=2 diff=3
+  drop power 0.01 mode=arcade
+  explode small
+  contact 9
+
+# Two links and the hot chain between them.
+enemy e3_chainlink
+  title "Kettenglied"
+  title_en "Chain Link"
+  model e3_chainlink
+  hp 125
+  radius 18
+  score 245
+  speed 105
+  path sine amp=70 freq=0.22
+  face down
+  tether 14
+  tint #ff6a30
+  fire down n=2 spread=22 every=2.5 delay=1.2 speed=200 bullet=orb color=#ff6020
+  drop credits 0.4 value=95
+  explode medium
+  contact 20
+
+# Shut it is an anvil. When its lamps flash it opens: into it.
+enemy e3_smithy
+  title "Essenträger"
+  title_en "Smithy Carrier"
+  model e3_smithy
+  hp 460
+  radius 32
+  score 825
+  speed 65
+  path hover stop=165 wait=13 amp=110 freq=0.12 exit=180
+  face down
+  bay e3_bloom 7 gap=0.28 every=3.4 shell=0.3 hold=0.2 z=0
+  tint #ff6020
+  fire aimed n=3 spread=14 every=2.7 delay=1.5 speed=195 bullet=big color=#ff4a30
+  drop credits 1 value=260
+  drop power 0.4 mode=arcade
+  explode large
+  contact 30
+
+enemy e3_bloom
+  title "Luppe"
+  title_en "Iron Bloom"
+  model e3_bloom
+  hp 18
+  radius 10
+  score 40
+  speed 235
+  path dive turn=110
+  face move
+  explode small
+  contact 13
+
+# Break it and all its blades come out: not when you are close.
+enemy e3_urchin
+  title "Glasigel"
+  title_en "Glass Urchin"
+  model e3_urchin
+  hp 95
+  radius 18
+  score 160
+  speed 75
+  path drift
+  face spin
+  split e3_quillshard 7
+  blast 74 10
+  tint #ff5040
+  drop credits 0.4 value=90
+  explode medium
+  contact 22
+
+enemy e3_quillshard
+  title "Glasstachel"
+  title_en "Quill Shard"
+  model e3_quillshard
+  hp 14
+  radius 9
+  score 25
+  speed 215
+  path straight
+  face move
+  explode small
+  contact 12
+
+# Where the ring is, it will be.
+enemy e3_drophammer
+  title "Fallhammer"
+  title_en "Drop Hammer"
+  model e3_drophammer
+  hp 210
+  radius 24
+  score 395
+  speed 660
+  path plunge stop=125 wait=1.5
+  face move
+  blast 96 16
+  tint #ff5a30
+  drop credits 0.7 value=170
+  drop power 0.6 mode=arcade
+  explode large
+  contact 26
+
+# Everything made of iron goes to it. You are.
+enemy e3_magcrane
+  title "Magnetkran"
+  title_en "Magnet Crane"
+  model e3_magcrane
+  hp 320
+  radius 26
+  score 595
+  speed 70
+  path hover stop=230 wait=11 amp=130 freq=0.14 exit=180
+  face down
+  pull 85 330
+  tint #ff80e0
+  fire ring n=9 rot=20 every=2.4 delay=1.5 speed=130 bullet=orb color=#ff4a30
+  drop credits 1 value=230
+  drop power 0.6 mode=arcade
+  explode large
+  contact 26
+
+# The mini-boss: it strings the sky with hot wire, and leaves one gap in each.
+enemy e3_wiredrawer
+  title "Der Drahtzieher"
+  title_en "The Wire Drawer"
+  model e3_wiredrawer
+  kind boss
+  hp 1700
+  radius 44
+  score 1760
+  speed 90
+  path boss stop=135 amp=280 freq=0.22
+  face down
+  lay e3_wirepin 900 step=66 skip=5
+  tint #ff6a30
+  fire fan n=6 spread=13 every=2.2 delay=1.5 speed=190 bullet=orb color=#ff6020 z=40
+  fire laser warn=1.2 dur=1.2 width=18 damage=40 every=5 delay=3 z=58 color=#ff8a50 from=0.6
+  drop credits 1 value=850
+  explode huge
+
+enemy e3_wirepin
+  title "Drahtstift"
+  title_en "Wire Pin"
+  model e3_wirepin
+  hp 30
+  radius 11
+  score 13
+  speed 74
+  path straight
+  face fixed
+  tether 8
+  tint #ff7a40
+  explode small
+  contact 13
+
+# ================================================================================================ 4 Herz von Nadir
+
+enemy e4_sblot
+  title "Tintenklecks"
+  title_en "Ink Blot"
+  model e4_sblot
+  swarm 1
+  worth 0.2
+  hp 18
+  radius 9
+  score 52
+  speed 185
+  path zigzag amp=80 freq=0.5
+  face spin
+  phase 1.1 0.7
+  fire aimed every=3 delay=1.2 speed=205 bullet=orb color=#c070ff cap=1 diff=3
+  drop power 0.01 mode=arcade
+  explode small
+  contact 9
+
+# Take a drawer out of the middle and the rest becomes a file of its own.
+enemy e4_fileserpent
+  title "Aktenschlange"
+  title_en "File Serpent"
+  model e4_fileserpent
+  hp 150
+  radius 14
+  score 405
+  speed 80
+  path sine amp=240 freq=0.11
+  face move
+  life 70
+  worm e4_drawer 7 gap=21 cut=1
+  tint #c890ff
+  fire aimed n=3 spread=14 every=2.4 delay=1.5 speed=200 bullet=needle color=#c070ff
+  drop credits 0.8 value=150
+  explode medium
+  contact 22
+
+enemy e4_drawer
+  title "Aktenlade"
+  title_en "File Drawer"
+  model e4_drawer
+  hp 60
+  radius 12
+  score 140
+  speed 170
+  face move
+  life 70
+  tint #c890ff
+  fire aimed every=4.5 delay=2.5 speed=180 bullet=orb color=#ffd060
+  explode small
+  contact 16
+
+# It reads you back to yourself. Its spine is not polished.
+enemy e4_mirrorfile
+  title "Spiegelakte"
+  title_en "Mirror File"
+  model e4_mirrorfile
+  hp 380
+  radius 26
+  score 1065
+  speed 65
+  path hover stop=230 wait=12 amp=100 freq=0.14 exit=180
+  face spin
+  mirror 140 speed=235
+  tint #d8c0ff
+  fire fan n=5 spread=18 every=2.6 delay=1.5 speed=175 bullet=wave color=#c070ff
+  drop credits 1 value=260
+  explode large
+  contact 26
+
+# Writes down what you fire and sends the copy.
+enemy e4_copyist
+  title "Kopist"
+  title_en "Copyist"
+  model e4_copyist
+  hp 360
+  radius 22
+  score 1005
+  speed 70
+  path hover stop=200 wait=12 amp=140 freq=0.15 exit=180
+  face down
+  echo 0.75
+  tint #d0a0ff
+  fire down n=3 spread=20 every=3 delay=2 speed=140 bullet=ring color=#ffd060
+  drop credits 1 value=250
+  explode large
+  contact 22
+
+# A building among buildings, until it is a hedge with a gun.
+enemy e4_topiary
+  title "Falsche Hecke"
+  title_en "False Topiary"
+  model e4_topiary
+  kind ground
+  hp 360
+  radius 24
+  score 1005
+  face fixed
+  aimhead 1
+  mimic house 300
+  tint #c070ff
+  fire aimed n=5 spread=9 every=1.7 delay=0.3 speed=215 bullet=orb color=#c070ff
+  fire ring n=8 rot=22 every=2.8 delay=1 speed=140 bullet=shard color=#a0ffa0
+  drop credits 0.8 value=220
+  explode large
+
+# Nothing fired from outside comes under its glass. Go in.
+enemy e4_domekeeper
+  title "Kuppelwächter"
+  title_en "Dome Keeper"
+  model e4_domekeeper
+  hp 420
+  radius 24
+  score 1210
+  speed 65
+  path hover stop=260 wait=12 amp=80 freq=0.14 exit=180
+  face down
+  dome 135
+  tint #a0ffc8
+  fire ring n=10 rot=18 every=2.7 delay=2 speed=135 bullet=orb color=#ffd060
+  drop credits 1 value=280
+  explode large
+  contact 28
+
+# The mini-boss: files go in at the top, darts come out below, and its shells land where you stand.
+enemy e4_shredder
+  title "Der Aktenvernichter"
+  title_en "The Shredder"
+  model e4_shredder
+  kind boss
+  hp 3000
+  radius 52
+  score 4160
+  speed 80
+  path boss stop=170 amp=150 freq=0.22
+  face down
+  bay e4_strip 10 gap=0.2 every=4 shell=0.4 hold=0.1 z=-34
+  tint #c890ff
+  fire down n=8 spread=17 every=2.0 delay=1.5 speed=185 bullet=needle color=#ffd060 z=40
+  fire mortar n=3 spread=120 every=3.4 delay=2 warn=1.3 size=50 damage=11 splinters=6 speed=150 color=#c070ff from=0.65
+  drop credits 1 value=1500
+  explode huge
+
+enemy e4_strip
+  title "Aktenstreifen"
+  title_en "File Strip"
+  model e4_strip
+  hp 22
+  radius 9
+  score 70
+  speed 260
+  path dive turn=120
+  face move
+  explode small
+  contact 13
+
+# ================================================================================================ 5 Revision
+
+enemy e5_sseal
+  title "Pendelsiegel"
+  title_en "Swinging Seal"
+  model e5_sseal
+  swarm 1
+  worth 0.2
+  hp 28
+  radius 9
+  score 100
+  speed 220
+  path pendulum r=390 amp=40 freq=0.32
+  face down
+  fire aimed every=3.6 delay=1.5 speed=215 bullet=needle color=#ff4040 cap=1 diff=3
+  drop power 0.01 mode=arcade
+  explode small
+  contact 10
+
+# Three jurors hold their hands up for it, and after it for whoever is next.
+enemy e5_assessor
+  title "Assessor"
+  title_en "Assessor"
+  model e5_assessor
+  hp 650
+  radius 26
+  score 1140
+  speed 85
+  path hover stop=170 wait=10 amp=120 freq=0.17 exit=0
+  face down
+  flock e5_juror 3 r=48
+  fire down n=2 spread=40 every=1.0 delay=1.2 speed=235 bullet=needle color=#ff4040 burst=2 gap=0.15
+  fire fan n=5 spread=20 every=3 delay=2 speed=175 bullet=big color=#ffd060
+  drop credits 1 value=480
+  explode large
+  contact 30
+
+enemy e5_juror
+  title "Geschworener"
+  title_en "Juror"
+  model e5_juror
+  hp 260
+  radius 14
+  score 270
+  speed 190
+  face down
+  pass 1
+  tint #ffd060
+  explode small
+  contact 16
+
+# Look at the rings, not at the barge.
+enemy e5_mortarscow
+  title "Mörserschute"
+  title_en "Mortar Scow"
+  model e5_mortarscow
+  hp 560
+  radius 30
+  score 960
+  speed 60
+  path hover stop=120 wait=13 amp=70 freq=0.12 exit=180
+  face down
+  tint #ff9a30
+  fire mortar n=2 spread=90 every=2.0 delay=1 warn=1.25 size=54 damage=12 splinters=5 speed=160 color=#ff9a30
+  drop credits 1 value=420
+  explode large
+  contact 28
+
+# It seizes what you have earned. Every credit is in its net: get it back.
+enemy e5_distrainer
+  title "Pfänder"
+  title_en "Distrainer"
+  model e5_distrainer
+  hp 230
+  radius 15
+  score 430
+  speed 265
+  path steal dur=7
+  face move
+  steal 3
+  tint #ffd060
+  drop credits 1 value=330
+  explode medium
+  contact 14
+
+# Light bends round it, and so does everything you fire.
+enemy e5_polarlens
+  title "Polarlinse"
+  title_en "Polar Lens"
+  model e5_polarlens
+  hp 480
+  radius 24
+  score 835
+  speed 65
+  path hover stop=250 wait=11 amp=130 freq=0.14 exit=180
+  face down
+  lens 180 270
+  tint #80ffc0
+  fire spiral n=4 rot=14 every=0.42 delay=1.5 speed=140 bullet=orb color=#70ffb0
+  drop credits 1 value=360
+  explode large
+  contact 24
+
+# White, windowless and in a hurry as soon as anyone shoots.
+enemy e5_sealedwagon
+  title "Siegelwagen"
+  title_en "Sealed Wagon"
+  model e5_sealedwagon
+  kind ground
+  hp 520
+  radius 24
+  score 900
+  speed 27
+  path road speed=27 dir=180
+  face fixed
+  panic 2.2
+  tint #ffd060
+  drop credits 1 value=900
+  explode large
+
+enemy e5_outrider
+  title "Vorreiter"
+  title_en "Outrider"
+  model e5_outrider
+  kind ground
+  hp 220
+  radius 16
+  score 375
+  speed 27
+  path road speed=27 dir=180
+  face fixed
+  aimhead 1
+  panic 1.7
+  fire aimed n=3 spread=7 every=1.9 delay=0.8 speed=235 bullet=needle color=#ff8a20
+  drop credits 0.5 value=260
+  explode medium
+
+# The mini-boss: the Reserve comes out of it wrapped as it was. When the slip lights up, shoot into it.
+enemy e5_drydock
+  title "Das Schwimmdock"
+  title_en "The Floating Dock"
+  model e5_drydock
+  kind boss
+  hp 7000
+  radius 62
+  score 1945
+  speed 70
+  path boss stop=190 amp=120 freq=0.2
+  face down
+  bay e5_reservelance 5 gap=0.5 every=5 shell=0.45 hold=0.1 z=-10
+  tint #ffa040
+  fire aimed n=4 spread=9 every=1.7 delay=1.5 speed=225 bullet=needle color=#ff8a20 x=58 z=70 mirror=1
+  fire mortar n=3 spread=130 every=3.6 delay=2 warn=1.3 size=54 damage=12 splinters=5 speed=155 color=#ff9a30 from=0.65
+  drop credits 1 value=1400
+  explode huge
+
+# ================================================================================================ 6 Klarglas
+
+enemy e6_swax
+  title "Siegelwachs"
+  title_en "Sealing Wax"
+  model e6_swax
+  swarm 1
+  worth 0.2
+  hp 46
+  radius 10
+  score 112
+  speed 620
+  path plunge stop=95 wait=0.95
+  face move
+  blast 34 9
+  tint #ff6050
+  drop power 0.01 mode=arcade
+  explode small
+  contact 12
+
+# Within its reach the shield does not mend and the sidekicks forget what they are for.
+enemy e6_vaultkraken
+  title "Tresorkrake"
+  title_en "Vault Kraken"
+  model e6_vaultkraken
+  hp 780
+  radius 26
+  score 980
+  speed 65
+  path hover stop=300 wait=13 amp=150 freq=0.13 exit=180
+  face spin
+  jam 225 side shield
+  tint #b890ff
+  fire spiral n=8 rot=9 every=1.1 delay=1.5 speed=135 bullet=orb color=#b080ff
+  drop credits 1 value=420
+  drop power 0.1 mode=arcade
+  explode large
+  contact 28
+
+# Walks under the floor, and comes up where the light goes out.
+enemy e6_cellarghost
+  title "Kellergeist"
+  title_en "Cellar Ghost"
+  model e6_cellarghost
+  hp 580
+  radius 22
+  score 725
+  speed 70
+  path hover stop=290 wait=16 amp=60 freq=0.1 exit=0
+  face down
+  dive 2.3 2.3 reach=240
+  tint #c0a0ff
+  fire aimed n=5 spread=14 every=1.6 delay=0.5 speed=200 bullet=orb color=#b080ff
+  drop credits 0.8 value=320
+  explode large
+  contact 26
+
+# It looks like help. Help does not blink.
+enemy e6_blankcheque
+  title "Blankoscheck"
+  title_en "Blank Cheque"
+  model e6_blankcheque
+  hp 260
+  radius 18
+  score 330
+  speed 225
+  path chase turn=95 dur=2.4 dir=180
+  face spin
+  mimic armor 135
+  tint #ff5050
+  fire ring n=10 rot=12 every=1.4 delay=0.2 speed=180 bullet=shard color=#ff5050
+  drop credits 0.8 value=300
+  explode medium
+  contact 22
+
+# Makes good what you broke. First things first.
+enemy e6_patcher
+  title "Flickschuster"
+  title_en "Patcher"
+  model e6_patcher
+  hp 520
+  radius 20
+  score 645
+  speed 150
+  path shy stop=150 wait=15
+  face down
+  mend 75 230
+  tint #70ffb0
+  drop credits 1 value=450
+  drop shield 0.3
+  explode large
+  contact 20
+
+# The mini-boss: it quotes you, and one half of it throws back what the other half has not heard.
+enemy e6_paragraph
+  title "Der Paragraph"
+  title_en "The Paragraph"
+  model e6_paragraph
+  kind boss
+  hp 6800
+  radius 46
+  score 2685
+  speed 80
+  path boss stop=200 amp=140 freq=0.22
+  face spin
+  mirror 120 speed=230
+  echo 0.8
+  tint #ffd890
+  fire ring n=16 rot=12 every=1.7 delay=1.5 speed=160 bullet=orb color=#ff5050 until=0.5
+  fire laser dir=0 rot=36 aim=0 warn=1.2 dur=2.2 width=18 damage=40 every=5 delay=2 color=#ffd060 mirror=1 from=0.7
+  fire spiral n=5 rot=15 every=0.36 delay=1 speed=155 bullet=shard color=#ffd060 from=0.5
+  drop credits 1 value=1700
+  explode huge

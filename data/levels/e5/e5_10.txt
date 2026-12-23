@@ -3,7 +3,11 @@
 level e5_10
   title "Die Vorladung"
   title_en "The Summons"
-  theme cinder_moons
+  theme store_gorge
+  journey seed_beds at=0.38
+  journey seed_scales at=0.72
+  fleet battle 0.8 krenn reserve
+  mood none
   episode 5
   music e5_a
   scroll 80
@@ -14,51 +18,43 @@ level e5_10
 
   at 1     text e5_10_r5
   at 3     wave e5_witness n=6 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=295 dur=4
-  at 5.5   wave e5_glassdart n=6 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=295 dur=4
-  at 10    wave e5_polarveil n=2 form=sides x=60 gap=0.3 path=arc side=1 turn=87 diff=3
-  at 13.1  wave e5_glassdart n=12 form=grid cols=6 x=360 spacing=65 dy=50 path=straight speed=153
+  at 13.8  wave e5_assessor x=210
   at 19    pickup credits x=399 value=630
   at 20.7  wave e5_flareboat n=3 form=line x=360 spacing=229 path=straight speed=112
-  at 29.2  wave e5_polemoth n=2 form=line x=360 spacing=200 path=chase turn=57 dur=3
+  at 30.1  wave e5_polarlens x=190
   at 36    wave e5_seedstore x=360 path=hover stop=177 wait=8 diff=3
-  at 38    wave e5_aurorawisp n=2 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=284 dur=4 mirror=1 diff=3
   at 38.5  wave e5_glassdart n=10 form=random range=620 gap=0.2 path=dive turn=49 speed=206
-  at 44.3  wave e5_frostspark n=9 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=236 dur=4
   at 46    pickup cube x=292 item=e5_c19
-  at 47.3  wave e5_witness n=9 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=236 dur=4
+  at 49.9  wave e5_sseal n=8 form=column x=360 gap=0.24
   at 51    pickup credits x=362 value=670
   at 51.6  wave e5_frostspark n=13 form=random range=620 gap=0.2 path=dive turn=40 speed=198 drop=shield
+  at 51.8  wave e5_distrainer x=530
   at 52    text e5_10_r6
-  at 57.1  wave e5_aurorawisp n=7 form=column gap=0.3 path=spline pts="140,-40;599,184;145,413;528,679;360,900" dur=7
+  at 57.4  wave e5_mortarscow x=180
   at 66.1  wave e5_rimefleck n=10 form=random range=620 gap=0.25 path=dive turn=55 speed=198
-  at 71.9  wave e5_polarveil n=4 form=line x=360 spacing=162 path=sine amp=64 freq=0.3 speed=140
-  at 79.6  wave e5_polemoth n=6 form=sides x=60 gap=0.4 path=arc side=1 turn=89
-  at 81.3  wave e5_rimefleck n=3 form=column x=600 gap=0.3 path=orbit cx=390 cy=235 r=139 dur=4 side=-1 diff=3
+  at 71.2  wave e5_mortarscow x=550
+  at 72.5  wave e5_mortarscow x=190 diff=3
   at 82    scroll 130
-  at 86.1  wave e5_monitor x=360 path=hover stop=174 wait=9
+  at 84    ground e5_outrider x=200
+  at 86.4  ground e5_sealedwagon n=2 form=column gap=2.6 x=200
   at 87    pickup credits x=161 value=670
-  at 88.1  wave e5_icicle n=5 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=255 dur=4 mirror=1
-  at 96.8  wave e5_aurorette n=10 form=grid cols=5 x=360 spacing=65 dy=50 path=straight speed=148
+  at 91.6  ground e5_outrider x=200
+  at 99.2  wave e5_polarlens x=570
   at 102   scroll 80
-  at 103.6 wave e5_glassdart n=14 form=random range=620 gap=0.25 path=dive turn=55 speed=209
-  at 105.9 wave e5_polemoth n=2 form=sides x=60 gap=0.3 path=arc side=1 turn=70 diff=3
   at 108   text e5_10_r7
   at 108.2 wave e5_sealer n=6 form=column x=120 gap=0.3 path=arc side=1 turn=63 mirror=1
   at 113   pickup credits x=356 value=420
-  at 113.3 wave e5_aurorette n=7 form=column x=600 gap=0.3 path=orbit cx=366 cy=271 r=117 dur=4 side=-1 drop=credits value=1050
-  at 120   wave e5_polemoth n=3 form=line x=360 spacing=200 path=chase turn=56 dur=3
+  at 114.3 ground e5_outrider x=200
+  at 116.7 ground e5_sealedwagon n=3 form=column gap=2.6 x=200
   at 120   pickup cube x=323 item=e5_c20
-  at 125.8 wave e5_glassdart n=2 form=column x=87 gap=0.3 path=arc side=1 turn=61 mirror=1 diff=3
-  at 126.6 wave e5_reservelance n=5 form=column gap=0.6 path=strafe side=1 y=115 amp=60 freq=0.4 speed=150
-  at 133.3 wave e5_wrapped n=7 form=sides x=60 gap=0.35 path=arc side=1 turn=79
-  at 138.1 wave e5_sealer n=8 form=column gap=0.3 path=spline pts="121,-40;581,182;99,438;523,661;360,900" dur=7 drop=credits value=1260
-  at 143.8 wave e5_rimefleck n=4 form=grid cols=4 x=360 spacing=62 dy=50 path=straight speed=130 diff=3
-  at 145.5 wave e5_seedstore x=360 path=hover stop=178 wait=7
+  at 124.7 wave e5_distrainer n=2 form=sides x=120 gap=0.4
+  at 132.7 wave e5_sseal n=5 form=line x=360 spacing=130 mirror=1
+  at 141.5 wave e5_assessor x=520
+  at 142.2 wave e5_mortarscow x=200 diff=3
   at 147.5 wave e5_aurorette n=7 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=268 dur=4 mirror=1
   at 152   pickup credits x=222 value=420
   at 152.8 wave e5_lightsail n=4 form=v x=432 spacing=54 path=dive turn=67
-  at 157   wave e5_seedstore x=360 path=hover stop=152 wait=9
-  at 159   wave e5_rimefleck n=5 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=299 dur=4 mirror=1
+  at 154.9 wave e5_assessor x=360
   at 159.9 wave e5_polarveil n=2 form=sides x=60 gap=0.35 path=arc side=1 turn=75 diff=3
   at 163   pickup shield x=360
   at 165.3 wave e5_polemoth n=8 form=sides x=60 gap=0.4 path=arc side=1 turn=71

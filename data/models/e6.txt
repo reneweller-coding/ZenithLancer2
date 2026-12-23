@@ -67,48 +67,6 @@ model e6_craneturret
   part gun r=2.288 len=17.16 y=18.304 z=-25.74 color=#ffb040 group=head
   part light r=2.86 y=25.74 color=#ffb040
 
-# Der Gerichtsdiener (The Bailiff): audit, boss_bailiff.
-model e6_bailiff
-  part hull len=259.6 wid=246.62 hgt=46.728 shape=hex round=3 color=#ece8e0
-  part greeble n=50 w=181.72 d=207.68 y=23.364 size=9.086 seed=730 color=#b02a2a
-  part box w=233.64 h=15.576 d=38.94 y=12.98 z=-51.92 color=#b02a2a
-  part disc r=51.92 h=20.768 y=25.96 seg=14 color=#b02a2a
-  part dome r=38.94 ry=23.364 y=36.344 seg=16 color=#ffd060 emit=0.85
-  part light r=9.086 y=62.304 color=#ffffff
-  part engine r=15.576 len=31.152 x=46.728 z=129.8 glow=#ffd060 color=#ece8e0
-  part ring r=83.072 thick=3.1152 y=57.112 seg=24 color=#ffd060 emit=0.7 group=spin spin=38
-
-# Pfändhammer (Distraint Hammer): audit, part_hammer.
-model e6_bailiff_hammer
-
-# Die Berufung (The Appeal): reserve, boss_appeal.
-model e6_appeal
-  part hull len=228.8 wid=217.36 hgt=41.184 shape=hex round=3 color=#7a7e84
-  part greeble n=50 w=160.16 d=183.04 y=20.592 size=8.008 seed=353 color=#4a4e54
-  part box w=205.92 h=13.728 d=34.32 y=11.44 z=-45.76 color=#4a4e54
-  part disc r=45.76 h=18.304 y=22.88 seg=14 color=#4a4e54
-  part dome r=34.32 ry=20.592 y=32.032 seg=16 color=#ff8a20 emit=0.85
-  part light r=8.008 y=54.912 color=#ffffff
-  part engine r=13.728 len=27.456 x=41.184 z=114.4 glow=#ff8a20 color=#7a7e84
-  part ring r=73.216 thick=2.7456 y=50.336 seg=24 color=#ff8a20 emit=0.7 group=spin spin=62
-
-# Flaggenmast (Flag Mast): reserve, part_mast.
-model e6_appeal_mast
-
-# Der Revisor (The Auditor): audit, boss_auditor.
-model e6_auditor
-  part hull len=272.8 wid=259.16 hgt=49.104 shape=hex round=3 color=#ece8e0
-  part greeble n=50 w=190.96 d=218.24 y=24.552 size=9.548 seed=613 color=#b02a2a
-  part box w=245.52 h=16.368 d=40.92 y=13.64 z=-54.56 color=#b02a2a
-  part disc r=54.56 h=21.824 y=27.28 seg=14 color=#b02a2a
-  part dome r=40.92 ry=24.552 y=38.192 seg=16 color=#ffd060 emit=0.85
-  part light r=9.548 y=65.472 color=#ffffff
-  part engine r=16.368 len=32.736 x=49.104 z=136.4 glow=#ffd060 color=#ece8e0
-  part ring r=87.296 thick=3.2736 y=60.016 seg=24 color=#ffd060 emit=0.7 group=spin spin=40
-
-# Siegel des Revisors (Auditor's Seal): audit, part_seal.
-model e6_auditor_seal
-
 # Karteikarte (Index Card): audit, card.
 model e6_indexcard
   part box w=12.1 h=0.605 d=7.744 color=#f0e8d0

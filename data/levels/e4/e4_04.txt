@@ -3,7 +3,9 @@
 level e4_04
   title "Glashaus"
   title_en "Glasshouse"
-  theme garden
+  theme glasshouse
+  journey overgrown at=0.42
+  journey rose_thorns at=0.74
   episode 4
   music e4_b
   scroll 60
@@ -16,54 +18,49 @@ level e4_04
   at 1     text e4_04_r1
   at 3     wave e4_stylus n=2 form=line x=360 spacing=200 path=chase turn=62 dur=3
   at 10    wave e4_stylus n=3 form=v x=269 spacing=66 path=dive turn=83 diff=3
-  at 13.3  wave e4_stylus n=7 form=sides x=60 gap=0.35 path=arc side=1 turn=78
-  at 22.2  wave e4_shard n=7 form=column x=600 gap=0.3 path=orbit cx=343 cy=240 r=127 dur=4 side=-1
+  at 15.3  wave e4_domekeeper x=360
   at 26    text e4_04_r5
   at 27    pickup credits x=460 value=340
-  at 28.6  wave e4_stylus n=2 form=line x=360 spacing=100 path=uturn stop=245 r=80 diff=3
+  at 27.6  wave e4_copyist x=360
   at 31.2  wave e4_shard n=7 form=column gap=0.3 path=spline pts="554,-40;148,207;631,387;142,606;360,900" dur=7
-  at 42.7  wave e4_stylus n=4 form=line x=360 spacing=144 path=sine amp=64 freq=0.3 speed=149
+  at 43.6  ground e4_topiary x=230
   at 46    text e4_04_r6
   at 50.6  wave e4_glyph n=8 form=column gap=0.3 path=spline pts="527,-40;140,199;532,413;128,662;360,900" dur=6
-  at 54.9  wave e4_seal x=360 path=hover stop=161 wait=8 diff=3
-  at 56.9  wave e4_shard n=2 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=274 dur=4 mirror=1 diff=3
+  at 57.1  wave e4_fileserpent x=570 amp=130 freq=0.14 phase=3.14
+  at 58    wave e4_sblot n=8 form=v x=360 spacing=58
   at 62    pickup cube x=540 item=e4_c07
-  at 62.3  wave e4_prism n=5 form=column x=142 gap=0.35 path=loop stop=283 r=70 mirror=1
-  at 70.3  wave e4_prism n=6 form=v x=315 spacing=68 path=dive turn=74
+  at 70.5  wave e4_mirrorfile x=360
   at 73    text e4_04_r2
   at 74    pickup credits x=342 value=380
   at 76    wave e4_prism n=5 form=line x=360 spacing=154 path=sine amp=68 freq=0.3 speed=133
-  at 83.6  wave e4_shard n=6 form=column x=140 gap=0.3 path=arc side=1 turn=73 mirror=1
+  at 86.6  wave e4_copyist x=250 diff=3
+  at 87.3  wave e4_mirrorfile x=150
   at 89.8  wave e4_jet n=7 form=column gap=0.3 path=spline pts="633,-40;96,180;543,440;188,610;360,900" dur=8
-  at 92.6  wave e4_prism n=2 form=line x=360 spacing=158 path=sine amp=71 freq=0.3 speed=145 diff=3
-  at 98.8  wave e4_glyph n=8 form=grid cols=4 x=360 spacing=71 dy=50 path=straight speed=157
+  at 100.4 wave e4_domekeeper x=230
   at 104   text e4_04_r7
   at 104.4 wave e4_stylus n=5 form=column x=187 gap=0.35 path=loop stop=286 r=70 mirror=1
-  at 111.2 wave e4_glyph n=9 form=column gap=0.3 path=spline pts="134,-40;612,203;145,457;523,613;360,900" dur=6
+  at 113.6 wave e4_copyist x=250
   at 116.4 wave e4_glyph n=3 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=258 dur=3.5 diff=3
   at 118.9 wave e4_glyph n=3 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=258 dur=3.5 diff=3
   at 120.6 wave e4_stylus n=4 form=column gap=0.6 path=strafe side=1 y=147 amp=60 freq=0.4 speed=150
   at 124   pickup credits x=422 value=455
-  at 126.9 wave e4_glyph n=7 form=column gap=0.3 path=spline pts="93,-40;533,238;169,449;638,665;360,900" dur=6
   at 129   wave e4_prism n=6 form=sides x=40 gap=0.3 path=arc side=1 turn=120 speed=300 drop=key item=e4_key_cold
+  at 130.9 ground e4_topiary x=550
   at 135.9 wave e4_vault x=498 path=hover stop=153 wait=8
   at 136   text e4_04_r3
-  at 136.2 wave e4_glyph n=2 form=column x=120 gap=0.3 path=arc side=1 turn=72 mirror=1 diff=3
   at 140   pickup cube x=441 item=e4_c08
+  at 142.9 wave e4_fileserpent x=360
   at 143.8 wave e4_prism n=5 form=column gap=0.6 path=strafe side=1 y=143 amp=60 freq=0.4 speed=150 drop=shield
-  at 149.5 wave e4_prism n=4 form=line x=360 spacing=128 path=uturn stop=266 r=80
-  at 153.5 wave e4_stylus n=2 form=line x=360 spacing=120 path=uturn stop=270 r=80 diff=3
-  at 155.5 wave e4_shard n=7 form=column gap=0.3 path=spline pts="520,-40;195,213;550,396;111,655;360,900" dur=6
-  at 162.6 wave e4_prism n=4 form=line x=360 spacing=122 path=uturn stop=234 r=80
+  at 154.8 wave e4_sblot n=10 form=sides x=130 gap=0.22
+  at 157.9 wave e4_mirrorfile x=530
   at 167   text e4_04_r8
   at 167.8 wave e4_prism n=3 form=line x=360 spacing=200 path=chase turn=69 dur=3
   at 171.2 wave e4_shard n=3 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=257 dur=4 diff=3
-  at 173.2 wave e4_prism n=4 form=column gap=0.6 path=strafe side=1 y=126 amp=60 freq=0.4 speed=150
-  at 174.2 wave e4_glyph n=3 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=257 dur=4 diff=3
+  at 171.9 wave e4_domekeeper x=450
+  at 173.1 wave e4_domekeeper x=360 diff=3
   at 175   pickup credits x=275 value=610
   at 177.9 wave e4_vault x=497 path=hover stop=164 wait=8
-  at 184.3 wave e4_vault x=360 path=hover stop=144 wait=10
-  at 186.3 wave e4_glyph n=7 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=261 dur=4 mirror=1
+  at 186.3 wave e4_copyist x=490
   at 188.4 wave e4_glyph n=6 form=grid cols=6 x=360 spacing=66 dy=50 path=straight speed=146 diff=3
   at 190.8 wave e4_prism n=5 form=line x=360 spacing=181 path=sine amp=63 freq=0.3 speed=139
   at 196   text e4_04_r4

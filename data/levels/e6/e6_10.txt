@@ -3,7 +3,8 @@
 level e6_10
   title "Der Revisor"
   title_en "The Auditor"
-  theme audit_hall
+  theme white_pots
+  journey white_gorge at=0.42
   episode  6
   music    e6_b
   scroll   50
@@ -16,29 +17,30 @@ level e6_10
   at 8     obstacle e6_vaultstone n=1 form=random range=600 gap=0.8 path=drift speed=69
   at 8.2   wave e6_rivetdrone n=4 form=line x=360 spacing=123 path=uturn stop=263 r=80
   at 11    pickup credits x=411 value=900
-  at 14.6  wave e6_filemote n=8 form=grid cols=4 x=360 spacing=63 dy=50 path=straight speed=150
+  at 12.5  wave e6_blankcheque x=190
   at 21.9  wave e6_filemote n=7 form=column x=600 gap=0.3 path=orbit cx=351 cy=235 r=138 dur=4 side=-1
   at 26    pickup credits x=286 value=920
+  at 26.3  wave e6_patcher x=360
   at 28.3  wave e6_vaultlamp x=360 path=hover stop=156 wait=9
   at 28.6  obstacle e6_vaultstone n=1 form=random range=600 gap=1.2 path=drift speed=90
   at 29    text e6_10_r6
-  at 30.3  wave e6_filemote n=6 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=241 dur=4 mirror=1
   at 33    pickup cube x=558 item=e6_c19
-  at 37.7  wave e6_clip n=7 form=column x=120 gap=0.3 path=orbit cx=387 cy=266 r=102 dur=4 side=1
+  at 38    wave e6_vaultkraken x=210
   at 44    wave e6_indexcard n=9 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=275 dur=3.5
   at 46    pickup credits x=288 value=940
-  at 47    wave e6_clip n=9 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=275 dur=3.5
+  at 48.1  wave e6_swax n=5 form=column x=200 gap=0.4 mirror=1
   at 48.5  obstacle e6_vaultstone n=1 form=random range=600 gap=1.2 path=drift speed=76
-  at 50.5  wave e6_clip n=12 form=random range=620 gap=0.2 path=dive turn=55 speed=202
+  at 52.7  wave e6_cellarghost x=210
   at 54.8  wave e6_nightlamp x=360 path=hover stop=168 wait=9
   at 56.8  wave e6_filemote n=6 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=253 dur=4 mirror=1
   at 59    pickup cube x=167 item=e6_c20
   at 60    text e6_10_r7
   at 61    pickup credits x=392 value=1000
   at 62.3  wave e6_clip n=7 form=column gap=0.3 path=spline pts="168,-40;629,222;190,409;582,641;360,900" dur=6
+  at 63.4  wave e6_blankcheque x=550
   at 64.9  obstacle e6_vaultstone n=1 form=random range=600 gap=1 path=drift speed=84
   at 70.4  wave e6_staple n=6 form=column x=138 gap=0.3 path=arc side=1 turn=64 mirror=1
-  at 75.3  wave e6_filemote n=8 form=column x=120 gap=0.3 path=orbit cx=393 cy=250 r=131 dur=4 side=1 drop=credits value=1200
+  at 75    wave e6_patcher x=240
   at 78    pickup credits x=389 value=1000
   at 79.6  obstacle e6_vaultstone n=1 form=random range=600 gap=0.8 path=drift speed=79
   at 80.8  wave e6_staple n=10 form=grid cols=5 x=360 spacing=72 dy=50 path=straight speed=157

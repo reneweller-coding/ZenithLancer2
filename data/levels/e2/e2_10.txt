@@ -3,7 +3,9 @@
 level e2_10
   title "Die Terminatormaschine"
   title_en "The Terminator Engine"
-  theme hesper_dusk
+  theme engine_tracks
+  journey engine_decks at=0.38
+  journey engine_works at=0.72
   episode 2
   music e2_b
   scroll 75
@@ -16,53 +18,50 @@ level e2_10
   at 1     text e2_10_r5
   at 3     wave e2_corvette x=380 path=hover stop=172 wait=6
   at 6     ground e2_bastion form=column x=257 gap=1.5 path=ground dir=180 speed=26
-  at 10    wave e2_dustray n=2 form=sides x=60 gap=0.3 path=arc side=1 turn=84 diff=3
-  at 12    wave e2_dustray n=5 form=column gap=0.6 path=strafe side=1 y=127 amp=60 freq=0.4 speed=150
+  at 16.1  ground e2_dusktrain x=450
   at 20    wave e2_corvette x=360 path=hover stop=155 wait=8
-  at 22    wave e2_interceptor n=5 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=284 dur=4 mirror=1
   at 27.7  ground e2_buggy form=line x=410 spacing=220
-  at 28.7  wave e2_swift n=3 form=column gap=0.3 path=spline pts="625,-40;197,236;622,414;105,612;360,900" dur=6 diff=3
-  at 30.3  wave e2_dustray n=4 form=v x=255 spacing=57 path=dive turn=50
+  at 29.5  wave e2_blackburner n=2 form=column gap=4.5 side=-1 y=125
   at 35.4  wave e2_dustray n=5 form=column gap=0.6 path=strafe side=-1 y=104 amp=60 freq=0.4 speed=150
   at 43.1  wave e2_interceptor n=9 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=259 dur=4.5 drop=shield
+  at 43.4  wave e2_baggage x=360
+  at 43.5  wave e2_sricochet n=8 form=sides x=60 gap=0.25
   at 44.7  ground e2_buggy form=random range=520 gap=0.8
-  at 46.6  wave e2_interceptor n=9 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=259 dur=4.5
   at 48    text e2_10_r6
   at 50    pickup cube x=364 item=e2_c19
   at 51.6  wave e2_lantern x=257 path=hover stop=152 wait=9
   at 53.8  wave e2_interceptor n=2 form=column x=134 gap=0.3 path=arc side=1 turn=60 mirror=1 diff=3
+  at 54.5  wave e2_kite x=220
   at 59.7  ground e2_buggy form=column x=551 gap=1.5 path=ground dir=180 speed=18
   at 61.1  wave e2_lantern x=360 path=hover stop=179 wait=10
-  at 63.1  wave e2_interceptor n=7 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=293 dur=4 mirror=1
-  at 71.8  wave e2_ember n=8 form=column x=131 gap=0.3 path=arc side=1 turn=74 mirror=1
-  at 72.6  wave e2_corvette x=396 path=hover stop=153 wait=7 diff=3
+  at 64.5  wave e2_headsman x=190 diff=3
+  at 69.4  wave e2_headsman x=530
   at 73    pickup credits x=519 value=220
-  at 77.4  wave e2_dustray n=4 form=column x=224 gap=0.35 path=loop stop=275 r=70 mirror=1
   at 78    ground e2_tank form=random range=520 gap=0.8
   at 80    scroll 105
-  at 84.9  wave e2_interceptor n=9 form=column gap=0.3 path=spline pts="126,-40;579,219;163,447;522,638;360,900" dur=8
+  at 85.1  ground e2_dusktrain n=2 form=line x=360 spacing=300
   at 90.8  wave e2_ember n=3 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=254 dur=3.5 diff=3
   at 90.9  ground e2_tank form=line x=467 spacing=220
-  at 93.8  wave e2_ember n=3 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=254 dur=3.5 diff=3
   at 94    wave e2_reaper x=169 path=hover stop=144 wait=6
+  at 98.7  wave e2_blackburner mirror=1 side=1 y=150
   at 99    text e2_10_r7
   at 101   scroll 75
   at 101.8 wave e2_corvette x=360 path=hover stop=180 wait=10
   at 102.1 ground e2_tank form=column x=422 gap=1.5 path=ground dir=180 speed=24
-  at 103.8 wave e2_interceptor n=6 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=242 dur=4 mirror=1
   at 107   pickup cube x=267 item=e2_c20
   at 108.3 wave e2_dustray n=2 form=column gap=0.6 path=strafe side=1 y=111 amp=60 freq=0.4 speed=150 diff=3
+  at 110.5 wave e2_baggage x=230
   at 111   wave e2_lantern x=536 path=hover stop=174 wait=9
   at 117   wave e2_sentry n=7 form=column gap=0.3 path=spline pts="621,-40;135,205;558,386;199,634;360,900" dur=8
+  at 119.1 wave e2_sricochet n=5 form=column x=300 gap=0.22 dir=58 mirror=1
   at 119.6 ground e2_buggy form=random range=520 gap=0.8
-  at 123.6 wave e2_dustray n=4 form=column gap=0.6 path=strafe side=-1 y=132 amp=60 freq=0.4 speed=150
-  at 123.8 wave e2_dustray n=2 form=line x=360 spacing=128 path=uturn stop=282 r=80 diff=3
+  at 125.9 wave e2_kite n=2 form=line x=360 spacing=300
   at 128.3 wave e2_reaper x=437 path=hover stop=154 wait=8
   at 130   ground e2_tank form=column x=505 gap=1.5 path=ground dir=180 speed=25
+  at 130.6 wave e2_kite n=3 form=line x=360 spacing=215 diff=3
   at 134.2 wave e2_ore_barge n=3 form=line x=360 spacing=185 path=straight speed=110
-  at 137.3 wave e2_ore_barge form=line x=360 spacing=220 path=straight speed=104 diff=3
   at 138.6 wave e2_sentry n=7 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=278 dur=3.5
-  at 141.1 wave e2_ember n=7 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=278 dur=3.5
+  at 139.5 wave e2_headsman x=360
   at 144   wave e2_corvette x=305 path=hover stop=184 wait=9
   at 149.1 wave e2_interceptor n=8 form=column x=120 gap=0.3 path=orbit cx=350 cy=246 r=127 dur=4 side=1
   at 152   pickup shield x=360

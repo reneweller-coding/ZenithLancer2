@@ -1,5 +1,7 @@
 #include "Film.h"
 
+#if ZENITH_FILM
+
 #include <dav1d/dav1d.h>
 
 #include <algorithm>
@@ -202,3 +204,19 @@ void Film::draw( int w, int h ) const
 }
 
 }   // namespace zenith
+
+#else   // a part without films
+
+namespace zenith
+{
+
+Film::~Film() = default;
+bool Film::open( const std::string &, float ) { return false; }
+void Film::close() {}
+bool Film::update( float ) { return false; }
+void Film::draw( int, int ) const {}
+bool Film::exists( const std::string & ) { return false; }
+
+}   // namespace zenith
+
+#endif

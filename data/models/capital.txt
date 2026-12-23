@@ -1,0 +1,277 @@
+# The capital ships between the ground and the field (docs/DATA.md, "Capital ships"). Written by tools/gen_sights.py (part one's repository).
+
+# Dreadnought of the Black Fleet: a black slab like a judge's bench, split by a red seam, seven tall fins
+model cap_edict
+  part plate y=0 thick=26 pts="-22,-212;22,-212;78,-96;92,40;92,150;54,176;54,206;-54,206;-54,176;-92,150;-92,40;-78,-96" color=#2a2d33
+  part plate y=17 thick=12 pts="-16,-180;16,-180;54,-84;62,40;62,140;-62,140;-62,40;-54,-84" color=#40454e
+  part box y=23.5 z=-10 w=5 h=3 d=330 emit=0.5 color=#a83238
+  part box y=23 z=84 w=100 h=2 d=4 emit=0.35 color=#a83238
+  part box y=23 z=-30 w=86 h=2 d=3 emit=0.3 color=#a83238
+  part fin x=-66 y=12 z=66 h=26 root=74 tip=30 sweep=26 thick=5 color=#343840
+  part fin x=-44 y=12 z=74 h=32 root=74 tip=30 sweep=26 thick=5 color=#343840
+  part fin x=-22 y=12 z=82 h=38 root=74 tip=30 sweep=26 thick=5 color=#343840
+  part fin y=12 z=90 h=44 root=74 tip=30 sweep=26 thick=5 color=#343840
+  part fin x=22 y=12 z=82 h=38 root=74 tip=30 sweep=26 thick=5 color=#343840
+  part fin x=44 y=12 z=74 h=32 root=74 tip=30 sweep=26 thick=5 color=#343840
+  part fin x=66 y=12 z=66 h=26 root=74 tip=30 sweep=26 thick=5 color=#343840
+  part box y=33 z=40 w=34 h=22 d=52 taper=0.4 color=#565c66
+  part box y=48.5 z=28 w=20 h=9 d=18 taper=0.3 color=#40454e
+  part box y=49.2 z=18 w=14 h=2.4 d=2.4 emit=0.7 color=#ff6a60
+  part disc x=-36 y=24.1 z=-70 r=13.8 h=4.2 seg=12 color=#1c1e22
+  part box x=-36 y=29.2 z=-70 w=18 h=7.2 d=19.2 taper=0.2 color=#565c66
+  part gun x=-42.6 y=29.2 z=-89.2 r=1.68 len=26.4 mirror=0 color=#1c1e22
+  part gun x=-36 y=29.2 z=-89.2 r=1.68 len=26.4 mirror=0 color=#1c1e22
+  part gun x=-29.4 y=29.2 z=-89.2 r=1.68 len=26.4 mirror=0 color=#1c1e22
+  part disc x=36 y=24.1 z=-70 r=13.8 h=4.2 seg=12 color=#1c1e22
+  part box x=36 y=29.2 z=-70 w=18 h=7.2 d=19.2 taper=0.2 color=#565c66
+  part gun x=29.4 y=29.2 z=-89.2 r=1.68 len=26.4 mirror=0 color=#1c1e22
+  part gun x=36 y=29.2 z=-89.2 r=1.68 len=26.4 mirror=0 color=#1c1e22
+  part gun x=42.6 y=29.2 z=-89.2 r=1.68 len=26.4 mirror=0 color=#1c1e22
+  part disc x=-46 y=24.1 z=-10 r=13.8 h=4.2 seg=12 color=#1c1e22
+  part box x=-46 y=29.2 z=-10 w=18 h=7.2 d=19.2 taper=0.2 color=#565c66
+  part gun x=-52.6 y=29.2 z=-29.2 r=1.68 len=26.4 mirror=0 color=#1c1e22
+  part gun x=-46 y=29.2 z=-29.2 r=1.68 len=26.4 mirror=0 color=#1c1e22
+  part gun x=-39.4 y=29.2 z=-29.2 r=1.68 len=26.4 mirror=0 color=#1c1e22
+  part disc x=46 y=24.1 z=-10 r=13.8 h=4.2 seg=12 color=#1c1e22
+  part box x=46 y=29.2 z=-10 w=18 h=7.2 d=19.2 taper=0.2 color=#565c66
+  part gun x=39.4 y=29.2 z=-29.2 r=1.68 len=26.4 mirror=0 color=#1c1e22
+  part gun x=46 y=29.2 z=-29.2 r=1.68 len=26.4 mirror=0 color=#1c1e22
+  part gun x=52.6 y=29.2 z=-29.2 r=1.68 len=26.4 mirror=0 color=#1c1e22
+  part engine x=-38 y=0 z=216 r=11 len=24 glow=#ff5a48 mirror=0 color=#1c1e22
+  part engine x=-13 y=0 z=216 r=11 len=24 glow=#ff5a48 mirror=0 color=#1c1e22
+  part engine x=13 y=0 z=216 r=11 len=24 glow=#ff5a48 mirror=0 color=#1c1e22
+  part engine x=38 y=0 z=216 r=11 len=24 glow=#ff5a48 mirror=0 color=#1c1e22
+  part light x=18 y=16 z=-200 r=2.6 mirror=1 color=#ff4038
+  part light x=88 y=16 z=40 r=2.4 mirror=1 color=#ff4038
+  part light y=78 z=100 r=2.4 color=#ff4038
+
+# Destroyer of the Black Fleet: a tuning fork, its gun between the prongs
+model cap_writ
+  part hull x=28 y=0 z=-40 len=176 wid=28 hgt=22 shape=wedge mirror=1 round=4 color=#2a2d33
+  part hull y=0 z=70 len=116 wid=78 hgt=26 shape=hex round=4 color=#40454e
+  part box y=6.5 z=-40 w=9 h=9 d=150 color=#1c1e22
+  part box y=12 z=-40 w=3 h=2 d=140 emit=0.5 color=#a83238
+  part ring y=6 z=-94 r=9 thick=2.4 seg=14 pitch=90 color=#565c66
+  part ring y=6 z=-50 r=9 thick=2.4 seg=14 pitch=90 color=#565c66
+  part wing x=34 y=0 z=92 span=36 root=62 tip=30 sweep=34 thick=6 stripe=#a83238 color=#2a2d33
+  part box y=20.5 z=66 w=24 h=15 d=44 taper=0.4 color=#565c66
+  part box y=25.2 z=47 w=14 h=2.4 d=2.4 emit=0.7 color=#ff6a60
+  part fin x=16 y=12 z=104 h=30 root=44 tip=18 sweep=18 thick=4 mirror=1 color=#343840
+  part disc x=28 y=12.4 z=8 r=9.2 h=2.8 seg=12 color=#1c1e22
+  part box x=28 y=15.8 z=8 w=12 h=4.8 d=12.8 taper=0.2 color=#565c66
+  part gun x=25.8 y=15.8 z=-4.8 r=1.12 len=17.6 mirror=0 color=#1c1e22
+  part gun x=30.2 y=15.8 z=-4.8 r=1.12 len=17.6 mirror=0 color=#1c1e22
+  part disc x=-28 y=12.4 z=8 r=9.2 h=2.8 seg=12 color=#1c1e22
+  part box x=-28 y=15.8 z=8 w=12 h=4.8 d=12.8 taper=0.2 color=#565c66
+  part gun x=-30.2 y=15.8 z=-4.8 r=1.12 len=17.6 mirror=0 color=#1c1e22
+  part gun x=-25.8 y=15.8 z=-4.8 r=1.12 len=17.6 mirror=0 color=#1c1e22
+  part engine y=0 z=134 r=11 len=22 glow=#ff5a48 color=#1c1e22
+  part engine x=26 y=0 z=130 r=8 len=20 glow=#ff5a48 color=#1c1e22
+  part light x=28 y=8 z=-124 r=2.2 mirror=1 color=#ff4038
+  part light x=68 y=4 z=116 r=2.2 mirror=1 color=#ff4038
+
+# Battleship of the Reserve, a century in mothballs: tarpaulins still over half its turrets
+model cap_mothball
+  part hull y=0 len=400 wid=94 hgt=38 shape=box round=6 nose=0.5 color=#74787e
+  part box y=19 z=-30 w=66 h=6 d=280 color=#4c5056
+  part hull x=50 y=-6 z=30 len=220 wid=22 hgt=22 shape=cigar mirror=1 color=#686c72
+  part disc y=25.32 z=-118 r=21.85 h=6.65 seg=12 color=#30343a
+  part box y=33.4 z=-118 w=28.5 h=11.4 d=30.4 taper=0.2 color=#84888e
+  part gun x=-10.45 y=33.4 z=-148.4 r=2.66 len=41.8 mirror=0 color=#30343a
+  part gun y=33.4 z=-148.4 r=2.66 len=41.8 mirror=0 color=#30343a
+  part gun x=10.45 y=33.4 z=-148.4 r=2.66 len=41.8 mirror=0 color=#30343a
+  part disc y=25.15 z=116 r=20.7 h=6.3 seg=12 color=#30343a
+  part box y=32.8 z=116 w=27 h=10.8 d=28.8 taper=0.2 color=#84888e
+  part gun x=-9.9 y=32.8 z=144.8 r=2.52 len=39.6 mirror=0 color=#30343a
+  part gun y=32.8 z=144.8 r=2.52 len=39.6 mirror=0 color=#30343a
+  part gun x=9.9 y=32.8 z=144.8 r=2.52 len=39.6 mirror=0 color=#30343a
+  part dome y=20 z=-64 r=27 ry=17 seg=9 color=#a09c90
+  part box y=29 z=-64 w=56 h=14 d=3 taper=0.6 color=#c87828
+  part box y=29 z=-64 w=3 h=14 d=56 taper=0.6 color=#c87828
+  part dome x=30 y=18 z=60 r=17 ry=12 seg=8 color=#928e82
+  part dome x=-30 y=18 z=66 r=17 ry=12 seg=8 color=#a09c90
+  part box y=26.5 z=63 w=84 h=9 d=2.4 taper=0.5 color=#c87828
+  part box y=35 z=14 w=44 h=26 d=60 taper=0.15 color=#84888e
+  part box y=56 z=8 w=30 h=16 d=34 taper=0.15 color=#686c72
+  part box y=58.5 z=-9.5 w=24 h=3 d=2 emit=0.45 color=#ffc880
+  part disc y=60 z=34 r=9 h=24 seg=10 color=#4c5056
+  part plate y=66 thick=2.4 pts="-22,-18;20,-22;24,14;-18,20" z=8 rot=12 color=#a09c90
+  part box y=20.3 z=-160 w=92 h=1.6 d=5 emit=0.12 color=#c87828
+  part box y=20.3 z=40 w=92 h=1.6 d=5 emit=0.12 color=#c87828
+  part box y=20.3 z=160 w=92 h=1.6 d=5 emit=0.12 color=#c87828
+  part greeble y=20 z=-20 w=60 d=250 n=50 size=6 seed=5366 color=#686c72
+  part engine x=18 y=0 z=206 r=13 len=26 glow=#ff9a48 color=#30343a
+  part engine x=44 y=-2 z=198 r=10 len=22 glow=#ff9a48 color=#30343a
+  part light x=38 y=20 z=-176 r=2.4 mirror=1 color=#ff4030
+  part light x=46 y=22 z=170 r=2.4 mirror=1 color=#ff4030
+  part light y=74 z=34 r=2.4 color=#ff4030
+
+# Monitor of the Reserve: a floating gun carriage, broad and slow, two siege mortars
+model cap_monitor
+  part hull y=0 len=226 wid=88 hgt=28 shape=blob round=5 seg=12 color=#686c72
+  part box y=3 z=92 w=62 h=22 d=30 taper=0.15 color=#4c5056
+  part disc y=16.5 z=-44 r=34 h=9 seg=18 color=#84888e
+  part disc y=27 z=-44 r=22 h=12 seg=16 color=#74787e
+  part disc y=33.5 z=-44 r=13 h=1 seg=14 color=#1c1e22
+  part ring y=33 z=-44 r=14 thick=2.4 seg=20 color=#c87828
+  part disc y=16.5 z=38 r=30 h=9 seg=18 color=#84888e
+  part disc y=27 z=38 r=19 h=12 seg=16 color=#74787e
+  part disc y=33.5 z=38 r=11 h=1 seg=14 color=#1c1e22
+  part ring y=33 z=38 r=12 thick=2.4 seg=20 color=#c87828
+  part box y=21 z=80 w=40 h=18 d=22 taper=0.2 color=#84888e
+  part box y=27.2 z=70 w=26 h=2.4 d=2.4 emit=0.5 color=#ffc880
+  part box x=34 y=11 w=8 h=10 d=130 mirror=1 color=#4c5056
+  part box x=34 y=17.2 z=-10 w=6 h=1.4 d=90 emit=0.1 mirror=1 color=#c87828
+  part greeble y=13 w=70 d=150 n=30 size=4.6 seed=4022 color=#4c5056
+  part engine x=18 y=2 z=112 r=11 len=18 glow=#ff9a48 color=#30343a
+  part light y=14 z=-104 r=2.2 color=#ff4030
+  part light x=42 y=12 z=40 r=2.2 mirror=1 color=#ff4030
+
+# Krenn's frigate Fealty and her sisters: white hull, patched in three colours, the old blue band
+model cap_fealty
+  part hull y=0 z=-10 len=250 wid=50 hgt=28 shape=cigar round=4 seg=10 color=#aab2be
+  part hull y=0 z=80 len=100 wid=74 hgt=24 shape=box round=4 color=#8a93a2
+  part box y=13.5 z=-30 w=38 h=3 d=24 color=#30497c
+  part box y=14.9 z=36 w=40 h=3 d=20 color=#30497c
+  part plate y=15 thick=2 pts="-20,-16;6,-20;10,8;-16,12" x=8 z=-66 color=#6c7466
+  part plate y=14 thick=2 pts="-14,-12;12,-8;10,12;-12,10" x=-12 z=4 color=#7a6a54
+  part wing x=30 y=-2 z=70 span=52 root=50 tip=26 sweep=22 thick=5 stripe=#c0c6d0 color=#30497c
+  part wing x=18 y=0 z=-60 span=26 root=26 tip=14 sweep=12 thick=4 color=#8a93a2
+  part box y=21 z=78 w=28 h=16 d=50 taper=0.3 color=#b4bcc8
+  part box y=27.2 z=57 w=18 h=2.4 d=2.4 emit=0.7 color=#ffe0a0
+  part disc y=42 z=90 r=1.8 h=28 seg=6 color=#565c66
+  part disc y=14.93 z=-92 r=12.65 h=3.85 seg=12 color=#343b48
+  part box y=19.6 z=-92 w=16.5 h=6.6 d=17.6 taper=0.2 color=#b4bcc8
+  part gun x=-3.03 y=19.6 z=-109.6 r=1.54 len=24.2 mirror=0 color=#343b48
+  part gun x=3.03 y=19.6 z=-109.6 r=1.54 len=24.2 mirror=0 color=#343b48
+  part disc x=-26 y=12.57 z=100 r=10.35 h=3.15 seg=12 color=#343b48
+  part box x=-26 y=16.4 z=100 w=13.5 h=5.4 d=14.4 taper=0.2 color=#b4bcc8
+  part gun x=-28.48 y=16.4 z=114.4 r=1.26 len=19.8 mirror=0 color=#343b48
+  part gun x=-23.52 y=16.4 z=114.4 r=1.26 len=19.8 mirror=0 color=#343b48
+  part disc x=26 y=12.57 z=100 r=10.35 h=3.15 seg=12 color=#343b48
+  part box x=26 y=16.4 z=100 w=13.5 h=5.4 d=14.4 taper=0.2 color=#b4bcc8
+  part gun x=23.52 y=16.4 z=114.4 r=1.26 len=19.8 mirror=0 color=#343b48
+  part gun x=28.48 y=16.4 z=114.4 r=1.26 len=19.8 mirror=0 color=#343b48
+  part engine x=12 y=0 z=136 r=10 len=20 glow=#bfe0ff color=#343b48
+  part engine x=32 y=-2 z=132 r=7 len=18 glow=#bfe0ff color=#343b48
+  part light x=82 y=2 z=84 r=2.2 color=#ff5040
+  part light x=-82 y=2 z=84 r=2.2 color=#60ff90
+  part light y=57 z=90 r=2 color=#ff5040
+  part light y=8 z=-130 r=2 color=#ffe0a0
+
+# Hoop freighter of the gate line: cargo drums in six stabilising hoops, so the fold cannot shake it
+model cap_hoopliner
+  part box y=1 w=12 h=10 d=350 color=#5a5248
+  part ring y=2 z=-112 r=47 thick=4 seg=24 pitch=90 color=#8c7a54
+  part ring y=2 z=-112 r=50 thick=1.4 seg=24 pitch=90 emit=0.15 color=#c89a4c
+  part box y=2.5 z=-112 w=92 h=5 d=5 color=#5a5248
+  part hull x=-29 y=0 z=-90 len=36 wid=25 hgt=25 shape=box seg=10 round=2 color=#8a6a3c
+  part hull y=8 z=-90 len=36 wid=25 hgt=25 shape=box seg=10 round=2 color=#6a7268
+  part hull x=29 y=0 z=-90 len=36 wid=25 hgt=25 shape=box seg=10 round=2 color=#7c4c34
+  part ring y=2 z=-67 r=47 thick=4 seg=24 pitch=90 color=#8c7a54
+  part ring y=2 z=-67 r=50 thick=1.4 seg=24 pitch=90 emit=0.15 color=#c89a4c
+  part box y=2.5 z=-67 w=92 h=5 d=5 color=#5a5248
+  part hull x=-29 y=0 z=-45 len=36 wid=25 hgt=25 shape=box seg=10 round=2 color=#7c4c34
+  part hull y=8 z=-45 len=36 wid=25 hgt=25 shape=box seg=10 round=2 color=#5c6a7a
+  part hull x=29 y=0 z=-45 len=36 wid=25 hgt=25 shape=box seg=10 round=2 color=#9a8a6a
+  part ring y=2 z=-22 r=47 thick=4 seg=24 pitch=90 color=#8c7a54
+  part ring y=2 z=-22 r=50 thick=1.4 seg=24 pitch=90 emit=0.15 color=#c89a4c
+  part box y=2.5 z=-22 w=92 h=5 d=5 color=#5a5248
+  part hull x=-29 y=0 len=36 wid=25 hgt=25 shape=box seg=10 round=2 color=#9a8a6a
+  part hull y=8 len=36 wid=25 hgt=25 shape=box seg=10 round=2 color=#8a6a3c
+  part hull x=29 y=0 len=36 wid=25 hgt=25 shape=box seg=10 round=2 color=#6a7268
+  part ring y=2 z=23 r=47 thick=4 seg=24 pitch=90 color=#8c7a54
+  part ring y=2 z=23 r=50 thick=1.4 seg=24 pitch=90 emit=0.15 color=#c89a4c
+  part box y=2.5 z=23 w=92 h=5 d=5 color=#5a5248
+  part hull x=-29 y=0 z=45 len=36 wid=25 hgt=25 shape=box seg=10 round=2 color=#6a7268
+  part hull y=8 z=45 len=36 wid=25 hgt=25 shape=box seg=10 round=2 color=#7c4c34
+  part hull x=29 y=0 z=45 len=36 wid=25 hgt=25 shape=box seg=10 round=2 color=#5c6a7a
+  part ring y=2 z=68 r=47 thick=4 seg=24 pitch=90 color=#8c7a54
+  part ring y=2 z=68 r=50 thick=1.4 seg=24 pitch=90 emit=0.15 color=#c89a4c
+  part box y=2.5 z=68 w=92 h=5 d=5 color=#5a5248
+  part hull x=-29 y=0 z=90 len=36 wid=25 hgt=25 shape=box seg=10 round=2 color=#5c6a7a
+  part hull y=8 z=90 len=36 wid=25 hgt=25 shape=box seg=10 round=2 color=#9a8a6a
+  part hull x=29 y=0 z=90 len=36 wid=25 hgt=25 shape=box seg=10 round=2 color=#8a6a3c
+  part ring y=2 z=113 r=47 thick=4 seg=24 pitch=90 color=#8c7a54
+  part ring y=2 z=113 r=50 thick=1.4 seg=24 pitch=90 emit=0.15 color=#c89a4c
+  part box y=2.5 z=113 w=92 h=5 d=5 color=#5a5248
+  part hull x=-29 y=0 z=135 len=36 wid=25 hgt=25 shape=box seg=10 round=2 color=#8a6a3c
+  part hull y=8 z=135 len=36 wid=25 hgt=25 shape=box seg=10 round=2 color=#6a7268
+  part hull x=29 y=0 z=135 len=36 wid=25 hgt=25 shape=box seg=10 round=2 color=#7c4c34
+  part hull y=4 z=-160 len=60 wid=50 hgt=28 shape=blob seg=10 color=#9a8a6a
+  part box y=21.5 z=-164 w=20 h=7 d=18 taper=0.3 color=#b0a078
+  part box y=22.2 z=-174 w=14 h=2.4 d=2.4 emit=0.7 color=#ffe0a0
+  part box y=7 z=164 w=76 h=30 d=34 taper=0.2 color=#6a6050
+  part greeble y=22 z=164 w=56 d=24 n=14 size=6 seed=6513 color=#8c7a54
+  part engine y=6 z=188 r=14 len=24 glow=#ffc070 color=#3a342c
+  part engine x=26 y=4 z=186 r=9 len=22 glow=#ffc070 color=#3a342c
+  part light x=51 y=4 z=-112 r=2.2 mirror=1 color=#ffb040
+  part light x=51 y=4 z=113 r=2.2 mirror=1 color=#ffb040
+  part light y=22 z=-148 r=2.2 color=#ff5040
+
+# Ore barge of Hesperos: four open holds, the ore in them still glowing from the day side
+model cap_orebarge
+  part plate y=-2 thick=24 pts="-30,-156;30,-156;56,-120;56,128;40,150;-40,150;-56,128;-56,-120" color=#5c4434
+  part box y=10.5 z=-92 w=92 h=3 d=50 color=#241c18
+  part greeble y=9 z=-92 w=74 d=36 n=46 size=11 seed=5885 color=#6a4a38
+  part greeble y=11 z=-92 w=52 d=22 n=13 size=8 seed=2612 emit=0.28 color=#ff7a30
+  part box y=13 z=-63 w=104 h=10 d=6 color=#8a6a4c
+  part box y=10.5 z=-34 w=92 h=3 d=50 color=#241c18
+  part greeble y=9 z=-34 w=74 d=36 n=46 size=11 seed=6253 color=#6a4a38
+  part greeble y=11 z=-34 w=52 d=22 n=13 size=8 seed=8070 emit=0.28 color=#ff7a30
+  part box y=13 z=-5 w=104 h=10 d=6 color=#8a6a4c
+  part box y=10.5 z=24 w=92 h=3 d=50 color=#241c18
+  part greeble y=9 z=24 w=74 d=36 n=46 size=11 seed=1924 color=#6a4a38
+  part greeble y=11 z=24 w=52 d=22 n=13 size=8 seed=5844 emit=0.28 color=#ff7a30
+  part box y=13 z=53 w=104 h=10 d=6 color=#8a6a4c
+  part box y=10.5 z=82 w=92 h=3 d=50 color=#241c18
+  part greeble y=9 z=82 w=74 d=36 n=46 size=11 seed=3709 color=#6a4a38
+  part greeble y=11 z=82 w=52 d=22 n=13 size=8 seed=891 emit=0.28 color=#ff7a30
+  part box y=13 z=111 w=104 h=10 d=6 color=#8a6a4c
+  part box x=50 y=12 z=-4 w=7 h=12 d=236 mirror=1 color=#8a6a4c
+  part box y=16 z=-134 w=46 h=16 d=24 taper=0.25 color=#a08058
+  part box y=20.2 z=-147 w=30 h=2.4 d=2.4 emit=0.7 color=#ffd890
+  part box y=18 z=140 w=70 h=24 d=22 taper=0.2 color=#6a5040
+  part disc x=20 y=37 z=142 r=6 h=18 seg=8 color=#3a2c24
+  part disc x=-20 y=37 z=142 r=6 h=18 seg=8 color=#3a2c24
+  part engine x=24 y=0 z=162 r=12 len=20 glow=#ffa050 color=#3a2c24
+  part light x=52 y=20 z=-118 r=2.2 mirror=1 color=#ffb040
+  part light x=52 y=20 z=120 r=2.2 mirror=1 color=#ff5040
+
+# Court ship of the Audit: a white colonnade over a red keel, a pair of scales for a bow
+model cap_courtship
+  part hull y=-4 z=10 len=330 wid=46 hgt=22 shape=cigar round=3 color=#a83238
+  part plate y=10 thick=8 pts="-34,-110;34,-110;44,0;44,128;-44,128;-44,0" color=#b8b4aa
+  part disc x=-34 y=23 z=-92 r=5 h=18 seg=8 color=#c4c0b6
+  part disc x=34 y=23 z=-92 r=5 h=18 seg=8 color=#c4c0b6
+  part disc x=-34 y=23 z=-63 r=5 h=18 seg=8 color=#c4c0b6
+  part disc x=34 y=23 z=-63 r=5 h=18 seg=8 color=#c4c0b6
+  part disc x=-34 y=23 z=-34 r=5 h=18 seg=8 color=#c4c0b6
+  part disc x=34 y=23 z=-34 r=5 h=18 seg=8 color=#c4c0b6
+  part disc x=-34 y=23 z=-5 r=5 h=18 seg=8 color=#c4c0b6
+  part disc x=34 y=23 z=-5 r=5 h=18 seg=8 color=#c4c0b6
+  part disc x=-34 y=23 z=24 r=5 h=18 seg=8 color=#c4c0b6
+  part disc x=34 y=23 z=24 r=5 h=18 seg=8 color=#c4c0b6
+  part disc x=-34 y=23 z=53 r=5 h=18 seg=8 color=#c4c0b6
+  part disc x=34 y=23 z=53 r=5 h=18 seg=8 color=#c4c0b6
+  part disc x=-34 y=23 z=82 r=5 h=18 seg=8 color=#c4c0b6
+  part disc x=34 y=23 z=82 r=5 h=18 seg=8 color=#c4c0b6
+  part disc x=-34 y=23 z=111 r=5 h=18 seg=8 color=#c4c0b6
+  part disc x=34 y=23 z=111 r=5 h=18 seg=8 color=#c4c0b6
+  part box y=34.5 z=12 w=58 h=5 d=210 color=#a8a498
+  part box y=39.5 z=12 w=30 h=5 d=180 color=#c4c0b6
+  part box y=43.2 z=12 w=4 h=1.4 d=170 emit=0.2 color=#c8a048
+  part box y=8.5 z=-142 w=128 h=5 d=6 color=#c8a048
+  part disc x=-60 y=2 z=-142 r=24 h=4 seg=20 color=#b8b4aa
+  part disc x=60 y=2 z=-142 r=24 h=4 seg=20 color=#b8b4aa
+  part ring x=-60 y=4 z=-142 r=24 thick=2 seg=24 color=#c8a048
+  part ring x=60 y=4 z=-142 r=24 thick=2 seg=24 color=#c8a048
+  part dome y=42 z=74 r=18 ry=13 seg=12 color=#c4c0b6
+  part light y=57 z=74 r=2.6 color=#ff4040
+  part disc y=15.57 z=-96 r=10.35 h=3.15 seg=12 color=#5a2024
+  part box y=19.4 z=-96 w=13.5 h=5.4 d=14.4 taper=0.2 color=#c4c0b6
+  part gun x=-2.48 y=19.4 z=-110.4 r=1.26 len=19.8 mirror=0 color=#5a2024
+  part gun x=2.48 y=19.4 z=-110.4 r=1.26 len=19.8 mirror=0 color=#5a2024
+  part engine y=-2 z=180 r=11 len=24 glow=#ff7a68 color=#5a2024
+  part engine x=24 y=0 z=146 r=8 len=20 glow=#ff7a68 color=#5a2024
+  part light x=60 y=8 z=-142 r=2.2 mirror=1 color=#ff4040

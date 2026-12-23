@@ -3,9 +3,12 @@
 level e4_09
   title "Einspruch"
   title_en "Objection"
-  theme nadir_core
+  theme violet_sun
+  journey karrs_ring at=0.46
+  fleet battle 1 krenn black
+  mood eclipse
   episode 4
-  music e4_a
+  music e4_b
   scroll 60
   length 185
   next e4_10
@@ -16,43 +19,43 @@ level e4_09
   at 1     text e4_09_r1
   at 3     wave e4_stylus n=3 form=line x=360 spacing=200 path=chase turn=59 dur=3
   at 10    wave e4_stylus n=2 form=column gap=0.6 path=strafe side=1 y=106 amp=60 freq=0.4 speed=150 diff=3
-  at 11.1  wave e4_stylus n=5 form=column gap=0.6 path=strafe side=-1 y=162 amp=60 freq=0.4 speed=150
+  at 13.7  wave e4_domekeeper x=450
   at 17    pickup credits x=516 value=340
   at 19    wave e4_quill n=14 form=random range=620 gap=0.25 path=dive turn=54 speed=213
-  at 25.9  wave e4_blackdart n=9 form=column gap=0.3 path=spline pts="526,-40;133,161;601,397;165,635;360,900" dur=7
+  at 27.6  wave e4_copyist x=560
   at 30    text e4_09_r5
-  at 35.9  wave e4_stylus n=6 form=sides x=60 gap=0.4 path=arc side=1 turn=76
+  at 40.5  wave e4_mirrorfile x=540
   at 41.9  wave e4_seal x=468 path=hover stop=188 wait=9
+  at 43.3  wave e4_sblot n=9 form=random range=540 gap=0.2
   at 46    pickup cube x=307 item=e4_c17
   at 49    pickup credits x=206 value=380
   at 51.3  wave e4_ledger x=360 path=hover stop=166 wait=10
-  at 53.3  wave e4_quill n=5 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=252 dur=4 mirror=1
+  at 53.9  wave e4_fileserpent x=150 amp=130 freq=0.14
   at 57    text e4_09_r2
-  at 62    wave e4_seal x=207 path=hover stop=165 wait=8 diff=3
   at 62.1  wave e4_stylus n=4 form=column gap=0.6 path=strafe side=1 y=117 amp=60 freq=0.4 speed=150
+  at 64.5  wave e4_fileserpent x=360 phase=3.14 diff=3
+  at 69    wave e4_fileserpent x=490 amp=130 freq=0.14 phase=3.14
   at 69.1  wave e4_inkmine n=5 form=random range=560 gap=0.8 path=drift speed=50
   at 76.2  wave e4_stylus n=6 form=sides x=60 gap=0.35 path=arc side=1 turn=77
   at 77    pickup credits x=359 value=455
   at 82    text e4_09_r6
   at 82.9  wave e4_stylus n=5 form=column x=196 gap=0.35 path=loop stop=238 r=70 mirror=1 drop=shield
-  at 89.8  wave e4_stylus n=7 form=sides x=60 gap=0.4 path=arc side=1 turn=79
+  at 83.4  wave e4_domekeeper n=2 form=line x=360 spacing=330
   at 94    scroll 95
   at 95.7  wave e4_seal x=360 path=hover stop=155 wait=10
+  at 97.3  wave e4_copyist x=360
   at 97.7  wave e4_blackdart n=7 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=257 dur=4 mirror=1
-  at 106.3 wave e4_stylus n=4 form=v x=386 spacing=64 path=dive turn=61
   at 107   text e4_09_r3
+  at 107.6 ground e4_topiary x=570
   at 108   pickup credits x=422 value=380
   at 109   scroll 60
   at 109   pickup cube x=154 item=e4_c18
   at 110.2 wave e4_seal x=389 path=hover stop=151 wait=8
-  at 110.8 wave e4_quill n=5 form=grid cols=5 x=360 spacing=63 dy=50 path=straight speed=132 diff=3
-  at 116.5 wave e4_stylus n=7 form=sides x=60 gap=0.4 path=arc side=1 turn=84
-  at 121.2 wave e4_stylus n=5 form=column x=257 gap=0.35 path=loop stop=289 r=70 mirror=1
-  at 126.3 wave e4_stylus n=5 form=column gap=0.6 path=strafe side=1 y=122 amp=60 freq=0.4 speed=150
+  at 116.6 wave e4_sblot n=8 form=v x=360 spacing=58
+  at 122.9 wave e4_mirrorfile n=2 form=line x=360 spacing=330
   at 132.1 wave e4_seal x=360 path=hover stop=180 wait=8
   at 134.1 wave e4_mote n=6 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=247 dur=4 mirror=1
-  at 138.4 wave e4_stylus n=2 form=sides x=60 gap=0.35 path=arc side=1 turn=77 diff=3
-  at 139.4 wave e4_stylus n=8 form=sides x=60 gap=0.35 path=arc side=1 turn=84
+  at 135.2 ground e4_topiary n=2 form=line x=360 spacing=290
   at 144   wave e4_ledger x=360 path=hover stop=166 wait=7
   at 146   wave e4_quill n=7 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=254 dur=4 mirror=1
   at 154   warn

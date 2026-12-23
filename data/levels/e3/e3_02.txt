@@ -3,9 +3,13 @@
 level e3_02
   title "Schmiedestadt"
   title_en "Forge City"
-  theme forge_city
+  theme forge_pots
+  journey forge_moulds at=0.36
+  journey forge_belts at=0.7
+  landmark lm_crucible
+  mood kindle
   episode 3
-  music e3_a
+  music e3_c
   scroll 60
   length 180
   next e3_03 e3_04
@@ -18,75 +22,54 @@ level e3_02
   at 5.5   wave e3_bellows n=5 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=271 dur=4.5
   at 6     ground e3_forgeturret form=line x=417 spacing=220
   at 8     obstacle e3_ashrock n=1 form=random range=600 gap=1.2 path=drift speed=62
-  at 10    wave e3_glasswing n=3 form=v x=445 spacing=53 path=dive turn=50 diff=3
   at 12.1  wave e3_forgemite n=6 form=column gap=0.3 path=spline pts="563,-40;112,197;638,451;125,653;360,900" dur=7
-  at 12.8  ground e3_cutter form=random range=520 gap=0.8
   at 15    pickup credits x=342 value=350
-  at 21.6  ground e3_forgeturret form=line x=485 spacing=220
+  at 15.3  wave e3_smithy x=360
   at 23.1  wave e3_cauldron x=360 path=hover stop=151 wait=7
-  at 25.1  wave e3_forgemite n=5 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=254 dur=4 mirror=1
-  at 29    ground e3_forgeturret form=column x=489 gap=1.5 path=ground dir=180 speed=20
+  at 30.1  wave e3_chainlink n=2 form=line x=360 spacing=380
   at 32    text e3_02_r5
-  at 35.4  wave e3_cauldron x=360 path=hover stop=144 wait=9 diff=3
-  at 36.2  wave e3_cinder n=4 form=grid cols=4 x=360 spacing=64 dy=50 path=straight speed=157 drop=credits value=435
   at 37.4  wave e3_cinder n=2 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=293 dur=4 mirror=1 diff=3
-  at 39.6  ground e3_forgeturret form=line x=420 spacing=220
-  at 43.5  wave e3_glasswing n=2 form=line x=360 spacing=200 path=chase turn=65 dur=3
-  at 45.9  ground e3_cutter form=column x=217 gap=1.5 path=ground dir=180 speed=19
+  at 42.9  wave e3_urchin n=2 form=line x=360 spacing=270
   at 46    pickup cube x=174 item=e3_c03
+  at 46.5  wave e3_sember n=10 form=random range=560 gap=0.2
   at 50    pickup credits x=554 value=350
   at 51.8  wave e3_cauldron x=491 path=hover stop=143 wait=8
-  at 54.5  ground e3_cutter form=line x=211 spacing=220
+  at 57    wave e3_urchin n=3 form=random range=520 gap=1.2
   at 60.2  ground e3_forgeturret form=random range=520 gap=0.8
-  at 60.8  wave e3_glasswing n=3 form=column gap=0.6 path=strafe side=1 y=104 amp=60 freq=0.4 speed=150
   at 62    text e3_02_r2
   at 63.3  obstacle e3_ashrock n=2 form=random range=600 gap=1.2 path=drift speed=89
-  at 66.6  ground e3_cutter form=column x=173 gap=1.5 path=ground dir=180 speed=26
-  at 67.5  wave e3_cinder n=4 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=255 dur=3.5
-  at 70    wave e3_forgemite n=4 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=255 dur=3.5
-  at 74.5  wave e3_cinder n=6 form=random range=620 gap=0.25 path=dive turn=45 speed=202
+  at 67.2  wave e3_urchin n=3 form=random range=520 gap=1.2 diff=3
+  at 67.8  wave e3_smithy x=240
   at 76.2  ground e3_cutter form=line x=475 spacing=220
-  at 78.6  wave e3_bellows n=4 form=random range=620 gap=0.25 path=dive turn=42 speed=219 diff=3
   at 80.2  wave e3_cauldron x=306 path=hover stop=197 wait=7
-  at 81.9  ground e3_cutter form=column x=433 gap=1.5 path=ground dir=180 speed=19
   at 82    scroll 95
+  at 83.4  wave e3_chainlink n=2 form=line x=360 spacing=250
   at 84    pickup credits x=404 value=435
   at 89    text e3_02_r6
-  at 89.5  wave e3_glasswing n=2 form=line x=360 spacing=148 path=sine amp=74 freq=0.3 speed=140
-  at 89.9  ground e3_forgeturret form=line x=313 spacing=220
-  at 96.1  ground e3_forgeturret form=column x=214 gap=1.5 path=ground dir=180 speed=19
-  at 96.6  wave e3_glasswing n=3 form=column x=171 gap=0.35 path=loop stop=261 r=70 mirror=1
+  at 94.2  wave e3_urchin x=360
   at 97    scroll 60
   at 97    wave e3_glasswing n=2 form=sides x=60 gap=0.4 path=arc side=1 turn=88 diff=3
   at 100.7 obstacle e3_ashrock n=2 form=random range=600 gap=1.2 path=drift speed=68
   at 103.6 wave e3_bellows n=7 form=random range=620 gap=0.25 path=dive turn=42 speed=208
-  at 105.5 ground e3_forgeturret form=line x=269 spacing=220
-  at 108.7 wave e3_glasswing n=4 form=line x=360 spacing=116 path=uturn stop=290 r=80
+  at 108.4 wave e3_smithy x=530
   at 110   pickup cube x=554 item=e3_c04
-  at 111.4 ground e3_forgeturret form=random range=520 gap=0.8
   at 113.7 wave e3_cauldron x=365 path=hover stop=174 wait=6
   at 115   pickup credits x=323 value=435
-  at 116.9 wave e3_cinder n=4 form=random range=620 gap=0.2 path=dive turn=49 speed=225 diff=3
   at 117   text e3_02_r3
   at 117.5 ground e3_cutter form=line x=538 spacing=220
-  at 121.3 wave e3_cinder n=5 form=column x=600 gap=0.3 path=orbit cx=377 cy=247 r=140 dur=4 side=-1
-  at 122.4 ground e3_forgeturret form=column x=453 gap=1.5 path=ground dir=180 speed=26
-  at 126.9 wave e3_cauldron x=418 path=hover stop=180 wait=7
+  at 122.3 wave e3_chainlink n=2 form=column x=260 gap=1.4
+  at 126.1 wave e3_sember n=8 form=line x=360 spacing=80
   at 127   pickup key x=36 item=e3_key_garden
   at 130.8 ground e3_cutter form=random range=520 gap=0.8
-  at 132.8 wave e3_glasswing n=3 form=v x=224 spacing=55 path=dive turn=82 diff=3
-  at 132.9 wave e3_glasswing n=5 form=sides x=60 gap=0.4 path=arc side=1 turn=74
   at 134   obstacle e3_ashrock n=1 form=random range=600 gap=1.2 path=drift speed=82
   at 135.6 ground e3_cutter form=line x=286 spacing=220
-  at 137.6 wave e3_cinder n=8 form=random range=620 gap=0.2 path=dive turn=59 speed=202
-  at 139.9 ground e3_cutter form=column x=402 gap=1.5 path=ground dir=180 speed=25
+  at 136.9 wave e3_urchin n=4 form=random range=580 gap=1.0
+  at 139.4 wave e3_smithy x=250 diff=3
   at 141.2 wave e3_cauldron x=360 path=hover stop=156 wait=10
   at 143.2 wave e3_bellows n=3 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=270 dur=4 mirror=1
-  at 147.4 ground e3_cutter form=line x=370 spacing=220
   at 147.4 wave e3_glasswing n=2 form=line x=360 spacing=174 path=sine amp=78 freq=0.3 speed=126 diff=3
-  at 149.5 wave e3_glasswing n=3 form=line x=360 spacing=165 path=sine amp=71 freq=0.3 speed=146
+  at 149.4 wave e3_smithy x=360
   at 152.1 ground e3_forgeturret form=random range=520 gap=0.8
-  at 155.2 wave e3_glasswing n=3 form=column gap=0.6 path=strafe side=1 y=115 amp=60 freq=0.4 speed=150
   at 157.4 ground e3_forgeturret form=line x=465 spacing=220
   at 160.7 wave e3_cinder n=5 form=grid cols=5 x=360 spacing=65 dy=50 path=straight speed=137
   at 164.4 wave e3_glasswing n=5 form=sides x=60 gap=0.3 path=arc side=1 turn=86

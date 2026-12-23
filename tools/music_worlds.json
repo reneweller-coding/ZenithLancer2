@@ -1,0 +1,282 @@
+{
+ "name": "ZenithLancer2 worlds",
+ "style": "instrumental video game soundtrack, no vocals, clear memorable melody, modern full production, seamless loop",
+ "key": "A minor",
+ "bpm": 130,
+ "timesig": "4",
+ "takes": 2,
+ "format": "flac",
+ "seed": 88202,
+ "cues": [
+  {
+   "id": "e1_c",
+   "type": "loop",
+   "bars": 24,
+   "bpm": 110,
+   "key": "E minor",
+   "timesig": "4",
+   "style": "icy ambient breakbeat, bowed glass, distant radio beeps, a lonely warm bassline under frost"
+  },
+  {
+   "id": "e1_d",
+   "type": "loop",
+   "bars": 24,
+   "bpm": 138,
+   "key": "A minor",
+   "timesig": "4",
+   "style": "retro electro with vocoder-free robot synths, crisp 808 drums, blinking arpeggios, a relay station talking"
+  },
+  {
+   "id": "e1_e",
+   "type": "loop",
+   "bars": 32,
+   "bpm": 164,
+   "key": "D minor",
+   "timesig": "4",
+   "style": "rushing drum and bass with icy piano, whooshing comet noises, bright hopeful lead"
+  },
+  {
+   "id": "e1_f",
+   "type": "loop",
+   "bars": 24,
+   "bpm": 92,
+   "key": "G minor",
+   "timesig": "4",
+   "style": "majestic slow theme for low brass, organ and shimmering synths, a gate opening into the dark"
+  },
+  {
+   "id": "e2_c",
+   "type": "loop",
+   "bars": 24,
+   "bpm": 120,
+   "key": "F minor",
+   "timesig": "4",
+   "style": "smoky night jazz-funk with double bass, brushed breakbeat, muted trumpet, vibraphone, twilight city"
+  },
+  {
+   "id": "e2_d",
+   "type": "loop",
+   "bars": 24,
+   "bpm": 134,
+   "key": "B flat minor",
+   "timesig": "4",
+   "style": "burning desert techno with oud-like plucks, hand drums, distorted sub, relentless noon sun"
+  },
+  {
+   "id": "e2_e",
+   "type": "loop",
+   "bars": 24,
+   "bpm": 86,
+   "key": "C sharp minor",
+   "timesig": "4",
+   "style": "frozen dub with slow half-time drums, icicle percussion, a sad cello melody, snow at night"
+  },
+  {
+   "id": "e2_f",
+   "type": "loop",
+   "bars": 24,
+   "bpm": 142,
+   "key": "E minor",
+   "timesig": "4",
+   "style": "nimble chase music on pizzicato strings, clavinet, snare rolls and rooftops, sly and quick"
+  },
+  {
+   "id": "e3_c",
+   "type": "loop",
+   "bars": 24,
+   "bpm": 128,
+   "key": "C minor",
+   "timesig": "4",
+   "style": "black volcanic techno, roaring furnace noise as rhythm, brass drones, stamping kick"
+  },
+  {
+   "id": "e3_d",
+   "type": "loop",
+   "bars": 24,
+   "bpm": 150,
+   "key": "A minor",
+   "timesig": "4",
+   "style": "obsidian darkwave with chorus bass guitar, sharp snare, razor synth lead, elegant and cold"
+  },
+  {
+   "id": "e3_e",
+   "type": "loop",
+   "bars": 24,
+   "bpm": 104,
+   "key": "D minor",
+   "timesig": "4",
+   "style": "rolling storm bands in slow swells, tremolo guitar, deep choir-like pads, majestic drums"
+  },
+  {
+   "id": "e3_f",
+   "type": "loop",
+   "bars": 32,
+   "bpm": 156,
+   "key": "F sharp minor",
+   "timesig": "4",
+   "style": "pirate fleet anthem, galloping snare, low whistles, distorted hurdy-gurdy-like synth, bold"
+  },
+  {
+   "id": "e4_c",
+   "type": "loop",
+   "bars": 24,
+   "bpm": 96,
+   "key": "B minor",
+   "timesig": "4",
+   "style": "quiet library suspense with ticking percussion, harpsichord, bass clarinet and tape hiss"
+  },
+  {
+   "id": "e4_d",
+   "type": "loop",
+   "bars": 24,
+   "bpm": 114,
+   "key": "D major",
+   "timesig": "3",
+   "style": "enchanted garden waltz on harp, music box, warm strings and soft synth birds, slightly wrong"
+  },
+  {
+   "id": "e4_e",
+   "type": "loop",
+   "bars": 24,
+   "bpm": 140,
+   "key": "G minor",
+   "timesig": "4",
+   "style": "violet energy trance with pulsing gated pads, deep bass, urgent lead, falling towards a dark star"
+  },
+  {
+   "id": "e4_f",
+   "type": "loop",
+   "bars": 16,
+   "bpm": 76,
+   "key": "C minor",
+   "timesig": "4",
+   "style": "monumental slow doom synth, single huge drum hits, organ clusters, a tiny human melody on top"
+  },
+  {
+   "id": "e5_c",
+   "type": "loop",
+   "bars": 24,
+   "bpm": 106,
+   "key": "A minor",
+   "timesig": "4",
+   "style": "ghostly military march with muffled snare, wind through hulls, solo trombone, sorrowful"
+  },
+  {
+   "id": "e5_d",
+   "type": "loop",
+   "bars": 24,
+   "bpm": 130,
+   "key": "E major",
+   "timesig": "4",
+   "style": "northern lights house music, glassy chords gliding, soft kick, choir-like synth waves, wonder"
+  },
+  {
+   "id": "e5_e",
+   "type": "loop",
+   "bars": 24,
+   "bpm": 148,
+   "key": "F minor",
+   "timesig": "4",
+   "style": "dusty big beat with distorted breakbeats, bluesy harmonica-like synth, hopping bass on small moons"
+  },
+  {
+   "id": "e5_f",
+   "type": "loop",
+   "bars": 24,
+   "bpm": 118,
+   "key": "G minor",
+   "timesig": "4",
+   "style": "determined folk-rock march with mandolin, floor tom, organ and electric guitar, old soldiers wake"
+  },
+  {
+   "id": "e6_c",
+   "type": "loop",
+   "bars": 24,
+   "bpm": 94,
+   "key": "C sharp minor",
+   "timesig": "4",
+   "style": "noir downtempo with upright bass, finger snaps, frosty celesta, distant sirens"
+  },
+  {
+   "id": "e6_d",
+   "type": "loop",
+   "bars": 24,
+   "bpm": 126,
+   "key": "F major",
+   "timesig": "4",
+   "style": "busy harbour samba with metal percussion, brass, bright marimba, welders and cranes in the rhythm"
+  },
+  {
+   "id": "e6_e",
+   "type": "loop",
+   "bars": 24,
+   "bpm": 136,
+   "key": "D minor",
+   "timesig": "4",
+   "style": "strict baroque techno, harpsichord fugue over four on the floor, white and merciless"
+  },
+  {
+   "id": "e6_f",
+   "type": "loop",
+   "bars": 32,
+   "bpm": 152,
+   "key": "B minor",
+   "timesig": "4",
+   "style": "heroic power metal ride with choir-free symphonic strings, racing drums, last stand"
+  },
+  {
+   "id": "e1_boss2",
+   "type": "loop",
+   "bars": 16,
+   "bpm": 154,
+   "key": "E minor",
+   "timesig": "4",
+   "style": "boss fight, cold electro-industrial with metallic screams, fast bass sequence, pounding"
+  },
+  {
+   "id": "e2_boss2",
+   "type": "loop",
+   "bars": 16,
+   "bpm": 144,
+   "key": "D minor",
+   "timesig": "4",
+   "style": "boss fight, flamenco-tinged metal, handclaps, frantic strings, burning brass"
+  },
+  {
+   "id": "e3_boss2",
+   "type": "loop",
+   "bars": 16,
+   "bpm": 162,
+   "key": "C minor",
+   "timesig": "4",
+   "style": "boss fight, thrash guitars and hammered anvils, furnace roar, brutal groove"
+  },
+  {
+   "id": "e4_boss2",
+   "type": "loop",
+   "bars": 16,
+   "bpm": 138,
+   "key": "F minor",
+   "timesig": "4",
+   "style": "boss fight, clockwork orchestra, ticking xylophone, menacing low strings, sudden brass hits"
+  },
+  {
+   "id": "e5_boss2",
+   "type": "loop",
+   "bars": 16,
+   "bpm": 150,
+   "key": "A minor",
+   "timesig": "4",
+   "style": "boss fight, naval battle march gone mad, snare storm, foghorn brass, overdriven organ"
+  },
+  {
+   "id": "e6_boss2",
+   "type": "loop",
+   "bars": 16,
+   "bpm": 146,
+   "key": "G sharp minor",
+   "timesig": "4",
+   "style": "boss fight, relentless precise techno with stamping machines like rubber stamps, cold strings"
+  }
+ ]
+}

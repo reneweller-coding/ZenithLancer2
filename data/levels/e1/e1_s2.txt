@@ -3,9 +3,10 @@
 level e1_s2
   title "Erstes Signal"
   title_en "First Signal"
-  theme comet_field
+  theme silent_stars
+  journey silent_frost at=0.42
   episode 1
-  music secret
+  music e1_a
   scroll 50
   length 144
   next e1_09
@@ -16,45 +17,44 @@ level e1_s2
   at 1     text e1_s2_r1
   at 3     wave e1_glint n=8 form=column gap=0.3 path=spline pts="566,-40;140,203;580,391;135,668;360,900" dur=8
   at 6     ground e1_beacontower form=line x=384 spacing=220
-  at 10    wave e1_frostwing n=2 form=line x=360 spacing=107 path=uturn stop=272 r=80 diff=3
-  at 14.6  wave e1_frostwing n=5 form=column gap=0.6 path=strafe side=1 y=119 amp=60 freq=0.4 speed=150
+  at 14.5  wave e1_clingglass n=2 form=sides x=70 gap=0.6
   at 20    pickup credits x=180 value=200
-  at 22.7  wave e1_glint n=3 form=column x=600 gap=0.3 path=orbit cx=357 cy=259 r=137 dur=4 side=-1 diff=3
   at 24.2  wave e1_needle n=9 form=column gap=0.3 path=spline pts="185,-40;611,170;179,431;582,673;360,900" dur=8
   at 26    text e1_s2_r5
+  at 28.5  wave e1_cometrider path=swoop side=-1 x=770 y=60 cx=360 cy=330 dur=4.4
   at 28.8  ground e1_beacontower form=random range=520 gap=0.8
-  at 35.8  wave e1_frostwing n=2 form=column gap=0.6 path=strafe side=-1 y=127 amp=60 freq=0.4 speed=150 diff=3
-  at 36.7  wave e1_frostwing n=4 form=column x=223 gap=0.35 path=loop stop=244 r=70 mirror=1
+  at 35.8  wave e1_sflurry n=14 form=random range=420 gap=0.12
   at 41    pickup cube x=475 item=e1_c23
+  at 41.2  wave e1_clingglass n=4 form=random range=560 gap=1.1
   at 44.3  wave e1_frostwing n=6 form=line x=360 spacing=109 path=uturn stop=250 r=80
-  at 47.1  wave e1_skater n=3 form=column x=120 gap=0.3 path=orbit cx=360 cy=282 r=112 dur=4 side=1 diff=3
   at 49    text e1_s2_r2
   at 50.4  wave e1_broodshell x=418 path=hover stop=177 wait=6
   at 53    ground e1_beacontower form=column x=187 gap=1.5 path=ground dir=180 speed=26
-  at 59.7  wave e1_glint n=3 form=column gap=0.3 path=spline pts="147,-40;538,230;102,421;551,607;360,900" dur=8 diff=3
+  at 53.1  wave e1_cometrider x=180
   at 60.3  wave e1_frostwing n=2 form=line x=360 spacing=200 path=chase turn=59 dur=3
   at 63    pickup credits x=342 value=200
+  at 63.1  ground e1_searchmast n=2 form=line x=360 spacing=390 diff=3
+  at 63.6  ground e1_auger n=2 form=line x=360 spacing=300
   at 67.3  wave e1_broodshell x=346 path=hover stop=175 wait=7
   at 71    text e1_s2_r6
-  at 74.7  wave e1_glint n=3 form=column x=600 gap=0.3 path=orbit cx=386 cy=267 r=120 dur=4 side=-1 diff=3
   at 76.1  wave e1_frostwing n=4 form=line x=360 spacing=156 path=sine amp=75 freq=0.3 speed=136
+  at 76.9  ground e1_searchmast x=360
   at 79    ground e1_beacontower form=line x=344 spacing=220
   at 82.8  wave e1_frostwing n=7 form=sides x=60 gap=0.4 path=arc side=1 turn=85
   at 85    pickup cube x=217 item=e1_c24
-  at 87.3  wave e1_frostwing form=line x=360 spacing=200 path=chase turn=68 dur=3 diff=3
   at 89.1  wave e1_frostwing n=4 form=line x=360 spacing=102 path=uturn stop=267 r=80
+  at 92.2  ground e1_auger x=360
   at 93    text e1_s2_r3
   at 93.9  ground e1_icecrawler form=column x=210 gap=1.5 path=ground dir=180 speed=24
-  at 94.5  wave e1_frostwing n=7 form=sides x=60 gap=0.3 path=arc side=1 turn=85
-  at 98.1  wave e1_frostwing n=2 form=line x=360 spacing=116 path=uturn stop=277 r=80 diff=3
-  at 100.3 wave e1_frostwing n=5 form=column x=141 gap=0.35 path=loop stop=282 r=70 mirror=1
+  at 100.1 wave e1_sflurry n=12 form=grid cols=4 x=360 spacing=44 dy=36
+  at 103.8 ground e1_searchmast x=240
   at 106.3 wave e1_spinner x=490 path=hover stop=159 wait=6 diff=3
-  at 107.2 wave e1_frostwing n=3 form=line x=360 spacing=200 path=chase turn=57 dur=3
   at 108   pickup credits x=431 value=300
   at 113   wave e1_spinner x=360 path=hover stop=154 wait=9
+  at 113.7 ground e1_searchmast n=2 form=line x=360 spacing=390 diff=3
   at 113.8 ground e1_icecrawler form=line x=286 spacing=220
   at 115   wave e1_needle n=5 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=284 dur=4 mirror=1
-  at 116.8 wave e1_frostwing n=2 form=column x=258 gap=0.35 path=loop stop=241 r=70 mirror=1 diff=3
+  at 118.3 ground e1_auger x=260
   at 122   wave e1_frostwing n=4 form=column gap=0.6 path=strafe side=1 y=141 amp=60 freq=0.4 speed=150
   at 125.5 wave e1_glint n=5 form=grid cols=5 x=360 spacing=68 dy=50 path=straight speed=149 diff=3
   at 127.9 wave e1_frostwing n=6 form=sides x=60 gap=0.35 path=arc side=1 turn=90

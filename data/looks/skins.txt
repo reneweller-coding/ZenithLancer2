@@ -1,0 +1,35 @@
+# What the models are made of (docs/DATA.md, "Looks"): skin <kind>, then "of" lines with models' names (one "*" for
+# anything). What is not named here is built: plates, seams, bare metal. Later lines count more than earlier ones.
+# How things look belongs to no replay: this folder is left out of the data's checksum.
+
+# ------------------------------------------------------------------------------- what the parts' worlds share
+# Grown by their kind, whatever world they stand in.
+skin grown
+  of *_pustules *_tendrils *_hatchery *_sporegun *_spore *_rootknot *_eggs *_spines *_anemone *_pod *_bulb *_fungus
+  of *_stalks *_chrysalis hv_* vd_*
+
+skin crystal
+  of la_shell la_shrine la_membrane la_shard la_spire la_prism la_node la_core la_pebble la_orbs la_emitter la_obelisk
+  of co_shard co_spire co_node co_pebble
+
+# ------------------------------------------------------------------------------- the enemies
+# The Prime's own: ice, amber, red and violet glass (tools/gen_enemies2.py's prime_* and aurora palettes).
+skin crystal
+  of e1_glint e1_needle e1_frostwing e1_spinner e1_broodshell e1_skater e1_icecrawler e1_snowreaper e1_gatekeeper
+  of e1_gate_* e1_signalghost
+  of e2_ember e2_swift e2_dustray e2_reaper e2_terminator_node e2_linekeeper
+  of e3_cinder e3_forgemite e3_glasswing e3_forgecarrier e3_cutter e3_forgeheart* e3_ringanchor*
+  of e4_hedge e4_violetray e4_glyph e4_shard e4_prism e4_vault e4_meridian_ring e4_meridian_core
+  of e5_rimefleck e5_icicle e5_aurorette e5_polarveil e5_frostspire e5_polewarden_eye e5_frostspark e5_glassdart
+  of e5_aurorawisp e5_frostgerm
+
+# What it breeds: leeches, wyrms, mines and buds.
+skin grown
+  of e1_frostmaw e1_leech* e1_icewyrm* e2_lantern e2_slagmine e3_slagbomb e4_inkmine e5_coldseed e5_frostbud e5_polemoth
+
+# The ones with a habit of their own (foes.txt).
+skin crystal
+  of e1_sflurry e1_clingglass e1_shardking e1_kingshard e3_sember e3_urchin e3_quillshard e5_polarlens
+
+skin grown
+  of e4_topiary e6_cellarghost

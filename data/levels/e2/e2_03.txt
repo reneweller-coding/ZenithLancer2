@@ -3,9 +3,13 @@
 level e2_03
   title "Dämmerstadt"
   title_en "Twilight City"
-  theme hesper_dusk
+  theme kallos_day
+  journey kallos_ridge at=0.34
+  journey kallos_dark at=0.68
+  landmark lm_arcology
+  mood none
   episode 2
-  music e2_b
+  music e2_c
   scroll 80
   length 196
   next e2_05
@@ -16,68 +20,59 @@ level e2_03
   at 1     text e2_03_r1
   at 3     wave e2_swift n=7 form=column x=104 gap=0.3 path=arc side=1 turn=68 mirror=1
   at 10    wave e2_ember n=2 form=column x=84 gap=0.3 path=arc side=1 turn=76 mirror=1 diff=3
-  at 10.4  wave e2_ember n=8 form=column x=120 gap=0.3 path=orbit cx=346 cy=270 r=116 dur=4 side=1
-  at 20.2  wave e2_dustray n=8 form=sides x=60 gap=0.4 path=arc side=1 turn=83
+  at 14.3  ground e2_dusktrain x=250
   at 24    text e2_03_r5
-  at 26    wave e2_dustray n=2 form=sides x=60 gap=0.3 path=arc side=1 turn=75 diff=3
   at 27.5  wave e2_dustray n=5 form=column gap=0.6 path=strafe side=1 y=100 amp=60 freq=0.4 speed=150
   at 28    pickup credits x=440 value=145
+  at 29.6  wave e2_kite x=220
   at 35.3  wave e2_lancer_b n=10 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=285 dur=4
-  at 37.8  wave e2_ember n=10 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=285 dur=4
-  at 39.6  wave e2_dustray n=2 form=line x=360 spacing=121 path=uturn stop=271 r=80 diff=3
   at 42    text e2_03_r6
-  at 44.1  wave e2_ember n=12 form=grid cols=6 x=360 spacing=69 dy=50 path=straight speed=149
-  at 50.5  wave e2_swift n=7 form=column x=600 gap=0.3 path=orbit cx=347 cy=237 r=115 dur=4 side=-1
+  at 44.1  wave e2_baggage x=460
   at 51.4  wave e2_ember n=2 form=column x=83 gap=0.3 path=arc side=1 turn=60 mirror=1 diff=3
   at 55    pickup cube x=365 item=e2_c05
-  at 58.6  wave e2_swift n=7 form=column x=140 gap=0.3 path=arc side=1 turn=76 mirror=1
-  at 63    wave e2_dustray form=line x=360 spacing=200 path=chase turn=58 dur=3 diff=3
+  at 56    wave e2_sricochet n=5 form=column x=300 gap=0.22 dir=58 mirror=1
+  at 57.5  wave e2_headsman x=180
   at 65.1  wave e2_ember n=7 form=column x=120 gap=0.3 path=orbit cx=367 cy=252 r=135 dur=4 side=1 drop=shield
   at 67    text e2_03_r2
+  at 70.5  wave e2_headsman x=530
   at 73    pickup credits x=443 value=255
-  at 73.1  wave e2_ember n=7 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=293 dur=4
-  at 76.1  wave e2_ember n=7 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=293 dur=4
+  at 76.8  wave e2_headsman x=260 diff=3
   at 78.7  wave e2_lantern x=360 path=hover stop=140 wait=7 diff=3
   at 80.7  wave e2_swift n=2 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=275 dur=4 mirror=1 diff=3
   at 80.8  wave e2_ember n=7 form=column x=83 gap=0.3 path=arc side=1 turn=64 mirror=1
-  at 87.1  wave e2_ember n=11 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=239 dur=4
-  at 89.6  wave e2_ember n=11 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=239 dur=4
+  at 86.3  ground e2_dusktrain x=530
   at 93.5  wave e2_dustray n=4 form=line x=360 spacing=175 path=sine amp=88 freq=0.3 speed=134
   at 96    text e2_03_r7
-  at 97.9  wave e2_dustray n=2 form=line x=360 spacing=175 path=sine amp=74 freq=0.3 speed=139 diff=3
-  at 99.8  wave e2_ember n=8 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=312 dur=4.5
+  at 100.2 wave e2_kite n=2 form=line x=360 spacing=300
   at 103.3 wave e2_swift n=8 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=312 dur=4.5
-  at 106.3 wave e2_ember n=7 form=column x=120 gap=0.3 path=orbit cx=347 cy=288 r=135 dur=4 side=1
   at 108   scroll 110
   at 109.3 wave e2_swift n=3 form=column x=600 gap=0.3 path=orbit cx=366 cy=288 r=127 dur=4 side=-1 diff=3
   at 111   pickup credits x=262 value=255
-  at 112.9 wave e2_dustray n=6 form=v x=431 spacing=66 path=dive turn=87
-  at 117   wave e2_dustray n=4 form=line x=360 spacing=200 path=chase turn=67 dur=3
-  at 121.6 wave e2_dustray n=2 form=sides x=60 gap=0.3 path=arc side=1 turn=72 diff=3
+  at 113.5 wave e2_baggage x=360
   at 123.6 wave e2_lantern x=360 path=hover stop=179 wait=7
+  at 124.3 wave e2_headsman x=360
   at 125   scroll 80
   at 125   pickup cube x=258 item=e2_c06
   at 125   text e2_03_r3
-  at 125.6 wave e2_ember n=7 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=287 dur=4 mirror=1
   at 131.8 wave e2_ember n=11 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=282 dur=3.5
   at 133   wave e2_dustray n=2 form=line x=360 spacing=110 path=uturn stop=282 r=80 diff=3
-  at 135.3 wave e2_ember n=11 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=282 dur=3.5
   at 137.3 wave e2_reaper x=335 path=hover stop=148 wait=8
+  at 140.4 ground e2_dusktrain x=170
+  at 142   wave e2_sricochet n=9 form=column x=360 gap=0.2 dir=-40
   at 142.8 wave e2_slagmine n=2 form=random range=560 gap=0.8 path=drift speed=70 diff=3
-  at 144.5 wave e2_swift n=10 form=column gap=0.3 path=spline pts="628,-40;126,163;566,454;166,604;360,900" dur=6
-  at 152.2 wave e2_lancer_b n=8 form=column x=600 gap=0.3 path=orbit cx=346 cy=270 r=118 dur=4 side=-1
+  at 152.8 wave e2_kite x=560
   at 153   text e2_03_r8
   at 153.3 wave e2_swift n=3 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=293 dur=4.5 diff=3
   at 155.8 wave e2_ember n=3 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=293 dur=4.5 diff=3
+  at 157.6 wave e2_headsman x=150 diff=3
   at 158.1 wave e2_lantern x=523 path=hover stop=178 wait=8
   at 160   pickup credits x=328 value=220
   at 164.3 wave e2_ember n=4 form=random range=620 gap=0.25 path=dive turn=41 speed=217 diff=3
   at 164.7 wave e2_lancer_b n=7 form=column x=600 gap=0.3 path=orbit cx=392 cy=265 r=127 dur=4 side=-1 drop=credits value=290
-  at 170.4 wave e2_swift n=11 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=256 dur=3.5
+  at 166.4 wave e2_baggage x=360
   at 171.7 wave e2_ember n=3 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=279 dur=3.5 diff=3
   at 172.9 wave e2_swift n=11 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=256 dur=3.5
   at 174.7 wave e2_lancer_b n=3 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=279 dur=3.5 diff=3
-  at 175.7 wave e2_ember n=8 form=column x=128 gap=0.3 path=arc side=1 turn=70 mirror=1
   at 179.7 wave e2_dustray n=7 form=sides x=60 gap=0.35 path=arc side=1 turn=75
   at 180   text e2_03_r4
   at 190   end

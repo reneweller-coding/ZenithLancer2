@@ -7,10 +7,14 @@ everything looks and is called new. tools/gen_missions2.py uses the same table t
 into part two's.
 
     python tools/gen_enemies2.py
+
+The models of the bosses and their parts have builds of their own since version 1.3 (data/models/bosses.txt), and others were
+rebuilt by hand: the models are written only with --models (and then the old ones are back).
 """
 import math
 import os
 import re
+import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PART1 = os.path.join(ROOT, "tools", "part1", "enemies")
@@ -709,9 +713,10 @@ def main():
         with open(os.path.join(ROOT, "data", "enemies", "e%d.txt" % ep), "w", encoding="utf-8", newline="\n") as f:
             f.write("# Episode %d of part two: its enemies (each stands in for one of part one's, tools/gen_enemies2.py).\n" % ep)
             f.write("\n".join(enemies_out[ep]) + "\n")
-        with open(os.path.join(ROOT, "data", "models", "e%d.txt" % ep), "w", encoding="utf-8", newline="\n") as f:
-            f.write("# Episode %d of part two: the models of its enemies (tools/gen_enemies2.py).\n" % ep)
-            f.write("\n".join(models_out[ep]) + "\n")
+        if "--models" in sys.argv:
+            with open(os.path.join(ROOT, "data", "models", "e%d.txt" % ep), "w", encoding="utf-8", newline="\n") as f:
+                f.write("# Episode %d of part two: the models of its enemies (tools/gen_enemies2.py).\n" % ep)
+                f.write("\n".join(models_out[ep]) + "\n")
         print("e%d: %d enemies" % (ep, len(T[ep]) + len(ALT.get(ep, {}))))
 
 

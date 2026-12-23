@@ -3,9 +3,14 @@
 level e1_04
   title "Schwarzes Glas"
   title_en "Black Glass"
-  theme rim_ice
+  theme nest_cracks
+  journey glass_nests at=0.36
+  journey nest_needles at=0.72
+  fleet none
+  landmark lm_glasstree
+  mood eclipse
   episode 1
-  music e1_b
+  music e1_a
   scroll 70
   length 178
   next e1_05
@@ -17,62 +22,68 @@ level e1_04
   at 3     wave e1_needle n=12 form=random range=620 gap=0.2 path=dive turn=45 speed=214
   at 6     ground e1_icecrawler form=line x=310 spacing=220
   at 10    wave e1_frostwing n=2 form=sides x=60 gap=0.3 path=arc side=1 turn=76 diff=3
-  at 10.3  wave e1_frostwing n=8 form=sides x=60 gap=0.4 path=arc side=1 turn=84
+  at 13.1  ground e1_auger n=2 form=line x=360 spacing=300
   at 14    ground tank form=random range=520 gap=0.8
   at 19.8  wave e1_spinner x=360 path=hover stop=158 wait=9
   at 21.8  wave e1_skater n=6 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=254 dur=4 mirror=1
   at 21.9  ground e1_icecrawler form=line x=511 spacing=220
+  at 26.5  ground e1_searchmast x=360
   at 29.6  ground e1_cryokiln x=194
   at 32    text e1_04_r5
   at 33    pickup credits x=459 value=150
   at 33.4  wave e1_glint n=14 form=random range=620 gap=0.2 path=dive turn=53 speed=220
   at 37.9  ground e1_icecrawler form=line x=161 spacing=220
-  at 40    wave e1_frostwing n=8 form=sides x=60 gap=0.3 path=arc side=1 turn=72
-  at 44.7  wave e1_skater n=4 form=random range=620 gap=0.25 path=dive turn=60 speed=200 diff=3
+  at 40.7  wave e1_clingglass n=4 form=random range=560 gap=1.1
   at 45    pickup cube x=226 item=e1_c07
   at 45.4  ground e1_icecrawler form=random range=520 gap=0.8
   at 49.2  wave e1_relayhulk x=360 path=hover stop=154 wait=9
+  at 49.2  wave e1_sflurry n=14 form=random range=420 gap=0.12
   at 51.2  wave e1_skater n=5 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=267 dur=4 mirror=1
+  at 53.4  wave e1_cometrider path=swoop side=-1 x=770 y=60 cx=360 cy=330 dur=4.4
   at 54.4  ground e1_icecrawler form=line x=332 spacing=220
   at 60.5  ground e1_frostturret form=random range=520 gap=0.8
   at 61    text e1_04_r2
   at 62.4  wave e1_skater n=9 form=column gap=0.3 path=spline pts="85,-40;552,184;185,416;569,620;360,900" dur=6
-  at 68.2  wave e1_frostwing n=2 form=line x=360 spacing=146 path=sine amp=71 freq=0.3 speed=136 diff=3
+  at 66.6  wave e1_cometrider path=swoop side=1 x=-50 y=60 cx=360 cy=360 dur=4.6 diff=3
+  at 68.4  ground e1_auger x=360
   at 68.8  ground e1_frostturret form=line x=165 spacing=220
-  at 74.9  wave e1_frostwing n=6 form=v x=412 spacing=53 path=dive turn=59
   at 75.9  ground e1_frostturret form=column x=395 gap=1.5 path=ground dir=180 speed=22
   at 78    pickup credits x=379 value=200
-  at 82.2  wave e1_frostwing n=6 form=line x=360 spacing=109 path=uturn stop=278 r=80
+  at 83.3  ground e1_searchmast x=240
   at 86.2  ground e1_icecrawler form=line x=305 spacing=220
   at 89    text e1_04_r6
   at 90.7  wave e1_skater n=6 form=column x=99 gap=0.3 path=arc side=1 turn=63 mirror=1
   at 91.8  ground e1_icecrawler form=random range=520 gap=0.8
-  at 98.8  wave e1_frostwing n=3 form=line x=360 spacing=200 path=chase turn=53 dur=3
+  at 94.1  wave e1_clingglass n=2 form=line x=360 spacing=320
   at 98.8  ground e1_icecrawler form=line x=247 spacing=220
   at 100.8 wave e1_relayhulk x=378 path=hover stop=160 wait=9 diff=3
   at 105.1 ground e1_icecrawler form=random range=520 gap=0.8
   at 108.1 wave e1_skater n=8 form=grid cols=4 x=360 spacing=71 dy=50 path=straight speed=151
   at 110   pickup cube x=435 item=e1_c08
+  at 110.8 wave e1_cometrider x=150
   at 111.3 ground e1_icecrawler form=line x=558 spacing=220
   at 115.1 wave e1_skater n=9 form=column gap=0.3 path=spline pts="561,-40;143,202;625,409;142,649;360,900" dur=7
   at 116   text e1_04_r3
   at 117.1 ground tank form=random range=520 gap=0.8
+  at 122.9 ground e1_auger x=180
   at 123.3 ground e1_frostturret form=line x=377 spacing=220
-  at 125.5 wave e1_frostwing n=5 form=v x=355 spacing=50 path=dive turn=74
+  at 125.3 wave e1_sflurry n=12 form=grid cols=4 x=360 spacing=44 dy=36
   at 127.9 wave e1_frostwing n=2 form=sides x=60 gap=0.35 path=arc side=1 turn=72 diff=3
   at 128.2 ground e1_icecrawler form=random range=520 gap=0.8
   at 130.2 wave e1_glint n=12 form=random range=620 gap=0.2 path=dive turn=50 speed=214
   at 133.8 ground e1_icecrawler form=column x=505 gap=1.5 path=ground dir=180 speed=19
   at 136.1 wave e1_broodshell x=360 path=hover stop=174 wait=10
+  at 136.6 ground e1_searchmast x=450
   at 138.1 wave e1_skater n=5 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=258 dur=4 mirror=1
+  at 140.6 wave e1_cometrider path=swoop side=1 x=-50 y=60 cx=360 cy=360 dur=4.6 diff=3
   at 141   pickup credits x=526 value=200
   at 141.6 ground e1_icecrawler form=random range=520 gap=0.8
   at 145.3 wave e1_frostwing n=2 form=column gap=0.6 path=strafe side=-1 y=153 amp=60 freq=0.4 speed=150 diff=3
   at 146.3 wave e1_skater n=8 form=column x=120 gap=0.3 path=orbit cx=348 cy=282 r=130 dur=4 side=1
   at 146.3 ground e1_icecrawler form=column x=389 gap=1.5 path=ground dir=180 speed=23
+  at 150.2 wave e1_clingglass n=3 form=random range=520 gap=0.9
   at 153.6 wave e1_spinner x=360 path=hover stop=173 wait=9
   at 153.6 ground e1_icecrawler form=random range=520 gap=0.8
-  at 155.6 wave e1_glint n=7 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=292 dur=4 mirror=1
   at 159.4 ground e1_icecrawler form=column x=545 gap=1.5 path=ground dir=180 speed=26
   at 163.4 wave e1_frostwing n=3 form=line x=360 spacing=144 path=sine amp=73 freq=0.3 speed=130
   at 166   music boss

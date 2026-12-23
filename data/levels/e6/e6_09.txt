@@ -3,9 +3,11 @@
 level e6_09
   title "Letzte Instanz"
   title_en "Last Instance"
-  theme audit_hall
+  theme last_wing
+  journey appeal_garden at=0.38
+  journey appeal_bench at=0.72
   episode  6
-  music    e6_b
+  music    e6_e
   scroll   70
   length   220
   next     e6_10
@@ -17,38 +19,35 @@ level e6_09
   at 3     wave e6_rivetdrone n=2 form=line x=360 spacing=154 path=sine amp=66 freq=0.3 speed=141
   at 7     pickup credits x=395 value=860
   at 8     obstacle e6_vaultstone n=1 form=random range=600 gap=0.8 path=drift speed=68
-  at 9.9   wave e6_rivetdrone n=3 form=sides x=60 gap=0.3 path=arc side=1 turn=86
   at 10    wave e6_welder n=2 form=column x=175 gap=0.35 path=loop stop=248 r=70 mirror=1 diff=3
-  at 15.5  wave e6_rivetdrone n=2 form=column x=162 gap=0.35 path=loop stop=238 r=70 mirror=1
+  at 14    wave e6_blankcheque n=2 form=line x=360 spacing=280
   at 19    text e6_09_r5
-  at 23.5  wave e6_welder n=2 form=column gap=0.6 path=strafe side=-1 y=108 amp=60 freq=0.4 speed=150
-  at 30.4  wave e6_welder n=2 form=column gap=0.6 path=strafe side=-1 y=136 amp=60 freq=0.4 speed=150 diff=3
-  at 31    wave e6_clip n=3 form=column x=120 gap=0.3 path=orbit cx=333 cy=286 r=120 dur=4 side=1
+  at 28.3  wave e6_patcher x=230
   at 33    pickup cube x=400 item=e6_c17
   at 34    pickup credits x=343 value=880
   at 35    text e6_09_r2
+  at 36.9  wave e6_vaultkraken x=460 diff=3
   at 37.4  wave e6_cargoring x=271 path=hover stop=164 wait=9
   at 38.9  obstacle e6_vaultstone n=1 form=random range=600 gap=0.8 path=drift speed=81
+  at 39.5  wave e6_vaultkraken x=360
   at 43.8  wave e6_staple n=3 form=column x=98 gap=0.3 path=arc side=1 turn=67 mirror=1
   at 44    pickup credits x=326 value=900
-  at 48    wave e6_clip n=3 form=column x=600 gap=0.3 path=orbit cx=366 cy=256 r=139 dur=4 side=-1 diff=3
   at 49.8  wave e6_vaultlamp x=336 path=hover stop=153 wait=7
+  at 50.9  wave e6_swax n=8 form=random range=560 gap=0.35
   at 51    text e6_09_r6
-  at 55.7  wave e6_welder n=2 form=column x=197 gap=0.35 path=loop stop=245 r=70 mirror=1
-  at 61.2  wave e6_welder form=line x=360 spacing=200 path=chase turn=64 dur=3
+  at 51.4  wave e6_cellarghost x=360
   at 62    pickup cube x=164 item=e6_c18
-  at 62.4  wave e6_vaultlamp x=360 path=hover stop=165 wait=7 diff=3
   at 63.6  obstacle e6_vaultstone n=2 form=random range=600 gap=1 path=drift speed=74
-  at 64.4  wave e6_clip n=2 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=298 dur=4 mirror=1 diff=3
   at 65.8  wave e6_cargoring x=509 path=hover stop=182 wait=6
   at 66    text e6_09_r3
+  at 66.2  wave e6_blankcheque x=360
   at 67    pickup credits x=361 value=900
   at 71.9  wave e6_nightlamp x=360 path=hover stop=155 wait=9
   at 73.9  wave e6_staple n=3 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=245 dur=4 mirror=1 drop=shield
+  at 76.5  wave e6_vaultkraken x=460 diff=3
   at 78.5  wave e6_nightlamp x=263 path=hover stop=193 wait=8
+  at 79.3  wave e6_patcher x=520
   at 80    pickup credits x=352 value=900
-  at 81.3  wave e6_rivetdrone n=2 form=sides x=60 gap=0.4 path=arc side=1 turn=90 diff=3
-  at 83.1  wave e6_indexcard n=6 form=grid cols=6 x=360 spacing=63 dy=50 path=straight speed=140
   at 87.1  wave e6_rivetdrone n=3 form=sides x=60 gap=0.4 path=arc side=1 turn=77
   at 92    pickup shield x=360
   at 96    warn

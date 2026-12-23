@@ -32,6 +32,8 @@ SHOTS = [
     ("clip", "gatekeeper", ["--level", "e1_10", "--boss"], 5.0),
     ("card", "Through the gate, to the mind that built the swarm", "", 2.4),
     ("clip", "hesperos", ["--level", "e2_03", "--from", "40"], 4.0),
+    ("clip", "relay", ["--level", "e1_01", "--from", "57"], 4.0),
+    ("clip", "reserve", ["--level", "e5_08", "--from", "57"], 4.0),
     ("clip", "forge", ["--level", "e3_02", "--from", "40"], 4.0),
     ("clip", "garden", ["--level", "e4_02", "--from", "35"], 4.0),
     ("clip", "meridian", ["--level", "e4_10", "--boss"], 5.0),
@@ -41,6 +43,9 @@ SHOTS = [
     ("clip", "polar", ["--level", "e5_03", "--from", "30"], 4.0),
     ("clip", "harbour", ["--level", "e6_02", "--from", "30"], 4.0),
     ("clip", "auditor", ["--level", "e6_10", "--boss"], 5.5),
+    ("card", "Expedition", "Fourteen stations, one ship, different every time", 2.4),
+    ("still", "route", ["--screen", "route"], 2.6),
+    ("still", "cards", ["--screen", "cards"], 2.2),
     ("card", "Arcade for one or two", "", 2.0),
     ("clip", "coop", ["--level", "e2_06", "--arcade", "--pilots", "2", "--from", "30"], 4.5),
     ("card", "ZENITH LANCER II: NADIR", "Free and open source  ·  Windows  ·  Linux  ·  Steam Deck", 4.0),
@@ -89,7 +94,7 @@ def main():
             # A slow push in on the picture.
             frames = int(secs * FPS)
             run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", png, "-vf",
-                 "scale=3840:-1,zoompan=z='1+0.06*on/%d':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=%d:s=1920x1080:fps=%d,%s"
+                 "scale=3840:-1,zoompan=z='1+0.015*on/%d':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=%d:s=1920x1080:fps=%d,%s"
                  % (frames, frames, FPS, fade), "-t", "%.2f" % secs] + encode_args() + [seg])
         else:
             clip = os.path.join(WORK, name + ".mp4")

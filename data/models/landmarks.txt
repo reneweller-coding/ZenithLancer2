@@ -1,0 +1,1543 @@
+# The landmarks, one great sight a mission (docs/DATA.md, "Landmarks"). Written by tools/gen_sights.py (part one's repository).
+
+# Listening post: seven dishes on their mounts round the tower, all turned to the same silence
+model lm_listeners
+  part disc y=5 r=30 h=10 seg=8 color=#4c5666
+  part disc y=52 r=13 r2=8 h=84 seg=8 color=#66727f
+  part disc y=80 r=20 h=8 seg=8 color=#8894a4
+  part box y=96 w=10 h=24 d=10 taper=0.6 color=#66727f
+  part light y=110 r=2.4 color=#ff5040
+  part disc y=7 z=-96 r=13 h=14 seg=8 color=#4c5666
+  part disc y=26.5 z=-97.92 r=6 r2=35 h=9 seg=20 pitch=16 color=#788494
+  part ring y=31 z=-95.42 r=35 thick=1.7 seg=26 pitch=16 color=#a4b0be
+  part ring y=31.5 z=-95.42 r=27 thick=1.2 seg=20 pitch=16 color=#66727f
+  part ring y=31.5 z=-95.42 r=18 thick=1.2 seg=20 pitch=16 color=#8894a4
+  part ring y=31.5 z=-95.42 r=9 thick=1.2 seg=20 pitch=16 color=#66727f
+  part box y=41 z=-95.92 w=2 h=20 d=2 pitch=16 color=#c0ccd8
+  part sphere y=52 z=-100.92 r=3 seg=12 emit=0.15 color=#60e8ff
+  part box y=2 z=-52.8 w=5 h=3 d=58 color=#3a4250
+  part disc x=75.06 y=7 z=-59.86 r=13 h=14 seg=8 color=#4c5666
+  part disc x=76.56 y=26.5 z=-61.05 r=6 r2=35 h=9 seg=20 pitch=16 color=#788494
+  part ring x=76.56 y=31 z=-58.55 r=35 thick=1.7 seg=26 pitch=16 color=#a4b0be
+  part ring x=76.56 y=31.5 z=-58.55 r=27 thick=1.2 seg=20 pitch=16 color=#66727f
+  part ring x=76.56 y=31.5 z=-58.55 r=18 thick=1.2 seg=20 pitch=16 color=#8894a4
+  part ring x=76.56 y=31.5 z=-58.55 r=9 thick=1.2 seg=20 pitch=16 color=#66727f
+  part box x=76.56 y=41 z=-59.05 w=2 h=20 d=2 pitch=16 color=#c0ccd8
+  part sphere x=76.56 y=52 z=-64.05 r=3 seg=12 emit=0.15 color=#60e8ff
+  part box x=41.28 y=2 z=-32.92 w=5 h=3 d=58 rot=51.43 color=#3a4250
+  part disc x=93.59 y=7 z=21.36 r=13 h=14 seg=8 color=#4c5666
+  part disc x=95.46 y=26.5 z=21.79 r=6 r2=35 h=9 seg=20 pitch=16 color=#788494
+  part ring x=95.46 y=31 z=24.29 r=35 thick=1.7 seg=26 pitch=16 color=#a4b0be
+  part ring x=95.46 y=31.5 z=24.29 r=27 thick=1.2 seg=20 pitch=16 color=#66727f
+  part ring x=95.46 y=31.5 z=24.29 r=18 thick=1.2 seg=20 pitch=16 color=#8894a4
+  part ring x=95.46 y=31.5 z=24.29 r=9 thick=1.2 seg=20 pitch=16 color=#66727f
+  part box x=95.46 y=41 z=23.79 w=2 h=20 d=2 pitch=16 color=#c0ccd8
+  part sphere x=95.46 y=52 z=18.79 r=3 seg=12 emit=0.15 color=#60e8ff
+  part box x=51.48 y=2 z=11.75 w=5 h=3 d=58 rot=102.86 color=#3a4250
+  part disc x=41.65 y=7 z=86.49 r=13 h=14 seg=8 color=#4c5666
+  part disc x=42.49 y=26.5 z=88.22 r=6 r2=35 h=9 seg=20 pitch=16 color=#788494
+  part ring x=42.49 y=31 z=90.72 r=35 thick=1.7 seg=26 pitch=16 color=#a4b0be
+  part ring x=42.49 y=31.5 z=90.72 r=27 thick=1.2 seg=20 pitch=16 color=#66727f
+  part ring x=42.49 y=31.5 z=90.72 r=18 thick=1.2 seg=20 pitch=16 color=#8894a4
+  part ring x=42.49 y=31.5 z=90.72 r=9 thick=1.2 seg=20 pitch=16 color=#66727f
+  part box x=42.49 y=41 z=90.22 w=2 h=20 d=2 pitch=16 color=#c0ccd8
+  part sphere x=42.49 y=52 z=85.22 r=3 seg=12 emit=0.15 color=#60e8ff
+  part box x=22.91 y=2 z=47.57 w=5 h=3 d=58 rot=154.29 color=#3a4250
+  part disc x=-41.65 y=7 z=86.49 r=13 h=14 seg=8 color=#4c5666
+  part disc x=-42.49 y=26.5 z=88.22 r=6 r2=35 h=9 seg=20 pitch=16 color=#788494
+  part ring x=-42.49 y=31 z=90.72 r=35 thick=1.7 seg=26 pitch=16 color=#a4b0be
+  part ring x=-42.49 y=31.5 z=90.72 r=27 thick=1.2 seg=20 pitch=16 color=#66727f
+  part ring x=-42.49 y=31.5 z=90.72 r=18 thick=1.2 seg=20 pitch=16 color=#8894a4
+  part ring x=-42.49 y=31.5 z=90.72 r=9 thick=1.2 seg=20 pitch=16 color=#66727f
+  part box x=-42.49 y=41 z=90.22 w=2 h=20 d=2 pitch=16 color=#c0ccd8
+  part sphere x=-42.49 y=52 z=85.22 r=3 seg=12 emit=0.15 color=#60e8ff
+  part box x=-22.91 y=2 z=47.57 w=5 h=3 d=58 rot=205.71 color=#3a4250
+  part disc x=-93.59 y=7 z=21.36 r=13 h=14 seg=8 color=#4c5666
+  part disc x=-95.46 y=26.5 z=21.79 r=6 r2=35 h=9 seg=20 pitch=16 color=#788494
+  part ring x=-95.46 y=31 z=24.29 r=35 thick=1.7 seg=26 pitch=16 color=#a4b0be
+  part ring x=-95.46 y=31.5 z=24.29 r=27 thick=1.2 seg=20 pitch=16 color=#66727f
+  part ring x=-95.46 y=31.5 z=24.29 r=18 thick=1.2 seg=20 pitch=16 color=#8894a4
+  part ring x=-95.46 y=31.5 z=24.29 r=9 thick=1.2 seg=20 pitch=16 color=#66727f
+  part box x=-95.46 y=41 z=23.79 w=2 h=20 d=2 pitch=16 color=#c0ccd8
+  part sphere x=-95.46 y=52 z=18.79 r=3 seg=12 emit=0.15 color=#60e8ff
+  part box x=-51.48 y=2 z=11.75 w=5 h=3 d=58 rot=257.14 color=#3a4250
+  part disc x=-75.06 y=7 z=-59.86 r=13 h=14 seg=8 color=#4c5666
+  part disc x=-76.56 y=26.5 z=-61.05 r=6 r2=35 h=9 seg=20 pitch=16 color=#788494
+  part ring x=-76.56 y=31 z=-58.55 r=35 thick=1.7 seg=26 pitch=16 color=#a4b0be
+  part ring x=-76.56 y=31.5 z=-58.55 r=27 thick=1.2 seg=20 pitch=16 color=#66727f
+  part ring x=-76.56 y=31.5 z=-58.55 r=18 thick=1.2 seg=20 pitch=16 color=#8894a4
+  part ring x=-76.56 y=31.5 z=-58.55 r=9 thick=1.2 seg=20 pitch=16 color=#66727f
+  part box x=-76.56 y=41 z=-59.05 w=2 h=20 d=2 pitch=16 color=#c0ccd8
+  part sphere x=-76.56 y=52 z=-64.05 r=3 seg=12 emit=0.15 color=#60e8ff
+  part box x=-41.28 y=2 z=-32.92 w=5 h=3 d=58 rot=308.57 color=#3a4250
+
+# A hoop freighter that missed the gate: its hoops stand in the ground like ribs, the drums lie about
+model lm_hoopwreck
+  part ring x=-14 y=4 z=-104 r=40 thick=4.4 seg=26 pitch=90 rot=-6 roll=-10 color=#8c7a54
+  part ring x=-14 y=4 z=-104 r=34 thick=1.8 seg=22 pitch=90 rot=-6 roll=-10 color=#5a5248
+  part ring x=-5 y=4 z=-62 r=47 thick=4.4 seg=26 pitch=90 rot=5 roll=-5 color=#8c7a54
+  part ring x=-5 y=4 z=-62 r=41 thick=1.8 seg=22 pitch=90 rot=5 roll=-5 color=#5a5248
+  part ring x=3 y=4 z=-18 r=47 thick=4.4 seg=26 pitch=90 rot=-3 color=#8c7a54
+  part ring x=3 y=4 z=-18 r=41 thick=1.8 seg=22 pitch=90 rot=-3 color=#5a5248
+  part ring x=9 y=4 z=28 r=47 thick=4.4 seg=26 pitch=90 rot=8 roll=5 color=#8c7a54
+  part ring x=9 y=4 z=28 r=41 thick=1.8 seg=22 pitch=90 rot=8 roll=5 color=#5a5248
+  part ring x=20 y=4 z=76 r=44 thick=4.4 seg=26 pitch=90 rot=22 roll=10 color=#8c7a54
+  part ring x=20 y=4 z=76 r=38 thick=1.8 seg=22 pitch=90 rot=22 roll=10 color=#5a5248
+  part box y=7.5 z=-20 w=12 h=9 d=190 rot=6 color=#5a5248
+  part hull y=9 z=34 len=36 wid=25 hgt=25 shape=box seg=10 color=#8a6a3c
+  part hull x=24.56 y=9 z=-29.79 len=36 wid=25 hgt=25 shape=box seg=10 rot=57 roll=20 color=#6a7268
+  part hull x=-41.96 y=9 z=4.09 len=36 wid=25 hgt=25 shape=box seg=10 rot=114 roll=40 color=#7c4c34
+  part hull x=38 y=9 z=32.36 len=36 wid=25 hgt=25 shape=box seg=10 rot=171 color=#5c6a7a
+  part hull x=-9.35 y=9 z=-58.69 len=36 wid=25 hgt=25 shape=box seg=10 rot=228 roll=20 color=#9a8a6a
+  part hull x=-31.87 y=9 z=55.69 len=36 wid=25 hgt=25 shape=box seg=10 rot=285 roll=40 color=#8a6a3c
+  part hull x=62.92 y=9 z=-18.81 len=36 wid=25 hgt=25 shape=box seg=10 rot=342 color=#6a7268
+  part hull x=-62.95 y=9 z=-36.3 len=36 wid=25 hgt=25 shape=box seg=10 rot=399 roll=20 color=#7c4c34
+  part hull x=26.33 y=9 z=80.02 len=36 wid=25 hgt=25 shape=box seg=10 rot=456 roll=40 color=#5c6a7a
+  part hull x=31.43 y=9 z=-84.68 len=36 wid=25 hgt=25 shape=box seg=10 rot=513 color=#9a8a6a
+  part hull x=-79.87 y=9 z=41.57 len=36 wid=25 hgt=25 shape=box seg=10 rot=570 roll=20 color=#8a6a3c
+  part hull x=89.66 y=9 z=31.2 len=36 wid=25 hgt=25 shape=box seg=10 rot=627 roll=40 color=#6a7268
+  part hull x=-50.04 y=9 z=-95.84 len=36 wid=25 hgt=25 shape=box seg=10 rot=684 color=#7c4c34
+  part hull x=-22.6 y=9 z=114.48 len=36 wid=25 hgt=25 shape=box seg=10 rot=741 roll=20 color=#5c6a7a
+  part hull x=90.97 y=9 z=-71.14 len=36 wid=25 hgt=25 shape=box seg=10 rot=798 roll=40 color=#9a8a6a
+  part hull x=-24 y=12 z=-142 len=58 wid=50 hgt=28 shape=blob seg=10 rot=-24 roll=14 color=#9a8a6a
+  part box x=-26 y=27.5 z=-146 w=20 h=7 d=18 rot=-24 color=#b0a078
+  part hull x=44 y=10 z=120 len=60 wid=72 hgt=30 shape=box rot=34 roll=-12 color=#6a6050
+  part disc x=62 y=15 z=138 r=12 h=18 seg=10 pitch=80 rot=34 color=#30343a
+  part greeble y=1 w=200 d=230 n=60 size=6 seed=2497 color=#5a5248
+  part light x=-30 y=32 z=-150 r=2.2 color=#ff5040
+
+# A sun mill of the day side: three rings of mirrors turn after the light and burn it into the tower
+model lm_sunmill
+  part disc y=6 r=34 h=12 seg=16 color=#6a4a38
+  part disc y=58 r=15 r2=9 h=92 seg=12 color=#8a6a50
+  part sphere y=112 r=13 ry=11 seg=12 emit=0.2 color=#ffb060
+  part box y=4.5 z=-58 w=2.4 h=9 d=2.4 color=#4a3428
+  part box y=9.8 z=-58 w=20 h=1.6 d=15 color=#7c8488
+  part box x=29 y=4.5 z=-50.23 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=29 y=9.8 z=-50.23 w=20 h=1.6 d=15 rot=30 color=#a8b0b4
+  part box x=50.23 y=4.5 z=-29 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=50.23 y=9.8 z=-29 w=20 h=1.6 d=15 rot=60 color=#a8b0b4
+  part box x=58 y=4.5 z=-0 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=58 y=9.8 z=-0 w=20 h=1.6 d=15 rot=90 color=#a8b0b4
+  part box x=50.23 y=4.5 z=29 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=50.23 y=9.8 z=29 w=20 h=1.6 d=15 rot=120 color=#a8b0b4
+  part box x=29 y=4.5 z=50.23 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=29 y=9.8 z=50.23 w=20 h=1.6 d=15 rot=150 color=#7c8488
+  part box x=0 y=4.5 z=58 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=0 y=9.8 z=58 w=20 h=1.6 d=15 rot=180 color=#a8b0b4
+  part box x=-29 y=4.5 z=50.23 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=-29 y=9.8 z=50.23 w=20 h=1.6 d=15 rot=210 color=#a8b0b4
+  part box x=-50.23 y=4.5 z=29 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=-50.23 y=9.8 z=29 w=20 h=1.6 d=15 rot=240 color=#a8b0b4
+  part box x=-58 y=4.5 z=0 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=-58 y=9.8 z=0 w=20 h=1.6 d=15 rot=270 color=#a8b0b4
+  part box x=-50.23 y=4.5 z=-29 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=-50.23 y=9.8 z=-29 w=20 h=1.6 d=15 rot=300 color=#7c8488
+  part box x=-29 y=4.5 z=-50.23 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=-29 y=9.8 z=-50.23 w=20 h=1.6 d=15 rot=330 color=#a8b0b4
+  part box x=10.97 y=4.5 z=-89.33 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=10.97 y=9.8 z=-89.33 w=22 h=1.6 d=15 rot=7 color=#a8b0b4
+  part box x=40.86 y=4.5 z=-80.19 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=40.86 y=9.8 z=-80.19 w=22 h=1.6 d=15 rot=27 color=#a8b0b4
+  part box x=65.82 y=4.5 z=-61.38 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=65.82 y=9.8 z=-61.38 w=22 h=1.6 d=15 rot=47 color=#a8b0b4
+  part box x=82.85 y=4.5 z=-35.17 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=82.85 y=9.8 z=-35.17 w=22 h=1.6 d=15 rot=67 color=#a8b0b4
+  part box x=89.88 y=4.5 z=-4.71 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=89.88 y=9.8 z=-4.71 w=22 h=1.6 d=15 rot=87 color=#7c8488
+  part box x=86.07 y=4.5 z=26.31 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=86.07 y=9.8 z=26.31 w=22 h=1.6 d=15 rot=107 color=#a8b0b4
+  part box x=71.88 y=4.5 z=54.16 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=71.88 y=9.8 z=54.16 w=22 h=1.6 d=15 rot=127 color=#a8b0b4
+  part box x=49.02 y=4.5 z=75.48 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=49.02 y=9.8 z=75.48 w=22 h=1.6 d=15 rot=147 color=#a8b0b4
+  part box x=20.25 y=4.5 z=87.69 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=20.25 y=9.8 z=87.69 w=22 h=1.6 d=15 rot=167 color=#a8b0b4
+  part box x=-10.97 y=4.5 z=89.33 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=-10.97 y=9.8 z=89.33 w=22 h=1.6 d=15 rot=187 color=#7c8488
+  part box x=-40.86 y=4.5 z=80.19 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=-40.86 y=9.8 z=80.19 w=22 h=1.6 d=15 rot=207 color=#a8b0b4
+  part box x=-65.82 y=4.5 z=61.38 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=-65.82 y=9.8 z=61.38 w=22 h=1.6 d=15 rot=227 color=#a8b0b4
+  part box x=-82.85 y=4.5 z=35.17 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=-82.85 y=9.8 z=35.17 w=22 h=1.6 d=15 rot=247 color=#a8b0b4
+  part box x=-89.88 y=4.5 z=4.71 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=-89.88 y=9.8 z=4.71 w=22 h=1.6 d=15 rot=267 color=#a8b0b4
+  part box x=-86.07 y=4.5 z=-26.31 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=-86.07 y=9.8 z=-26.31 w=22 h=1.6 d=15 rot=287 color=#7c8488
+  part box x=-71.88 y=4.5 z=-54.16 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=-71.88 y=9.8 z=-54.16 w=22 h=1.6 d=15 rot=307 color=#a8b0b4
+  part box x=-49.02 y=4.5 z=-75.48 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=-49.02 y=9.8 z=-75.48 w=22 h=1.6 d=15 rot=327 color=#a8b0b4
+  part box x=-20.25 y=4.5 z=-87.69 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=-20.25 y=9.8 z=-87.69 w=22 h=1.6 d=15 rot=347 color=#a8b0b4
+  part box x=29.51 y=4.5 z=-118.38 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=29.51 y=9.8 z=-118.38 w=23 h=1.6 d=15 rot=14 color=#a8b0b4
+  part box x=59.15 y=4.5 z=-106.7 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=59.15 y=9.8 z=-106.7 w=23 h=1.6 d=15 rot=29 color=#a8b0b4
+  part box x=84.75 y=4.5 z=-87.76 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=84.75 y=9.8 z=-87.76 w=23 h=1.6 d=15 rot=44 color=#a8b0b4
+  part box x=104.57 y=4.5 z=-62.83 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=104.57 y=9.8 z=-62.83 w=23 h=1.6 d=15 rot=59 color=#7c8488
+  part box x=117.27 y=4.5 z=-33.63 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=117.27 y=9.8 z=-33.63 w=23 h=1.6 d=15 rot=74 color=#a8b0b4
+  part box x=121.98 y=4.5 z=-2.13 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=121.98 y=9.8 z=-2.13 w=23 h=1.6 d=15 rot=89 color=#a8b0b4
+  part box x=118.38 y=4.5 z=29.51 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=118.38 y=9.8 z=29.51 w=23 h=1.6 d=15 rot=104 color=#a8b0b4
+  part box x=106.7 y=4.5 z=59.15 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=106.7 y=9.8 z=59.15 w=23 h=1.6 d=15 rot=119 color=#a8b0b4
+  part box x=87.76 y=4.5 z=84.75 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=87.76 y=9.8 z=84.75 w=23 h=1.6 d=15 rot=134 color=#7c8488
+  part box x=62.83 y=4.5 z=104.57 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=62.83 y=9.8 z=104.57 w=23 h=1.6 d=15 rot=149 color=#a8b0b4
+  part box x=33.63 y=4.5 z=117.27 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=33.63 y=9.8 z=117.27 w=23 h=1.6 d=15 rot=164 color=#a8b0b4
+  part box x=2.13 y=4.5 z=121.98 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=2.13 y=9.8 z=121.98 w=23 h=1.6 d=15 rot=179 color=#a8b0b4
+  part box x=-29.51 y=4.5 z=118.38 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=-29.51 y=9.8 z=118.38 w=23 h=1.6 d=15 rot=194 color=#a8b0b4
+  part box x=-59.15 y=4.5 z=106.7 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=-59.15 y=9.8 z=106.7 w=23 h=1.6 d=15 rot=209 color=#7c8488
+  part box x=-84.75 y=4.5 z=87.76 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=-84.75 y=9.8 z=87.76 w=23 h=1.6 d=15 rot=224 color=#a8b0b4
+  part box x=-104.57 y=4.5 z=62.83 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=-104.57 y=9.8 z=62.83 w=23 h=1.6 d=15 rot=239 color=#a8b0b4
+  part box x=-117.27 y=4.5 z=33.63 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=-117.27 y=9.8 z=33.63 w=23 h=1.6 d=15 rot=254 color=#a8b0b4
+  part box x=-121.98 y=4.5 z=2.13 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=-121.98 y=9.8 z=2.13 w=23 h=1.6 d=15 rot=269 color=#a8b0b4
+  part box x=-118.38 y=4.5 z=-29.51 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=-118.38 y=9.8 z=-29.51 w=23 h=1.6 d=15 rot=284 color=#7c8488
+  part box x=-106.7 y=4.5 z=-59.15 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=-106.7 y=9.8 z=-59.15 w=23 h=1.6 d=15 rot=299 color=#a8b0b4
+  part box x=-87.76 y=4.5 z=-84.75 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=-87.76 y=9.8 z=-84.75 w=23 h=1.6 d=15 rot=314 color=#a8b0b4
+  part box x=-62.83 y=4.5 z=-104.57 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=-62.83 y=9.8 z=-104.57 w=23 h=1.6 d=15 rot=329 color=#a8b0b4
+  part box x=-33.63 y=4.5 z=-117.27 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=-33.63 y=9.8 z=-117.27 w=23 h=1.6 d=15 rot=344 color=#a8b0b4
+  part box x=-2.13 y=4.5 z=-121.98 w=2.4 h=9 d=2.4 color=#4a3428
+  part box x=-2.13 y=9.8 z=-121.98 w=23 h=1.6 d=15 rot=359 color=#7c8488
+  part box x=63.64 y=1.2 z=-63.64 w=7 h=1.4 d=128 rot=45 color=#5a4030
+  part box x=63.64 y=1.2 z=63.64 w=7 h=1.4 d=128 rot=135 color=#5a4030
+  part box x=-63.64 y=1.2 z=63.64 w=7 h=1.4 d=128 rot=225 color=#5a4030
+  part box x=-63.64 y=1.2 z=-63.64 w=7 h=1.4 d=128 rot=315 color=#5a4030
+
+# The oldest house of Twilight City: nine terraces, a garden on each, its lamps never out
+model lm_arcology
+  part box y=6.5 w=220 h=13 d=189.2 color=#7a604c
+  part box x=-104 y=14.3 w=9 h=2.6 d=154 color=#48582e
+  part box x=-110.6 y=6.5 w=1.4 h=3 d=162.8 emit=0.225 color=#ffb060
+  part box y=14.3 z=-88.6 w=154 h=2.6 d=9 color=#56643a
+  part box y=6.5 z=-95.2 w=162.8 h=3 d=1.4 emit=0.225 color=#ffb060
+  part box x=104 y=14.3 w=9 h=2.6 d=154 color=#48582e
+  part box x=110.6 y=6.5 w=1.4 h=3 d=162.8 emit=0.225 color=#ffb060
+  part box y=14.3 z=88.6 w=154 h=2.6 d=9 color=#56643a
+  part box y=6.5 z=95.2 w=162.8 h=3 d=1.4 emit=0.225 color=#ffb060
+  part box y=19.5 w=192 h=13 d=165.12 color=#6a5244
+  part box x=-90 y=27.3 w=9 h=2.6 d=134.4 color=#48582e
+  part box x=-96.6 y=19.5 w=1.4 h=3 d=142.08 emit=0.225 color=#ffb060
+  part box y=27.3 z=-76.56 w=134.4 h=2.6 d=9 color=#56643a
+  part box y=19.5 z=-83.16 w=142.08 h=3 d=1.4 emit=0.225 color=#ffb060
+  part box x=90 y=27.3 w=9 h=2.6 d=134.4 color=#48582e
+  part box x=96.6 y=19.5 w=1.4 h=3 d=142.08 emit=0.225 color=#ffb060
+  part box y=27.3 z=76.56 w=134.4 h=2.6 d=9 color=#56643a
+  part box y=19.5 z=83.16 w=142.08 h=3 d=1.4 emit=0.225 color=#ffb060
+  part box y=32.5 w=164 h=13 d=141.04 color=#7a604c
+  part box x=-76 y=40.3 w=9 h=2.6 d=114.8 color=#48582e
+  part box x=-82.6 y=32.5 w=1.4 h=3 d=121.36 emit=0.225 color=#ffb060
+  part box y=40.3 z=-64.52 w=114.8 h=2.6 d=9 color=#56643a
+  part box y=32.5 z=-71.12 w=121.36 h=3 d=1.4 emit=0.225 color=#ffb060
+  part box x=76 y=40.3 w=9 h=2.6 d=114.8 color=#48582e
+  part box x=82.6 y=32.5 w=1.4 h=3 d=121.36 emit=0.225 color=#ffb060
+  part box y=40.3 z=64.52 w=114.8 h=2.6 d=9 color=#56643a
+  part box y=32.5 z=71.12 w=121.36 h=3 d=1.4 emit=0.225 color=#ffb060
+  part box y=45.5 w=136 h=13 d=116.96 color=#6a5244
+  part box x=-62 y=53.3 w=9 h=2.6 d=95.2 color=#48582e
+  part box x=-68.6 y=45.5 w=1.4 h=3 d=100.64 emit=0.225 color=#ffb060
+  part box y=53.3 z=-52.48 w=95.2 h=2.6 d=9 color=#56643a
+  part box y=45.5 z=-59.08 w=100.64 h=3 d=1.4 emit=0.225 color=#ffb060
+  part box x=62 y=53.3 w=9 h=2.6 d=95.2 color=#48582e
+  part box x=68.6 y=45.5 w=1.4 h=3 d=100.64 emit=0.225 color=#ffb060
+  part box y=53.3 z=52.48 w=95.2 h=2.6 d=9 color=#56643a
+  part box y=45.5 z=59.08 w=100.64 h=3 d=1.4 emit=0.225 color=#ffb060
+  part box y=58.5 w=108 h=13 d=92.88 color=#7a604c
+  part box x=-48 y=66.3 w=9 h=2.6 d=75.6 color=#48582e
+  part box x=-54.6 y=58.5 w=1.4 h=3 d=79.92 emit=0.225 color=#ffb060
+  part box y=66.3 z=-40.44 w=75.6 h=2.6 d=9 color=#56643a
+  part box y=58.5 z=-47.04 w=79.92 h=3 d=1.4 emit=0.225 color=#ffb060
+  part box x=48 y=66.3 w=9 h=2.6 d=75.6 color=#48582e
+  part box x=54.6 y=58.5 w=1.4 h=3 d=79.92 emit=0.225 color=#ffb060
+  part box y=66.3 z=40.44 w=75.6 h=2.6 d=9 color=#56643a
+  part box y=58.5 z=47.04 w=79.92 h=3 d=1.4 emit=0.225 color=#ffb060
+  part box y=71.5 w=80 h=13 d=68.8 color=#6a5244
+  part box x=-34 y=79.3 w=9 h=2.6 d=56 color=#48582e
+  part box x=-40.6 y=71.5 w=1.4 h=3 d=59.2 emit=0.225 color=#ffb060
+  part box y=79.3 z=-28.4 w=56 h=2.6 d=9 color=#56643a
+  part box y=71.5 z=-35 w=59.2 h=3 d=1.4 emit=0.225 color=#ffb060
+  part box x=34 y=79.3 w=9 h=2.6 d=56 color=#48582e
+  part box x=40.6 y=71.5 w=1.4 h=3 d=59.2 emit=0.225 color=#ffb060
+  part box y=79.3 z=28.4 w=56 h=2.6 d=9 color=#56643a
+  part box y=71.5 z=35 w=59.2 h=3 d=1.4 emit=0.225 color=#ffb060
+  part box y=84.5 w=52 h=13 d=44.72 color=#7a604c
+  part box x=-20 y=92.3 w=9 h=2.6 d=36.4 color=#48582e
+  part box x=-26.6 y=84.5 w=1.4 h=3 d=38.48 emit=0.225 color=#ffb060
+  part box y=92.3 z=-16.36 w=36.4 h=2.6 d=9 color=#56643a
+  part box y=84.5 z=-22.96 w=38.48 h=3 d=1.4 emit=0.225 color=#ffb060
+  part box x=20 y=92.3 w=9 h=2.6 d=36.4 color=#48582e
+  part box x=26.6 y=84.5 w=1.4 h=3 d=38.48 emit=0.225 color=#ffb060
+  part box y=92.3 z=16.36 w=36.4 h=2.6 d=9 color=#56643a
+  part box y=84.5 z=22.96 w=38.48 h=3 d=1.4 emit=0.225 color=#ffb060
+  part dome y=91 r=20 ry=15 seg=12 color=#a88a5c
+  part box y=117 w=5 h=26 d=5 taper=0.6 color=#8a6a50
+  part light y=131 r=2.6 color=#ffd080
+  part disc x=-104 y=23 z=-90 r=13 r2=10 h=46 seg=10 color=#7a604c
+  part dome x=-104 y=46 z=-90 r=11 ry=9 seg=12 color=#a88a5c
+  part disc x=104 y=23 z=-90 r=13 r2=10 h=46 seg=10 color=#7a604c
+  part dome x=104 y=46 z=-90 r=11 ry=9 seg=12 color=#a88a5c
+  part disc x=-104 y=23 z=90 r=13 r2=10 h=46 seg=10 color=#7a604c
+  part dome x=-104 y=46 z=90 r=11 ry=9 seg=12 color=#a88a5c
+  part disc x=104 y=23 z=90 r=13 r2=10 h=46 seg=10 color=#7a604c
+  part dome x=104 y=46 z=90 r=11 ry=9 seg=12 color=#a88a5c
+  part box y=3.5 z=112 w=26 h=7 d=46 color=#8a6a50
+  part box y=10.5 z=104 w=20 h=7 d=30 color=#8a6a50
+
+# The great crucible of the forge cities: it tips black glass into the moulds, day and night
+model lm_crucible
+  part box x=-86 y=37 w=30 h=74 d=70 taper=0.35 color=#4c3a34
+  part disc x=-77.4 y=69 r=14 h=22 seg=14 roll=90 color=#6e5a50
+  part box x=-86 y=77 w=24 h=6 d=40 color=#8a4a34
+  part box x=86 y=37 w=30 h=74 d=70 taper=0.35 color=#4c3a34
+  part disc x=77.4 y=69 r=14 h=22 seg=14 roll=90 color=#6e5a50
+  part box x=86 y=77 w=24 h=6 d=40 color=#8a4a34
+  part disc y=28 r=34 h=12 seg=22 color=#3a2e2a
+  part disc y=55 r=44 r2=66 h=42 seg=26 color=#5a4640
+  part ring y=77 r=64 thick=6 seg=36 color=#7a6256
+  part disc y=75 r=57 h=2 seg=30 emit=0.21 color=#ff6a28
+  part plate y=77 thick=0.8 pts="0,13.82;8.39,9.45;16.93,3.57;11.8,-4.02;10.06,-8.76;0,-12.46;-10.4,-11.21;-16.12,-3.46;-11.91,4.15;-7.12,9.39" x=-20 z=12 color=#5a1a0c
+  part plate y=77 thick=0.8 pts="0,10.84;6.44,9.26;12.44,2.63;12.68,-2.48;7.99,-6.9;0,-9.42;-7.17,-7.82;-13.65,-3.26;-10.5,3.12;-5.67,6.83" x=22 z=-18 color=#5a1a0c
+  part plate y=77 thick=0.8 pts="0,6.56;4.7,4.97;7.61,2.39;9.82,-2.49;5.44,-6.53;0,-6.25;-4.62,-6.12;-7.12,-1.85;-8.1,2.37;-5.31,5.15" x=12 z=26 color=#5a1a0c
+  part box y=53 z=-74 w=22 h=6 d=34 color=#7a6256
+  part box y=26 z=-104 w=14 h=4 d=74 emit=0.175 pitch=-18 color=#ff5a20
+  part box y=5 z=-130 w=90 h=10 d=34 color=#3a2e2a
+  part box x=-33 y=10.7 z=-130 w=15 h=1.4 d=24 emit=0 color=#1a1418
+  part box x=-11 y=10.7 z=-130 w=15 h=1.4 d=24 emit=0.175 color=#ff5a20
+  part box x=11 y=10.7 z=-130 w=15 h=1.4 d=24 emit=0.175 color=#ff5a20
+  part box x=33 y=10.7 z=-130 w=15 h=1.4 d=24 emit=0 color=#1a1418
+  part box y=10 z=96 w=130 h=20 d=40 color=#4c3a34
+  part greeble y=20 z=96 w=110 d=30 n=22 size=7 seed=4588 color=#6e5a50
+  part disc x=-44 y=35 z=118 r=10 h=70 seg=10 color=#5a4640
+  part disc x=44 y=35 z=118 r=10 h=70 seg=10 color=#5a4640
+
+# A tree of black glass, two hundred years of growth: the Prime's first seed, where it struck root
+model lm_glasstree
+  part plate y=3 thick=5 pts="0,60.27;19.66,63.5;47.37,39.88;46.29,23.35;50.24,0;58.14,-18.28;35.48,-41.09;23.45,-45.45;0,-56.47;-18.07,-64.68;-41.38,-51.21;-54.92,-24.01;-49.13,-0;-59.1,24.25;-43.55,47.5;-20.12,51.15" color=#2a2230
+  part crystal y=58 r=17 len=190 seg=6 pitch=88 color=#5a4a68
+  part crystal y=62 r=8 len=194 seg=4 pitch=88 emit=0.11 color=#ff5a40
+  part crystal x=4.91 y=28 z=-56.11 r=9 len=110.08 seg=4 rot=5 pitch=14 color=#4a3c56
+  part crystal x=7.36 y=35 z=-84.16 r=4.4 len=53.76 seg=4 rot=-19 pitch=14 emit=0.1 color=#c84a38
+  part crystal x=39.82 y=28 z=-39.82 r=9 len=136.96 seg=4 rot=45 pitch=14 color=#4a3c56
+  part crystal x=59.74 y=35 z=-59.74 r=4.4 len=53.76 seg=4 rot=69 pitch=14 emit=0 color=#7a688e
+  part crystal x=56.11 y=28 z=-4.91 r=9 len=119.04 seg=4 rot=85 pitch=14 color=#4a3c56
+  part crystal x=84.16 y=35 z=-7.36 r=4.4 len=53.76 seg=4 rot=61 pitch=14 emit=0 color=#7a688e
+  part crystal x=46.13 y=28 z=32.3 r=9 len=145.92 seg=4 rot=125 pitch=14 color=#4a3c56
+  part crystal x=69.2 y=35 z=48.46 r=4.4 len=53.76 seg=4 rot=149 pitch=14 emit=0.1 color=#c84a38
+  part crystal x=14.58 y=28 z=54.4 r=9 len=128 seg=4 rot=165 pitch=14 color=#4a3c56
+  part crystal x=21.87 y=35 z=81.6 r=4.4 len=53.76 seg=4 rot=141 pitch=14 emit=0 color=#7a688e
+  part crystal x=-23.8 y=28 z=51.04 r=9 len=110.08 seg=4 rot=205 pitch=14 color=#4a3c56
+  part crystal x=-35.7 y=35 z=76.56 r=4.4 len=53.76 seg=4 rot=229 pitch=14 emit=0 color=#7a688e
+  part crystal x=-51.04 y=28 z=23.8 r=9 len=136.96 seg=4 rot=245 pitch=14 color=#4a3c56
+  part crystal x=-76.56 y=35 z=35.7 r=4.4 len=53.76 seg=4 rot=221 pitch=14 emit=0.1 color=#c84a38
+  part crystal x=-54.4 y=28 z=-14.58 r=9 len=119.04 seg=4 rot=285 pitch=14 color=#4a3c56
+  part crystal x=-81.6 y=35 z=-21.87 r=4.4 len=53.76 seg=4 rot=309 pitch=14 emit=0 color=#7a688e
+  part crystal x=-32.3 y=28 z=-46.13 r=9 len=145.92 seg=4 rot=325 pitch=14 color=#4a3c56
+  part crystal x=-48.46 y=35 z=-69.2 r=4.4 len=53.76 seg=4 rot=301 pitch=14 emit=0 color=#7a688e
+  part crystal x=19.34 y=58 z=-41.47 r=8 len=89.44 seg=4 rot=25 pitch=26 color=#645478
+  part crystal x=29.01 y=71 z=-62.21 r=4.4 len=43.68 seg=4 rot=1 pitch=26 emit=0.1 color=#c84a38
+  part crystal x=43 y=58 z=-15.65 r=8 len=111.28 seg=4 rot=70 pitch=26 color=#645478
+  part crystal x=64.5 y=71 z=-23.48 r=4.4 len=43.68 seg=4 rot=94 pitch=26 emit=0 color=#7a688e
+  part crystal x=41.47 y=58 z=19.34 r=8 len=96.72 seg=4 rot=115 pitch=26 color=#645478
+  part crystal x=62.21 y=71 z=29.01 r=4.4 len=43.68 seg=4 rot=91 pitch=26 emit=0 color=#7a688e
+  part crystal x=15.65 y=58 z=43 r=8 len=118.56 seg=4 rot=160 pitch=26 color=#645478
+  part crystal x=23.48 y=71 z=64.5 r=4.4 len=43.68 seg=4 rot=184 pitch=26 emit=0.1 color=#c84a38
+  part crystal x=-19.34 y=58 z=41.47 r=8 len=104 seg=4 rot=205 pitch=26 color=#645478
+  part crystal x=-29.01 y=71 z=62.21 r=4.4 len=43.68 seg=4 rot=181 pitch=26 emit=0 color=#7a688e
+  part crystal x=-43 y=58 z=15.65 r=8 len=89.44 seg=4 rot=250 pitch=26 color=#645478
+  part crystal x=-64.5 y=71 z=23.48 r=4.4 len=43.68 seg=4 rot=274 pitch=26 emit=0 color=#7a688e
+  part crystal x=-41.47 y=58 z=-19.34 r=8 len=111.28 seg=4 rot=295 pitch=26 color=#645478
+  part crystal x=-62.21 y=71 z=-29.01 r=4.4 len=43.68 seg=4 rot=271 pitch=26 emit=0.1 color=#c84a38
+  part crystal x=-15.65 y=58 z=-43 r=8 len=96.72 seg=4 rot=340 pitch=26 color=#645478
+  part crystal x=-23.48 y=71 z=-64.5 r=4.4 len=43.68 seg=4 rot=364 pitch=26 emit=0 color=#7a688e
+  part crystal x=23.02 y=88 z=-23.02 r=7 len=63.64 seg=4 rot=45 pitch=40 color=#54445f
+  part crystal x=34.54 y=108 z=-34.54 r=4.4 len=31.08 seg=4 rot=21 pitch=40 emit=0.1 color=#c84a38
+  part crystal x=32.36 y=88 z=3.65 r=7 len=79.18 seg=4 rot=96.43 pitch=40 color=#54445f
+  part crystal x=48.53 y=108 z=5.47 r=4.4 len=31.08 seg=4 rot=120.43 pitch=40 emit=0 color=#7a688e
+  part crystal x=17.32 y=88 z=27.57 r=7 len=68.82 seg=4 rot=147.86 pitch=40 color=#54445f
+  part crystal x=25.98 y=108 z=41.35 r=4.4 len=31.08 seg=4 rot=123.86 pitch=40 emit=0 color=#7a688e
+  part crystal x=-10.75 y=88 z=30.73 r=7 len=84.36 seg=4 rot=199.29 pitch=40 color=#54445f
+  part crystal x=-16.13 y=108 z=46.1 r=4.4 len=31.08 seg=4 rot=223.29 pitch=40 emit=0.1 color=#c84a38
+  part crystal x=-30.73 y=88 z=10.75 r=7 len=74 seg=4 rot=250.71 pitch=40 color=#54445f
+  part crystal x=-46.1 y=108 z=16.13 r=4.4 len=31.08 seg=4 rot=226.71 pitch=40 emit=0 color=#7a688e
+  part crystal x=-27.57 y=88 z=-17.32 r=7 len=63.64 seg=4 rot=302.14 pitch=40 color=#54445f
+  part crystal x=-41.35 y=108 z=-25.98 r=4.4 len=31.08 seg=4 rot=326.14 pitch=40 emit=0 color=#7a688e
+  part crystal x=-3.65 y=88 z=-32.36 r=7 len=79.18 seg=4 rot=353.57 pitch=40 color=#54445f
+  part crystal x=-5.47 y=108 z=-48.53 r=4.4 len=31.08 seg=4 rot=329.57 pitch=40 emit=0.1 color=#c84a38
+
+# The founders' court: seven chairs of stone round an open book, each larger than a house
+model lm_founders
+  part disc y=1.5 r=128 h=3 seg=44 color=#7c7872
+  part ring y=3 r=122 thick=2 seg=48 color=#a88c44
+  part disc y=4.5 r=62 h=3 seg=32 color=#8c8880
+  part box y=10.5 z=-92 w=34 h=15 d=30 color=#96928a
+  part box y=32 z=-105 w=34 h=58 d=8 taper=0.2 color=#a8a49c
+  part box x=15 y=23.5 z=-92 w=6 h=11 d=26 color=#86827a
+  part box x=-15 y=23.5 z=-92 w=6 h=11 d=26 color=#86827a
+  part box y=61.5 z=-105 w=10 h=3 d=9 emit=0.1 color=#a88c44
+  part box x=71.93 y=10.5 z=-57.36 w=34 h=15 d=30 rot=51.43 color=#96928a
+  part box x=82.09 y=32 z=-65.47 w=34 h=58 d=8 rot=51.43 taper=0.2 color=#a8a49c
+  part box x=81.28 y=23.5 z=-45.63 w=6 h=11 d=26 rot=51.43 color=#86827a
+  part box x=62.58 y=23.5 z=-69.09 w=6 h=11 d=26 rot=51.43 color=#86827a
+  part box x=82.09 y=61.5 z=-65.47 w=10 h=3 d=9 rot=51.43 emit=0.1 color=#a88c44
+  part box x=89.69 y=10.5 z=20.47 w=34 h=15 d=30 rot=102.86 color=#96928a
+  part box x=102.37 y=32 z=23.36 w=34 h=58 d=8 rot=102.86 taper=0.2 color=#a8a49c
+  part box x=86.36 y=23.5 z=35.1 w=6 h=11 d=26 rot=102.86 color=#86827a
+  part box x=93.03 y=23.5 z=5.85 w=6 h=11 d=26 rot=102.86 color=#86827a
+  part box x=102.37 y=61.5 z=23.36 w=10 h=3 d=9 rot=102.86 emit=0.1 color=#a88c44
+  part box x=39.92 y=10.5 z=82.89 w=34 h=15 d=30 rot=154.29 color=#96928a
+  part box x=45.56 y=32 z=94.6 w=34 h=58 d=8 rot=154.29 taper=0.2 color=#a8a49c
+  part box x=26.4 y=23.5 z=89.4 w=6 h=11 d=26 rot=154.29 color=#86827a
+  part box x=53.43 y=23.5 z=76.38 w=6 h=11 d=26 rot=154.29 color=#86827a
+  part box x=45.56 y=61.5 z=94.6 w=10 h=3 d=9 rot=154.29 emit=0.1 color=#a88c44
+  part box x=-39.92 y=10.5 z=82.89 w=34 h=15 d=30 rot=205.71 color=#96928a
+  part box x=-45.56 y=32 z=94.6 w=34 h=58 d=8 rot=205.71 taper=0.2 color=#a8a49c
+  part box x=-53.43 y=23.5 z=76.38 w=6 h=11 d=26 rot=205.71 color=#86827a
+  part box x=-26.4 y=23.5 z=89.4 w=6 h=11 d=26 rot=205.71 color=#86827a
+  part box x=-45.56 y=61.5 z=94.6 w=10 h=3 d=9 rot=205.71 emit=0.1 color=#a88c44
+  part box x=-89.69 y=10.5 z=20.47 w=34 h=15 d=30 rot=257.14 color=#96928a
+  part box x=-102.37 y=32 z=23.36 w=34 h=58 d=8 rot=257.14 taper=0.2 color=#a8a49c
+  part box x=-93.03 y=23.5 z=5.85 w=6 h=11 d=26 rot=257.14 color=#86827a
+  part box x=-86.36 y=23.5 z=35.1 w=6 h=11 d=26 rot=257.14 color=#86827a
+  part box x=-102.37 y=61.5 z=23.36 w=10 h=3 d=9 rot=257.14 emit=0.1 color=#a88c44
+  part box x=-71.93 y=10.5 z=-57.36 w=34 h=15 d=30 rot=308.57 color=#96928a
+  part box x=-82.09 y=32 z=-65.47 w=34 h=58 d=8 rot=308.57 taper=0.2 color=#a8a49c
+  part box x=-62.58 y=23.5 z=-69.09 w=6 h=11 d=26 rot=308.57 color=#86827a
+  part box x=-81.28 y=23.5 z=-45.63 w=6 h=11 d=26 rot=308.57 color=#86827a
+  part box x=-82.09 y=61.5 z=-65.47 w=10 h=3 d=9 rot=308.57 emit=0.1 color=#a88c44
+  part box x=-19 y=11 w=37 h=6 d=52 roll=7 color=#c4c0b4
+  part box x=19 y=11 w=37 h=6 d=52 roll=-7 color=#c4c0b4
+  part box y=8 w=82 h=4 d=60 color=#6a3a30
+  part box x=-19 y=15.9 z=-19 w=27 h=0.8 d=2 roll=7 color=#4a4640
+  part box x=-19 y=15.9 z=-11.4 w=22 h=0.8 d=2 roll=7 color=#4a4640
+  part box x=-19 y=15.9 z=-3.8 w=17 h=0.8 d=2 roll=7 color=#4a4640
+  part box x=-19 y=15.9 z=3.8 w=27 h=0.8 d=2 roll=7 color=#4a4640
+  part box x=-19 y=15.9 z=11.4 w=22 h=0.8 d=2 roll=7 color=#4a4640
+  part box x=-19 y=15.9 z=19 w=17 h=0.8 d=2 roll=7 color=#4a4640
+  part box x=19 y=15.9 z=-19 w=27 h=0.8 d=2 roll=-7 color=#4a4640
+  part box x=19 y=15.9 z=-11.4 w=22 h=0.8 d=2 roll=-7 color=#4a4640
+  part box x=19 y=15.9 z=-3.8 w=17 h=0.8 d=2 roll=-7 color=#4a4640
+  part box x=19 y=15.9 z=3.8 w=27 h=0.8 d=2 roll=-7 color=#4a4640
+  part box x=19 y=15.9 z=11.4 w=22 h=0.8 d=2 roll=-7 color=#4a4640
+  part box x=19 y=15.9 z=19 w=17 h=0.8 d=2 roll=-7 color=#4a4640
+
+# A glasshouse a street wide: under its ribs the last wood of a world nobody remembers
+model lm_glasshouse
+  part disc y=4.5 r=122 h=9 seg=36 color=#8a8894
+  part disc y=9.8 r=112 h=1.6 seg=32 color=#2c3a2a
+  part dome y=36.36 z=12.13 r=15 ry=22.54 seg=8 color=#3a5a34
+  part dome x=14.19 y=33.7 z=-15.49 r=19 ry=21.48 seg=8 color=#5a6a8a
+  part dome x=-27.01 y=31.87 z=2.37 r=23 ry=20.75 seg=8 color=#46683a
+  part dome x=25.46 y=30.37 z=19.52 r=15 ry=20.15 seg=8 color=#6a5a86
+  part dome x=-6.34 y=29.09 z=-35.82 r=19 ry=19.63 seg=8 color=#345238
+  part dome x=-21.58 y=27.93 z=33.94 r=23 ry=19.17 seg=8 color=#3a5a34
+  part dome x=42.22 y=26.88 z=-11.36 r=15 ry=18.75 seg=8 color=#5a6a8a
+  part dome x=-41.69 y=25.91 z=-21.64 r=19 ry=18.36 seg=8 color=#46683a
+  part dome x=17.17 y=25 z=46.96 r=23 ry=18 seg=8 color=#6a5a86
+  part dome x=20.15 y=24.14 z=-48.87 r=15 ry=17.66 seg=8 color=#345238
+  part dome x=-50.32 y=23.33 z=23.57 r=19 ry=17.33 seg=8 color=#3a5a34
+  part dome x=55.5 y=22.55 z=17.38 r=23 ry=17.02 seg=8 color=#5a6a8a
+  part dome x=-30.43 y=21.81 z=-52.45 r=15 ry=16.72 seg=8 color=#46683a
+  part dome x=-13.5 y=21.1 z=61.55 r=19 ry=16.44 seg=8 color=#6a5a86
+  part dome x=53.4 y=20.41 z=-37.59 r=23 ry=16.16 seg=8 color=#345238
+  part dome x=-66.96 y=19.74 z=-8.64 r=15 ry=15.9 seg=8 color=#3a5a34
+  part dome x=44.93 y=19.1 z=53.24 r=19 ry=15.64 seg=8 color=#5a6a8a
+  part dome x=2.92 y=18.48 z=-71.68 r=23 ry=15.39 seg=8 color=#46683a
+  part dome x=-52 y=17.87 z=52.32 r=15 ry=15.15 seg=8 color=#6a5a86
+  part dome x=75.65 y=17.28 z=-3.55 r=19 ry=14.91 seg=8 color=#345238
+  part dome x=-59.65 y=16.71 z=-49.71 r=23 ry=14.68 seg=8 color=#3a5a34
+  part dome x=10.66 y=16.14 z=78.8 r=15 ry=14.46 seg=8 color=#5a6a8a
+  part dome x=46.41 y=15.6 z=-66.81 r=19 ry=14.24 seg=8 color=#46683a
+  part dome x=-81.09 y=15.06 z=18.32 r=23 ry=14.02 seg=8 color=#6a5a86
+  part dome x=73.69 y=14.53 z=42.14 r=15 ry=13.81 seg=8 color=#345238
+  part dome x=-26.4 y=14.02 z=-82.48 r=19 ry=13.61 seg=8 color=#3a5a34
+  part dome x=-36.95 y=13.51 z=80.18 r=23 ry=13.41 seg=8 color=#5a6a8a
+  part dome x=82.93 y=13.02 z=-34.8 r=15 ry=13.21 seg=8 color=#46683a
+  part dome x=-86.18 y=12.53 z=-30.9 r=19 ry=13.01 seg=8 color=#6a5a86
+  part dome x=43.42 y=12.06 z=82.41 r=23 ry=12.82 seg=8 color=#345238
+  part dome x=24.04 y=11.59 z=-91.61 r=15 ry=12.63 seg=8 color=#3a5a34
+  part dome x=-80.9 y=11.12 z=52.15 r=19 ry=12.45 seg=8 color=#5a6a8a
+  part dome x=96.38 y=10.67 z=16.45 r=23 ry=12.27 seg=8 color=#46683a
+  part dome x=-60.87 y=10.22 z=-78.41 r=15 ry=12.09 seg=8 color=#6a5a86
+  part plate y=32 thick=1.4 pts="0,13.54;8.64,13.07;17.35,8.36;18.33,2.88;19.64,-2.95;17.41,-9.01;9.65,-12.27;0,-14.2;-9.54,-11.81;-16.54,-7.94;-17.5,-2.86;-20.86,2.95;-15.18,8.52;-9.17,11.49" x=34 z=30 color=#2a4a6a
+  part ring y=8 r=113 thick=1.5 seg=40 pitch=90 color=#b8b8c8
+  part ring y=8 r=113 thick=1.5 seg=40 pitch=90 rot=22.5 color=#b8b8c8
+  part ring y=8 r=113 thick=1.5 seg=40 pitch=90 rot=45 color=#b8b8c8
+  part ring y=8 r=113 thick=1.5 seg=40 pitch=90 rot=67.5 color=#b8b8c8
+  part ring y=8 r=113 thick=1.5 seg=40 pitch=90 rot=90 color=#b8b8c8
+  part ring y=8 r=113 thick=1.5 seg=40 pitch=90 rot=112.5 color=#b8b8c8
+  part ring y=8 r=113 thick=1.5 seg=40 pitch=90 rot=135 color=#b8b8c8
+  part ring y=8 r=113 thick=1.5 seg=40 pitch=90 rot=157.5 color=#b8b8c8
+  part ring y=52 r=104 thick=1.5 seg=40 color=#b8b8c8
+  part ring y=86 r=82 thick=1.5 seg=40 color=#b8b8c8
+  part ring y=109 r=50 thick=1.5 seg=40 color=#b8b8c8
+  part disc y=121 r=9 h=4 seg=12 color=#c8a860
+  part light y=125 r=2.4 color=#ffe0a0
+  part box y=10 z=-128 w=30 h=20 d=22 taper=0.2 color=#9a98a4
+  part box y=21 z=-128 w=22 h=2 d=14 color=#c8a860
+  part box x=128 y=10 z=-0 w=30 h=20 d=22 rot=90 taper=0.2 color=#9a98a4
+  part box x=128 y=21 z=-0 w=22 h=2 d=14 rot=90 color=#c8a860
+  part box x=0 y=10 z=128 w=30 h=20 d=22 rot=180 taper=0.2 color=#9a98a4
+  part box x=0 y=21 z=128 w=22 h=2 d=14 rot=180 color=#c8a860
+  part box x=-128 y=10 z=0 w=30 h=20 d=22 rot=270 taper=0.2 color=#9a98a4
+  part box x=-128 y=21 z=0 w=22 h=2 d=14 rot=270 color=#c8a860
+
+# The orrery of the archive: every world MERIDIAN has filed goes round in it, on arms of brass
+model lm_orrery
+  part disc y=2.5 r=126 h=5 seg=44 color=#4a4854
+  part ring y=5 r=118 thick=2.4 seg=48 color=#a88c44
+  part ring y=5 r=88 thick=1.8 seg=40 color=#8a7440
+  part ring y=5 r=58 thick=1.8 seg=36 color=#8a7440
+  part box y=9.5 z=-122 w=5 h=9 d=9 color=#a88c44
+  part box x=61 y=9.5 z=-105.66 w=5 h=9 d=9 rot=30 color=#a88c44
+  part box x=105.66 y=9.5 z=-61 w=5 h=9 d=9 rot=60 color=#a88c44
+  part box x=122 y=9.5 z=-0 w=5 h=9 d=9 rot=90 color=#a88c44
+  part box x=105.66 y=9.5 z=61 w=5 h=9 d=9 rot=120 color=#a88c44
+  part box x=61 y=9.5 z=105.66 w=5 h=9 d=9 rot=150 color=#a88c44
+  part box x=0 y=9.5 z=122 w=5 h=9 d=9 rot=180 color=#a88c44
+  part box x=-61 y=9.5 z=105.66 w=5 h=9 d=9 rot=210 color=#a88c44
+  part box x=-105.66 y=9.5 z=61 w=5 h=9 d=9 rot=240 color=#a88c44
+  part box x=-122 y=9.5 z=0 w=5 h=9 d=9 rot=270 color=#a88c44
+  part box x=-105.66 y=9.5 z=-61 w=5 h=9 d=9 rot=300 color=#a88c44
+  part box x=-61 y=9.5 z=-105.66 w=5 h=9 d=9 rot=330 color=#a88c44
+  part disc y=25 r=18 h=40 seg=12 color=#6a6878
+  part sphere y=58 r=21 seg=12 emit=0.12 color=#d89a40
+  part box x=7.52 y=42 z=-20.67 w=4 h=4 d=44 rot=20 group=spin spin=8 color=#a88c44
+  part sphere x=15.05 y=44 z=-41.35 r=7 seg=14 group=spin spin=8 color=#a8704c
+  part box x=16.5 y=48 z=28.58 w=4 h=4 d=66 rot=150 group=spin spin=8 color=#a88c44
+  part sphere x=33 y=50 z=57.16 r=11 seg=14 group=spin spin=8 color=#4c7ca0
+  part box x=-44.32 y=54 z=7.81 w=4 h=4 d=90 rot=260 group=spin spin=8 color=#a88c44
+  part sphere x=-88.63 y=56 z=15.63 r=14 seg=14 group=spin spin=8 color=#c0b088
+  part ring x=-88.63 y=56 z=15.63 r=23 thick=1.6 seg=26 group=spin spin=8 color=#d8c898
+  part box x=54.09 y=60 z=-14.49 w=4 h=4 d=112 rot=75 group=spin spin=8 color=#a88c44
+  part sphere x=108.18 y=62 z=-28.99 r=9 seg=14 group=spin spin=8 color=#9088b0
+  part box x=-22.82 y=36 z=48.94 w=4 h=4 d=108 rot=205 group=spin spin=8 color=#a88c44
+  part sphere x=-45.64 y=38 z=97.88 r=6 seg=14 group=spin spin=8 color=#7a9a6a
+
+# A dock of the Reserve: a battleship asleep in its cradle under a hundred tarpaulins
+model lm_cradle
+  part box y=2 w=132 h=4 d=290 color=#3c3e44
+  part box x=-56 y=25 z=-120 w=14 h=42 d=9 taper=0.3 color=#8a5a28
+  part box x=-44 y=24.5 z=-120 w=26 h=5 d=7 color=#8a5a28
+  part box x=56 y=25 z=-120 w=14 h=42 d=9 taper=0.3 color=#8a5a28
+  part box x=44 y=24.5 z=-120 w=26 h=5 d=7 color=#8a5a28
+  part box x=-56 y=25 z=-80 w=14 h=42 d=9 taper=0.3 color=#8a5a28
+  part box x=-44 y=24.5 z=-80 w=26 h=5 d=7 color=#8a5a28
+  part box x=56 y=25 z=-80 w=14 h=42 d=9 taper=0.3 color=#8a5a28
+  part box x=44 y=24.5 z=-80 w=26 h=5 d=7 color=#8a5a28
+  part box x=-56 y=25 z=-40 w=14 h=42 d=9 taper=0.3 color=#8a5a28
+  part box x=-44 y=24.5 z=-40 w=26 h=5 d=7 color=#8a5a28
+  part box x=56 y=25 z=-40 w=14 h=42 d=9 taper=0.3 color=#8a5a28
+  part box x=44 y=24.5 z=-40 w=26 h=5 d=7 color=#8a5a28
+  part box x=-56 y=25 w=14 h=42 d=9 taper=0.3 color=#8a5a28
+  part box x=-44 y=24.5 w=26 h=5 d=7 color=#8a5a28
+  part box x=56 y=25 w=14 h=42 d=9 taper=0.3 color=#8a5a28
+  part box x=44 y=24.5 w=26 h=5 d=7 color=#8a5a28
+  part box x=-56 y=25 z=40 w=14 h=42 d=9 taper=0.3 color=#8a5a28
+  part box x=-44 y=24.5 z=40 w=26 h=5 d=7 color=#8a5a28
+  part box x=56 y=25 z=40 w=14 h=42 d=9 taper=0.3 color=#8a5a28
+  part box x=44 y=24.5 z=40 w=26 h=5 d=7 color=#8a5a28
+  part box x=-56 y=25 z=80 w=14 h=42 d=9 taper=0.3 color=#8a5a28
+  part box x=-44 y=24.5 z=80 w=26 h=5 d=7 color=#8a5a28
+  part box x=56 y=25 z=80 w=14 h=42 d=9 taper=0.3 color=#8a5a28
+  part box x=44 y=24.5 z=80 w=26 h=5 d=7 color=#8a5a28
+  part box x=-56 y=25 z=120 w=14 h=42 d=9 taper=0.3 color=#8a5a28
+  part box x=-44 y=24.5 z=120 w=26 h=5 d=7 color=#8a5a28
+  part box x=56 y=25 z=120 w=14 h=42 d=9 taper=0.3 color=#8a5a28
+  part box x=44 y=24.5 z=120 w=26 h=5 d=7 color=#8a5a28
+  part hull y=24 z=4 len=268 wid=78 hgt=40 shape=box round=5 nose=0.55 color=#6a6e74
+  part plate y=46 thick=5 pts="0,21.39;16,17.94;30.68,10.63;31.43,0;27.63,-11.55;16.54,-17.99;0,-20.67;-15.3,-20.17;-31.26,-11.26;-35.38,-0;-30.73,11.49;-17.85,18.91" z=-88 color=#a09c90
+  part dome y=45 z=-88 r=21.12 ry=18 seg=8 color=#928e82
+  part box y=48.5 z=-88 w=76 h=5 d=2.6 color=#c87828
+  part box x=-14.52 y=50.5 z=-88 w=2.4 h=9 d=52 color=#c87828
+  part box x=14.52 y=50.5 z=-88 w=2.4 h=9 d=52 color=#c87828
+  part plate y=46 thick=5 pts="0,22.62;19.63,21.45;29.93,10.91;38.21,0;33.99,-13.15;20.29,-22.42;0,-22.41;-17.95,-22.5;-29.12,-11.35;-37.87,-0;-32.81,12.15;-17.96,21.11" z=-38 color=#928e82
+  part dome y=45 z=-38 r=23.68 ry=18 seg=8 color=#a09c90
+  part box y=48.5 z=-38 w=84 h=5 d=2.6 color=#c87828
+  part box x=-16.28 y=50.5 z=-38 w=2.4 h=9 d=56 color=#c87828
+  part box x=16.28 y=50.5 z=-38 w=2.4 h=9 d=56 color=#c87828
+  part plate y=46 thick=5 pts="0,26.59;19.04,25.32;32.28,14.12;36.54,0;35.9,-15.47;20.18,-26.48;0,-26.49;-19.52,-26.45;-35.85,-13.92;-40.15,-0;-31.46,14.23;-20.42,25.83" z=20 color=#a09c90
+  part dome y=45 z=20 r=25.6 ry=21 seg=8 color=#928e82
+  part box y=48.5 z=20 w=90 h=5 d=2.6 color=#c87828
+  part box x=-17.6 y=50.5 z=20 w=2.4 h=9 d=66 color=#c87828
+  part box x=17.6 y=50.5 z=20 w=2.4 h=9 d=66 color=#c87828
+  part plate y=46 thick=5 pts="0,24.63;20.63,20.58;29.82,12.79;41.55,0;31.41,-13.05;18.22,-20.55;0,-24.11;-18.55,-23.49;-34.96,-11.73;-37,-0;-31.45,12.24;-18.23,21.38" z=82 color=#928e82
+  part dome y=45 z=82 r=24.32 ry=18 seg=8 color=#a09c90
+  part box y=48.5 z=82 w=86 h=5 d=2.6 color=#c87828
+  part box x=-16.72 y=50.5 z=82 w=2.4 h=9 d=60 color=#c87828
+  part box x=16.72 y=50.5 z=82 w=2.4 h=9 d=60 color=#c87828
+  part box x=-92 y=13 z=-40 w=36 h=26 d=130 taper=0.1 color=#54565c
+  part box x=-92 y=27 z=-40 w=26 h=2 d=110 emit=0.1 color=#ffb060
+  part box x=96 y=6 z=40 w=40 h=12 d=90 color=#4a4c52
+  part greeble x=96 y=12 z=40 w=34 d=80 n=24 size=8 seed=9940 color=#6a6e74
+  part box x=92 y=46 z=-92 w=12 h=92 d=12 taper=0.3 color=#c87828
+  part box x=58 y=91 z=-92 w=96 h=6 d=7 color=#c87828
+  part box x=28 y=70 z=-92 w=1.4 h=36 d=1.4 color=#24262a
+  part light x=92 y=97 z=-92 r=2.4 color=#ff4030
+  part light x=56 y=48 z=-120 r=2 mirror=1 color=#ff4030
+  part light x=56 y=48 z=120 r=2 mirror=1 color=#ff4030
+
+# A seed vault of the Prime: a shaft in steps down into the ice, seed crystals in every niche
+model lm_seedvault
+  part ring y=42 r=112 thick=9 seg=8 color=#6c7890
+  part ring y=34 r=95 thick=9 seg=8 rot=22.5 color=#5a6478
+  part ring y=26 r=78 thick=9 seg=8 color=#6c7890
+  part ring y=18 r=61 thick=9 seg=8 rot=22.5 color=#5a6478
+  part ring y=10 r=44 thick=9 seg=8 color=#6c7890
+  part ring y=2 r=27 thick=9 seg=8 rot=22.5 color=#5a6478
+  part disc y=0.8 r=30 h=1.6 seg=8 emit=0.15 color=#a070ff
+  part crystal y=26 r=12 len=76 seg=6 pitch=88 emit=0.06 color=#c0b0f0
+  part crystal x=41.33 y=54 z=-99.78 r=4.6 len=22 seg=4 pitch=86 emit=0.1 color=#c078ff
+  part crystal x=99.78 y=54 z=41.33 r=4.6 len=22 seg=4 pitch=86 emit=0.1 color=#a8c8ff
+  part crystal x=-41.33 y=54 z=99.78 r=4.6 len=22 seg=4 pitch=86 emit=0.1 color=#c078ff
+  part crystal x=-99.78 y=54 z=-41.33 r=4.6 len=22 seg=4 pitch=86 emit=0.1 color=#a8c8ff
+  part crystal x=91 y=46 z=-0 r=4.6 len=22 seg=4 pitch=86 emit=0.1 color=#a8c8ff
+  part crystal x=0 y=46 z=91 r=4.6 len=22 seg=4 pitch=86 emit=0.1 color=#c078ff
+  part crystal x=-91 y=46 z=0 r=4.6 len=22 seg=4 pitch=86 emit=0.1 color=#a8c8ff
+  part crystal x=-0 y=46 z=-91 r=4.6 len=22 seg=4 pitch=86 emit=0.1 color=#c078ff
+  part crystal x=28.32 y=38 z=-68.37 r=4.6 len=22 seg=4 pitch=86 emit=0.1 color=#a8c8ff
+  part crystal x=68.37 y=38 z=28.32 r=4.6 len=22 seg=4 pitch=86 emit=0.1 color=#c078ff
+  part crystal x=-28.32 y=38 z=68.37 r=4.6 len=22 seg=4 pitch=86 emit=0.1 color=#a8c8ff
+  part crystal x=-68.37 y=38 z=-28.32 r=4.6 len=22 seg=4 pitch=86 emit=0.1 color=#c078ff
+  part crystal x=57 y=30 z=-0 r=4.6 len=22 seg=4 pitch=86 emit=0.1 color=#c078ff
+  part crystal x=0 y=30 z=57 r=4.6 len=22 seg=4 pitch=86 emit=0.1 color=#a8c8ff
+  part crystal x=-57 y=30 z=0 r=4.6 len=22 seg=4 pitch=86 emit=0.1 color=#c078ff
+  part crystal x=-0 y=30 z=-57 r=4.6 len=22 seg=4 pitch=86 emit=0.1 color=#a8c8ff
+  part crystal x=15.31 y=22 z=-36.96 r=4.6 len=22 seg=4 pitch=86 emit=0.1 color=#c078ff
+  part crystal x=36.96 y=22 z=15.31 r=4.6 len=22 seg=4 pitch=86 emit=0.1 color=#a8c8ff
+  part crystal x=-15.31 y=22 z=36.96 r=4.6 len=22 seg=4 pitch=86 emit=0.1 color=#c078ff
+  part crystal x=-36.96 y=22 z=-15.31 r=4.6 len=22 seg=4 pitch=86 emit=0.1 color=#a8c8ff
+  part crystal x=23 y=14 z=-0 r=4.6 len=22 seg=4 pitch=86 emit=0.1 color=#a8c8ff
+  part crystal x=0 y=14 z=23 r=4.6 len=22 seg=4 pitch=86 emit=0.1 color=#c078ff
+  part crystal x=-23 y=14 z=0 r=4.6 len=22 seg=4 pitch=86 emit=0.1 color=#a8c8ff
+  part crystal x=-0 y=14 z=-23 r=4.6 len=22 seg=4 pitch=86 emit=0.1 color=#c078ff
+  part box x=90.51 y=23 z=-90.51 w=24 h=46 d=20 rot=45 taper=0.25 color=#4a5264
+  part box x=84.17 y=28 z=-84.17 w=12 h=20 d=3 rot=45 color=#1c2028
+  part light x=90.51 y=48 z=-90.51 r=2 color=#c078ff
+  part box x=90.51 y=23 z=90.51 w=24 h=46 d=20 rot=135 taper=0.25 color=#4a5264
+  part box x=84.17 y=28 z=84.17 w=12 h=20 d=3 rot=135 color=#1c2028
+  part light x=90.51 y=48 z=90.51 r=2 color=#c078ff
+  part box x=-90.51 y=23 z=90.51 w=24 h=46 d=20 rot=225 taper=0.25 color=#4a5264
+  part box x=-84.17 y=28 z=84.17 w=12 h=20 d=3 rot=225 color=#1c2028
+  part light x=-90.51 y=48 z=90.51 r=2 color=#c078ff
+  part box x=-90.51 y=23 z=-90.51 w=24 h=46 d=20 rot=315 taper=0.25 color=#4a5264
+  part box x=-84.17 y=28 z=-84.17 w=12 h=20 d=3 rot=315 color=#1c2028
+  part light x=-90.51 y=48 z=-90.51 r=2 color=#c078ff
+  part box y=40.5 z=126 w=24 h=5 d=34 color=#4a5264
+
+# The harbour's own ring, two thirds built: scaffolds round every joint, welders on all of them
+model lm_halfgate
+  part box x=-100.14 y=27 z=40.46 w=30 h=26 d=26 rot=-112 color=#8a7a58
+  part box x=-100.14 y=41.5 z=40.46 w=9 h=3 d=27 rot=-112 emit=0.1 color=#c89a4c
+  part box x=-116.16 y=29 z=46.93 w=36 h=58 d=5 rot=-112 taper=0.1 color=#a89870
+  part box x=-84.11 y=29 z=33.98 w=36 h=58 d=5 rot=-112 taper=0.1 color=#a89870
+  part box x=-107.19 y=27 z=13.16 w=30 h=26 d=26 rot=-97 color=#7a6a4c
+  part box x=-107.19 y=41.5 z=13.16 w=9 h=3 d=27 rot=-97 emit=0.1 color=#c89a4c
+  part box x=-106.95 y=27 z=-15.03 w=30 h=26 d=26 rot=-82 color=#8a7a58
+  part box x=-106.95 y=41.5 z=-15.03 w=9 h=3 d=27 rot=-82 emit=0.1 color=#c89a4c
+  part box x=-99.41 y=27 z=-42.2 w=30 h=26 d=26 rot=-67 color=#7a6a4c
+  part box x=-99.41 y=41.5 z=-42.2 w=9 h=3 d=27 rot=-67 emit=0.1 color=#c89a4c
+  part box x=-115.32 y=29 z=-48.95 w=36 h=58 d=5 rot=-67 taper=0.1 color=#a89870
+  part box x=-83.51 y=29 z=-35.45 w=36 h=58 d=5 rot=-67 taper=0.1 color=#a89870
+  part box x=-85.11 y=27 z=-66.49 w=30 h=26 d=26 rot=-52 color=#8a7a58
+  part box x=-85.11 y=41.5 z=-66.49 w=9 h=3 d=27 rot=-52 emit=0.1 color=#c89a4c
+  part box x=-65 y=27 z=-86.25 w=30 h=26 d=26 rot=-37 color=#7a6a4c
+  part box x=-65 y=41.5 z=-86.25 w=9 h=3 d=27 rot=-37 emit=0.1 color=#c89a4c
+  part box x=-40.46 y=27 z=-100.14 w=30 h=26 d=26 rot=-22 color=#8a7a58
+  part box x=-40.46 y=41.5 z=-100.14 w=9 h=3 d=27 rot=-22 emit=0.1 color=#c89a4c
+  part box x=-46.93 y=29 z=-116.16 w=36 h=58 d=5 rot=-22 taper=0.1 color=#a89870
+  part box x=-33.98 y=29 z=-84.11 w=36 h=58 d=5 rot=-22 taper=0.1 color=#a89870
+  part box x=-13.16 y=27 z=-107.19 w=30 h=26 d=26 rot=-7 color=#7a6a4c
+  part box x=-13.16 y=41.5 z=-107.19 w=9 h=3 d=27 rot=-7 emit=0.1 color=#c89a4c
+  part box x=15.03 y=27 z=-106.95 w=30 h=26 d=26 rot=8 color=#8a7a58
+  part box x=15.03 y=41.5 z=-106.95 w=9 h=3 d=27 rot=8 emit=0.1 color=#c89a4c
+  part box x=42.2 y=27 z=-99.41 w=30 h=26 d=26 rot=23 color=#7a6a4c
+  part box x=42.2 y=41.5 z=-99.41 w=9 h=3 d=27 rot=23 emit=0.1 color=#c89a4c
+  part box x=48.95 y=29 z=-115.32 w=36 h=58 d=5 rot=23 taper=0.1 color=#a89870
+  part box x=35.45 y=29 z=-83.51 w=36 h=58 d=5 rot=23 taper=0.1 color=#a89870
+  part box x=66.49 y=27 z=-85.11 w=30 h=26 d=26 rot=38 color=#8a7a58
+  part box x=66.49 y=41.5 z=-85.11 w=9 h=3 d=27 rot=38 emit=0.1 color=#c89a4c
+  part box x=86.25 y=27 z=-65 w=30 h=26 d=26 rot=53 color=#7a6a4c
+  part box x=86.25 y=41.5 z=-65 w=9 h=3 d=27 rot=53 emit=0.1 color=#c89a4c
+  part box x=100.14 y=27 z=-40.46 w=30 h=26 d=26 rot=68 color=#8a7a58
+  part box x=100.14 y=41.5 z=-40.46 w=9 h=3 d=27 rot=68 emit=0.1 color=#c89a4c
+  part box x=116.16 y=29 z=-46.93 w=36 h=58 d=5 rot=68 taper=0.1 color=#a89870
+  part box x=84.11 y=29 z=-33.98 w=36 h=58 d=5 rot=68 taper=0.1 color=#a89870
+  part box x=107.19 y=27 z=-13.16 w=30 h=26 d=26 rot=83 color=#7a6a4c
+  part box x=107.19 y=41.5 z=-13.16 w=9 h=3 d=27 rot=83 emit=0.1 color=#c89a4c
+  part box x=106.95 y=27 z=15.03 w=30 h=26 d=26 rot=98 color=#8a7a58
+  part box x=106.95 y=41.5 z=15.03 w=9 h=3 d=27 rot=98 emit=0.1 color=#c89a4c
+  part box x=99.41 y=27 z=42.2 w=30 h=26 d=26 rot=113 color=#7a6a4c
+  part box x=99.41 y=41.5 z=42.2 w=9 h=3 d=27 rot=113 emit=0.1 color=#c89a4c
+  part box x=115.32 y=29 z=48.95 w=36 h=58 d=5 rot=113 taper=0.1 color=#a89870
+  part box x=83.51 y=29 z=35.45 w=36 h=58 d=5 rot=113 taper=0.1 color=#a89870
+  part box x=-84.8 y=23.5 z=52.99 w=3 h=3 d=30 rot=-32 color=#c87828
+  part box x=-98.37 y=23.5 z=61.47 w=3 h=3 d=30 rot=-32 color=#c87828
+  part box x=82.9 y=23.5 z=55.92 w=3 h=3 d=30 rot=214 color=#c87828
+  part box x=96.17 y=23.5 z=64.87 w=3 h=3 d=30 rot=214 color=#c87828
+  part box y=3.5 z=104 w=104 h=7 d=44 color=#4c443a
+  part box x=-26 y=17 z=104 w=30 h=20 d=26 rot=12 color=#7a6a4c
+  part box x=22 y=17 z=108 w=30 h=20 d=26 rot=-20 color=#8a7a58
+  part disc y=4 r=24 h=8 seg=16 color=#4c443a
+  part box y=56 w=14 h=96 d=14 taper=0.3 color=#c87828
+  part box y=107.5 z=-26 w=9 h=7 d=128 group=head pivot=0,0 color=#c87828
+  part box y=106 z=40 w=18 h=12 d=22 group=head pivot=0,0 color=#5a5248
+  part box y=82 z=-80 w=1.6 h=44 d=1.6 group=head pivot=0,0 color=#24221f
+
+# A storm anchor of the forge cities: it drinks the lightning of the bands and feeds the furnaces
+model lm_stormanchor
+  part disc y=23 r=72 h=14 seg=8 color=#4a3028
+  part disc y=35 r=50 h=10 seg=8 color=#6a4434
+  part disc y=11 r=54 h=10 seg=8 color=#3a241e
+  part disc y=69 r=18 r2=11 h=58 seg=10 color=#7a5644
+  part ring y=52 r=25 thick=2.6 seg=22 emit=0.06 color=#c06a44
+  part ring y=64 r=22 thick=2.6 seg=22 emit=0.06 color=#c06a44
+  part ring y=76 r=19 thick=2.6 seg=22 emit=0.06 color=#c06a44
+  part ring y=88 r=16 thick=2.6 seg=22 emit=0.06 color=#c06a44
+  part sphere y=106 r=10 seg=12 emit=0.15 color=#ffd0a0
+  part box x=33.68 y=23 z=-81.3 w=7 h=6 d=40 rot=22.5 color=#6a4434
+  part disc x=40.41 y=20 z=-97.56 r=11 h=12 seg=8 color=#4a3028
+  part box x=40.41 y=57 z=-97.56 w=3.4 h=62 d=3.4 taper=0.7 color=#a89484
+  part box x=81.3 y=23 z=-33.68 w=7 h=6 d=40 rot=67.5 color=#6a4434
+  part disc x=97.56 y=20 z=-40.41 r=11 h=12 seg=8 color=#4a3028
+  part box x=97.56 y=57 z=-40.41 w=3.4 h=62 d=3.4 taper=0.7 color=#a89484
+  part box x=81.3 y=23 z=33.68 w=7 h=6 d=40 rot=112.5 color=#6a4434
+  part disc x=97.56 y=20 z=40.41 r=11 h=12 seg=8 color=#4a3028
+  part box x=97.56 y=57 z=40.41 w=3.4 h=62 d=3.4 taper=0.7 color=#a89484
+  part box x=33.68 y=23 z=81.3 w=7 h=6 d=40 rot=157.5 color=#6a4434
+  part disc x=40.41 y=20 z=97.56 r=11 h=12 seg=8 color=#4a3028
+  part box x=40.41 y=57 z=97.56 w=3.4 h=62 d=3.4 taper=0.7 color=#a89484
+  part box x=-33.68 y=23 z=81.3 w=7 h=6 d=40 rot=202.5 color=#6a4434
+  part disc x=-40.41 y=20 z=97.56 r=11 h=12 seg=8 color=#4a3028
+  part box x=-40.41 y=57 z=97.56 w=3.4 h=62 d=3.4 taper=0.7 color=#a89484
+  part box x=-81.3 y=23 z=33.68 w=7 h=6 d=40 rot=247.5 color=#6a4434
+  part disc x=-97.56 y=20 z=40.41 r=11 h=12 seg=8 color=#4a3028
+  part box x=-97.56 y=57 z=40.41 w=3.4 h=62 d=3.4 taper=0.7 color=#a89484
+  part box x=-81.3 y=23 z=-33.68 w=7 h=6 d=40 rot=292.5 color=#6a4434
+  part disc x=-97.56 y=20 z=-40.41 r=11 h=12 seg=8 color=#4a3028
+  part box x=-97.56 y=57 z=-40.41 w=3.4 h=62 d=3.4 taper=0.7 color=#a89484
+  part box x=-33.68 y=23 z=-81.3 w=7 h=6 d=40 rot=337.5 color=#6a4434
+  part disc x=-40.41 y=20 z=-97.56 r=11 h=12 seg=8 color=#4a3028
+  part box x=-40.41 y=57 z=-97.56 w=3.4 h=62 d=3.4 taper=0.7 color=#a89484
+  part sphere y=8 z=-50 r=27 ry=17 seg=14 color=#8a5a44
+  part sphere x=50 y=8 z=-0 r=27 ry=17 seg=14 color=#8a5a44
+  part sphere x=0 y=8 z=50 r=27 ry=17 seg=14 color=#8a5a44
+  part sphere x=-50 y=8 z=0 r=27 ry=17 seg=14 color=#8a5a44
+  part ring y=6 r=9 thick=2.6 seg=12 color=#5a4a44
+  part ring y=3 r=9 thick=2.6 seg=12 pitch=90 color=#5a4a44
+  part ring y=0 r=9 thick=2.6 seg=12 color=#5a4a44
+  part ring y=-3 r=9 thick=2.6 seg=12 pitch=90 color=#5a4a44
+  part ring y=-6 r=9 thick=2.6 seg=12 color=#5a4a44
+  part ring y=-9 r=9 thick=2.6 seg=12 pitch=90 color=#5a4a44
+
+# An eye of MERIDIAN: rings in rings round a violet light that follows whoever passes
+model lm_violeteye
+  part disc y=2 r=118 h=4 seg=44 color=#1c1430
+  part ring y=8 r=112 thick=7 seg=48 color=#4a3c78
+  part ring y=14 r=92 thick=7 seg=48 color=#5c4c94
+  part ring y=20 r=72 thick=7 seg=48 color=#4a3c78
+  part box y=16 z=-112 w=5 h=24 d=13 taper=0.3 color=#8a7cb8
+  part box x=28.99 y=16 z=-108.18 w=5 h=24 d=13 rot=15 taper=0.3 color=#8a7cb8
+  part box x=56 y=16 z=-96.99 w=5 h=24 d=13 rot=30 taper=0.3 color=#8a7cb8
+  part box x=79.2 y=16 z=-79.2 w=5 h=24 d=13 rot=45 taper=0.3 color=#8a7cb8
+  part box x=96.99 y=16 z=-56 w=5 h=24 d=13 rot=60 taper=0.3 color=#8a7cb8
+  part box x=108.18 y=16 z=-28.99 w=5 h=24 d=13 rot=75 taper=0.3 color=#8a7cb8
+  part box x=112 y=16 z=-0 w=5 h=24 d=13 rot=90 taper=0.3 color=#8a7cb8
+  part box x=108.18 y=16 z=28.99 w=5 h=24 d=13 rot=105 taper=0.3 color=#8a7cb8
+  part box x=96.99 y=16 z=56 w=5 h=24 d=13 rot=120 taper=0.3 color=#8a7cb8
+  part box x=79.2 y=16 z=79.2 w=5 h=24 d=13 rot=135 taper=0.3 color=#8a7cb8
+  part box x=56 y=16 z=96.99 w=5 h=24 d=13 rot=150 taper=0.3 color=#8a7cb8
+  part box x=28.99 y=16 z=108.18 w=5 h=24 d=13 rot=165 taper=0.3 color=#8a7cb8
+  part box x=0 y=16 z=112 w=5 h=24 d=13 rot=180 taper=0.3 color=#8a7cb8
+  part box x=-28.99 y=16 z=108.18 w=5 h=24 d=13 rot=195 taper=0.3 color=#8a7cb8
+  part box x=-56 y=16 z=96.99 w=5 h=24 d=13 rot=210 taper=0.3 color=#8a7cb8
+  part box x=-79.2 y=16 z=79.2 w=5 h=24 d=13 rot=225 taper=0.3 color=#8a7cb8
+  part box x=-96.99 y=16 z=56 w=5 h=24 d=13 rot=240 taper=0.3 color=#8a7cb8
+  part box x=-108.18 y=16 z=28.99 w=5 h=24 d=13 rot=255 taper=0.3 color=#8a7cb8
+  part box x=-112 y=16 z=0 w=5 h=24 d=13 rot=270 taper=0.3 color=#8a7cb8
+  part box x=-108.18 y=16 z=-28.99 w=5 h=24 d=13 rot=285 taper=0.3 color=#8a7cb8
+  part box x=-96.99 y=16 z=-56 w=5 h=24 d=13 rot=300 taper=0.3 color=#8a7cb8
+  part box x=-79.2 y=16 z=-79.2 w=5 h=24 d=13 rot=315 taper=0.3 color=#8a7cb8
+  part box x=-56 y=16 z=-96.99 w=5 h=24 d=13 rot=330 taper=0.3 color=#8a7cb8
+  part box x=-28.99 y=16 z=-108.18 w=5 h=24 d=13 rot=345 taper=0.3 color=#8a7cb8
+  part ring y=26 r=50 thick=5 seg=36 emit=0.1 group=spin spin=-20 color=#b8a0ff
+  part crystal y=28 z=-50 r=6 len=34 seg=4 group=spin spin=-20 emit=0.06 color=#d8c8ff
+  part crystal x=47.55 y=28 z=-15.45 r=6 len=34 seg=4 rot=72 group=spin spin=-20 emit=0.06 color=#d8c8ff
+  part crystal x=29.39 y=28 z=40.45 r=6 len=34 seg=4 rot=144 group=spin spin=-20 emit=0.06 color=#d8c8ff
+  part crystal x=-29.39 y=28 z=40.45 r=6 len=34 seg=4 rot=216 group=spin spin=-20 emit=0.06 color=#d8c8ff
+  part crystal x=-47.55 y=28 z=-15.45 r=6 len=34 seg=4 rot=288 group=spin spin=-20 emit=0.06 color=#d8c8ff
+  part sphere y=22 r=32 ry=24 seg=20 color=#8a78c0
+  part disc y=42.5 z=-9 r=15 h=5 seg=18 group=head pivot=0,0 emit=0.175 color=#e8d8ff
+  part disc y=46 z=-9 r=6 h=2 seg=14 group=head pivot=0,0 color=#14081e
+
+# The relay's heart: seven masts, wires from each to each, a drum of cabins hung in their middle
+model lm_wirespider
+  part disc y=2 r=30 h=4 seg=14 color=#3a424c
+  part disc x=19.45 y=2.5 z=-110.3 r=11 h=5 seg=6 color=#4a525c
+  part box x=19.45 y=48 z=-110.3 w=6 h=88 d=6 taper=0.5 color=#8a5a3c
+  part box x=19.45 y=61.2 z=-110.3 w=26 h=2.4 d=2.4 rot=10 color=#8a929c
+  part box x=19.45 y=77.2 z=-110.3 w=18 h=2.4 d=2.4 rot=10 color=#8a929c
+  part light x=19.45 y=96 z=-110.3 r=2.2 color=#ff5040
+  part box x=58.9 y=88.5 z=-81.93 w=97.19 h=1 d=1.4 rot=35.71 color=#a0b0bc
+  part box x=61.33 y=74.5 z=-33.4 w=175.13 h=1 d=1.4 rot=61.43 color=#c09a60
+  part box x=24.89 y=62.5 z=-1.24 w=218.38 h=1 d=1.4 rot=87.14 color=#a0b0bc
+  part disc x=98.36 y=2.5 z=-53.56 r=11 h=5 seg=6 color=#4a525c
+  part box x=98.36 y=48 z=-53.56 w=6 h=88 d=6 taper=0.5 color=#8a5a3c
+  part box x=98.36 y=61.2 z=-53.56 w=26 h=2.4 d=2.4 rot=61.43 color=#8a929c
+  part box x=98.36 y=77.2 z=-53.56 w=18 h=2.4 d=2.4 rot=61.43 color=#8a929c
+  part light x=98.36 y=96 z=-53.56 r=2.2 color=#ff5040
+  part box x=100.78 y=88.5 z=-5.03 w=97.19 h=1 d=1.4 rot=87.14 color=#a0b0bc
+  part box x=64.35 y=74.5 z=27.12 w=175.13 h=1 d=1.4 rot=112.86 color=#c09a60
+  part box x=16.49 y=62.5 z=18.69 w=218.38 h=1 d=1.4 rot=138.57 color=#a0b0bc
+  part disc x=103.21 y=2.5 z=43.5 r=11 h=5 seg=6 color=#4a525c
+  part box x=103.21 y=48 z=43.5 w=6 h=88 d=6 taper=0.5 color=#8a5a3c
+  part box x=103.21 y=61.2 z=43.5 w=26 h=2.4 d=2.4 rot=112.86 color=#8a929c
+  part box x=103.21 y=77.2 z=43.5 w=18 h=2.4 d=2.4 rot=112.86 color=#8a929c
+  part light x=103.21 y=96 z=43.5 r=2.2 color=#ff5040
+  part box x=66.77 y=88.5 z=75.66 w=97.19 h=1 d=1.4 rot=138.57 color=#a0b0bc
+  part box x=18.91 y=74.5 z=67.22 w=175.13 h=1 d=1.4 rot=164.29 color=#c09a60
+  part box x=-4.33 y=62.5 z=24.54 w=218.38 h=1 d=1.4 rot=-170 color=#a0b0bc
+  part disc x=30.33 y=2.5 z=107.81 r=11 h=5 seg=6 color=#4a525c
+  part box x=30.33 y=48 z=107.81 w=6 h=88 d=6 taper=0.5 color=#8a5a3c
+  part box x=30.33 y=61.2 z=107.81 w=26 h=2.4 d=2.4 rot=164.29 color=#8a929c
+  part box x=30.33 y=77.2 z=107.81 w=18 h=2.4 d=2.4 rot=164.29 color=#8a929c
+  part light x=30.33 y=96 z=107.81 r=2.2 color=#ff5040
+  part box x=-17.52 y=88.5 z=99.38 w=97.19 h=1 d=1.4 rot=-170 color=#a0b0bc
+  part box x=-40.76 y=74.5 z=56.7 w=175.13 h=1 d=1.4 rot=-144.29 color=#c09a60
+  part box x=-21.89 y=62.5 z=11.92 w=218.38 h=1 d=1.4 rot=-118.57 color=#a0b0bc
+  part disc x=-65.38 y=2.5 z=90.94 r=11 h=5 seg=6 color=#4a525c
+  part box x=-65.38 y=48 z=90.94 w=6 h=88 d=6 taper=0.5 color=#8a5a3c
+  part box x=-65.38 y=61.2 z=90.94 w=26 h=2.4 d=2.4 rot=215.71 color=#8a929c
+  part box x=-65.38 y=77.2 z=90.94 w=18 h=2.4 d=2.4 rot=215.71 color=#8a929c
+  part light x=-65.38 y=96 z=90.94 r=2.2 color=#ff5040
+  part box x=-88.62 y=88.5 z=48.26 w=97.19 h=1 d=1.4 rot=-118.57 color=#a0b0bc
+  part box x=-69.74 y=74.5 z=3.48 w=175.13 h=1 d=1.4 rot=-92.86 color=#c09a60
+  part box x=-22.97 y=62.5 z=-9.68 w=218.38 h=1 d=1.4 rot=-67.14 color=#a0b0bc
+  part disc x=-111.86 y=2.5 z=5.58 r=11 h=5 seg=6 color=#4a525c
+  part box x=-111.86 y=48 z=5.58 w=6 h=88 d=6 taper=0.5 color=#8a5a3c
+  part box x=-111.86 y=61.2 z=5.58 w=26 h=2.4 d=2.4 rot=267.14 color=#8a929c
+  part box x=-111.86 y=77.2 z=5.58 w=18 h=2.4 d=2.4 rot=267.14 color=#8a929c
+  part light x=-111.86 y=96 z=5.58 r=2.2 color=#ff5040
+  part box x=-92.98 y=88.5 z=-39.2 w=97.19 h=1 d=1.4 rot=-67.14 color=#a0b0bc
+  part box x=-46.21 y=74.5 z=-52.36 w=175.13 h=1 d=1.4 rot=-41.43 color=#c09a60
+  part box x=-6.75 y=62.5 z=-23.99 w=218.38 h=1 d=1.4 rot=-15.71 color=#a0b0bc
+  part disc x=-74.11 y=2.5 z=-83.98 r=11 h=5 seg=6 color=#4a525c
+  part box x=-74.11 y=48 z=-83.98 w=6 h=88 d=6 taper=0.5 color=#8a5a3c
+  part box x=-74.11 y=61.2 z=-83.98 w=26 h=2.4 d=2.4 rot=318.57 color=#8a929c
+  part box x=-74.11 y=77.2 z=-83.98 w=18 h=2.4 d=2.4 rot=318.57 color=#8a929c
+  part light x=-74.11 y=96 z=-83.98 r=2.2 color=#ff5040
+  part box x=-27.33 y=88.5 z=-97.14 w=97.19 h=1 d=1.4 rot=-15.71 color=#a0b0bc
+  part box x=12.13 y=74.5 z=-68.77 w=175.13 h=1 d=1.4 rot=10 color=#c09a60
+  part box x=14.55 y=62.5 z=-20.24 w=218.38 h=1 d=1.4 rot=35.71 color=#a0b0bc
+  part ring y=40 r=34 thick=4 seg=26 color=#8a5a3c
+  part ring y=52 r=28 thick=4 seg=26 color=#7c8894
+  part ring y=64 r=22 thick=4 seg=26 color=#8a5a3c
+  part disc y=47 r=26 h=26 seg=12 color=#5a6470
+  part disc y=66 r=18 h=12 seg=12 color=#7c8894
+  part disc y=73 r=10 h=2 seg=12 emit=0.25 color=#80d8ff
+  part box x=10.11 y=48 z=-25.03 w=6 h=4 d=2 rot=22 emit=0.25 color=#ffe0a0
+  part box x=24.85 y=48 z=-10.55 w=6 h=4 d=2 rot=67 emit=0.25 color=#ffe0a0
+  part box x=25.03 y=48 z=10.11 w=6 h=4 d=2 rot=112 emit=0.25 color=#ffe0a0
+  part box x=10.55 y=48 z=24.85 w=6 h=4 d=2 rot=157 emit=0.25 color=#ffe0a0
+  part box x=-10.11 y=48 z=25.03 w=6 h=4 d=2 rot=202 emit=0.25 color=#ffe0a0
+  part box x=-24.85 y=48 z=10.55 w=6 h=4 d=2 rot=247 emit=0.25 color=#ffe0a0
+  part box x=-25.03 y=48 z=-10.11 w=6 h=4 d=2 rot=292 emit=0.25 color=#ffe0a0
+  part box x=-10.55 y=48 z=-24.85 w=6 h=4 d=2 rot=337 emit=0.25 color=#ffe0a0
+
+# The walking city at rest: a deck on eight tracks, streets on it, the smoke of its engines aft
+model lm_walkingcity
+  part box x=-84 y=10 z=-96 w=34 h=20 d=56 taper=0.12 color=#3a3634
+  part box x=-84 y=20.8 z=-96 w=28 h=1.6 d=50 color=#5c5248
+  part box x=-84 y=22.5 z=-96 w=6 h=3 d=44 color=#8a6a40
+  part box x=84 y=10 z=-96 w=34 h=20 d=56 taper=0.12 color=#3a3634
+  part box x=84 y=20.8 z=-96 w=28 h=1.6 d=50 color=#5c5248
+  part box x=84 y=22.5 z=-96 w=6 h=3 d=44 color=#8a6a40
+  part box x=-84 y=10 z=-32 w=34 h=20 d=56 taper=0.12 color=#3a3634
+  part box x=-84 y=20.8 z=-32 w=28 h=1.6 d=50 color=#5c5248
+  part box x=-84 y=22.5 z=-32 w=6 h=3 d=44 color=#8a6a40
+  part box x=84 y=10 z=-32 w=34 h=20 d=56 taper=0.12 color=#3a3634
+  part box x=84 y=20.8 z=-32 w=28 h=1.6 d=50 color=#5c5248
+  part box x=84 y=22.5 z=-32 w=6 h=3 d=44 color=#8a6a40
+  part box x=-84 y=10 z=32 w=34 h=20 d=56 taper=0.12 color=#3a3634
+  part box x=-84 y=20.8 z=32 w=28 h=1.6 d=50 color=#5c5248
+  part box x=-84 y=22.5 z=32 w=6 h=3 d=44 color=#8a6a40
+  part box x=84 y=10 z=32 w=34 h=20 d=56 taper=0.12 color=#3a3634
+  part box x=84 y=20.8 z=32 w=28 h=1.6 d=50 color=#5c5248
+  part box x=84 y=22.5 z=32 w=6 h=3 d=44 color=#8a6a40
+  part box x=-84 y=10 z=96 w=34 h=20 d=56 taper=0.12 color=#3a3634
+  part box x=-84 y=20.8 z=96 w=28 h=1.6 d=50 color=#5c5248
+  part box x=-84 y=22.5 z=96 w=6 h=3 d=44 color=#8a6a40
+  part box x=84 y=10 z=96 w=34 h=20 d=56 taper=0.12 color=#3a3634
+  part box x=84 y=20.8 z=96 w=28 h=1.6 d=50 color=#5c5248
+  part box x=84 y=22.5 z=96 w=6 h=3 d=44 color=#8a6a40
+  part plate y=26 thick=12 pts="-64,-124;-30,-144;30,-144;64,-124;68,118;44,140;-44,140;-68,118" color=#5a5450
+  part plate y=33 thick=2 pts="-54,-112;-26,-130;26,-130;54,-112;58,108;38,128;-38,128;-58,108" color=#443f3e
+  part box x=-18 y=43.5 z=-98 w=18 h=19 d=22 taper=0.08 color=#74685c
+  part box x=-18 y=54.5 z=-98 w=8 h=3 d=9 color=#4c4644
+  part box x=18 y=47 z=-98 w=18 h=26 d=22 taper=0.08 color=#9a8060
+  part box x=18 y=61.5 z=-98 w=8 h=3 d=9 color=#4c4644
+  part box x=-42 y=42.5 z=-67 w=18 h=17 d=22 taper=0.08 color=#64707a
+  part box x=-42 y=52.5 z=-67 w=8 h=3 d=9 color=#4c4644
+  part box x=-18 y=46 z=-67 w=18 h=24 d=22 taper=0.08 color=#7c5444
+  part box x=-18 y=59.5 z=-67 w=8 h=3 d=9 color=#4c4644
+  part box x=18 y=41.5 z=-67 w=18 h=15 d=22 taper=0.08 color=#8a6048
+  part box x=18 y=50.5 z=-67 w=8 h=3 d=9 color=#4c4644
+  part box x=42 y=45 z=-67 w=18 h=22 d=22 taper=0.08 color=#74685c
+  part box x=42 y=57.5 z=-67 w=8 h=3 d=9 color=#4c4644
+  part box x=-42 y=45 z=-36 w=18 h=22 d=22 taper=0.08 color=#74685c
+  part box x=-42 y=57.5 z=-36 w=8 h=3 d=9 color=#4c4644
+  part box x=-18 y=40.5 z=-36 w=18 h=13 d=22 taper=0.08 color=#9a8060
+  part box x=-18 y=48.5 z=-36 w=8 h=3 d=9 color=#4c4644
+  part box x=18 y=44 z=-36 w=18 h=20 d=22 taper=0.08 color=#64707a
+  part box x=18 y=55.5 z=-36 w=8 h=3 d=9 color=#4c4644
+  part box x=42 y=47.5 z=-36 w=18 h=27 d=22 taper=0.08 color=#7c5444
+  part box x=42 y=62.5 z=-36 w=8 h=3 d=9 color=#4c4644
+  part box x=-42 y=47.5 z=-5 w=18 h=27 d=22 taper=0.08 color=#7c5444
+  part box x=-42 y=62.5 z=-5 w=8 h=3 d=9 color=#4c4644
+  part box x=-18 y=43 z=-5 w=18 h=18 d=22 taper=0.08 color=#8a6048
+  part box x=-18 y=53.5 z=-5 w=8 h=3 d=9 color=#4c4644
+  part box x=18 y=46.5 z=-5 w=18 h=25 d=22 taper=0.08 color=#74685c
+  part box x=18 y=60.5 z=-5 w=8 h=3 d=9 color=#4c4644
+  part box x=42 y=42 z=-5 w=18 h=16 d=22 taper=0.08 color=#9a8060
+  part box x=42 y=51.5 z=-5 w=8 h=3 d=9 color=#4c4644
+  part box x=-42 y=42 z=26 w=18 h=16 d=22 taper=0.08 color=#9a8060
+  part box x=-42 y=51.5 z=26 w=8 h=3 d=9 color=#4c4644
+  part box x=-18 y=45.5 z=26 w=18 h=23 d=22 taper=0.08 color=#64707a
+  part box x=-18 y=58.5 z=26 w=8 h=3 d=9 color=#4c4644
+  part box x=18 y=41 z=26 w=18 h=14 d=22 taper=0.08 color=#7c5444
+  part box x=18 y=49.5 z=26 w=8 h=3 d=9 color=#4c4644
+  part box x=42 y=44.5 z=26 w=18 h=21 d=22 taper=0.08 color=#8a6048
+  part box x=42 y=56.5 z=26 w=8 h=3 d=9 color=#4c4644
+  part box x=-42 y=44.5 z=57 w=18 h=21 d=22 taper=0.08 color=#8a6048
+  part box x=-42 y=56.5 z=57 w=8 h=3 d=9 color=#4c4644
+  part box x=-18 y=40 z=57 w=18 h=12 d=22 taper=0.08 color=#74685c
+  part box x=-18 y=47.5 z=57 w=8 h=3 d=9 color=#4c4644
+  part box x=18 y=43.5 z=57 w=18 h=19 d=22 taper=0.08 color=#9a8060
+  part box x=18 y=54.5 z=57 w=8 h=3 d=9 color=#4c4644
+  part box x=42 y=47 z=57 w=18 h=26 d=22 taper=0.08 color=#64707a
+  part box x=42 y=61.5 z=57 w=8 h=3 d=9 color=#4c4644
+  part disc x=-26 y=56 z=106 r=9 r2=7 h=44 seg=10 color=#4c4644
+  part ring x=-26 y=78 z=106 r=7.4 thick=2 seg=14 color=#a06a3c
+  part disc y=56 z=106 r=9 r2=7 h=44 seg=10 color=#4c4644
+  part ring y=78 z=106 r=7.4 thick=2 seg=14 color=#a06a3c
+  part disc x=26 y=56 z=106 r=9 r2=7 h=44 seg=10 color=#4c4644
+  part ring x=26 y=78 z=106 r=7.4 thick=2 seg=14 color=#a06a3c
+  part box y=42 z=-128 w=40 h=16 d=16 taper=0.2 color=#9a8060
+  part box y=45.5 z=-136 w=30 h=3 d=2 emit=0.3 color=#ffe0a0
+  part box y=34.8 z=-10 w=3 h=0.8 d=190 color=#c0a868
+  part light x=60 y=36 z=-112 r=2.4 color=#ff5040
+  part light x=-60 y=36 z=-112 r=2.4 color=#60ff90
+
+# The king's mound of the heath: a spiral path up a green hill, standing stones, a fire on its top
+model lm_kingsmound
+  part disc y=4 z=2 r=104 r2=98 h=8 seg=26 color=#4a5c38
+  part disc x=1.68 y=11 z=1.08 r=90.5 r2=84.5 h=8 seg=26 color=#5a6c40
+  part disc x=1.82 y=18 z=-0.83 r=77 r2=71 h=8 seg=26 color=#4a5c38
+  part disc x=0.28 y=25 z=-1.98 r=63.5 r2=57.5 h=8 seg=26 color=#5a6c40
+  part disc x=-1.51 y=32 z=-1.31 r=50 r2=44 h=8 seg=26 color=#4a5c38
+  part disc x=-1.92 y=39 z=0.57 r=36.5 r2=30.5 h=8 seg=26 color=#5a6c40
+  part disc x=-0.56 y=46 z=1.92 r=23 r2=17 h=8 seg=26 color=#4a5c38
+  part box y=7.2 z=-98 w=39.28 h=2.4 d=9 color=#9a8a68
+  part box x=33.84 y=8.25 z=-89.89 w=38.58 h=2.4 d=9 rot=20.63 color=#9a8a68
+  part box x=62.05 y=9.3 z=-70.74 w=37.88 h=2.4 d=9 rot=41.25 color=#9a8a68
+  part box x=81.27 y=10.35 z=-43.43 w=37.17 h=2.4 d=9 rot=61.88 color=#9a8a68
+  part box x=89.43 y=11.4 z=-11.76 w=36.47 h=2.4 d=9 rot=82.51 color=#9a8a68
+  part box x=85.94 y=12.45 z=20.05 w=35.77 h=2.4 d=9 rot=103.13 color=#9a8a68
+  part box x=71.75 y=13.5 z=47.96 w=35.07 h=2.4 d=9 rot=123.76 color=#9a8a68
+  part box x=49.12 y=14.55 z=68.57 w=34.37 h=2.4 d=9 rot=144.39 color=#9a8a68
+  part box x=21.31 y=15.6 z=79.6 w=33.66 h=2.4 d=9 rot=165.01 color=#9a8a68
+  part box x=-7.9 y=16.65 z=80.06 w=32.96 h=2.4 d=9 rot=185.64 color=#9a8a68
+  part box x=-34.74 y=17.7 z=70.4 w=32.26 h=2.4 d=9 rot=206.26 color=#9a8a68
+  part box x=-55.89 y=18.75 z=52.31 w=31.56 h=2.4 d=9 rot=226.89 color=#9a8a68
+  part box x=-68.93 y=19.8 z=28.53 w=30.86 h=2.4 d=9 rot=247.52 color=#9a8a68
+  part box x=-72.61 y=20.85 z=2.35 w=30.15 h=2.4 d=9 rot=268.14 color=#9a8a68
+  part box x=-66.94 y=21.9 z=-22.75 w=29.45 h=2.4 d=9 rot=288.77 color=#9a8a68
+  part box x=-53.13 y=22.95 z=-43.64 w=28.75 h=2.4 d=9 rot=309.4 color=#9a8a68
+  part box x=-33.38 y=24 z=-57.86 w=28.05 h=2.4 d=9 rot=330.02 color=#9a8a68
+  part box x=-10.54 y=25.05 z=-63.99 w=27.35 h=2.4 d=9 rot=350.65 color=#9a8a68
+  part box x=12.3 y=26.1 z=-61.69 w=26.64 h=2.4 d=9 rot=371.28 color=#9a8a68
+  part box x=32.21 y=27.15 z=-51.74 w=25.94 h=2.4 d=9 rot=391.9 color=#9a8a68
+  part box x=46.83 y=28.2 z=-35.89 w=25.24 h=2.4 d=9 rot=412.53 color=#9a8a68
+  part box x=54.6 y=29.25 z=-16.53 w=24.54 h=2.4 d=9 rot=433.16 color=#9a8a68
+  part box x=54.98 y=30.3 z=3.63 w=23.84 h=2.4 d=9 rot=453.78 color=#9a8a68
+  part box x=48.4 y=31.35 z=21.96 w=23.13 h=2.4 d=9 rot=474.41 color=#9a8a68
+  part box x=36.18 y=32.4 z=36.23 w=22.43 h=2.4 d=9 rot=495.04 color=#9a8a68
+  part box x=20.3 y=33.45 z=44.87 w=21.73 h=2.4 d=9 rot=515.66 color=#9a8a68
+  part box x=3.06 y=34.5 z=47.2 w=21.03 h=2.4 d=9 rot=536.29 color=#9a8a68
+  part box x=-13.19 y=35.55 z=43.39 w=20.33 h=2.4 d=9 rot=556.91 color=#9a8a68
+  part box x=-26.45 y=36.6 z=34.41 w=19.62 h=2.4 d=9 rot=577.54 color=#9a8a68
+  part box x=-35.22 y=37.65 z=21.86 w=18.92 h=2.4 d=9 rot=598.17 color=#9a8a68
+  part box x=-38.75 y=38.7 z=7.68 w=18.22 h=2.4 d=9 rot=618.79 color=#9a8a68
+  part box x=-37.04 y=39.75 z=-6.15 w=17.52 h=2.4 d=9 rot=639.42 color=#9a8a68
+  part box x=-30.82 y=40.8 z=-17.83 w=16.82 h=2.4 d=9 rot=660.05 color=#9a8a68
+  part box x=-21.33 y=41.85 z=-26.03 w=16.11 h=2.4 d=9 rot=680.67 color=#9a8a68
+  part box x=-10.16 y=42.9 z=-30.03 w=15.41 h=2.4 d=9 rot=701.3 color=#9a8a68
+  part box x=1 y=43.95 z=-29.73 w=14.71 h=2.4 d=9 rot=721.93 color=#9a8a68
+  part box x=10.66 y=45 z=-25.67 w=14.01 h=2.4 d=9 rot=742.55 color=#9a8a68
+  part box x=17.69 y=46.05 z=-18.85 w=13.31 h=2.4 d=9 rot=763.18 color=#9a8a68
+  part box x=21.45 y=47.1 z=-10.55 w=12.6 h=2.4 d=9 rot=783.81 color=#9a8a68
+  part box x=21.85 y=48.15 z=-2.13 w=11.9 h=2.4 d=9 rot=804.43 color=#9a8a68
+  part box x=19.31 y=49.2 z=5.2 w=11.2 h=2.4 d=9 rot=825.06 color=#9a8a68
+  part box x=14.66 y=50.25 z=10.53 w=10.5 h=2.4 d=9 rot=845.69 color=#9a8a68
+  part box x=8.93 y=51.3 z=13.4 w=9.8 h=2.4 d=9 rot=866.31 color=#9a8a68
+  part box x=3.2 y=52.35 z=13.78 w=9.09 h=2.4 d=9 rot=886.94 color=#9a8a68
+  part box x=12.75 y=10 z=-121.33 w=12 h=20 d=7 rot=2 taper=0.35 color=#8c8a80
+  part box x=64.13 y=13.5 z=-103.78 w=12 h=27 d=7 rot=32.71 taper=0.35 color=#7c7c78
+  part box x=102.81 y=11 z=-65.68 w=12 h=22 d=7 rot=54.43 taper=0.35 color=#8c8a80
+  part box x=121.13 y=14.5 z=-14.57 w=12 h=29 d=7 rot=85.14 taper=0.35 color=#7c7c78
+  part box x=115.45 y=12 z=39.43 w=12 h=24 d=7 rot=106.86 taper=0.35 color=#8c8a80
+  part box x=86.91 y=15.5 z=85.62 w=12 h=31 d=7 rot=137.57 taper=0.35 color=#7c7c78
+  part box x=41.15 y=13 z=114.85 w=12 h=26 d=7 rot=159.29 taper=0.35 color=#8c8a80
+  part box x=-12.75 y=10.5 z=121.33 w=12 h=21 d=7 rot=190 taper=0.35 color=#7c7c78
+  part box x=-64.13 y=14 z=103.78 w=12 h=28 d=7 rot=211.71 taper=0.35 color=#8c8a80
+  part box x=-102.81 y=11.5 z=65.68 w=12 h=23 d=7 rot=233.43 taper=0.35 color=#7c7c78
+  part box x=-121.13 y=15 z=14.57 w=12 h=30 d=7 rot=264.14 taper=0.35 color=#8c8a80
+  part box x=-115.45 y=12.5 z=-39.43 w=12 h=25 d=7 rot=285.86 taper=0.35 color=#7c7c78
+  part box x=-86.91 y=10 z=-85.62 w=12 h=20 d=7 rot=316.57 taper=0.35 color=#8c8a80
+  part box x=-41.15 y=13.5 z=-114.85 w=12 h=27 d=7 rot=338.29 taper=0.35 color=#7c7c78
+  part disc y=51 r=15 h=4 seg=12 color=#7c7c78
+  part box y=57.5 z=-12 w=5 h=11 d=4 taper=0.3 color=#8c8a80
+  part box x=11.41 y=57.5 z=-3.71 w=5 h=11 d=4 rot=72 taper=0.3 color=#8c8a80
+  part box x=7.05 y=57.5 z=9.71 w=5 h=11 d=4 rot=144 taper=0.3 color=#8c8a80
+  part box x=-7.05 y=57.5 z=9.71 w=5 h=11 d=4 rot=216 taper=0.3 color=#8c8a80
+  part box x=-11.41 y=57.5 z=-3.71 w=5 h=11 d=4 rot=288 taper=0.3 color=#8c8a80
+  part disc y=54.5 r=5 h=3 seg=8 color=#3a3028
+  part light y=57 r=3 color=#ffa050
+  part box y=12.5 z=-98 w=20 h=13 d=10 color=#6a5238
+  part box y=12 z=-104 w=9 h=8 d=2 color=#1a1410
+
+# The wreck of the Verdict: a battleship broken in two, lifting bags under it, breakers at work
+model lm_dreadnought
+  part plate y=14 thick=24 pts="-10,-148;12,-146;36,-92;38,-22;22,-8;8,-20;-12,-4;-34,-16;-36,-90" color=#5a6474
+  part plate y=28 thick=5 pts="-7,-136;8,-134;26,-88;26,-34;-26,-34;-26,-88" color=#747e8c
+  part plate y=12 thick=24 pts="-34,14;-14,28;6,10;22,26;40,12;42,96;28,136;-22,138;-38,100" rot=9 color=#525c6c
+  part plate y=26 thick=5 pts="-24,40;28,38;28,98;18,122;-14,124;-26,98" rot=9 color=#6c7684
+  part disc y=33 z=-104 r=19 h=6 seg=14 color=#3c444e
+  part box y=39.5 z=-104 w=26 h=9 d=28 taper=0.2 color=#7c8694
+  part gun x=-7 y=40 z=-130 r=2.2 len=32 mirror=0 color=#3c444e
+  part gun y=40 z=-130 r=2.2 len=32 mirror=0 color=#3c444e
+  part gun x=7 y=40 z=-130 r=2.2 len=32 mirror=0 color=#3c444e
+  part disc y=33 z=-66 r=19 h=6 seg=14 color=#3c444e
+  part box y=39.5 z=-66 w=26 h=9 d=28 rot=6 taper=0.2 color=#7c8694
+  part gun x=-7 y=40 z=-92 r=2.2 len=32 mirror=0 rot=6 color=#3c444e
+  part gun y=40 z=-92 r=2.2 len=32 mirror=0 rot=6 color=#3c444e
+  part gun x=7 y=40 z=-92 r=2.2 len=32 mirror=0 rot=6 color=#3c444e
+  part box x=-8 y=42 z=62 w=28 h=24 d=40 rot=9 taper=0.25 color=#7c8694
+  part box x=-9 y=61 z=58 w=16 h=14 d=18 rot=9 taper=0.3 color=#8a949e
+  part disc x=-12 y=80 z=70 r=2 h=28 seg=6 color=#8a949e
+  part disc x=-22 y=32.5 z=104 r=16 h=5 seg=12 color=#3c444e
+  part box x=-22 y=39 z=104 w=22 h=8 d=24 rot=52 color=#747e8c
+  part box x=-26 y=15.5 z=3 w=3 h=3 d=26 rot=-20 pitch=-10 color=#8a5a3c
+  part box x=-13 y=18.5 z=6 w=3 h=3 d=26 rot=3 pitch=1 color=#8a5a3c
+  part box y=15.5 z=9 w=3 h=3 d=26 rot=-14 pitch=-8 color=#8a5a3c
+  part box x=13 y=18.5 z=3 w=3 h=3 d=26 rot=9 pitch=3 color=#8a5a3c
+  part box x=26 y=15.5 z=6 w=3 h=3 d=26 rot=-8 pitch=-6 color=#8a5a3c
+  part sphere x=-62 y=12 z=-84 r=23 ry=19 seg=14 color=#8a6a50
+  part ring x=-62 y=13 z=-84 r=23.4 thick=1.6 seg=20 color=#4c3a30
+  part box x=-43.4 y=18.8 z=-84 w=24 h=1.6 d=2 color=#a09a8a
+  part sphere x=64 y=12 z=-60 r=23 ry=19 seg=14 color=#8a6a50
+  part ring x=64 y=13 z=-60 r=23.4 thick=1.6 seg=20 color=#4c3a30
+  part box x=44.8 y=18.8 z=-60 w=24 h=1.6 d=2 color=#a09a8a
+  part sphere x=-66 y=12 z=78 r=23 ry=19 seg=14 color=#8a6a50
+  part ring x=-66 y=13 z=78 r=23.4 thick=1.6 seg=20 color=#4c3a30
+  part box x=-46.2 y=18.8 z=78 w=24 h=1.6 d=2 color=#a09a8a
+  part sphere x=70 y=12 z=88 r=23 ry=19 seg=14 color=#8a6a50
+  part ring x=70 y=13 z=88 r=23.4 thick=1.6 seg=20 color=#4c3a30
+  part box x=49 y=18.8 z=88 w=24 h=1.6 d=2 color=#a09a8a
+  part box x=66 y=30 z=10 w=12 h=60 d=12 taper=0.4 color=#a87c34
+  part box x=40 y=60.5 z=10 w=66 h=5 d=6 color=#b88a3c
+  part box x=12 y=50 z=10 w=1.4 h=20 d=1.4 color=#2c2c30
+  part light x=66 y=66 z=10 r=2.2 color=#ff5040
+  part light x=-12 y=94 z=72 r=2.2 color=#ff5040
+
+# The laboratory's great heart: four chambers of enamel and copper, valves that turn, pipes to every bed
+model lm_greatheart
+  part disc y=2 r=122 h=4 seg=40 color=#4a4448
+  part ring y=5 r=116 thick=3 seg=44 color=#a0785a
+  part sphere x=-30 y=16 z=26 r=42 ry=36.12 seg=18 color=#8a4448
+  part ring x=-30 y=20 z=26 r=41.16 thick=3 seg=28 color=#b08058
+  part disc x=-30 y=52.1 z=26 r=17.64 h=5 seg=14 color=#c8c0b4
+  part box x=-30 y=55.6 z=26 w=29.4 h=2 d=3.4 color=#6a5a58
+  part box x=-30 y=55.6 z=26 w=29.4 h=2 d=3.4 rot=60 color=#6a5a58
+  part box x=-30 y=55.6 z=26 w=29.4 h=2 d=3.4 rot=120 color=#6a5a58
+  part sphere x=34 y=16 z=22 r=38 ry=32.68 seg=18 color=#94504c
+  part ring x=34 y=20 z=22 r=37.24 thick=3 seg=28 color=#b08058
+  part disc x=34 y=48.9 z=22 r=15.96 h=5 seg=14 color=#c8c0b4
+  part box x=34 y=52.4 z=22 w=26.6 h=2 d=3.4 rot=15 color=#6a5a58
+  part box x=34 y=52.4 z=22 w=26.6 h=2 d=3.4 rot=75 color=#6a5a58
+  part box x=34 y=52.4 z=22 w=26.6 h=2 d=3.4 rot=135 color=#6a5a58
+  part sphere x=-24 y=16 z=-34 r=33 ry=28.38 seg=18 color=#a0645a
+  part ring x=-24 y=20 z=-34 r=32.34 thick=3 seg=28 color=#b08058
+  part disc x=-24 y=44.9 z=-34 r=13.86 h=5 seg=14 color=#c8c0b4
+  part box x=-24 y=48.4 z=-34 w=23.1 h=2 d=3.4 rot=30 color=#6a5a58
+  part box x=-24 y=48.4 z=-34 w=23.1 h=2 d=3.4 rot=90 color=#6a5a58
+  part box x=-24 y=48.4 z=-34 w=23.1 h=2 d=3.4 rot=150 color=#6a5a58
+  part sphere x=32 y=16 z=-36 r=30 ry=25.8 seg=18 color=#a86e60
+  part ring x=32 y=20 z=-36 r=29.4 thick=3 seg=28 color=#b08058
+  part disc x=32 y=42.5 z=-36 r=12.6 h=5 seg=14 color=#c8c0b4
+  part box x=32 y=46 z=-36 w=21 h=2 d=3.4 rot=45 color=#6a5a58
+  part box x=32 y=46 z=-36 w=21 h=2 d=3.4 rot=105 color=#6a5a58
+  part box x=32 y=46 z=-36 w=21 h=2 d=3.4 rot=165 color=#6a5a58
+  part disc r=5 h=54 x=26.6 y=10 z=-81.8 pitch=90 rot=18 seg=9 color=#b08058
+  part disc x=34.02 y=11 z=-104.69 r=12 h=14 seg=12 color=#8a9a9c
+  part disc x=34.02 y=18.8 z=-104.69 r=9 h=1.6 seg=12 emit=0.175 color=#ff9080
+  part disc r=5 h=54 x=69.6 y=10 z=-50.5 pitch=90 rot=54 seg=9 color=#b08058
+  part disc x=89.06 y=11 z=-64.7 r=12 h=14 seg=12 color=#c0b8ac
+  part disc x=89.06 y=18.8 z=-64.7 r=9 h=1.6 seg=12 color=#5a3a40
+  part disc r=5 h=54 x=86 y=10 pitch=90 rot=90 seg=9 color=#b08058
+  part disc x=110.08 y=11 z=-0 r=12 h=14 seg=12 color=#8a9a9c
+  part disc x=110.08 y=18.8 z=-0 r=9 h=1.6 seg=12 color=#5a3a40
+  part disc r=5 h=54 x=69.6 y=10 z=50.5 pitch=90 rot=126 seg=9 color=#b08058
+  part disc x=89.06 y=11 z=64.7 r=12 h=14 seg=12 color=#c0b8ac
+  part disc x=89.06 y=18.8 z=64.7 r=9 h=1.6 seg=12 emit=0.175 color=#ff9080
+  part disc r=5 h=54 x=26.6 y=10 z=81.8 pitch=90 rot=162 seg=9 color=#b08058
+  part disc x=34.02 y=11 z=104.69 r=12 h=14 seg=12 color=#8a9a9c
+  part disc x=34.02 y=18.8 z=104.69 r=9 h=1.6 seg=12 color=#5a3a40
+  part disc r=5 h=54 x=-26.6 y=10 z=81.8 pitch=90 rot=198 seg=9 color=#b08058
+  part disc x=-34.02 y=11 z=104.69 r=12 h=14 seg=12 color=#c0b8ac
+  part disc x=-34.02 y=18.8 z=104.69 r=9 h=1.6 seg=12 color=#5a3a40
+  part disc r=5 h=54 x=-69.6 y=10 z=50.5 pitch=90 rot=234 seg=9 color=#b08058
+  part disc x=-89.06 y=11 z=64.7 r=12 h=14 seg=12 color=#8a9a9c
+  part disc x=-89.06 y=18.8 z=64.7 r=9 h=1.6 seg=12 emit=0.175 color=#ff9080
+  part disc r=5 h=54 x=-86 y=10 pitch=90 rot=270 seg=9 color=#b08058
+  part disc x=-110.08 y=11 z=0 r=12 h=14 seg=12 color=#c0b8ac
+  part disc x=-110.08 y=18.8 z=0 r=9 h=1.6 seg=12 color=#5a3a40
+  part disc r=5 h=54 x=-69.6 y=10 z=-50.5 pitch=90 rot=306 seg=9 color=#b08058
+  part disc x=-89.06 y=11 z=-64.7 r=12 h=14 seg=12 color=#8a9a9c
+  part disc x=-89.06 y=18.8 z=-64.7 r=9 h=1.6 seg=12 color=#5a3a40
+  part disc r=5 h=54 x=-26.6 y=10 z=-81.8 pitch=90 rot=342 seg=9 color=#b08058
+  part disc x=-34.02 y=11 z=-104.69 r=12 h=14 seg=12 color=#c0b8ac
+  part disc x=-34.02 y=18.8 z=-104.69 r=9 h=1.6 seg=12 emit=0.175 color=#ff9080
+  part ring y=40 z=-8 r=16 thick=6 seg=22 pitch=90 color=#b08058
+  part ring x=4 y=40 z=4 r=20 thick=6 seg=22 rot=60 pitch=90 color=#a0705a
+
+# The queen's skep: coils of straw as high as a tower, comb gardens round it, flowers at the paths' ends
+model lm_queenskep
+  part disc y=5 r=60 r2=57 h=10 seg=22 color=#c0a058
+  part disc y=14 r=59.19 r2=56.19 h=10 seg=22 color=#a8843c
+  part disc y=23 r=56.76 r2=53.76 h=10 seg=22 color=#c0a058
+  part disc y=32 r=52.8 r2=49.8 h=10 seg=22 color=#a8843c
+  part disc y=41 r=47.4 r2=44.4 h=10 seg=22 color=#c0a058
+  part disc y=50 r=40.71 r2=37.71 h=10 seg=22 color=#a8843c
+  part disc y=59 r=32.92 r2=29.92 h=10 seg=22 color=#c0a058
+  part disc y=68 r=24.24 r2=21.24 h=10 seg=22 color=#a8843c
+  part disc y=77 r=14.89 r2=11.89 h=10 seg=22 color=#c0a058
+  part disc y=82.5 r=12 h=5 seg=10 color=#5a4426
+  part disc y=85.7 r=8 h=1.4 seg=10 emit=0.25 color=#ffe070
+  part box y=10.5 z=-58 w=20 h=13 d=9 color=#5a4426
+  part box y=10 z=-63 w=12 h=8 d=2 emit=0.2 color=#ffd060
+  part disc x=46 y=2 z=-79.67 r=9.6 h=4 seg=6 color=#8a6a30
+  part disc x=46 y=3.5 z=-97.17 r=9.6 h=7 seg=6 color=#b08a44
+  part disc x=61.16 y=2.5 z=-88.42 r=9.6 h=5 seg=6 color=#5a7a40
+  part disc x=61.16 y=4 z=-70.92 r=9.6 h=8 seg=6 color=#8a6a30
+  part disc x=46 y=3 z=-62.17 r=9.6 h=6 seg=6 color=#b08a44
+  part disc x=30.84 y=2 z=-70.92 r=9.6 h=4 seg=6 color=#5a7a40
+  part disc x=30.84 y=3.5 z=-88.42 r=9.6 h=7 seg=6 color=#8a6a30
+  part disc x=92 y=2.5 z=-0 r=9.6 h=5 seg=6 color=#b08a44
+  part disc x=92 y=4 z=-17.5 r=9.6 h=8 seg=6 color=#5a7a40
+  part disc x=107.16 y=3 z=-8.75 r=9.6 h=6 seg=6 color=#8a6a30
+  part disc x=107.16 y=2 z=8.75 r=9.6 h=4 seg=6 color=#b08a44
+  part disc x=92 y=3.5 z=17.5 r=9.6 h=7 seg=6 color=#5a7a40
+  part disc x=76.84 y=2.5 z=8.75 r=9.6 h=5 seg=6 color=#8a6a30
+  part disc x=76.84 y=4 z=-8.75 r=9.6 h=8 seg=6 color=#b08a44
+  part disc x=46 y=3 z=79.67 r=9.6 h=6 seg=6 color=#5a7a40
+  part disc x=46 y=2 z=62.17 r=9.6 h=4 seg=6 color=#8a6a30
+  part disc x=61.16 y=3.5 z=70.92 r=9.6 h=7 seg=6 color=#b08a44
+  part disc x=61.16 y=2.5 z=88.42 r=9.6 h=5 seg=6 color=#5a7a40
+  part disc x=46 y=4 z=97.17 r=9.6 h=8 seg=6 color=#8a6a30
+  part disc x=30.84 y=3 z=88.42 r=9.6 h=6 seg=6 color=#b08a44
+  part disc x=30.84 y=2 z=70.92 r=9.6 h=4 seg=6 color=#5a7a40
+  part disc x=-46 y=3.5 z=79.67 r=9.6 h=7 seg=6 color=#8a6a30
+  part disc x=-46 y=2.5 z=62.17 r=9.6 h=5 seg=6 color=#b08a44
+  part disc x=-30.84 y=4 z=70.92 r=9.6 h=8 seg=6 color=#5a7a40
+  part disc x=-30.84 y=3 z=88.42 r=9.6 h=6 seg=6 color=#8a6a30
+  part disc x=-46 y=2 z=97.17 r=9.6 h=4 seg=6 color=#b08a44
+  part disc x=-61.16 y=3.5 z=88.42 r=9.6 h=7 seg=6 color=#5a7a40
+  part disc x=-61.16 y=2.5 z=70.92 r=9.6 h=5 seg=6 color=#8a6a30
+  part disc x=-92 y=4 z=0 r=9.6 h=8 seg=6 color=#b08a44
+  part disc x=-92 y=3 z=-17.5 r=9.6 h=6 seg=6 color=#5a7a40
+  part disc x=-76.84 y=2 z=-8.75 r=9.6 h=4 seg=6 color=#8a6a30
+  part disc x=-76.84 y=3.5 z=8.75 r=9.6 h=7 seg=6 color=#b08a44
+  part disc x=-92 y=2.5 z=17.5 r=9.6 h=5 seg=6 color=#5a7a40
+  part disc x=-107.16 y=4 z=8.75 r=9.6 h=8 seg=6 color=#8a6a30
+  part disc x=-107.16 y=3 z=-8.75 r=9.6 h=6 seg=6 color=#b08a44
+  part disc x=-46 y=2 z=-79.67 r=9.6 h=4 seg=6 color=#5a7a40
+  part disc x=-46 y=3.5 z=-97.17 r=9.6 h=7 seg=6 color=#8a6a30
+  part disc x=-30.84 y=2.5 z=-88.42 r=9.6 h=5 seg=6 color=#b08a44
+  part disc x=-30.84 y=4 z=-70.92 r=9.6 h=8 seg=6 color=#5a7a40
+  part disc x=-46 y=3 z=-62.17 r=9.6 h=6 seg=6 color=#8a6a30
+  part disc x=-61.16 y=2 z=-70.92 r=9.6 h=4 seg=6 color=#b08a44
+  part disc x=-61.16 y=3.5 z=-88.42 r=9.6 h=7 seg=6 color=#5a7a40
+  part box y=0.7 z=-74.88 w=6 h=1.4 d=46 color=#9a8a60
+  part sphere x=2.85 y=9 z=-120.07 r=7 ry=2 seg=8 color=#8a6ab0
+  part sphere x=10.63 y=9 z=-112.29 r=7 ry=2 seg=8 color=#8a6ab0
+  part sphere x=7.78 y=9 z=-101.66 r=7 ry=2 seg=8 color=#8a6ab0
+  part sphere x=-2.85 y=9 z=-98.81 r=7 ry=2 seg=8 color=#8a6ab0
+  part sphere x=-10.63 y=9 z=-106.59 r=7 ry=2 seg=8 color=#8a6ab0
+  part sphere x=-7.78 y=9 z=-117.22 r=7 ry=2 seg=8 color=#8a6ab0
+  part sphere y=10 z=-109.44 r=5.4 ry=3.4 seg=8 color=#e0b850
+  part box x=64.85 y=0.7 z=-37.44 w=6 h=1.4 d=46 rot=60 color=#9a8a60
+  part sphere x=97.62 y=9 z=-65.35 r=7 ry=2 seg=8 color=#b0688a
+  part sphere x=105.4 y=9 z=-57.57 r=7 ry=2 seg=8 color=#b0688a
+  part sphere x=102.56 y=9 z=-46.94 r=7 ry=2 seg=8 color=#b0688a
+  part sphere x=91.93 y=9 z=-44.09 r=7 ry=2 seg=8 color=#b0688a
+  part sphere x=84.15 y=9 z=-51.87 r=7 ry=2 seg=8 color=#b0688a
+  part sphere x=87 y=9 z=-62.5 r=7 ry=2 seg=8 color=#b0688a
+  part sphere x=94.78 y=10 z=-54.72 r=5.4 ry=3.4 seg=8 color=#e0b850
+  part box x=64.85 y=0.7 z=37.44 w=6 h=1.4 d=46 rot=120 color=#9a8a60
+  part sphere x=97.62 y=9 z=44.09 r=7 ry=2 seg=8 color=#7078b8
+  part sphere x=105.4 y=9 z=51.87 r=7 ry=2 seg=8 color=#7078b8
+  part sphere x=102.56 y=9 z=62.5 r=7 ry=2 seg=8 color=#7078b8
+  part sphere x=91.93 y=9 z=65.35 r=7 ry=2 seg=8 color=#7078b8
+  part sphere x=84.15 y=9 z=57.57 r=7 ry=2 seg=8 color=#7078b8
+  part sphere x=87 y=9 z=46.94 r=7 ry=2 seg=8 color=#7078b8
+  part sphere x=94.78 y=10 z=54.72 r=5.4 ry=3.4 seg=8 color=#e0b850
+  part box x=0 y=0.7 z=74.88 w=6 h=1.4 d=46 rot=180 color=#9a8a60
+  part sphere x=2.85 y=9 z=98.81 r=7 ry=2 seg=8 color=#8a6ab0
+  part sphere x=10.63 y=9 z=106.59 r=7 ry=2 seg=8 color=#8a6ab0
+  part sphere x=7.78 y=9 z=117.22 r=7 ry=2 seg=8 color=#8a6ab0
+  part sphere x=-2.85 y=9 z=120.07 r=7 ry=2 seg=8 color=#8a6ab0
+  part sphere x=-10.63 y=9 z=112.29 r=7 ry=2 seg=8 color=#8a6ab0
+  part sphere x=-7.78 y=9 z=101.66 r=7 ry=2 seg=8 color=#8a6ab0
+  part sphere x=0 y=10 z=109.44 r=5.4 ry=3.4 seg=8 color=#e0b850
+  part box x=-64.85 y=0.7 z=37.44 w=6 h=1.4 d=46 rot=240 color=#9a8a60
+  part sphere x=-91.93 y=9 z=44.09 r=7 ry=2 seg=8 color=#b0688a
+  part sphere x=-84.15 y=9 z=51.87 r=7 ry=2 seg=8 color=#b0688a
+  part sphere x=-87 y=9 z=62.5 r=7 ry=2 seg=8 color=#b0688a
+  part sphere x=-97.62 y=9 z=65.35 r=7 ry=2 seg=8 color=#b0688a
+  part sphere x=-105.4 y=9 z=57.57 r=7 ry=2 seg=8 color=#b0688a
+  part sphere x=-102.56 y=9 z=46.94 r=7 ry=2 seg=8 color=#b0688a
+  part sphere x=-94.78 y=10 z=54.72 r=5.4 ry=3.4 seg=8 color=#e0b850
+  part box x=-64.85 y=0.7 z=-37.44 w=6 h=1.4 d=46 rot=300 color=#9a8a60
+  part sphere x=-91.93 y=9 z=-65.35 r=7 ry=2 seg=8 color=#7078b8
+  part sphere x=-84.15 y=9 z=-57.57 r=7 ry=2 seg=8 color=#7078b8
+  part sphere x=-87 y=9 z=-46.94 r=7 ry=2 seg=8 color=#7078b8
+  part sphere x=-97.62 y=9 z=-44.09 r=7 ry=2 seg=8 color=#7078b8
+  part sphere x=-105.4 y=9 z=-51.87 r=7 ry=2 seg=8 color=#7078b8
+  part sphere x=-102.56 y=9 z=-62.5 r=7 ry=2 seg=8 color=#7078b8
+  part sphere x=-94.78 y=10 z=-54.72 r=5.4 ry=3.4 seg=8 color=#e0b850
+
+# The meridian circle: a graduated hoop round a dark sphere, the line of noon through everything
+model lm_meridian
+  part disc y=1.5 r=126 h=3 seg=42 color=#241d36
+  part ring y=6 r=118 thick=6 seg=48 color=#5a4a78
+  part ring y=10 r=100 thick=2.4 seg=48 color=#c09a48
+  part box y=9 z=-109 w=2 h=2 d=16 emit=0.15 color=#e0c070
+  part box x=14.23 y=9 z=-108.07 w=2 h=2 d=8 rot=7.5 color=#9486b4
+  part box x=28.21 y=9 z=-105.29 w=2 h=2 d=8 rot=15 color=#9486b4
+  part box x=41.71 y=9 z=-100.7 w=2 h=2 d=8 rot=22.5 color=#9486b4
+  part box x=54.5 y=9 z=-94.4 w=2 h=2 d=16 rot=30 color=#e0c070
+  part box x=66.35 y=9 z=-86.48 w=2 h=2 d=8 rot=37.5 color=#9486b4
+  part box x=77.07 y=9 z=-77.07 w=2 h=2 d=8 rot=45 color=#9486b4
+  part box x=86.48 y=9 z=-66.35 w=2 h=2 d=8 rot=52.5 color=#9486b4
+  part box x=94.4 y=9 z=-54.5 w=2 h=2 d=16 rot=60 color=#e0c070
+  part box x=100.7 y=9 z=-41.71 w=2 h=2 d=8 rot=67.5 color=#9486b4
+  part box x=105.29 y=9 z=-28.21 w=2 h=2 d=8 rot=75 color=#9486b4
+  part box x=108.07 y=9 z=-14.23 w=2 h=2 d=8 rot=82.5 color=#9486b4
+  part box x=109 y=9 z=-0 w=2 h=2 d=16 rot=90 emit=0.15 color=#e0c070
+  part box x=108.07 y=9 z=14.23 w=2 h=2 d=8 rot=97.5 color=#9486b4
+  part box x=105.29 y=9 z=28.21 w=2 h=2 d=8 rot=105 color=#9486b4
+  part box x=100.7 y=9 z=41.71 w=2 h=2 d=8 rot=112.5 color=#9486b4
+  part box x=94.4 y=9 z=54.5 w=2 h=2 d=16 rot=120 color=#e0c070
+  part box x=86.48 y=9 z=66.35 w=2 h=2 d=8 rot=127.5 color=#9486b4
+  part box x=77.07 y=9 z=77.07 w=2 h=2 d=8 rot=135 color=#9486b4
+  part box x=66.35 y=9 z=86.48 w=2 h=2 d=8 rot=142.5 color=#9486b4
+  part box x=54.5 y=9 z=94.4 w=2 h=2 d=16 rot=150 color=#e0c070
+  part box x=41.71 y=9 z=100.7 w=2 h=2 d=8 rot=157.5 color=#9486b4
+  part box x=28.21 y=9 z=105.29 w=2 h=2 d=8 rot=165 color=#9486b4
+  part box x=14.23 y=9 z=108.07 w=2 h=2 d=8 rot=172.5 color=#9486b4
+  part box x=0 y=9 z=109 w=2 h=2 d=16 rot=180 emit=0.15 color=#e0c070
+  part box x=-14.23 y=9 z=108.07 w=2 h=2 d=8 rot=187.5 color=#9486b4
+  part box x=-28.21 y=9 z=105.29 w=2 h=2 d=8 rot=195 color=#9486b4
+  part box x=-41.71 y=9 z=100.7 w=2 h=2 d=8 rot=202.5 color=#9486b4
+  part box x=-54.5 y=9 z=94.4 w=2 h=2 d=16 rot=210 color=#e0c070
+  part box x=-66.35 y=9 z=86.48 w=2 h=2 d=8 rot=217.5 color=#9486b4
+  part box x=-77.07 y=9 z=77.07 w=2 h=2 d=8 rot=225 color=#9486b4
+  part box x=-86.48 y=9 z=66.35 w=2 h=2 d=8 rot=232.5 color=#9486b4
+  part box x=-94.4 y=9 z=54.5 w=2 h=2 d=16 rot=240 color=#e0c070
+  part box x=-100.7 y=9 z=41.71 w=2 h=2 d=8 rot=247.5 color=#9486b4
+  part box x=-105.29 y=9 z=28.21 w=2 h=2 d=8 rot=255 color=#9486b4
+  part box x=-108.07 y=9 z=14.23 w=2 h=2 d=8 rot=262.5 color=#9486b4
+  part box x=-109 y=9 z=0 w=2 h=2 d=16 rot=270 emit=0.15 color=#e0c070
+  part box x=-108.07 y=9 z=-14.23 w=2 h=2 d=8 rot=277.5 color=#9486b4
+  part box x=-105.29 y=9 z=-28.21 w=2 h=2 d=8 rot=285 color=#9486b4
+  part box x=-100.7 y=9 z=-41.71 w=2 h=2 d=8 rot=292.5 color=#9486b4
+  part box x=-94.4 y=9 z=-54.5 w=2 h=2 d=16 rot=300 color=#e0c070
+  part box x=-86.48 y=9 z=-66.35 w=2 h=2 d=8 rot=307.5 color=#9486b4
+  part box x=-77.07 y=9 z=-77.07 w=2 h=2 d=8 rot=315 color=#9486b4
+  part box x=-66.35 y=9 z=-86.48 w=2 h=2 d=8 rot=322.5 color=#9486b4
+  part box x=-54.5 y=9 z=-94.4 w=2 h=2 d=16 rot=330 color=#e0c070
+  part box x=-41.71 y=9 z=-100.7 w=2 h=2 d=8 rot=337.5 color=#9486b4
+  part box x=-28.21 y=9 z=-105.29 w=2 h=2 d=8 rot=345 color=#9486b4
+  part box x=-14.23 y=9 z=-108.07 w=2 h=2 d=8 rot=352.5 color=#9486b4
+  part sphere y=34 r=40 ry=38 seg=24 color=#2c2444
+  part ring y=36 r=47 thick=3.4 seg=34 pitch=90 color=#9486b4
+  part ring y=36 r=47 thick=3.4 seg=34 pitch=90 rot=90 color=#c09a48
+  part ring y=36 r=62 thick=3 seg=36 group=spin spin=9 color=#7c6a9c
+  part sphere y=36 z=-62 r=9 seg=10 group=spin spin=9 color=#c09a48
+  part sphere x=53.69 y=36 z=31 r=9 seg=10 group=spin spin=9 color=#c09a48
+  part sphere x=-53.69 y=36 z=31 r=9 seg=10 group=spin spin=9 color=#9486b4
+  part box y=4.2 w=5 h=1.6 d=246 emit=0.15 color=#e0a0ff
+  part box y=13 z=-132 w=26 h=26 d=16 taper=0.3 color=#5a4a78
+  part box y=33 z=-132 w=8 h=14 d=8 taper=0.5 color=#c09a48
+  part light y=42 z=-132 r=2.6 color=#e0a0ff
+  part box y=13 z=132 w=26 h=26 d=16 taper=0.3 color=#5a4a78
+  part box y=33 z=132 w=8 h=14 d=8 taper=0.5 color=#c09a48
+  part light y=42 z=132 r=2.6 color=#e0a0ff
+
+# The examiners' dock: a trader's ship in a grid of white lines, arms with gauges over it, lamps all round
+model lm_examdock
+  part box y=1.5 w=196 h=3 d=236 color=#3a3c36
+  part box x=-90 y=3.4 w=1.6 h=0.8 d=226 color=#a0a298
+  part box x=-60 y=3.4 w=1.6 h=0.8 d=226 color=#a0a298
+  part box x=-30 y=3.4 w=1.6 h=0.8 d=226 color=#a0a298
+  part box y=3.4 w=1.6 h=0.8 d=226 color=#a0a298
+  part box x=30 y=3.4 w=1.6 h=0.8 d=226 color=#a0a298
+  part box x=60 y=3.4 w=1.6 h=0.8 d=226 color=#a0a298
+  part box x=90 y=3.4 w=1.6 h=0.8 d=226 color=#a0a298
+  part box y=3.4 z=-105 w=188 h=0.8 d=1.6 color=#a0a298
+  part box y=3.4 z=-75 w=188 h=0.8 d=1.6 color=#a0a298
+  part box y=3.4 z=-45 w=188 h=0.8 d=1.6 color=#a0a298
+  part box y=3.4 z=-15 w=188 h=0.8 d=1.6 color=#a0a298
+  part box y=3.4 z=15 w=188 h=0.8 d=1.6 color=#a0a298
+  part box y=3.4 z=45 w=188 h=0.8 d=1.6 color=#a0a298
+  part box y=3.4 z=75 w=188 h=0.8 d=1.6 color=#a0a298
+  part box y=3.4 z=105 w=188 h=0.8 d=1.6 color=#a0a298
+  part hull y=14 len=176 wid=46 hgt=26 shape=shell round=3 color=#8a6a4c
+  part box y=31 z=34 w=24 h=10 d=50 taper=0.2 color=#a08060
+  part box y=30 z=-36 w=18 h=8 d=20 taper=0.3 color=#6a5a48
+  part box y=32 z=-46 w=13 h=2 d=3 emit=0.2 color=#ffe0a0
+  part box x=16 y=25 w=3 h=2 d=92 mirror=1 color=#6a4a34
+  part box x=78 y=20 z=-66 w=20 h=34 d=20 taper=0.15 color=#7a7c74
+  part box x=44 y=36.5 z=-66 w=76 h=5 d=8 color=#8c8e86
+  part disc x=12 y=30.5 z=-66 r=12 h=9 seg=14 color=#c0563a
+  part disc x=12 y=41 z=-66 r=12 h=2 seg=16 color=#2c2e28
+  part box x=15 y=42.5 z=-69 w=2 h=1 d=12 rot=20 emit=0.2 color=#ffd0b0
+  part box x=-78 y=20 z=-14 w=20 h=34 d=20 taper=0.15 color=#7a7c74
+  part box x=-44 y=36.5 z=-14 w=76 h=5 d=8 color=#8c8e86
+  part disc x=-12 y=30.5 z=-14 r=12 h=9 seg=14 color=#c0563a
+  part disc x=-12 y=41 z=-14 r=12 h=2 seg=16 color=#2c2e28
+  part box x=-9 y=42.5 z=-17 w=2 h=1 d=12 rot=60 emit=0.2 color=#ffd0b0
+  part box x=78 y=20 z=38 w=20 h=34 d=20 taper=0.15 color=#7a7c74
+  part box x=44 y=36.5 z=38 w=76 h=5 d=8 color=#8c8e86
+  part disc x=12 y=30.5 z=38 r=12 h=9 seg=14 color=#c0563a
+  part disc x=12 y=41 z=38 r=12 h=2 seg=16 color=#2c2e28
+  part box x=15 y=42.5 z=35 w=2 h=1 d=12 rot=100 emit=0.2 color=#ffd0b0
+  part box x=-88 y=28 z=-108 w=7 h=50 d=7 taper=0.3 color=#565c60
+  part box x=-81.84 y=55 z=-102.6 w=22 h=4 d=12 rot=45 color=#33352f
+  part box x=-79.2 y=57.7 z=-100.44 w=17 h=1.4 d=8 rot=45 emit=0.35 color=#f8ffd0
+  part box x=88 y=28 z=-108 w=7 h=50 d=7 taper=0.3 color=#565c60
+  part box x=81.84 y=55 z=-102.6 w=22 h=4 d=12 rot=-45 color=#33352f
+  part box x=79.2 y=57.7 z=-100.44 w=17 h=1.4 d=8 rot=-45 emit=0.35 color=#f8ffd0
+  part box x=-88 y=28 z=108 w=7 h=50 d=7 taper=0.3 color=#565c60
+  part box x=-81.84 y=55 z=102.6 w=22 h=4 d=12 rot=-45 color=#33352f
+  part box x=-79.2 y=57.7 z=100.44 w=17 h=1.4 d=8 rot=-45 emit=0.35 color=#f8ffd0
+  part box x=88 y=28 z=108 w=7 h=50 d=7 taper=0.3 color=#565c60
+  part box x=81.84 y=55 z=102.6 w=22 h=4 d=12 rot=45 color=#33352f
+  part box x=79.2 y=57.7 z=100.44 w=17 h=1.4 d=8 rot=45 emit=0.35 color=#f8ffd0
+  part box x=-78 y=9 z=88 w=26 h=12 d=30 color=#c0563a
+  part box x=-78 y=15.7 z=88 w=22 h=1.4 d=26 color=#33352f
+  part box x=80 y=11 z=80 w=22 h=16 d=44 color=#7a7c74
+  part box x=80 y=19.7 z=80 w=18 h=1.4 d=6 color=#a0a298
+
+# The ring's anchor in the glass: a shank with houses on it, two flukes, the chain running off into the ground
+model lm_greatanchor
+  part box y=21 z=-8 w=24 h=22 d=190 taper=0.2 color=#5a5c62
+  part box y=33.5 z=-8 w=10 h=3 d=176 color=#8a5a3c
+  part plate y=16 thick=20 pts="0,104;-34,96;-68,72;-90,34;-104,38;-96,-14;-62,24;-74,30;-54,54;-28,72;0,78;28,72;54,54;74,30;62,24;96,-14;104,38;90,34;68,72;34,96" color=#64666e
+  part plate y=28 thick=3 pts="-96,0;-84,26;-98,30" color=#a87040
+  part plate y=28 thick=3 pts="96,0;84,26;98,30" color=#a87040
+  part box y=19.5 z=-80 w=116 h=15 d=15 taper=0.15 color=#6e7078
+  part sphere x=-60 y=20 z=-80 r=11 seg=10 color=#8a5a3c
+  part sphere x=60 y=20 z=-80 r=11 seg=10 color=#8a5a3c
+  part ring y=20 z=-116 r=20 thick=6 seg=22 color=#7a7c84
+  part ring x=26 y=9 z=-132 r=14 thick=5 seg=16 rot=60 color=#5a5c62
+  part ring x=54 y=9 z=-120 r=14 thick=5 seg=16 rot=110 pitch=90 color=#7a7c84
+  part ring x=82 y=9 z=-110 r=14 thick=5 seg=16 rot=60 color=#5a5c62
+  part ring x=106 y=9 z=-94 r=14 thick=5 seg=16 rot=130 pitch=90 color=#7a7c84
+  part box x=-15 y=31 z=-62 w=13 h=14 d=15 taper=0.15 color=#7c6a58
+  part box x=-22 y=31 z=-62 w=1.4 h=4 d=7 emit=0.3 color=#ffd090
+  part box x=15 y=31 z=-38 w=13 h=14 d=15 taper=0.15 color=#8a7a68
+  part box x=22 y=31 z=-38 w=1.4 h=4 d=7 emit=0.3 color=#ffd090
+  part box x=-15 y=31 z=-14 w=13 h=14 d=15 taper=0.15 color=#6a6058
+  part box x=-22 y=31 z=-14 w=1.4 h=4 d=7 emit=0.3 color=#ffd090
+  part box x=15 y=31 z=10 w=13 h=14 d=15 taper=0.15 color=#7c6a58
+  part box x=22 y=31 z=10 w=1.4 h=4 d=7 emit=0.3 color=#ffd090
+  part box x=-15 y=31 z=34 w=13 h=14 d=15 taper=0.15 color=#8a7a68
+  part box x=-22 y=31 z=34 w=1.4 h=4 d=7 emit=0.3 color=#ffd090
+  part box x=15 y=31 z=58 w=13 h=14 d=15 taper=0.15 color=#6a6058
+  part box x=22 y=31 z=58 w=1.4 h=4 d=7 emit=0.3 color=#ffd090
+  part box x=-70 y=32.5 z=50 w=16 h=13 d=16 taper=0.2 color=#7c6a58
+  part light x=-70 y=41 z=50 r=2 color=#ffd090
+  part box x=70 y=32.5 z=50 w=16 h=13 d=16 taper=0.2 color=#7c6a58
+  part light x=70 y=41 z=50 r=2 color=#ffd090
+  part box y=32.5 z=92 w=16 h=13 d=16 taper=0.2 color=#7c6a58
+  part light y=41 z=92 r=2 color=#ffd090
+
+# The wall across the gate, its crown: three teeth of concrete, a gap still open, cranes, a tide of moulds
+model lm_wallcrown
+  part box x=-92 y=8.8 z=6 w=54 h=17.6 d=92 color=#4c4a4a
+  part box x=-92 y=30.8 z=12 w=50 h=26.4 d=58 taper=0.14 color=#706e6c
+  part box x=-92 y=45.5 z=10 w=36 h=3 d=38 color=#565452
+  part disc x=-108 y=52 z=10 r=1.2 h=12 seg=5 color=#b0622c
+  part disc x=-100 y=52 z=10 r=1.2 h=12 seg=5 color=#b0622c
+  part disc x=-92 y=52 z=10 r=1.2 h=12 seg=5 color=#b0622c
+  part disc x=-84 y=52 z=10 r=1.2 h=12 seg=5 color=#b0622c
+  part disc x=-76 y=52 z=10 r=1.2 h=12 seg=5 color=#b0622c
+  part box x=-92 y=24 z=-21 w=40 h=4 d=5 emit=0.175 color=#ffe0a0
+  part box x=-30 y=11.6 z=6 w=54 h=23.2 d=92 color=#4c4a4a
+  part box x=-30 y=40.6 z=12 w=50 h=34.8 d=58 taper=0.14 color=#7c7a78
+  part box x=-30 y=59.5 z=10 w=36 h=3 d=38 color=#565452
+  part disc x=-46 y=66 z=10 r=1.2 h=12 seg=5 color=#b0622c
+  part disc x=-38 y=66 z=10 r=1.2 h=12 seg=5 color=#b0622c
+  part disc x=-30 y=66 z=10 r=1.2 h=12 seg=5 color=#b0622c
+  part disc x=-22 y=66 z=10 r=1.2 h=12 seg=5 color=#b0622c
+  part disc x=-14 y=66 z=10 r=1.2 h=12 seg=5 color=#b0622c
+  part box x=-30 y=31 z=-21 w=40 h=4 d=5 emit=0.175 color=#ffe0a0
+  part box x=92 y=7.2 z=6 w=54 h=14.4 d=92 color=#4c4a4a
+  part box x=92 y=25.2 z=12 w=50 h=21.6 d=58 taper=0.14 color=#706e6c
+  part box x=92 y=37.5 z=10 w=36 h=3 d=38 color=#565452
+  part disc x=76 y=44 z=10 r=1.2 h=12 seg=5 color=#b0622c
+  part disc x=84 y=44 z=10 r=1.2 h=12 seg=5 color=#b0622c
+  part disc x=92 y=44 z=10 r=1.2 h=12 seg=5 color=#b0622c
+  part disc x=100 y=44 z=10 r=1.2 h=12 seg=5 color=#b0622c
+  part disc x=108 y=44 z=10 r=1.2 h=12 seg=5 color=#b0622c
+  part box x=92 y=20 z=-21 w=40 h=4 d=5 emit=0.175 color=#ffe0a0
+  part box x=31 y=4.5 z=6 w=52 h=9 d=92 color=#3a3838
+  part disc x=12 y=19 z=-20 r=1.1 h=20 seg=5 color=#b0622c
+  part disc x=12 y=22 z=6 r=1.1 h=26 seg=5 color=#b0622c
+  part disc x=12 y=25 z=32 r=1.1 h=32 seg=5 color=#b0622c
+  part disc x=21.5 y=22 z=-20 r=1.1 h=26 seg=5 color=#b0622c
+  part disc x=21.5 y=25 z=6 r=1.1 h=32 seg=5 color=#b0622c
+  part disc x=21.5 y=19 z=32 r=1.1 h=20 seg=5 color=#b0622c
+  part disc x=31 y=25 z=-20 r=1.1 h=32 seg=5 color=#b0622c
+  part disc x=31 y=19 z=6 r=1.1 h=20 seg=5 color=#b0622c
+  part disc x=31 y=22 z=32 r=1.1 h=26 seg=5 color=#b0622c
+  part disc x=40.5 y=19 z=-20 r=1.1 h=20 seg=5 color=#b0622c
+  part disc x=40.5 y=22 z=6 r=1.1 h=26 seg=5 color=#b0622c
+  part disc x=40.5 y=25 z=32 r=1.1 h=32 seg=5 color=#b0622c
+  part disc x=50 y=22 z=-20 r=1.1 h=26 seg=5 color=#b0622c
+  part disc x=50 y=25 z=6 r=1.1 h=32 seg=5 color=#b0622c
+  part disc x=50 y=19 z=32 r=1.1 h=20 seg=5 color=#b0622c
+  part box x=31 y=20 z=40 w=48 h=22 d=6 color=#a8683a
+  part box x=-60 y=3 z=-78 w=18 h=6 d=18 color=#565452
+  part box x=-60 y=48 z=-78 w=8 h=84 d=8 taper=0.3 color=#c0862c
+  part box x=-32.59 y=90.5 z=-65.8 w=106 h=5 d=7 rot=24 color=#c89030
+  part box x=-76.44 y=88 z=-85.32 w=16 h=12 d=12 rot=24 color=#565452
+  part light x=-60 y=96 z=-78 r=2.2 color=#ff5040
+  part box x=62 y=3 z=78 w=18 h=6 d=18 color=#565452
+  part box x=62 y=48 z=78 w=8 h=84 d=8 taper=0.3 color=#c0862c
+  part box x=33.16 y=90.5 z=69.73 w=106 h=5 d=7 rot=196 color=#c89030
+  part box x=79.3 y=88 z=82.96 w=16 h=12 d=12 rot=196 color=#565452
+  part light x=62 y=96 z=78 r=2.2 color=#ff5040
+  part box x=-100 y=4.5 z=86 w=20 h=9 d=26 rot=-4 color=#8a8682
+  part box x=-74 y=7 z=86 w=20 h=14 d=26 color=#a8683a
+  part box x=-48 y=4.5 z=86 w=20 h=9 d=26 rot=4 color=#a8683a
+  part box x=-22 y=7 z=86 w=20 h=14 d=26 rot=-1 color=#8a8682
+  part box x=4 y=4.5 z=86 w=20 h=9 d=26 rot=3 color=#a8683a
+  part box x=30 y=7 z=86 w=20 h=14 d=26 rot=-2 color=#a8683a
+  part disc x=-20 y=1.5 z=-86 r=10 h=3 seg=3 color=#8a8682
+  part disc x=-20 y=9 z=-86 r=4 h=12 seg=6 color=#a09c96
+  part disc x=8 y=1.5 z=-86 r=10 h=3 seg=3 rot=40 color=#8a8682
+  part disc x=8 y=9 z=-86 r=4 h=12 seg=6 color=#a09c96
+  part disc x=36 y=1.5 z=-86 r=10 h=3 seg=3 rot=80 color=#8a8682
+  part disc x=36 y=9 z=-86 r=4 h=12 seg=6 color=#a09c96
+  part disc x=64 y=1.5 z=-86 r=10 h=3 seg=3 rot=120 color=#8a8682
+  part disc x=64 y=9 z=-86 r=4 h=12 seg=6 color=#a09c96
+  part disc x=92 y=1.5 z=-86 r=10 h=3 seg=3 rot=160 color=#8a8682
+  part disc x=92 y=9 z=-86 r=4 h=12 seg=6 color=#a09c96
+
+# The frost people's hall: blocks of ice set up in three rings, tents between, a great fire in the middle
+model lm_frostring
+  part plate y=0 thick=5 pts="0,117.49;25.27,115.6;52.77,105.92;73.66,86.05;94.46,72.97;107.75,49.82;113.28,26.45;113.28,0;111.75,-25.04;107.93,-47.45;95.88,-73.96;73.76,-85.33;52.81,-101.77;27.42,-105.64;0,-113.17;-26.96,-110.54;-51.58,-97.84;-71.39,-86.22;-89.63,-72.18;-111.35,-47.61;-120.41,-24.39;-113.68,-0;-109.34,24.43;-103.39,48.3;-94.43,72.33;-77.11,88.65;-51.2,97.65;-27.16,110.38" color=#3a3a3e
+  part box x=29.86 y=15.5 z=-101.71 w=25 h=27 d=11 rot=17.36 surf=crystal color=#7fa0b4
+  part box x=57.31 y=13.5 z=-89.17 w=25 h=23 d=11 rot=29.73 surf=crystal color=#7fa0b4
+  part box x=80.11 y=17 z=-69.42 w=25 h=30 d=11 rot=51.09 surf=crystal color=#a0bcc8
+  part box x=96.42 y=15 z=-44.03 w=25 h=26 d=11 rot=63.45 surf=crystal color=#7fa0b4
+  part box x=104.92 y=13 z=-15.09 w=25 h=22 d=11 rot=84.82 surf=crystal color=#7fa0b4
+  part box x=104.92 y=16.5 z=15.09 w=25 h=29 d=11 rot=97.18 surf=crystal color=#a0bcc8
+  part box x=96.42 y=14.5 z=44.03 w=25 h=25 d=11 rot=118.55 surf=crystal color=#7fa0b4
+  part box x=80.11 y=12.5 z=69.42 w=25 h=21 d=11 rot=130.91 surf=crystal color=#7fa0b4
+  part box x=57.31 y=16 z=89.17 w=25 h=28 d=11 rot=143.27 surf=crystal color=#a0bcc8
+  part box x=29.86 y=14 z=101.71 w=25 h=24 d=11 rot=164.64 surf=crystal color=#7fa0b4
+  part box x=-29.86 y=15.5 z=101.71 w=25 h=27 d=11 rot=198.36 surf=crystal color=#a0bcc8
+  part box x=-57.31 y=13.5 z=89.17 w=25 h=23 d=11 rot=210.73 surf=crystal color=#7fa0b4
+  part box x=-80.11 y=17 z=69.42 w=25 h=30 d=11 rot=232.09 surf=crystal color=#7fa0b4
+  part box x=-96.42 y=15 z=44.03 w=25 h=26 d=11 rot=244.45 surf=crystal color=#a0bcc8
+  part box x=-104.92 y=13 z=15.09 w=25 h=22 d=11 rot=265.82 surf=crystal color=#7fa0b4
+  part box x=-104.92 y=16.5 z=-15.09 w=25 h=29 d=11 rot=278.18 surf=crystal color=#7fa0b4
+  part box x=-96.42 y=14.5 z=-44.03 w=25 h=25 d=11 rot=290.55 surf=crystal color=#a0bcc8
+  part box x=-80.11 y=12.5 z=-69.42 w=25 h=21 d=11 rot=311.91 surf=crystal color=#7fa0b4
+  part box x=-57.31 y=16 z=-89.17 w=25 h=28 d=11 rot=324.27 surf=crystal color=#7fa0b4
+  part box x=-29.86 y=14 z=-101.71 w=25 h=24 d=11 rot=345.64 surf=crystal color=#a0bcc8
+  part box x=37 y=20.5 z=-64.09 w=25 h=37 d=11 rot=31 surf=crystal color=#7fa0b4
+  part box x=59.87 y=18.5 z=-43.5 w=25 h=33 d=11 rot=51 surf=crystal color=#7fa0b4
+  part box x=72.38 y=22 z=-15.39 w=25 h=40 d=11 rot=80 surf=crystal color=#a0bcc8
+  part box x=72.38 y=20 z=15.39 w=25 h=36 d=11 rot=100 surf=crystal color=#7fa0b4
+  part box x=59.87 y=18 z=43.5 w=25 h=32 d=11 rot=129 surf=crystal color=#7fa0b4
+  part box x=37 y=21.5 z=64.09 w=25 h=39 d=11 rot=149 surf=crystal color=#a0bcc8
+  part box x=7.74 y=19.5 z=73.59 w=25 h=35 d=11 rot=178 surf=crystal color=#7fa0b4
+  part box x=-22.87 y=17.5 z=70.38 w=25 h=31 d=11 rot=198 surf=crystal color=#7fa0b4
+  part box x=-49.52 y=21 z=54.99 w=25 h=38 d=11 rot=218 surf=crystal color=#a0bcc8
+  part box x=-67.6 y=19 z=30.1 w=25 h=34 d=11 rot=247 surf=crystal color=#7fa0b4
+  part box x=-74 y=17 z=0 w=25 h=30 d=11 rot=267 surf=crystal color=#7fa0b4
+  part box x=-67.6 y=20.5 z=-30.1 w=25 h=37 d=11 rot=296 surf=crystal color=#a0bcc8
+  part box x=-49.52 y=18.5 z=-54.99 w=25 h=33 d=11 rot=316 surf=crystal color=#7fa0b4
+  part box x=-22.87 y=22 z=-70.38 w=25 h=40 d=11 rot=345 surf=crystal color=#7fa0b4
+  part disc x=30.78 y=11 z=-84.57 r=12 r2=1 h=18 seg=4 rot=65 color=#8a5236
+  part light x=26.47 y=7 z=-72.73 r=1.8 color=#ffd090
+  part disc x=77.94 y=11 z=-45 r=12 r2=1 h=18 seg=4 rot=105 color=#6a5c54
+  part light x=67.03 y=7 z=-38.7 r=1.8 color=#ffd090
+  part disc x=88.63 y=11 z=15.63 r=12 r2=1 h=18 seg=4 rot=145 color=#7a6a4c
+  part light x=76.22 y=7 z=13.44 r=1.8 color=#ffd090
+  part disc x=57.85 y=11 z=68.94 r=12 r2=1 h=18 seg=4 rot=185 color=#8a5236
+  part light x=49.75 y=7 z=59.29 r=1.8 color=#ffd090
+  part disc x=0 y=11 z=90 r=12 r2=1 h=18 seg=4 rot=225 color=#6a5c54
+  part light x=0 y=7 z=77.4 r=1.8 color=#ffd090
+  part disc x=-57.85 y=11 z=68.94 r=12 r2=1 h=18 seg=4 rot=265 color=#7a6a4c
+  part light x=-49.75 y=7 z=59.29 r=1.8 color=#ffd090
+  part disc x=-88.63 y=11 z=15.63 r=12 r2=1 h=18 seg=4 rot=305 color=#8a5236
+  part light x=-76.22 y=7 z=13.44 r=1.8 color=#ffd090
+  part disc x=-77.94 y=11 z=-45 r=12 r2=1 h=18 seg=4 rot=345 color=#6a5c54
+  part light x=-67.03 y=7 z=-38.7 r=1.8 color=#ffd090
+  part disc x=-30.78 y=11 z=-84.57 r=12 r2=1 h=18 seg=4 rot=385 color=#7a6a4c
+  part light x=-26.47 y=7 z=-72.73 r=1.8 color=#ffd090
+  part disc y=3.5 r=40 h=3 seg=18 color=#55504c
+  part disc x=16.48 y=25 z=-40.8 r=7 h=46 seg=6 surf=crystal color=#8fb0c0
+  part box x=10.22 y=47.5 z=-25.29 w=3 h=3 d=42 rot=22 color=#6a5c54
+  part disc x=40.5 y=25 z=-17.19 r=7 h=46 seg=6 surf=crystal color=#8fb0c0
+  part box x=25.11 y=47.5 z=-10.66 w=3 h=3 d=42 rot=67 color=#6a5c54
+  part disc x=40.8 y=25 z=16.48 r=7 h=46 seg=6 surf=crystal color=#8fb0c0
+  part box x=25.29 y=47.5 z=10.22 w=3 h=3 d=42 rot=112 color=#6a5c54
+  part disc x=17.19 y=25 z=40.5 r=7 h=46 seg=6 surf=crystal color=#8fb0c0
+  part box x=10.66 y=47.5 z=25.11 w=3 h=3 d=42 rot=157 color=#6a5c54
+  part disc x=-16.48 y=25 z=40.8 r=7 h=46 seg=6 surf=crystal color=#8fb0c0
+  part box x=-10.22 y=47.5 z=25.29 w=3 h=3 d=42 rot=202 color=#6a5c54
+  part disc x=-40.5 y=25 z=17.19 r=7 h=46 seg=6 surf=crystal color=#8fb0c0
+  part box x=-25.11 y=47.5 z=10.66 w=3 h=3 d=42 rot=247 color=#6a5c54
+  part disc x=-40.8 y=25 z=-16.48 r=7 h=46 seg=6 surf=crystal color=#8fb0c0
+  part box x=-25.29 y=47.5 z=-10.22 w=3 h=3 d=42 rot=292 color=#6a5c54
+  part disc x=-17.19 y=25 z=-40.5 r=7 h=46 seg=6 surf=crystal color=#8fb0c0
+  part box x=-10.66 y=47.5 z=-25.11 w=3 h=3 d=42 rot=337 color=#6a5c54
+  part ring y=48 r=13 thick=3 seg=14 color=#6a5c54
+  part disc y=7 r=16 h=4 seg=10 color=#4a3a30
+  part sphere y=9 r=10 ry=5 seg=10 emit=0.35 color=#ff9040

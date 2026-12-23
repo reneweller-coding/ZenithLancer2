@@ -22,8 +22,8 @@ import soundfile as sf
 from scipy.signal import lfilter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SPECS = ("music.json", "music_calm.json", "music_secret.json", "music_after.json")
-DROP = {"title": 2, "e1_boss": 2, "plan": 1, "e6_boss": 1}
+SPECS = ("music.json", "music_calm.json", "music_secret.json", "music_after.json", "music_worlds.json")
+DROP = {"title": 2, "e1_boss": 2, "plan": 1, "e6_boss": 1, "e2_e": 2, "e3_c": 2, "e4_boss2": 2, "e5_c": 1, "e6_c": 2, "e6_f": 1}
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import paths   # noqa: E402  (tools/paths.py: where the AudioGenerator lives)
 
@@ -99,7 +99,7 @@ def nice_run(cmd, cwd, log):
 def target(cue):
     if cue in LUFS:
         return LUFS[cue]
-    return LUFS_BOSS if cue.endswith("boss") or cue.endswith("final") or cue in ("boss", "final") else LUFS_DEFAULT
+    return LUFS_BOSS if cue.endswith("boss") or cue.endswith("boss2") or cue.endswith("final") or cue in ("boss", "final") else LUFS_DEFAULT
 
 
 def level_and_encode(source, cue, path):

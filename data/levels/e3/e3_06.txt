@@ -3,9 +3,11 @@
 level e3_06
   title "Sturmkrone"
   title_en "Storm Crown"
-  theme dwarf_bands
+  theme storm_crown
+  journey crown_ring at=0.34
+  journey crown_parade at=0.68
   episode 3
-  music e3_b
+  music e3_e
   scroll 45
   length 205
   next e3_07 e3_08
@@ -15,58 +17,53 @@ level e3_06
   briefing e3_06_brief
 
   at 1     text e3_06_r1
-  at 3     wave e3_glasswing n=4 form=column gap=0.6 path=strafe side=-1 y=160 amp=60 freq=0.4 speed=150
   at 8     obstacle e3_seedrock n=1 form=random range=600 gap=1.2 path=drift speed=74
-  at 10    wave e3_glasswing n=2 form=line x=360 spacing=160 path=sine amp=64 freq=0.3 speed=133 diff=3
   at 10.8  wave e3_destroyer x=360 path=hover stop=178 wait=8
   at 12.8  wave e3_hunter n=7 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=247 dur=4 mirror=1
+  at 14.2  wave e3_magcrane x=480
   at 23.6  wave e3_glasswing n=6 form=sides x=60 gap=0.35 path=arc side=1 turn=85
   at 26    pickup credits x=360 value=350
   at 26    text e3_06_r5
+  at 28.9  wave e3_drophammer x=360
   at 30.3  wave e3_slagbomb n=4 form=random range=560 gap=0.8 path=drift speed=70
-  at 37    wave e3_forgemite n=7 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=230 dur=4
-  at 39.5  wave e3_hunter n=7 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=230 dur=4 drop=credits value=435
+  at 40.3  wave e3_smithy x=170
   at 45    text e3_06_r6
   at 46    wave e3_glasswing n=5 form=column gap=0.6 path=strafe side=1 y=134 amp=60 freq=0.4 speed=150
-  at 52.9  wave e3_glasswing n=4 form=line x=360 spacing=111 path=uturn stop=246 r=80
   at 54    pickup cube x=492 item=e3_c11
+  at 54.2  wave e3_sember n=8 form=line x=360 spacing=80
+  at 55.7  wave e3_chainlink n=2 form=line x=360 spacing=250
   at 58    pickup credits x=378 value=350
-  at 60.6  wave e3_glasswing n=2 form=line x=360 spacing=200 path=chase turn=55 dur=3
-  at 69.2  wave e3_cinder n=8 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=285 dur=4
+  at 68.5  wave e3_urchin x=360
   at 72    text e3_06_r2
   at 72.7  wave e3_hunter n=8 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=285 dur=4
-  at 77    wave e3_hunter n=7 form=column x=115 gap=0.3 path=arc side=1 turn=64 mirror=1
+  at 80.9  wave e3_magcrane x=360
+  at 81.7  wave e3_smithy x=210 diff=3
   at 83.2  wave e3_destroyer x=320 path=hover stop=142 wait=9
-  at 92.4  wave e3_glasswing n=7 form=sides x=60 gap=0.35 path=arc side=1 turn=88
   at 94    pickup credits x=163 value=435
-  at 97.7  wave e3_glasswing n=5 form=column gap=0.6 path=strafe side=1 y=113 amp=60 freq=0.4 speed=150
-  at 98.3  wave e3_glasswing form=line x=360 spacing=200 path=chase turn=50 dur=3 diff=3
+  at 95.5  wave e3_drophammer n=2 form=line x=360 spacing=300
   at 103   text e3_06_r7
   at 104.4 wave e3_forgemite n=7 form=column x=120 gap=0.3 path=orbit cx=355 cy=234 r=129 dur=4 side=1
-  at 110.8 wave e3_glasswing n=5 form=line x=360 spacing=118 path=uturn stop=280 r=80
+  at 110.7 wave e3_smithy x=520
   at 115   pickup key x=684 item=e3_key_graveyard
   at 116.1 wave e3_destroyer x=360 path=hover stop=174 wait=7
-  at 118.1 wave e3_cinder n=7 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=272 dur=4 mirror=1
+  at 121.9 wave e3_chainlink n=2 form=column x=300 gap=1.4
   at 124.7 wave e3_destroyer x=391 path=hover stop=151 wait=9
   at 132.2 wave e3_cinder n=7 form=column x=600 gap=0.3 path=orbit cx=360 cy=256 r=122 dur=4 side=-1
   at 134   pickup cube x=415 item=e3_c12
   at 134   text e3_06_r3
+  at 137.7 wave e3_urchin n=4 form=random range=580 gap=1.0
   at 138   pickup credits x=516 value=435
   at 139   wave e3_destroyer x=360 path=hover stop=151 wait=7
-  at 141   wave e3_cinder n=6 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=293 dur=4 mirror=1
-  at 148.7 wave e3_glasswing n=6 form=sides x=60 gap=0.35 path=arc side=1 turn=72
-  at 154.2 wave e3_cinder n=6 form=column x=138 gap=0.3 path=arc side=1 turn=75 mirror=1
-  at 156.6 wave e3_forgecarrier x=262 path=hover stop=175 wait=7 diff=3
+  at 149.1 wave e3_sember n=6 form=column x=360 gap=0.25
+  at 150.3 wave e3_magcrane x=200
   at 159.4 wave e3_glasswing n=5 form=column gap=0.6 path=strafe side=-1 y=142 amp=60 freq=0.4 speed=150
-  at 165   wave e3_glasswing n=4 form=v x=251 spacing=50 path=dive turn=59
+  at 161.9 wave e3_drophammer x=540 diff=3
   at 165   text e3_06_r8
-  at 168.8 wave e3_glasswing n=2 form=line x=360 spacing=200 path=chase turn=69 dur=3
-  at 174.8 wave e3_forgemite n=6 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=220 dur=3.5
-  at 177.3 wave e3_cinder n=6 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=220 dur=3.5
+  at 165.5 wave e3_drophammer x=200
+  at 175.5 wave e3_smithy n=2 form=line x=360 spacing=330
   at 179.9 wave e3_destroyer x=360 path=hover stop=150 wait=9
   at 181.9 wave e3_cinder n=7 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=297 dur=4 mirror=1
   at 182   pickup credits x=322 value=520
   at 187   wave e3_glasswing n=5 form=column gap=0.6 path=strafe side=1 y=132 amp=60 freq=0.4 speed=150
-  at 192   wave e3_glasswing n=8 form=sides x=60 gap=0.4 path=arc side=1 turn=75
   at 194   text e3_06_r4
   at 204   end

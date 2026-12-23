@@ -3,9 +3,13 @@
 level e6_06
   title "Prüfsaal"
   title_en "Audit Hall"
-  theme audit_hall
+  theme white_court
+  journey gold_scales at=0.36
+  journey ledger_lattice at=0.7
+  landmark lm_founders
+  mood tribunal
   episode  6
-  music    e6_b
+  music    e6_e
   scroll   70
   length   188
   next     e6_08
@@ -15,49 +19,58 @@ level e6_06
   at 1     text e6_06_r1
   at 3     wave e6_welder n=3 form=line x=360 spacing=200 path=chase turn=57 dur=3
   at 8     obstacle e6_vaultstone n=2 form=random range=600 gap=1 path=drift speed=88
-  at 10    wave e6_holdout n=3 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=296 dur=3.5 diff=3
   at 10.9  wave e6_cargoring x=181 path=hover stop=192 wait=6
   at 12.5  wave e6_clip n=3 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=296 dur=3.5 diff=3
+  at 12.8  wave e6_blankcheque x=360
   at 20.1  wave e6_holdout n=7 form=column x=120 gap=0.3 path=orbit cx=383 cy=266 r=138 dur=4 side=1
   at 23    pickup credits x=387 value=780
   at 23    text e6_06_r5
   at 27.5  wave e6_indexcard n=7 form=column x=112 gap=0.3 path=arc side=1 turn=80 mirror=1
-  at 34.6  wave e6_holdout n=6 form=column x=120 gap=0.3 path=orbit cx=343 cy=235 r=140 dur=4 side=1
+  at 28.8  wave e6_patcher x=360
   at 40    text e6_06_r6
-  at 42.6  wave e6_holdout n=7 form=column x=120 gap=0.25 path=swoop side=1 cx=360 cy=264 dur=3.5
-  at 45.6  wave e6_filemote n=7 form=column x=600 gap=0.25 path=swoop side=-1 cx=360 cy=264 dur=3.5
+  at 42.4  wave e6_vaultkraken x=360
   at 48    pickup credits x=537 value=800
   at 50.7  wave e6_filemote n=7 form=column x=600 gap=0.3 path=orbit cx=388 cy=279 r=122 dur=4 side=-1
   at 53    pickup cube x=516 item=e6_c11
+  at 54.5  wave e6_cellarghost x=540
+  at 54.5  wave e6_swax n=5 form=column x=200 gap=0.4 mirror=1
   at 58.1  wave e6_indexcard n=12 form=grid cols=6 x=360 spacing=63 dy=50 path=straight speed=143
   at 63    text e6_06_r2
   at 63.9  wave e6_nightlamp x=532 path=hover stop=145 wait=9
+  at 67.1  wave e6_blankcheque x=220
+  at 72.1  wave e6_blankcheque x=360 diff=3
   at 73.7  wave e6_clip n=8 form=column x=600 gap=0.3 path=orbit cx=383 cy=252 r=139 dur=4 side=-1 drop=credits value=1000
+  at 81.2  wave e6_patcher x=150
   at 81.8  wave e6_cargoring x=360 path=hover stop=148 wait=7
-  at 83.8  wave e6_holdout n=5 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=265 dur=4 mirror=1
   at 88    pickup credits x=437 value=800
   at 90    text e6_06_r7
-  at 91.3  wave e6_holdout n=6 form=column x=600 gap=0.3 path=orbit cx=346 cy=270 r=102 dur=4 side=-1
+  at 95.2  wave e6_vaultkraken x=240
   at 96.7  obstacle e6_vaultstone n=1 form=random range=600 gap=0.8 path=drift speed=90
   at 97.3  wave e6_welder n=2 form=line x=360 spacing=200 path=chase turn=55 dur=3
   at 103.8 wave e6_nightlamp x=360 path=hover stop=164 wait=7
-  at 105.8 wave e6_holdout n=5 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=276 dur=4 mirror=1
   at 107.7 wave e6_holdout n=6 form=grid cols=6 x=360 spacing=65 dy=50 path=straight speed=156 diff=3
+  at 109   wave e6_cellarghost n=2 form=line x=360 spacing=330
   at 114.1 wave e6_filemote n=13 form=random range=620 gap=0.25 path=dive turn=48 speed=217
   at 115   pickup credits x=235 value=820
   at 116   pickup cube x=509 item=e6_c12
   at 117   text e6_06_r3
   at 118.3 wave e6_cargoring x=360 path=hover stop=160 wait=7
+  at 119.6 wave e6_blankcheque x=520
   at 120.3 wave e6_staple n=6 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=255 dur=4 mirror=1
   at 127.7 wave e6_indexcard n=12 form=grid cols=6 x=360 spacing=71 dy=50 path=straight speed=134
   at 132.1 wave e6_nightlamp x=180 path=hover stop=178 wait=6
+  at 133.4 wave e6_swax n=6 form=line x=360 spacing=105
+  at 133.8 wave e6_patcher x=460
   at 138   wave e6_cargoring x=360 path=hover stop=143 wait=10
   at 140   wave e6_holdout n=6 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=282 dur=4 mirror=1
   at 143   text e6_06_r8
   at 146.4 wave e6_vaultlamp x=389 path=hover stop=148 wait=9
+  at 146.4 wave e6_vaultkraken x=570
+  at 146.8 wave e6_blankcheque x=360 diff=3
   at 152.1 wave e6_cargoring x=360 path=hover stop=143 wait=7
   at 154.1 wave e6_staple n=5 form=column x=100 gap=0.3 path=swoop side=1 cx=360 cy=270 dur=4 mirror=1
   at 157   pickup credits x=343 value=900
+  at 158.9 wave e6_cellarghost x=360
   at 159.1 wave e6_nightlamp x=495 path=hover stop=183 wait=8
   at 168   text e6_06_r4
   at 178   end
