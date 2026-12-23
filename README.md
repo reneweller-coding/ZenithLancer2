@@ -3,7 +3,7 @@
 <p align="center">
 <a href="https://reneweller-coding.itch.io/zenith-lancer-2"><b>itch.io</b></a> ·
 <a href="https://github.com/reneweller-coding/ZenithLancer2/releases/latest"><b>Download</b></a> ·
-<a href="https://youtu.be/cZWqgREccfQ"><b>Trailer</b></a> ·
+<a href="https://youtu.be/bk_8jDMrAMU"><b>Trailer</b></a> ·
 <a href="https://youtu.be/zX_cu_VRUTc">Gameplay video</a> ·
 <a href="LICENSE">AGPL-3.0</a>
 </p>
@@ -36,7 +36,7 @@ Windows' SmartScreen may warn once ("More info", "Run anyway").
 
 | | |
 |:---:|:---:|
-| [![Trailer](https://img.youtube.com/vi/cZWqgREccfQ/maxresdefault.jpg)](https://youtu.be/cZWqgREccfQ) | [![Gameplay video](https://img.youtube.com/vi/zX_cu_VRUTc/maxresdefault.jpg)](https://youtu.be/zX_cu_VRUTc) |
+| [![Trailer](https://img.youtube.com/vi/bk_8jDMrAMU/maxresdefault.jpg)](https://youtu.be/bk_8jDMrAMU) | [![Gameplay video](https://img.youtube.com/vi/zX_cu_VRUTc/maxresdefault.jpg)](https://youtu.be/zX_cu_VRUTc) |
 | The trailer (one minute) | Gameplay (several minutes, the game's autopilot at the controls) |
 
 ## Pictures
